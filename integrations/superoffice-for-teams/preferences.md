@@ -5,7 +5,7 @@ sidebarTitle: "Preferences"
 description: How to set your default archiving options in SuperOffice for Teams.
 keywords: ['SuperOffice for Teams', 'Teams', 'preferences', 'defaults', 'settings']
 author: schildea
-date: 02.06.2026
+date: 12.01.2026
 content_type: reference
 category: integration
 topic: SuperOffice for Teams
@@ -24,7 +24,7 @@ Select **Preferences** in the lower-left of the pop-up window to access your def
 * Include emoji reactions (yes or no).
 * Include files - attach to .EML (yes or no).
 * Mark as completed by default.
-* Generate AI summary by default (requires AI Labs).
+* Generate AI summary by default (pilot feature).
 
 ![The Preferences screen showing all available default settings -screenshot][img1]
 
