@@ -5,7 +5,7 @@ sidebarTitle: "Release overview"
 description: Release notes. What's new in SuperOffice CRM 10.5
 keywords: ['AI copilot', 'new user interface', 'updated diary']
 author: SuperOffice AS - Product and Engineering
-date: 12.01.2026
+date: 05.05.2025
 so_version: 10.5
 content_type: release-note
 category: crm
@@ -76,6 +76,7 @@ Stay on top of your activities and make time for what matters most.
   * [Diary - Move of Todo list and View tab with different previews][2] in Core CRM
   * [Side panel favorites][2] in Core CRM
   * [SuperOffice Copilot - Text editor with AI options][2] in Core CRM
+  * [SuperOffice AI Lab - Easy to get started with SuperOffice Copilot][1] in Settings and maintenance
 
 Check out our **Product release** overview for more details in our [Community][10].
 
@@ -90,8 +91,10 @@ Check out our **Product release** overview for more details in our [Community][1
 We use **pilot programs** to assess how well the features and functions meet our users' **needs and expectations**, to collect feedback, and identify potential problems. The feedback from the pilot phase is valuable for refining the features and functions in SuperOffice. It helps us address any issues or concerns before releasing them to all our users. For more details, see our [overview of pilot programs][7].
 
 * [SuperOffice Service - Custom objects][8] (available from 10.3.4 - 09.04.2024)
+* [SuperOffice CRM - AI Lab][8] (available from 10.3.2 - 20.02.2024)
 * [SuperOffice Service - New Service Request][9] (available on demand from 10.2.1 - 27.01.2023)
 
+[1]: /release-notes/10.5/admin/10.5.1-update
 [2]: /release-notes/10.5/core-crm/10.5.1-update
 [7]: https://community.superoffice.com/en/product-releases/pilot-programs/
 [8]: https://community.superoffice.com/en/product-releases/pilot-programs/current-pilot-programs/
