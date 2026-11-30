@@ -2,10 +2,10 @@
 uid: help-nl-request-reply
 title: Antwoorden aan contact
 description: In deze gids staat hoe u alle binnenkomende verzoeken in SuperOffice kunt beantwoorden.
-keywords: ['verzoek', 'antwoordsjabloon']
+keywords: ['verzoek beantwoorden', 'allen beantwoorden', 'bericht toevoegen', 'opmerking toevoegen', 'opmerking', 'intern', 'extern', 'antwoordstatus', 'voorbeeld bijlage', 'bijlage invoegen', 'Reply Assist', 'antwoordsuggestie']
 author: digitaldiina
-date: 11.05.2026
-so_version: 12.5
+date: 11.26.2026
+so_version: 12.7
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -25,7 +25,7 @@ related:
 language: nl
 ---
 
-Bij verzoekverwerking is het uw belangrijkste taak om vragen te beantwoorden.
+Bij verzoekverwerking is het uw belangrijkste taak om vragen te beantwoorden. Antwoorden kunnen naar één verzoek of naar meerdere verzoeken tegelijk worden verzonden.
 
 Wanneer u een verzoek opent en **Beantwoorden** selecteert, verschijnt automatisch de [e-mailhandtekening][7] die u hebt ingesteld en kunt u uw bericht toevoegen aan de persoon met het antwoord op hun vraag of de oplossing voor hun probleem.
 
@@ -35,7 +35,7 @@ Wanneer u een verzoek opent en **Beantwoorden** selecteert, verschijnt automatis
 Stel de voorkeur *Aantal uitgebreide berichten* in (onder <i class="ph ph-user-circle" aria-hidden="true"></i> **Persoonlijke instellingen** > **Voorkeuren** > **Verzoek**) om te bepalen hoeveel berichten worden weergegeven bij het bekijken van een verzoek.
 </Tip>
 
-## Beantwoorden (voeg bericht toe)
+## Een verzoek beantwoorden
 
 1. [Open het verzoek.][1]
 
@@ -51,6 +51,7 @@ Stel de voorkeur *Aantal uitgebreide berichten* in (onder <i class="ph ph-user-c
     ![Een verzoek beantwoorden -screenshot][img3]
 
 1. Klik op <i class="ph ph-paperclip" aria-label="Bijlagen"></i> om relevante documenten als bijlagen toe te voegen.
+    * Als u bestanden wilt hergebruiken die al bij het verzoek horen, [bekijkt u een voorbeeld en voegt u ze in][15].
 
 1. Klik op **Opslaan** om het bericht te verzenden.
     * Als de [globale voorkeur][11] **Anonimiseer gebruikers bij antwoord** is ingeschakeld, wordt uw naam verwijderd uit uitgaande berichten.
@@ -58,6 +59,33 @@ Stel de voorkeur *Aantal uitgebreide berichten* in (onder <i class="ph ph-user-c
     ![Eerste afbeelding: Berichtvoorbeeld met zichtbare afzendernaam. Tweede afbeelding: Hetzelfde berichtvoorbeeld met de afzendernaam verwijderd, wat anonimisering aangeeft. -screenshot][img7]
 
 Als u overschakelt naar een ander tabblad op het Verzoekscherm voordat u het bericht verzendt, blijft uw niet-verzonden antwoord bewaard. Het tabblad toont een potlood (<i class="ph ph-pencil-simple" aria-label="Pencil icon"></i>) totdat u het verzendt of verwerpt.
+
+### Status bij beantwoorden {#status}
+
+De status wordt ingesteld op basis van de **Standaardstatus voor nieuw bericht** van de categorie, als het verzoektype dit toestaat. Anders wordt dezelfde instelling in uw voorkeuren gebruikt, als het verzoektype dit toestaat. Als geen van beide van toepassing is, blijft de status ongewijzigd. Zie [volgorde van standaardstatussen][13].
+
+Als u het verzoek wilt uitstellen terwijl u antwoordt, stelt u de status in op **Uitgesteld** en selecteert u een van de [opties voor uitstellen][14].
+
+## Een antwoord opstellen met Reply Assist {#reply-assist}
+
+In plaats van een leeg scherm stelt Reply Assist een antwoord op maat voor op een inkomend verzoek. Het concept wordt opgebouwd uit uw eigen CRM-inhoud: eerdere verzoeken, antwoordsjablonen, items in Veelgestelde vragen, documenten en, optioneel, webinhoud.
+
+<Note>
+Reply Assist vereist [CRM Suite Plus][16] of hoger.
+</Note>
+
+1. [Open het verzoek.][1]
+1. Klik in het paneel **Verzoekeigenschappen** op <i class="ph ph-sparkle" aria-label="Reply Assist"></i> in de pictogrambalk rechts om naar **Reply Assist** te gaan.
+1. Klik op **Antwoord genereren**.
+1. Bekijk het voorgestelde antwoord. Zoals bij elke SuperOffice AI-functie wordt er niets automatisch opgeslagen of verzonden.
+
+![Door Reply Assist voorgesteld antwoord op een verzoek -screenshot][img10]
+
+In hetzelfde paneel geeft **Samenvatten** u een samenvatting van de berichten van het verzoek. Zie [Summary Assist][17].
+
+<Tip>
+Een beheerder kan Reply Assist zo instellen dat automatisch een antwoord wordt voorgesteld wanneer u op **Beantwoorden** of **Allen beantwoorden** klikt, of de suggestie verbergen. Zie [AI-voorkeuren per gebruiker][18]. Een beheerder kiest ook de bronnen die Reply Assist gebruikt. Zie [Reply Assist instellen][19].
+</Tip>
 
 ## Snel antwoorden vanuit een voorbeeldweergave {#quick-reply}
 
@@ -78,12 +106,31 @@ Als u annuleert of een ander verzoek selecteert terwijl uw antwoord nog niet-ver
 
 Deze optie is niet beschikbaar bij verzoeken die zijn gemarkeerd als spam, verwijderd of samengevoegd.
 
+## Voorbeeld van bijlagen bekijken en bijlagen invoegen {#attachment-preview}
+
+Hergebruik bestanden die al bij het verzoek horen. Selecteer de bijlagen in het paneel **Eigenschappen** en voeg ze in uw antwoord in. Als u wilt controleren wat een bestand bevat voordat u het selecteert, bekijkt u een voorbeeld ervan.
+
+<Note>
+De knop <i class="ph ph-paperclip" aria-label="Bijlagen"></i> in het paneel **Eigenschappen** wordt alleen weergegeven als het verzoek bijlagen heeft. Dit is niet dezelfde knop als de paperclip onder het bericht, waarmee u nieuwe bestanden als bijlage toevoegt.
+
+Afbeeldingen, PDF- en Word-bestanden worden weergegeven in het voorbeeld. Bestanden waarvan geen voorbeeld kan worden weergegeven, zoals Excel- en PowerPoint-bestanden, tonen in plaats daarvan een knop **Downloaden**.
+</Note>
+
+1. Klik in het paneel **Eigenschappen** op <i class="ph ph-paperclip" aria-label="Bijlagen"></i>.
+
+1. Selecteer de bijlagen die u wilt hergebruiken, of selecteer **Alle bijlagen**.
+    * Als u een voorbeeld van een bestand wilt bekijken, klikt u op <i class="ph ph-eye" aria-label="Voorbeeld"></i>. Selecteer in het voorbeeld het selectievakje om het bestand te selecteren, gebruik de pijlen om tussen bijlagen te wisselen, of klik op **Naar bericht gaan** om het bericht te zien waaruit het bestand afkomstig is. Klik op **Gereed** om terug te gaan naar de lijst.
+
+1. Klik op **Invoegen** om de geselecteerde bestanden aan het antwoord toe te voegen.
+
+![Bijlagenpaneel met een geselecteerd bestand en de knop Invoegen -screenshot][img9]
+
 ## Antwoordsjablonen invoegen {#reply-templ}
 
 U kunt tijd besparen door [antwoordsjablonen][8] te gebruiken als basis voor uw reactie.
 
 1. Plaats de cursor in het tekstveld waar u de sjabloon wilt invoegen.
-1. In het rechterpaneel **Eigenschappen** klikt u op **Antwoordsjabloon invoegen**.
+1. Klik in het paneel **Eigenschappen** op <i class="ph ph-article" aria-label="Invoegen"></i> en selecteer **Antwoordsjabloon**.
 1. Kies een sjabloon uit de lijst. Beweeg de muis over de naam om een voorbeeld te bekijken voordat u de sjabloon invoegt.
 1. Bewerk de tekst indien nodig en voeg eventuele bijlagen toe.
 
@@ -93,9 +140,9 @@ U kunt tijd besparen door [antwoordsjablonen][8] te gebruiken als basis voor uw 
 
 Wanneer u een vraag van een klant beantwoordt, kunt u tijd besparen door in uw antwoord een koppeling op te nemen naar een item in [Veelgestelde vragen][9].
 
-1. Ga naar het tabblad **Bericht** zoals beschreven bij [Klanten beantwoorden][1].
+1. Ga naar het tabblad **Bericht**.
 1. Plaats de muisaanwijzer op de plek in het bericht waar u de koppeling wilt invoegen.
-1. In het rechterpaneel **Eigenschappen** klikt u op **Tekst toevoegen** en selecteer wat er moet worden ingevoegd in het bericht.
+1. Klik in het paneel **Eigenschappen** op <i class="ph ph-article" aria-label="Invoegen"></i> en selecteer wat u in het bericht wilt invoegen.
 
    <Tip>
    In het pop-upvenster **Tekst toevoegen** kunt u een voorbeeld van een van de veelgestelde vragen bekijken door uw cursor over de verschillende items te bewegen.
@@ -141,7 +188,7 @@ U kunt met één handeling een bericht toevoegen aan meerdere verzoeken, bijvoor
     * **Verzoek sluiten**: Selecteer deze optie om de verzoeken na het verzenden van het bericht te sluiten.
     * Voeg uw bericht toe in het tekstveld. Gebruik [antwoordsjablonen][8] om tijd te besparen.
 
-   Het bericht wordt toegevoegd aan de geselecteerde verzoeken en verstuurd naar de personen die gekoppeld zijn aan de geselecteerde externe verzoeken.
+    Het bericht wordt toegevoegd aan de geselecteerde verzoeken en verstuurd naar de personen die gekoppeld zijn aan de geselecteerde externe verzoeken.
 
 1. Klik op **Beantwoorden** om het bericht te verzenden.
 
@@ -170,7 +217,7 @@ Wanneer u een verzoek beantwoordt, kunt u de tijd bijhouden die u eraan besteedt
 1. Pas de tijd handmatig aan indien nodig.
 1. Klik op **Opslaan** om de tijdregistratie te voltooien.
 
-De gebruikte tijd wordt weergegeven in de koptekst van elk bericht en is terug te vinden in het tabblad **Wijzigingslog**.
+De gebruikte tijd wordt weergegeven in de koptekst van elk bericht en de antwoordtijd is te vinden op het tabblad **Wijzigingslog**.
 
 [1]: ./index#open
 [2]: ./create#fields
@@ -180,6 +227,13 @@ De gebruikte tijd wordt weergegeven in de koptekst van elk bericht en is terug t
 [10]: ./forward
 [11]: ../../admin/preferences/service-settings
 [12]: ./mentions
+[13]: ../admin/status/index#default
+[14]: ./postpone
+[15]: #attachment-preview
+[16]: ../../admin/license/crm-suite#plans
+[17]: ./index#summary
+[18]: /nl/ai/admin/index#preferences-tab
+[19]: /nl/ai/admin/set-up-reply-assist
 [img1]: ../../../media/loc/en/request/insert-reply-template.png
 [img3]: ../../../media/loc/en/request/message-to-external.png
 [img4]: ../../../media/loc/en/request/reply-to-a-customer.png
@@ -187,3 +241,5 @@ De gebruikte tijd wordt weergegeven in de koptekst van elk bericht en is terug t
 [img6]: ../../../media/loc/en/request/insert-message-with-attachments.png
 [img7]: ../../../media/loc/en/request/request-reply-anonymise-user.png
 [img8]: ../../../media/loc/en/request/request-preview-quick-reply.png
+[img9]: ../../../media/loc/en/request/requests-reply-tools-attachment-insert-button.png
+[img10]: ../../../media/loc/en/request/reply-assist.png

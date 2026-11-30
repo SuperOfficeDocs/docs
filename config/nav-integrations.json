@@ -1,6 +1,30 @@
 [
   "integrations/index",
   {
+    "group": "ConnectERP",
+    "root": "integrations/connect-erp/index",
+    "pages": [
+      {
+        "group": "Visma Net",
+        "root": "integrations/connect-erp/visma-net/index",
+        "pages": [
+          "integrations/connect-erp/visma-net/requirements",
+          "integrations/connect-erp/visma-net/plan-the-integration",
+          "integrations/connect-erp/visma-net/set-up-visma-net",
+          "integrations/connect-erp/visma-net/set-up-company-sync",
+          "integrations/connect-erp/visma-net/set-up-contact-sync",
+          "integrations/connect-erp/visma-net/set-up-product-sync",
+          "integrations/connect-erp/visma-net/set-up-order-sync",
+          "integrations/connect-erp/visma-net/add-panels",
+          "integrations/connect-erp/visma-net/initial-match",
+          "integrations/connect-erp/visma-net/verify-finalize",
+          "integrations/connect-erp/visma-net/troubleshooting",
+          "integrations/connect-erp/visma-net/supported-fields"
+        ]
+      }
+    ]
+  },
+  {
     "group": "Gmail Link",
     "root": "integrations/gmail-link/index",
     "boost": 0.25,
@@ -125,10 +149,22 @@
       "integrations/superoffice-for-teams/archive-conversation",
       "integrations/superoffice-for-teams/archive-file",
       "integrations/superoffice-for-teams/ai-summary",
+      "integrations/superoffice-for-teams/create-request",
       "integrations/superoffice-for-teams/preferences",
       "integrations/superoffice-for-teams/security",
       "integrations/superoffice-for-teams/troubleshooting",
       "integrations/superoffice-for-teams/limitations"
+    ]
+  },
+  {
+    "group": "Teams Notify",
+    "root": "integrations/teams-notify/index",
+    "pages": [
+      "integrations/teams-notify/authorize",
+      "integrations/teams-notify/settings",
+      "integrations/teams-notify/how-to-use",
+      "integrations/teams-notify/supported-events",
+      "integrations/teams-notify/troubleshooting"
     ]
   },
   {

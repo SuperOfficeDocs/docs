@@ -4,8 +4,8 @@ title: Skapa ett ärende
 description: Skapa ett ärende
 keywords: ['skapa ärende', 'nytt ärende', 'ärende']
 author: digitaldiina
-date: 10.13.2026
-so_version: 12.5
+date: 11.24.2026
+so_version: 12.7
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -18,6 +18,7 @@ related:
   - Mallvariabler för svarsmallar: /sv/knowledge-base/learn/reply-templates/template-variables
   - Skapa svarsmall: /sv/knowledge-base/learn/reply-templates/index
   - /sv/request/learn/request-relations
+  - Ordning för standardstatus: /sv/request/admin/status/index#default
 language: sv
 ---
 
@@ -60,7 +61,7 @@ Ett ärende kan komma in i systemet via ett e-postmeddelande från kunden, eller
 
 ## Så fungerar fliken Nytt ärende {#new-tab}
 
-På ärendeskärmen öppnas ett nytt ärende på en flik med namnet **Nytt ärende** överst i gruppen **Aktiva**.
+På ärendeskärmen öppnas ett nytt ärende på en flik med namnet **Nytt ärende** överst i gruppen **Flikar**.
 
 * Du kan bara ha en flik **Nytt ärende** åt gången. Om du klickar på **Nytt** > **Ärende** igen visas den öppna fliken.
 
@@ -68,11 +69,13 @@ På ärendeskärmen öppnas ett nytt ärende på en flik med namnet **Nytt ären
 
 * Om du läser in sidan på nytt återställs fliken med meddelandet du skrev. De värden du angav i ärendets fält återställs inte.
 
+* Statusen anges när fliken öppnas. Om du ändrar kategori eller ärendetyp ändras inte statusen. Om standardstatusen är uppskjuten visas dess alternativ för senareläggning, till exempel **Senarelägg en vecka**, innan du sparar.
+
 * Om du vill förkasta ärendet klickar du på **Avbryt**. Du ombeds bekräfta, och därefter stängs fliken.
 
 * När du sparar blir fliken det sparade ärendet på samma plats.
 
-![Fliken Nytt ärende överst i gruppen Aktiva, med ärendet och dess egenskaper -screenshot][img2]
+![Fliken Nytt ärende överst i gruppen Flikar, med ärendet och dess egenskaper -screenshot][img2]
 
 ## Nyckelfält förklarade {#fields}
 
@@ -141,7 +144,7 @@ Fliken **Detaljer** innehåller ytterligare information om ärendet. Här hittar
 Panelen **Egenskaper** gör det möjligt att kategorisera och tilldela ärendet.
 
 * **Ärendetyp**: Bestämmer standardvärden och tillgängliga statusalternativ.
-* **Status**: Ange status som **Aktivt** (pågående), **Avslutat** (färdigt) eller **Uppskjutet** med en angiven återaktiveringstid.
+* **Status**: Ange status som **Aktivt** (pågående), **Avslutat** (färdigt) eller **Uppskjutet** med ett [alternativ för senareläggning][21].
 * **Ägare**: Tilldela ärendet till dig själv, en annan användare eller lämna det otilldelat.
   * **(Tilldelas automatiskt)**: Systemet tilldelar ärendet enligt tilldelningsreglerna.
   * **(Otilldelat)**: Kategorimedlemmarna delar på ansvaret för ärendet.
@@ -179,5 +182,6 @@ Funktionen autospara aktiveras som standard när du visar och redigerar ärenden
 [11]: ../../learn/getting-started/edit-email-signature
 [16]: ../../custom-objects/admin/create-extra-field
 [20]: ../admin/relation-rules
+[21]: ./postpone
 [img1]: ../../../media/loc/en/request/create-request.png
 [img2]: ../../../media/loc/en/request/request-screen-new-request.png

@@ -33,6 +33,7 @@
     "icon": "graduation-cap",
     "root": "en/learn/basics/index",
     "pages": [
+      "en/learn/basics/start-page",
       "en/learn/basics/recent-navigation",
       "en/learn/basics/overview-pages",
       "en/learn/basics/notifications",
@@ -103,7 +104,9 @@
         "group": "For administrators",
         "root": "en/ai/admin/index",
         "pages": [
-          "en/ai/admin/set-up-categorization"
+          "en/ai/admin/set-agent-limits",
+          "en/ai/admin/set-up-categorization",
+          "en/ai/admin/set-up-reply-assist"
         ]
       }
     ]
@@ -566,7 +569,8 @@
     "root": "en/request/learn/index",
     "pages": [
       "en/request/index",
-      "en/request/learn/handle-request-ai",
+      "en/request/learn/personalize",
+      "en/request/learn/work-with-requests",
       "en/request/learn/find",
       "en/request/learn/create",
       "en/request/learn/edit-message",
@@ -583,6 +587,7 @@
       "en/request/learn/split-request",
       "en/request/learn/merge",
       "en/request/learn/split-message",
+      "en/request/learn/postpone",
       "en/request/learn/close",
       "en/request/learn/delete",
       {

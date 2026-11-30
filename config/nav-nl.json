@@ -40,6 +40,7 @@
         "icon": "graduation-cap",
         "root": "nl/learn/basics/index",
         "pages": [
+          "nl/learn/basics/start-page",
           "nl/learn/basics/recent-navigation",
           "nl/learn/basics/overview-pages",
           "nl/learn/basics/notifications",
@@ -109,7 +110,9 @@
             "group": "Voor beheerders",
             "root": "nl/ai/admin/index",
             "pages": [
-              "nl/ai/admin/set-up-categorization"
+              "nl/ai/admin/set-agent-limits",
+              "nl/ai/admin/set-up-categorization",
+              "nl/ai/admin/set-up-reply-assist"
             ]
           }
         ]
@@ -553,7 +556,8 @@
         "root": "nl/request/learn/index",
         "pages": [
           "nl/request/index",
-          "nl/request/learn/handle-request-ai",
+          "nl/request/learn/personalize",
+          "nl/request/learn/work-with-requests",
           "nl/request/learn/find",
           "nl/request/learn/create",
           "nl/request/learn/edit-message",
@@ -570,6 +574,7 @@
           "nl/request/learn/split-request",
           "nl/request/learn/merge",
           "nl/request/learn/split-message",
+          "nl/request/learn/postpone",
           "nl/request/learn/close",
           "nl/request/learn/delete",
           {

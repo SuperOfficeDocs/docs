@@ -2,10 +2,10 @@
 uid: help-en-request-reply
 title: Reply to contact
 description: In this guide you will learn how to reply to all incoming requests in SuperOffice.
-keywords: ['reply to request', 'reply all', 'add message', 'add comment', 'comment', 'internal', 'external']
+keywords: ['reply to request', 'reply all', 'add message', 'add comment', 'comment', 'internal', 'external', 'reply status', 'preview attachment', 'insert attachment', 'Reply Assist', 'reply suggestion']
 author: digitaldiina
-date: 11.05.2026
-so_version: 12.5
+date: 11.26.2026
+so_version: 12.7
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -51,6 +51,7 @@ Set the *No. of expanded messages* preference (under <i class="ph ph-user-circle
     ![Replying to a request -screenshot][img3]
 
 1. Click <i class="ph ph-paperclip" aria-label="Attachments"></i> to attach relevant documents.
+    * To reuse files that are already on the request, [preview and insert them][15].
 
 1. Click **Save** to send the message.
     * If the **Anonymise users on reply** [global preference][11] is enabled, your name will be removed from outbound messages.
@@ -58,6 +59,33 @@ Set the *No. of expanded messages* preference (under <i class="ph ph-user-circle
     ![First image: Message preview showing sender's name. Second image: Same message preview with the sender's name removed, indicating anonymization. -screenshot][img7]
 
 If you switch to another tab on the Request screen before you send the message, your unsent reply is kept. The tab shows a pencil (<i class="ph ph-pencil-simple" aria-label="Pencil icon"></i>) until you send or discard it.
+
+### Status when you reply {#status}
+
+The status is set from the category's **Default status for new message**, if the request type allows it. Otherwise, the same setting in your preferences is used, if the request type allows it. If neither applies, the status is unchanged. See [default status order][13].
+
+To postpone the request while you reply, set the status to **Postponed** and select one of the [postpone options][14].
+
+## Draft a reply with Reply Assist {#reply-assist}
+
+Instead of a blank page, Reply Assist suggests a tailored reply to an incoming service request. It builds the draft from your own CRM content: earlier requests, reply templates, FAQ entries, documents, and, optionally, web content.
+
+<Note>
+Reply Assist requires [CRM Suite Plus][16] or above.
+</Note>
+
+1. [Open the request][1].
+1. In the **Request properties** panel, click <i class="ph ph-sparkle" aria-label="Reply Assist"></i> in the icon bar on the right to switch to **Reply Assist**.
+1. Click **Generate reply**.
+1. Review the suggested reply. As with every SuperOffice AI capability, nothing is saved or sent automatically.
+
+![Reply Assist's suggested reply for a service request -screenshot][img10]
+
+In the same panel, **Summarise** gives you a summary of the request's messages. See [Summary Assist][17].
+
+<Tip>
+An administrator can set Reply Assist to suggest a reply automatically when you click **Reply** or **Reply all**, or hide the suggestion. See [AI preferences per user][18]. An administrator also chooses the sources Reply Assist uses. See [Set up Reply Assist][19].
+</Tip>
 
 ## Quick reply from a preview {#quick-reply}
 
@@ -77,6 +105,25 @@ If you cancel or select another request while your reply has unsent text, you ar
 </Tip>
 
 This option is not offered on requests marked as spam, deleted, or merged.
+
+## Preview and insert attachments {#attachment-preview}
+
+Reuse files that are already on the request. Select the attachments in the **Properties** panel and insert them into your reply. To check what a file contains before you select it, preview it.
+
+<Note>
+The <i class="ph ph-paperclip" aria-label="Attachments"></i> button in the **Properties** panel is shown only when the request has attachments. It is not the same as the paperclip below the message, which attaches new files.
+
+Images, PDF, and Word files are shown in the preview. Files that cannot be previewed, such as Excel and PowerPoint files, show a **Download** button instead.
+</Note>
+
+1. In the **Properties** panel, click <i class="ph ph-paperclip" aria-label="Attachments"></i>.
+
+1. Check the attachments you want to reuse, or check **All attachments**.
+    * To preview a file, click <i class="ph ph-eye" aria-label="Preview"></i>. In the preview, check the box to select the file, use the arrows to move between attachments, or click **Go to message** to see the message the file came from. Click **Done** to return to the list.
+
+1. Click **Insert** to add the selected files to the reply.
+
+![Attachments panel with a checked file and the Insert button -screenshot][img9]
 
 ## Insert reply templates {#reply-templ}
 
@@ -150,7 +197,7 @@ You can reply to several requests simultaneously, for example, if multiple inqui
 Comments allow you to add internal notes to a request without sending them to the customer. For example, to include what you have done or discovered so far.
 
 1. [Open the request][1].
-1. Click <i class="ph ph-chat-text" aria-hidden="Comment"></i> above the message thread.
+1. Click <i class="ph ph-chat-text" aria-label="Comment"></i> above the message thread.
 1. Add your comment in the text field.
     * Select **Internal** in the toolbar to ensure the comment is visible only to your colleagues.
     * Type **@** and a name to [mention an associate][12]. The associate is notified and finds the request on their **Mentions** tab.
@@ -180,6 +227,13 @@ Time spent is displayed in each message header, and the time to reply is availab
 [10]: ./forward
 [11]: ../../admin/preferences/service-settings
 [12]: ./mentions
+[13]: ../admin/status/index#default
+[14]: ./postpone
+[15]: #attachment-preview
+[16]: ../../admin/license/crm-suite#plans
+[17]: ./index#summary
+[18]: /en/ai/admin/index#preferences-tab
+[19]: /en/ai/admin/set-up-reply-assist
 [img1]: /media/loc/en/request/insert-reply-template.png
 [img3]: /media/loc/en/request/message-to-external.png
 [img4]: /media/loc/en/request/reply-to-a-customer.png
@@ -187,3 +241,5 @@ Time spent is displayed in each message header, and the time to reply is availab
 [img6]: /media/loc/en/request/insert-message-with-attachments.png
 [img7]: /media/loc/en/request/request-reply-anonymise-user.png
 [img8]: /media/loc/en/request/request-preview-quick-reply.png
+[img9]: /media/loc/en/request/requests-reply-tools-attachment-insert-button.png
+[img10]: /media/loc/en/request/reply-assist.png

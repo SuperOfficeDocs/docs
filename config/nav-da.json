@@ -40,6 +40,7 @@
         "icon": "graduation-cap",
         "root": "da/learn/basics/index",
         "pages": [
+          "da/learn/basics/start-page",
           "da/learn/basics/recent-navigation",
           "da/learn/basics/overview-pages",
           "da/learn/basics/notifications",
@@ -109,7 +110,9 @@
             "group": "For administratorer",
             "root": "da/ai/admin/index",
             "pages": [
-              "da/ai/admin/set-up-categorization"
+              "da/ai/admin/set-agent-limits",
+              "da/ai/admin/set-up-categorization",
+              "da/ai/admin/set-up-reply-assist"
             ]
           }
         ]
@@ -553,7 +556,8 @@
         "root": "da/request/learn/index",
         "pages": [
           "da/request/index",
-          "da/request/learn/handle-request-ai",
+          "da/request/learn/personalize",
+          "da/request/learn/work-with-requests",
           "da/request/learn/find",
           "da/request/learn/create",
           "da/request/learn/edit-message",
@@ -570,6 +574,7 @@
           "da/request/learn/split-request",
           "da/request/learn/merge",
           "da/request/learn/split-message",
+          "da/request/learn/postpone",
           "da/request/learn/close",
           "da/request/learn/delete",
           {
