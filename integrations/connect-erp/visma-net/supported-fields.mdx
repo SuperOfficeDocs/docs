@@ -2,9 +2,9 @@
 title: Supported fields for Visma Net
 sidebarTitle: Supported fields
 description: The Visma Net fields that DataBridge supports for export from and import into Visma Net Financials, per entity.
-keywords: ['ConnectERP', 'Visma Net', 'fields', 'DataBridge', 'export', 'import', 'customer', 'vendor', 'inventory', 'sales order', 'Visma.net']
+keywords: ['ConnectERP', 'DataBridge', 'export', 'import', 'customer', 'vendor', 'inventory', 'sales order', 'Visma.net']
 author: marcelspapens
-date: 11.26.2026
+date: 11.30.2026
 content_type: reference
 category: integration
 topic: ConnectERP
@@ -43,7 +43,7 @@ Sales Order and Sales Order Lines are only available when your Visma Net environ
 
 Select the **Export** or **Import** tab, and find the entity. Each table lists the fields of one entity, grouped by field group. To find a field on this page, use the search of your browser (Ctrl+F) or the search of this site.
 
-In the field names, a slash separates related fields. For example, **Customer Class ID/Description** stands for the two fields Customer Class ID and Customer Class Description. Names such as **Address Line 1-3** stand for a series of fields. In the import tables, the **Remark** column shows **Key** for the field that DataBridge uses to find an existing record, and **Required** for a field that Visma Net needs to create a record.
+In the field names, a slash separates related fields. For example, **Customer Class ID/Description** stands for the two fields Customer Class ID and Customer Class Description. Names such as **Address Line 1-3** stand for a series of fields. In the Customer, Vendor and Sales Order import tables, the **Remark** column shows **Key** for the field that DataBridge uses to find an existing record, and **Required** for a field that Visma Net needs to create a record.
 
 <Tabs>
 <Tab title="Export">
@@ -748,5 +748,3 @@ In the field names, a slash separates related fields. For example, **Customer Cl
 
 </Tab>
 </Tabs>
-
-Which Attributes and Subaccount segments are available depends on your Visma Net environment.
