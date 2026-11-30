@@ -3,7 +3,7 @@ title: Ange agentgränser
 description: Pausa eller aktivera AI-agenter för alla, ange en månatlig kreditgräns per agent, lägg till extra kreditpaket och följ användningen av AI-krediter i Inställningar och underhåll.
 keywords: ['AI-krediter', 'kreditgräns', 'månatlig gräns', 'kreditpaket', 'pausa agenter', 'stäng av agenter', 'användningsprognos', 'Leadfeeder']
 author: digitaldiina
-date: 11.26.2026
+date: 11.30.2026
 so_version: 12.7
 content_type: howto
 tier: growth
@@ -39,9 +39,9 @@ AI-agenter använder AI-krediter för det arbete de utför. På fliken **Agent L
 
 ## Pausa alla agenter {#pause}
 
-Reglaget **AI agents** högst upp på fliken gäller för alla agenter och alla användare.
+Reglaget **AI-agenter** högst upp på fliken gäller för alla agenter och alla användare.
 
-1. Klicka på reglaget **AI agents** för att stänga av det.
+1. Klicka på reglaget **AI-agenter** för att stänga av det.
 
 Alla agenter pausas. Dina gränser behålls, så agenterna fortsätter med samma gränser när du slår på reglaget igen.
 
@@ -52,27 +52,27 @@ Varje agent har ett eget kort under **Agenter**, med ett reglage i det övre hö
 1. Leta upp agentens kort.
 1. Klicka på reglaget för att avaktivera eller aktivera agenten.
 
-När en agent är avaktiverad slutar den skapa nya uppgifter för alla användare. Kortet **Leadfeeder enrichment** styr om agenter kan använda Leadfeeder för att verifiera och berika företag.
+När en agent är avaktiverad slutar den skapa nya uppgifter för alla användare. Kortet **Komplettering av uppgifter med Leadfeeder** styr om agenter kan använda Leadfeeder för att verifiera och berika företag.
 
 ## Ange en månatlig gräns för en agent {#limit}
 
-Som standard har en agent **No limit** och följer den totala gränsen för alla agenter. Lägg bara till en gräns för en agent som behöver ett eget tak.
+Som standard har en agent **Ingen gräns** och följer den totala gränsen för alla agenter. Lägg bara till en gräns för en agent som behöver ett eget tak.
 
-1. Klicka på **Set limit** på agentens kort.
-1. Under **Monthly limit** anger du det antal krediter som agenten får använda per månad.
-1. Klicka på **Verkställ**.
+1. Klicka på **Ställ in gräns** på agentens kort.
+1. Under **Månadsgräns** anger du det antal krediter som agenten får använda per månad.
+1. Klicka på **Använd**.
 
-    ![Ett agentkort med fältet Monthly limit, Remove limit, Avbryt och Verkställ -screenshot][img2]
+    ![Ett agentkort med fältet Månadsgräns, Ta bort begränsning, Avbryt och Använd -screenshot][img2]
 
-När en agent når sin gräns slutar den skapa nya uppgifter. Om du vill gå tillbaka till den totala gränsen klickar du på **Set limit** igen och sedan på **Remove limit**.
+När en agent når sin gräns slutar den skapa nya uppgifter. Om du vill gå tillbaka till den totala gränsen klickar du på **Ställ in gräns** igen och sedan på **Ta bort begränsning**.
 
 ## Lägg till extra kreditpaket {#packages}
 
 Din CRM Suite inkluderar en månatlig kvot av AI-krediter, baserad på antalet användare. Om dina agenter behöver fler kan du lägga till extra kreditpaket.
 
-1. Under **Extra credit packages for agents** klickar du på **Redigera**.
+1. Under **Paket med extrakrediter för agenter** klickar du på **Redigera**.
 1. Välj antalet paket i listan.
-1. Klicka på **Verkställ**.
+1. Klicka på **Använd**.
 
     ![Extra kreditpaket för agenter med 2 paket valda och den nya maximala användningsgränsen -screenshot][img3]
 
@@ -84,15 +84,15 @@ Högst upp på fliken visas krediterna för alla agenter tillsammans.
 
 | Fält | Vad det visar |
 |---|---|
-| Agent maximum usage limit | De krediter som alla agenter får använda per månad: de inkluderade krediterna plus eventuella extra paket. |
-| Agent usage this month | De krediter som har använts hittills den här månaden, av maxvärdet. |
-| Forecast | Det uppskattade antalet krediter som har använts vid månadens slut, och om användningen ser ut att hålla sig inom gränsen. |
+| Maximal användningsgräns för agenten | De krediter som alla agenter får använda per månad: de inkluderade krediterna plus eventuella extra paket. |
+| Agentanvändning denna månad | De krediter som har använts hittills den här månaden, av maxvärdet. |
+| Prognos | Det uppskattade antalet krediter som har använts vid månadens slut, och om användningen ser ut att hålla sig inom gränsen. |
 
 Varje agents kort visar vad ett förslag kostar i krediter, hur många instanser agenten har och hur många krediter den har använt.
 
-## Globala preferenser
+## Globala inställningar
 
-Agentreglagen och kreditgränserna finns också i AI-avsnittet i [Globala preferenser][3]. Använd fliken **Agent Limits** för att ändra dem.
+Agentreglagen och kreditgränserna finns också i AI-avsnittet i [Globala inställningar][3]. Använd fliken **Agent Limits** för att ändra dem.
 
 [1]: /sv/ai/admin/index
 [2]: https://www.superoffice.com/pricing/

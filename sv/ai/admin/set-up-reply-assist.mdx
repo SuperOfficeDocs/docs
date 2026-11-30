@@ -3,7 +3,7 @@ title: Konfigurera Reply Assist
 description: Välj de källor som Reply Assist använder för att föreslå svar på ärenden, ge det en roll och instruktioner och testa det innan användarna förlitar sig på det.
 keywords: ['svarsförslag', 'AI-svar', 'källor', 'kunskapsbas', 'FAQ', 'svarsmallar', 'webbinnehåll', 'instruktioner', 'test', 'Copilot']
 author: digitaldiina
-date: 11.26.2026
+date: 11.30.2026
 so_version: 12.7
 content_type: howto
 tier: plus
@@ -42,7 +42,7 @@ Vissa etiketter på de här skärmbilderna visar fortfarande Copilot. De avser R
 En källa är innehåll som Reply Assist kan söka i när det föreslår ett svar.
 
 1. Välj **Källor**.
-1. Under **Lägg till en källa** klickar du på den typ av källa du vill använda:
+1. Under **Add a source** klickar du på den typ av källa du vill använda:
 
     | Källa | Vad Reply Assist använder |
     |---|---|
@@ -52,7 +52,7 @@ En källa är innehåll som Reply Assist kan söka i när det föreslår ett sva
     | Dokument | Ett urval av CRM-dokument. |
     | Webbinnehåll | Innehåll från externa webbplatser. |
 
-    ![Lägg till en källa, med de fem typerna av källor -screenshot][img1]
+    ![Add a source, med de fem typerna av källor -screenshot][img1]
 
 1. Fyll i **Källans namn** och, om du vill, **Beskrivning**.
 1. Välj det innehåll som ska användas. Fälten beror på typen av källa. Se [Fält för källor][5].
@@ -70,20 +70,20 @@ Källan listas under **Källor**. Om du vill ändra den senare klickar du på de
 </Tab>
 
 <Tab title="FAQ">
-* **Mapp**: mappen i kunskapsbasen.
-* **Åtkomst**: vilka åtkomstnivåer som ska inkluderas, till exempel **Tillgängligt för registrerade kunder**.
-* **Arbetsflöde**: vilka statusar som ska inkluderas, till exempel **Publicerad**.
+* **Path**: mappen i kunskapsbasen.
+* **Åtkomst**: vilka åtkomstnivåer som ska inkluderas, till exempel **Accessible to registered customers**.
+* **Workflow**: vilka statusar som ska inkluderas, till exempel **Published**.
 * **Sample data** visar hur många artiklar som matchar.
 
-![Inställningarna för en FAQ-källa, med Mapp, Åtkomst och Arbetsflöde -screenshot][img5]
+![Inställningarna för en FAQ-källa, med Path, Åtkomst och Workflow -screenshot][img5]
 </Tab>
 
 <Tab title="Svarsmallar">
-* **Mapp**: mappen för svarsmallar.
+* **Path**: mappen för svarsmallar.
 * **Åtkomst**: vilka åtkomstnivåer som ska inkluderas.
 * **Sample data** visar hur många mallar som matchar.
 
-![Inställningarna för en svarsmallskälla, med Mapp och Åtkomst -screenshot][img6]
+![Inställningarna för en svarsmallskälla, med Path och Åtkomst -screenshot][img6]
 </Tab>
 
 <Tab title="Dokument">
@@ -104,8 +104,8 @@ Källan listas under **Källor**. Om du vill ändra den senare klickar du på de
 Rollen och instruktionerna talar om för Reply Assist vad det är och hur det ska svara.
 
 1. Välj **Inställningar**.
-1. Under **Copilot role** beskriver du assistentens roll. Till exempel: "Du är en assistent för [företag]. Din uppgift är att hjälpa användare att förstå sitt ärende, hitta relevant information och ge korrekta och användbara svar."
-1. Under **Instructions** beskriver du hur det ska svara. Till exempel: "Använd en professionell och vänlig ton. Basera alltid svaren på tillgängliga källor."
+1. Under **Copilots roll** beskriver du assistentens roll. Till exempel: "Du är en assistent för [företag]. Din uppgift är att hjälpa användare att förstå sitt ärende, hitta relevant information och ge korrekta och användbara svar."
+1. Under **Instruktioner** beskriver du hur det ska svara. Till exempel: "Använd en professionell och vänlig ton. Basera alltid svaren på tillgängliga källor."
 1. Klicka på **Spara**.
 
 ## Testa Reply Assist {#test}
@@ -114,8 +114,8 @@ Testa hur Reply Assist hittar och använder dina källor innan användarna förl
 
 1. Ange en fråga som en kund kan ställa, till exempel "Vilka är reglerna för returer?"
 1. Välj vad du vill testa:
-    * **Search (show matching sources)** visar vilka av dina källor som matchar frågan.
-    * **Answer (generate a response)** visar det svar som Reply Assist skulle föreslå.
+    * **Sök (visa matchande källor)** visar vilka av dina källor som matchar frågan.
+    * **Svara (generera ett svar)** visar det svar som Reply Assist skulle föreslå.
 1. Klicka på **Test** och läs **Resultat**.
 
 ![Inställningar för Reply Assist, med roll, instruktioner och testpanel -screenshot][img3]

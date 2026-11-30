@@ -3,7 +3,7 @@ title: AI-diensten instellen
 description: Schakel AI-functies in SuperOffice in, stel de AI-voorkeuren in en stel vervolgens elke afzonderlijke AI-dienst in.
 keywords: ['ai-functies inschakelen', 'ai-algemene voorkeuren', 'ai-instellingen', 'tekstanalyse', 'ai-agents inschakelen', 'MCP-toegangsbeheer', 'verrijking van contactpersonen', 'Leadfeeder', 'creditlimiet', 'webtoegang']
 author: digitaldiina, Claudia Dias
-date: 11.26.2026
+date: 11.30.2026
 so_version: 12.7
 content_type: concept
 tier: core
@@ -47,11 +47,11 @@ Deze voorkeuren gelden voor het hele systeem. Ga om ze te wijzigen naar **Instel
 | Voorkeur | Wat deze doet |
 |---|---|
 | AI-functies inschakelen in SuperOffice | Toont de AI-knoppen en -panelen in SuperOffice. Als deze is ingesteld op **Nee**, zijn ze verborgen. De standaardwaarde is **Ja**. |
-| Leadfeeder-gebruik toestaan | Hiermee kunnen agents Leadfeeder gebruiken om bedrijven te verifiëren en te verrijken. |
-| Verrijking van contactpersonen toestaan | Hiermee kan de Data Quality Agent contactpersonen toevoegen en bijwerken wanneer deze bedrijven verrijkt. Als deze is ingesteld op **Nee**, kunnen gebruikers de optie **Contactpersonen verrijken** van de agent niet inschakelen. Dit geldt ook voor verrijking van contactpersonen buiten de agents. De standaardwaarde is **Nee**. |
+| Het gebruik van LeadFeeder toestaan | Hiermee kunnen agents Leadfeeder gebruiken om bedrijven te verifiëren en te verrijken. |
+| Verrijken van contactpersonen toestaan | Hiermee kan de Data Quality Agent contactpersonen toevoegen en bijwerken wanneer deze bedrijven verrijkt. Als deze is ingesteld op **Nee**, kunnen gebruikers de optie **Contactpersonen verrijken** van de agent niet inschakelen. Dit geldt ook voor verrijking van contactpersonen buiten de agents. De standaardwaarde is **Nee**. |
 | Maximaal gebruik van AI-credits | Het totale aantal AI-credits dat kan worden gebruikt. Agents maken geen taken meer aan wanneer het gebruik de limiet bereikt. |
 | Data Quality Agent inschakelen, Duplicate Agent inschakelen, Lead Agent inschakelen, Sales Assistant Agent inschakelen | Schakelt elke agent in of uit voor alle gebruikers. Als deze is ingesteld op **Nee**, maakt de agent geen taken meer aan. |
-| Creditlimiet Data Quality Agents, Creditlimiet Duplicate Agents, Creditlimiet Lead Agents, Creditlimiet Sales Assistant Agents, Creditlimiet Leadfeeder | De creditlimiet voor elke agent en voor Leadfeeder. Een agent maakt geen taken meer aan wanneer deze zijn limiet bereikt. |
+| Creditlimiet Data Quality Agents, Creditlimiet Duplicate Agents, Creditlimiet Lead Agents, Creditlimiet Sales Assistant Agents, Creditlimiet Lead Feeder | De creditlimiet voor elke agent en voor Leadfeeder. Een agent maakt geen taken meer aan wanneer deze zijn limiet bereikt. |
 
 <Tip>
 De agentschakelaars, creditlimieten en extra creditpakketten zijn eenvoudiger te beheren op het tabblad [Agent Limits][5], dat ook de credits toont die deze maand zijn gebruikt.
@@ -61,7 +61,7 @@ De sectie **SuperOffice Workspace Assist** heeft één voorkeur:
 
 | Voorkeur | Wat deze doet |
 |---|---|
-| Webtoegang voor Workspace Assistant toestaan | Hiermee kan [Workspace Assist][6] informatie van het web gebruiken in zijn antwoorden. |
+| Geef Workspace Assistant toegang tot het internet | Hiermee kan [Workspace Assist][6] informatie van het web gebruiken in zijn antwoorden. |
 
 ## AI-voorkeuren per gebruiker {#preferences-tab}
 
@@ -71,14 +71,14 @@ Deze voorkeuren kunnen worden ingesteld voor de hele database, voor een groep of
 1. Selecteer **AI** in de lijst met voorkeursgroepen.
 1. Selecteer een voorkeur en voeg vervolgens de instellingen ervan toe of wijzig ze onder **Actieve instellingen**.
 
-![De AI-voorkeuren op het tabblad Voorkeuren, met AI-agents inschakelen geselecteerd -screenshot][img3]
+![De AI-voorkeuren op het tabblad Voorkeuren, met AI-agenten inschakelen geselecteerd -screenshot][img3]
 
 | Voorkeur | Wat deze doet |
 |---|---|
-| Automatisch een antwoord op een bericht genereren | Genereert een suggestie van [Reply Assist][8] wanneer een gebruiker bij een verzoek op **Beantwoorden** of **Allen beantwoorden** klikt. |
-| AI-agents inschakelen | Hiermee kunnen gebruikers hun eigen [AI-agents][2] instellen. Als deze is ingesteld op **Nee**, is het pictogram **Agenten** verborgen in de Navigator. De standaardwaarde is **Ja**. |
-| MCP-toegangsbeheer | Bepaalt wat [MCP Connect][3]-clients in SuperOffice kunnen doen: lezen en bijwerken (**Alle**, de standaardwaarde), alleen lezen of niets. |
-| AI Reply Assist-suggestie tonen | Toont de suggestie van [Reply Assist][8] wanneer een gebruiker een verzoek beantwoordt. |
+| Automatisch antwoord op een bericht genereren | Genereert een suggestie van [Reply Assist][8] wanneer een gebruiker bij een verzoek op **Beantwoorden** of **Allen beantwoorden** klikt. |
+| AI-agenten inschakelen | Hiermee kunnen gebruikers hun eigen [AI-agents][2] instellen. Als deze is ingesteld op **Nee**, is het pictogram **Agenten** verborgen in de Navigator. De standaardwaarde is **Ja**. |
+| MCP-toegangscontrole | Bepaalt wat [MCP Connect][3]-clients in SuperOffice kunnen doen: lezen en bijwerken (**Alle**, de standaardwaarde), alleen lezen of niets. |
+| Suggestie van AI Reply Assist weergeven | Toont de suggestie van [Reply Assist][8] wanneer een gebruiker een verzoek beantwoordt. |
 
 ## Een afzonderlijke AI-dienst instellen
 
