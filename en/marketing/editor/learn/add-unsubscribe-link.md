@@ -4,8 +4,8 @@ title: Add subscription links
 description: When you send a mailing, it is required to give recipients the option of unsubscribing. Learn how.
 keywords: ['marketing', 'mailing', 'GDPR', 'unsubscribe', 'interest']
 author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: starter

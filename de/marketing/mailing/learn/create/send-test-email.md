@@ -4,12 +4,12 @@ title: Test-E-Mail für E-Mail-Kampagnen und Formularantworten senden
 sidebarTitle: "Test-E-Mail senden"
 description: In dieser Anleitung lernen Sie, wie Sie eine Testkampagne senden.
 keywords: ['Test-E-Mail']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person

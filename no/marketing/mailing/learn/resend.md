@@ -3,12 +3,12 @@ uid: help-no-mailings-resend
 title: Sende utsendelsen på nytt
 description: Etter at du har håndtert de returnerte e-postene, er det lurt å sende utsendelsen på nytt.
 keywords: ['resend mailing', 'recipients']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person

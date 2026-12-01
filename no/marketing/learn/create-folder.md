@@ -3,12 +3,12 @@ uid: help-no-marketing-create-folder
 title: Hvordan opprette en mappe
 description: Slik oppretter du en mappe i Markedsføring
 keywords: ['legg til mappe']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing

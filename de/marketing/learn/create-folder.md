@@ -3,12 +3,12 @@ uid: help-de-marketing-create-folder
 title: Wie man einen Ordner erstellt
 description: Wie man einen Ordner in Marketing erstellt
 keywords: ['Ordner', 'Unterordner', 'Ordner hinzufügen']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing

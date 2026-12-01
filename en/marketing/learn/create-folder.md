@@ -4,8 +4,8 @@ title: How to create a folder
 description: How to create a folder in Marketing
 keywords: ['Marketing']
 author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: starter

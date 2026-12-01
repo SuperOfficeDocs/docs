@@ -4,11 +4,12 @@ title: Een test-e-mail verzenden voor e-mailmailings en formulierreacties
 sidebarTitle: "Test-e-mail verzenden"
 description: In deze handleiding leert u hoe u een testmailing verstuurt.
 keywords: ['test-e-mail']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person

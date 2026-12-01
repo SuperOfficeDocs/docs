@@ -5,8 +5,8 @@ sidebarTitle: "Add view-in-browser link"
 description: Add a link to display the message in a browser
 keywords: ['Marketing', 'mailing']
 author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: starter

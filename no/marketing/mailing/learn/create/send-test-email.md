@@ -4,11 +4,12 @@ title: Sende en test-e-post for e-postutsendelser og skjemasvar
 sidebarTitle: "Sende test-e-post"
 description: I denne veiledningen lærer du hvordan du sender en testutsendelse.
 keywords: ['Markedsføring']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 language: no

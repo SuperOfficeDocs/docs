@@ -4,12 +4,12 @@ title: Lägga in en länk för att visa meddelandet i en webbläsare
 sidebarTitle: "Visa i webbläsare"
 description: Lägga in en länk för att visa meddelandet i en webbläsare
 keywords: ['Marknadsföring', 'länk', 'utskick']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing

@@ -4,11 +4,12 @@ title: Skicka ett testmejl för e-postutskick och formulärsvar
 sidebarTitle: "Skicka testmejl"
 description: I den här guiden förklarar vi hur du skickar ett testutskick.
 keywords: ['Marknadsföring']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 language: sv

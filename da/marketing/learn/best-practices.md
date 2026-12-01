@@ -3,12 +3,12 @@ uid: help-da-marketing-best-practices
 title: Bedste praksis
 description: Bedste praksis
 keywords: ['Marketing', 'marketingkampagne', 'udsendelse', 'tjekliste']
-author: Bergfrid Dias, Jeanette Small Strøm
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing

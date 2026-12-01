@@ -3,12 +3,12 @@ uid: help-da-marketing-create-folder
 title: Sådan opretter du en mappe
 description: Sådan oprettes en mappe i Markedsføring
 keywords: ['tilføj mappe']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing

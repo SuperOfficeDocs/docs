@@ -3,9 +3,9 @@ uid: help-en-marketing-best-practices
 title: Best practices
 description: Best practices
 keywords: ['Marketing']
-author: Bergfrid Dias, Jeanette Small Strøm
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina, Jeanette Small Strøm
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: starter
