@@ -66,6 +66,8 @@ When you add a person from an email, SuperOffice AI can look through the email a
 
 1. If SuperOffice AI finds details, it fills in the fields and a note asks you to verify them. Check the details, correct anything that is wrong, and click **Save**.
 
+    ![SuperOffice for Outlook, add new company and contact with suggested details and the verify note -screenshot][img4]
+
 If SuperOffice AI cannot find details in the email, the message disappears and the fields stay empty. Enter the details yourself.
 
 Suggestions are based on the signature in the email. They work for the sender and for the people you sent or copied the email to (To and Cc) when their signature is in the email or its quoted replies. This works in incoming email and in Sent Items. Suggestions are not available while you write an email.
@@ -94,3 +96,4 @@ The form suggests details here as well. See [Use suggested details][4].
 [img1]: /media/loc/en/integrations/superoffice-for-outlook/outlook-add-contact.png
 [img2]: /media/loc/en/integrations/superoffice-for-outlook/outlook-unknown-contact.png
 [img3]: /media/loc/en/integrations/superoffice-for-outlook/outlook-contact-match-actions.png
+[img4]: /media/loc/en/integrations/superoffice-for-outlook/outlook-add-contact-ai-suggestions.png
