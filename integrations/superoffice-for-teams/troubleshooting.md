@@ -5,7 +5,7 @@ sidebarTitle: "Troubleshooting"
 description: Solutions to common issues in SuperOffice for Teams.
 keywords: ['SuperOffice for Teams', 'Teams', 'troubleshooting', 'errors', 'sign-in', 'consent']
 author: schildea
-date: 11.19.2026
+date: 12.01.2026
 content_type: howto
 category: integration
 topic: SuperOffice for Teams
@@ -44,7 +44,7 @@ Ask your Microsoft 365 administrator to verify that tenant-level consent was gra
 
 ## "Generate Summary" is disabled
 
-AI Labs must be activated for your SuperOffice tenant. Contact your SuperOffice administrator.
+AI summaries are a pilot feature. **Generate Summary** is disabled when your SuperOffice tenant is not part of the pilot. Contact your SuperOffice administrator.
 
 [1]: ./index
 [2]: ./deploy
