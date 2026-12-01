@@ -9,7 +9,7 @@ date: 09.26.2025
 so_version: 10.5
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
