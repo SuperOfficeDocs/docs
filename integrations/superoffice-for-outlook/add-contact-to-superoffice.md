@@ -5,7 +5,7 @@ description: Check which SuperOffice contact an email's sender is matched to, ch
 keywords: ['SuperOffice for Outlook', 'Outlook', 'email', 'add contact', 'select contact', 'SOFO']
 author: Erik Lebiko, digitaldiina, schildea
 date: 12.01.2026
-version_sofo: 6.4.14
+version_sofo: 6.4.16
 content_type: howto
 category: integration
 topic: SuperOffice for Outlook
@@ -62,13 +62,9 @@ When you add a person from an email, SuperOffice AI can look through the email a
 
     **Looking for details to suggest…** shows at the top of the form while SuperOffice AI reads the email.
 
-    ![SuperOffice for Outlook, add new company and contact while details are suggested -screenshot][img4]
-
 1. Keep working in the form. Details you type while you wait are kept.
 
 1. If SuperOffice AI finds details, it fills in the fields and a note asks you to verify them. Check the details, correct anything that is wrong, and click **Save**.
-
-    ![SuperOffice for Outlook, add new company and contact with suggested details and the verify note -screenshot][img5]
 
 If SuperOffice AI cannot find details in the email, the message disappears and the fields stay empty. Enter the details yourself.
 
@@ -98,5 +94,3 @@ The form suggests details here as well. See [Use suggested details][4].
 [img1]: /media/loc/en/integrations/superoffice-for-outlook/outlook-add-contact.png
 [img2]: /media/loc/en/integrations/superoffice-for-outlook/outlook-unknown-contact.png
 [img3]: /media/loc/en/integrations/superoffice-for-outlook/outlook-contact-match-actions.png
-[img4]: /media/loc/en/integrations/superoffice-for-outlook/outlook-add-contact-ai-suggestions.png
-[img5]: /media/loc/en/integrations/superoffice-for-outlook/outlook-add-contact-ai-suggestions-filled.png
