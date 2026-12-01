@@ -4,7 +4,7 @@ title: Select or add a contact
 description: Check which SuperOffice contact an email's sender is matched to, choose the correct one, or add a new contact.
 keywords: ['SuperOffice for Outlook', 'Outlook', 'email', 'add contact', 'select contact', 'SOFO']
 author: Erik Lebiko, digitaldiina, schildea
-date: 11.30.2026
+date: 12.01.2026
 version_sofo: 6.4.14
 content_type: howto
 category: integration
@@ -56,7 +56,7 @@ If you choose an action without matching the contact, **Contact or Company** sta
 
 ## Use suggested details {#suggestions}
 
-When you add a person from an email, SuperOffice AI can look through the email and suggest details for the form, such as title, mobile number, company, and department. This AI feature is included in the [Core plan][3] and up.
+When you add a person from an email, SuperOffice AI can look through the email and suggest details for the form, such as title, mobile number, company, and department. This AI feature is included in [CRM Suite Core][3] and higher.
 
 1. Open the form with the steps in [Add a new contact][2].
 
@@ -92,7 +92,7 @@ The **People** tab displays all contacts mentioned in the email. If the sender o
 The form suggests details here as well. See [Use suggested details][4].
 
 [2]: #add
-[3]: https://www.superoffice.com/pricing/
+[3]: /en/admin/license/crm-suite
 [4]: #suggestions
 
 [img1]: /media/loc/en/integrations/superoffice-for-outlook/outlook-add-contact.png
