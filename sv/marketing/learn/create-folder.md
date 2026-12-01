@@ -20,9 +20,9 @@ Det är alltid en bra idé att definiera en välorganiserad mappstruktur för at
 ## Steg
 
 1. Välj en av huvudflikarna i SuperOffice Marketing.
-2. Klicka på knappen **Lägg till mapp**.
-3. Ange ett beskrivande namn för mappen i fältet **Namn**.
-4. Klicka på **OK**. Om den nya mappen inte visas i listan, välj fliken **Min ...** eller **Alla ...**.
+1. Klicka på knappen **Lägg till mapp**.
+1. Ange ett beskrivande namn för mappen i fältet **Namn**.
+1. Klicka på **OK**. Om den nya mappen inte visas i listan, välj fliken **Min ...** eller **Alla ...**.
 
 ## Undermappar
 

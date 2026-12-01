@@ -4,9 +4,9 @@ title: How to add your Google Analytics tag to a mailing
 sidebarTitle: "Add Google Analytics tag"
 description: In this how-to guide, you will learn how to track your visitors.
 keywords: ['Marketing']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -29,14 +29,14 @@ To use the [Google Analytics feature][2], you need a Google Analytics account co
 
     ![Check off the box for Google Analytics and track all links -screenshot][img1]
 
-2. **Google Analytics Tracking:** "Email" is pre-defined as the medium, so tracked mailings from SuperOffice CRM appear under Email in Google Channel reports.
+1. **Google Analytics Tracking:** "Email" is pre-defined as the medium, so tracked mailings from SuperOffice CRM appear under Email in Google Channel reports.
 
-3. **Source and Campaign:** Identify a specific mailing by completing the **Source** and **Campaign** fields.
+1. **Source and Campaign:** Identify a specific mailing by completing the **Source** and **Campaign** fields.
 
     * The **Source** field can include different E-marketing subscriptions, like Monthly newsletter or Promotion mailing.
     * The **Campaign** field can contain campaign names, like Christmas sales campaign or Autumn sales campaign.
 
-4. **Follow the mailing wizard:** After setting up tracking details, proceed with the mailing wizard. Choose your template, add content, add recipients, and send your mailing.
+1. **Follow the mailing wizard:** After setting up tracking details, proceed with the mailing wizard. Choose your template, add content, add recipients, and send your mailing.
 
     * All links added in the Content step will be automatically tracked.
 

@@ -4,8 +4,8 @@ title: Create tracked link
 description: How to create tracked links in SuperOffice CRM. These links will then be available when you and other users edit the contents of your mailings. This allows for efficient tracking of user interaction with the emails.
 keywords: ['Marketing']
 author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -24,15 +24,15 @@ You can also create new links while editing the content.
 
 1. Select the **Tracked links** tab.
 
-2. Optional: Select a folder or [create a new folder][2].
+1. Optional: Select a folder or [create a new folder][2].
 
-3. Click the **Add** button.
+1. Click the **Add** button.
 
-4. Enter a descriptive **Name** for the link.
+1. Enter a descriptive **Name** for the link.
 
-5. Under **Link actions**, [choose what should happen][1] when the recipient clicks the link in the message.
+1. Under **Link actions**, [choose what should happen][1] when the recipient clicks the link in the message.
 
-6. Click **OK** when you are done.
+1. Click **OK** when you are done.
 
 A small dot on the link action tabs indicates which actions are active. Multiple link actions can be active for a link.
 

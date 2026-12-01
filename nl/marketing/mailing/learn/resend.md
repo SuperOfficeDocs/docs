@@ -52,6 +52,6 @@ SuperOffice Marketing stuurt nu uw mailing naar alle geselecteerde ontvangers.
 
 [1]: ../../recipients/learn/manage-bounces
 
-[img1]: ../../../../media/loc/en/marketing/reload-resend.png
-[img2]: ../../../../media/loc/en/marketing/filter-recipients.png
-[img3]: ../../../../media/loc/en/marketing/resend-to-selected.png
+[img1]: /media/loc/en/marketing/reload-resend.png
+[img2]: /media/loc/en/marketing/filter-recipients.png
+[img3]: /media/loc/en/marketing/resend-to-selected.png

@@ -26,9 +26,9 @@ Opret et lille udvalg, der består af dig og nogle kolleger. Du kan sende den ma
 ## Trin
 
 1. Gå til trinnet **Indhold**.
-2. Klik på knappen **Send test** i nederste venstre hjørne.
-3. Indtast en e-mailadresse. Du kan tilføje flere e-mailadresser ved at bruge ; som skilletegn.
-4. Klik på **OK**. E-mailen sendes til den angivne adresse.
+1. Klik på knappen **Send test** i nederste venstre hjørne.
+1. Indtast en e-mailadresse. Du kan tilføje flere e-mailadresser ved at bruge ; som skilletegn.
+1. Klik på **OK**. E-mailen sendes til den angivne adresse.
 
 ## Hvad bør jeg teste?
 
@@ -48,8 +48,8 @@ Når du tester en udsendelse, er det vigtigt at kontrollere følgende:
 Når du har afsendt en testudsendelse, skal du nulstille links-tællerne i meddelelsen. Ellers vil listen vise både dine egne og andres klik på links i forbindelse med testen.
 
 1. Gå til fanebladet **Sporede links**
-2. Klik på menuknappen ud for det relevante link og vælg **Nulstil**. Kolonnen **Klik** indstilles på **0**. Oplysninger om hvilke kunder, der har klikket på linket, bliver også slettet.
+1. Klik på menuknappen ud for det relevante link og vælg **Nulstil**. Kolonnen **Klik** indstilles på **0**. Oplysninger om hvilke kunder, der har klikket på linket, bliver også slettet.
 
 [1]: ../../../learn/best-practices#mobile
 
-[img2]: ../../../../../media/loc/en/marketing/test-mailing.png
+[img2]: /media/loc/en/marketing/test-mailing.png

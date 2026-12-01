@@ -3,9 +3,9 @@ uid: help-de-mailing-create-tracked-link
 title: Überwachte Links erstellen
 description: Überwachte Links erstellen
 keywords: ['Marketing', 'Kampagne', 'Aussendung', 'Überwachte Links']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -24,15 +24,15 @@ Sie können neue Links auch während der Bearbeitung des Inhalts erstellen.
 
 1. Wählen Sie die Registerkarte **Überwachte Links**.
 
-2. Optional: Wählen Sie einen Ordner aus oder [erstellen Sie einen neuen Ordner][2].
+1. Optional: Wählen Sie einen Ordner aus oder [erstellen Sie einen neuen Ordner][2].
 
-3. Klicken Sie auf der Schaltfläche **Hinzufügen**.
+1. Klicken Sie auf der Schaltfläche **Hinzufügen**.
 
-4. Geben Sie einen aussagekräftigen **Namen** für den Link ein.
+1. Geben Sie einen aussagekräftigen **Namen** für den Link ein.
 
-5. Unter **Link-Aktionen** im unteren Bereich der Ansicht können Sie die [Aktionen auswählen][1], die durchgeführt werden sollen, wenn der Empfänger auf den Link in der Mitteilung klickt.
+1. Unter **Link-Aktionen** im unteren Bereich der Ansicht können Sie die [Aktionen auswählen][1], die durchgeführt werden sollen, wenn der Empfänger auf den Link in der Mitteilung klickt.
 
-6. Klicken Sie, sobald Sie fertig sind, auf **OK**.
+1. Klicken Sie, sobald Sie fertig sind, auf **OK**.
 
 Ein kleiner Punkt auf den Registerkarten für Verknüpfungsaktionen gibt an, welche Verknüpfungsaktionen aktiv sind. Für einen Link können mehrere Verknüpfungsaktionen aktiv sein.
 

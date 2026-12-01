@@ -3,9 +3,9 @@ uid: help-da-mailing-add-tracked-link
 title: Indsætte sporede links i en meddelelse
 description: Få at vide, hvordan du tilføjer et sporet link til en udsendelse. Brug enten et forudindstillet sporet link til at spore klik på tværs af flere udsendelser, eller opret et nyt link, der kun er tilgængeligt i denne udsendelse.
 keywords: ['Marketing', 'mailudsendelse', 'sporet link', 'særligt link']
-author: digitaldiina, jeanettess
-date: 11.04.2026
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -49,4 +49,4 @@ Du kan tilføje almindelige (ikke-sporede) links. For tekstlinks skal du klikke 
 Hvis du senere beslutter dig for også at spore disse links, skal du vælge indstillingen **Spor alle links** under **Sporing** i Trin 1: Indstillinger. Disse links overvåges dog kun for den pågældende udsendelse og vil ikke være tilgængelige for andre udsendelser eller i flows.
 
 [5]: ../../tracked-links/learn/create-links
-[img2]: ../../../../media/loc/en/marketing/tracked-links-in-editor.png
+[img2]: /media/loc/en/marketing/tracked-links-in-editor.png

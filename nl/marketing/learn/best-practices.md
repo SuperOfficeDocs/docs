@@ -101,6 +101,6 @@ Als u de mobielspecifieke instellingen voor een bericht wilt aanpassen, selectee
 [4]: ../mailing/learn/create/send-test-email
 [5]: ../../security/privacy/admin/add-legal-base
 [6]: ../mailing/admin/add-domain
-[7]: ../../../en/online/mail-services/mailgun/spf/index
+[7]: /en/online/mail-services/mailgun/spf/index
 [10]: https://mailtrap.io/
 [11]: https://putsmail.com/

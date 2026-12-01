@@ -4,9 +4,9 @@ title: Guide - enkel spårning av Google Analytics e-post
 sidebarTitle: "Google Analytics-spårning"
 description: Denna guide kommer att förklara hur du kan spåra resultat från en utskick med hjälp av SuperOffice och slå upp det i Google Analytics tillsammans med alla dina andra data.
 keywords: ['Marketing', 'marknadsföring', 'utskikt', 'Google Analytics', 'spårning', 'spårningslänk', 'UTM', 'kampanj', 'nyhetsbrev']
-author: Alex Pelan
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: tutorial
 license: marketingessentials
 tier: growth
@@ -88,11 +88,11 @@ Börja utforska möjligheterna!
 [1]: http://analytics.google.com
 [2]: https://support.google.com/analytics/answer/1033867
 
-[img2]: ../../../../media/loc/en/marketing/new-account.png
-[img3]: ../../../../media/loc/en/marketing/setting-up-property.png
-[img4]: ../../../../media/loc/en/marketing/tracking-id.png
-[img5]: ../../../../media/loc/en/marketing/overview-right-now.png
-[img6]: ../../../../media/loc/en/marketing/so-trackable-links.png
-[img7]: ../../../../media/loc/en/marketing/generated-link.png
-[img8]: ../../../../media/loc/en/marketing/insert-url.png
-[img9]: ../../../../media/loc/en/marketing/google-analytics.png
+[img2]: /media/loc/en/marketing/new-account.png
+[img3]: /media/loc/en/marketing/setting-up-property.png
+[img4]: /media/loc/en/marketing/tracking-id.png
+[img5]: /media/loc/en/marketing/overview-right-now.png
+[img6]: /media/loc/en/marketing/so-trackable-links.png
+[img7]: /media/loc/en/marketing/generated-link.png
+[img8]: /media/loc/en/marketing/insert-url.png
+[img9]: /media/loc/en/marketing/google-analytics.png

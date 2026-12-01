@@ -21,11 +21,11 @@ Eine gut organisierte Ordnerhierarchie ist empfehlenswert, um Kampagnen, Formula
 
 1. Wählen Sie eine der Hauptregisterkarten in SuperOffice Marketing.
 
-2. Klicken Sie auf die Schaltfläche **Ordner hinzufügen**.
+1. Klicken Sie auf die Schaltfläche **Ordner hinzufügen**.
 
-3. Geben Sie einen aussagekräftigen Namen für den Ordner im Feld **Name** ein.
+1. Geben Sie einen aussagekräftigen Namen für den Ordner im Feld **Name** ein.
 
-4. Klicken Sie auf **OK**. Wenn der Ordner nicht in der Liste erscheint, klicken Sie auf die Schaltfläche **Meine ...** oder **Alle ...**.
+1. Klicken Sie auf **OK**. Wenn der Ordner nicht in der Liste erscheint, klicken Sie auf die Schaltfläche **Meine ...** oder **Alle ...**.
 
 ## Unterordner
 

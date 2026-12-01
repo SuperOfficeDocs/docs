@@ -4,9 +4,9 @@ title: Formularübermittlungen überwachen und Statistiken anzeigen
 sidebarTitle: "Formularstatistik"
 description: Formularübermittlungen überwachen und Statistiken anzeigen
 keywords: ['Formular', 'Formularübermittlung', 'Formularstatistik']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -54,6 +54,6 @@ Mit einem [Dashboard für die Formularübermittlung][3] können Daten auf einfac
 [2]: ../../mailing/learn/view-statistics
 [3]: ../../../dashboard/learn/show-marketing
 
-[img1]: ../../../../media/loc/en/marketing/form-submissions-filter.png
-[img3]: ../../../../media/loc/en/marketing/view-form-screen.png
-[img2]: ../../../../media/loc/en/marketing/form-report-dx.png
+[img1]: /media/loc/en/marketing/form-submissions-filter.png
+[img3]: /media/loc/en/marketing/view-form-screen.png
+[img2]: /media/loc/en/marketing/form-report-dx.png

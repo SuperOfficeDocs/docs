@@ -22,10 +22,10 @@ Om mottagaren har problem med att visa meddelandet i e-postprogrammet (t.ex. pro
 
 1. Gå till meddelandets innehåll och klicka på avsnittet där du vill infoga länken.
 
-2. Skriv och markera den text som mottagaren måste klicka på, t.ex. "Klicka här för att visa meddelandet i en webbläsare".
+1. Skriv och markera den text som mottagaren måste klicka på, t.ex. "Klicka här för att visa meddelandet i en webbläsare".
 
-3. Klicka på knappen **infoga/redigera länk** (<i class="ph ph-link" aria-hidden="true"></i>) i verktygsfältet.
+1. Klicka på knappen **infoga/redigera länk** (<i class="ph ph-link" aria-hidden="true"></i>) i verktygsfältet.
 
-4. Klicka på **Speciallänkar** och välj **Länk för att visa meddelande online**.
+1. Klicka på **Speciallänkar** och välj **Länk för att visa meddelande online**.
 
-5. Klicka på **Spara**. Länken läggs in i meddelandet.
+1. Klicka på **Spara**. Länken läggs in i meddelandet.

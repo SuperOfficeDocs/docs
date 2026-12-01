@@ -22,10 +22,10 @@ Hvis modtageren har problemer med at vise hele meddelelsen i e-mailprogrammet (d
 
 1. Gå til indholdet af meddelelsen, og klik på det afsnit, hvor du vil indsætte linket.
 
-2. Indtast og vælg den tekst, som modtageren skal klikke på, f.eks. "Klik her for at se denne meddelelse i en browser".
+1. Indtast og vælg den tekst, som modtageren skal klikke på, f.eks. "Klik her for at se denne meddelelse i en browser".
 
-3. Klik på knappen **Indsæt/rediger link** (<i class="ph ph-link" aria-hidden="true"></i>) på værktøjslinjen.
+1. Klik på knappen **Indsæt/rediger link** (<i class="ph ph-link" aria-hidden="true"></i>) på værktøjslinjen.
 
-4. Klik på **Særlige link**, og vælg **Link til onlinevisning af meddelelse**.
+1. Klik på **Særlige link**, og vælg **Link til onlinevisning af meddelelse**.
 
-5. Klik på **Gem**. Linket sættes ind i meddelelsen.
+1. Klik på **Gem**. Linket sættes ind i meddelelsen.

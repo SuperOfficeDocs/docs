@@ -21,11 +21,11 @@ Det er altid en god idé at definere en velorganiseret mappestruktur for at få 
 
 1. Vælg en af hovedfanerne i SuperOffice Marketing.
 
-2. Klik på knappen **Tilføj mappe**.
+1. Klik på knappen **Tilføj mappe**.
 
-3. Angiv et beskrivende navn til mappen i feltet **Navn**.
+1. Angiv et beskrivende navn til mappen i feltet **Navn**.
 
-4. Klik på **OK**. Hvis den nye mappe ikke vises i listen, skal du vælge fanen **Min ...** eller **Alle ...**.
+1. Klik på **OK**. Hvis den nye mappe ikke vises i listen, skal du vælge fanen **Min ...** eller **Alle ...**.
 
 ## Undermapper
 

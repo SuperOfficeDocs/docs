@@ -19,10 +19,10 @@ Klik op de mailing in de lijst om de verzendstatus en de statistieken weer te ge
 Om uw servers niet te overbelasten tijdens werkuren, is het een goed idee om een tijdstip in de avond te kiezen. Deze optie is niet beschikbaar wanneer de mailing al is gestart, tijdelijk is gestopt of is voltooid.
 
 1. Klik op **Plannen**.
-2. Bij **Gepland voor verzenden om** selecteert u een van de volgende opties:
+1. Bij **Gepland voor verzenden om** selecteert u een van de volgende opties:
     * Klik op het pictogram **Datum kiezen** (<i class="ph ph-calendar-blank" aria-hidden="true"></i>) en selecteer de datum en de tijd waarop de mailing moet starten.
     * Klik op **Nu instellen** om de huidige datum en tijd in te voegen.
-3. Klik op **OK**. De workflow wordt gesloten en u gaat terug naar het tabblad **Mailings**.
+1. Klik op **OK**. De workflow wordt gesloten en u gaat terug naar het tabblad **Mailings**.
 
 ## Wat gebeurt er nu?
 

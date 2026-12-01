@@ -3,9 +3,9 @@ uid: help-no-mailing-create-tracked-link
 title: Opprette sporet kobling
 description: Hvordan opprette sporede koblinger i SuperOffice CRM. Disse lenkene vil da være tilgjengelige når du og andre brukere redigerer innholdet i utsendelsene dine. Dette muliggjør effektiv sporing av brukerinteraksjon med e-postene.
 keywords: ['Markedsføring', 'sporet kobling']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -24,15 +24,15 @@ Du kan også opprette nye koblinger mens du redigerer innholdet.
 
 1. Velg fanen **Sporede koblinger**.
 
-2. Valgfritt: Velg en mappe eller [opprett en ny mappe][2].
+1. Valgfritt: Velg en mappe eller [opprett en ny mappe][2].
 
-3. Klikk på **Legg til**-knappen.
+1. Klikk på **Legg til**-knappen.
 
-4. Angi et beskrivende **Navn** på koblingen.
+1. Angi et beskrivende **Navn** på koblingen.
 
-5. Under **Koblingshandlinger** [velg hva som skal skje][1] når mottakerne klikker på koblingen i meldingen.
+1. Under **Koblingshandlinger** [velg hva som skal skje][1] når mottakerne klikker på koblingen i meldingen.
 
-6. Klikk på **OK** når du er ferdig.
+1. Klikk på **OK** når du er ferdig.
 
 En liten prikk på fanene for koblingshandlinger indikerer hvilke handlinger som er aktive. Flere koblingshandlinger kan være aktive for en kobling.
 

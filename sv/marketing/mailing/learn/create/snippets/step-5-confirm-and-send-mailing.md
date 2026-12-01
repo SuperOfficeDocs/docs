@@ -19,10 +19,10 @@ Klicka på utskicket i listan om du vill visa skickningsstatus och statistik fö
 För att inte överbelasta servrarna under arbetstid kan det vara en bra idé att välja en tidpunkt på kvällen. Detta alternativ är inte tillgängligt för utskick som redan har påbörjats, stoppats temporärt eller är färdiga.
 
 1. Klicka på **Schema**.
-2. Under **Schemalägg att skicka**, välj ett av följande alternativ:
+1. Under **Schemalägg att skicka**, välj ett av följande alternativ:
     * Klicka på **Välj datum** (<i class="ph ph-calendar-blank" aria-hidden="true"></i>) och välj det datum och klockslag som utskicket ska starta.
     * Klicka på **Ange som nuvärde** om du vill infoga dagens datum och aktuellt klockslag.
-3. Klicka på **OK**. Arbetsflödet stängs och du kommer tillbaka till fliken **Utskick**.
+1. Klicka på **OK**. Arbetsflödet stängs och du kommer tillbaka till fliken **Utskick**.
 
 ### Vad händer nu?
 

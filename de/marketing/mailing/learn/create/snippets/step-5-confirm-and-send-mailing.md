@@ -19,10 +19,10 @@ Klicken Sie auf die Kampagne in der Liste, um sich den Sendestatus und die Stati
 Um Ihre E-Mail-Server während der Arbeitszeit nicht zu überlasten, wird empfohlen, die Uhrzeit auf den Abend festzulegen. Diese Option ist für Kampagnen, die bereits gestartet, vorübergehend gestoppt oder beendet wurden, nicht verfügbar.
 
 1. Klicken Sie auf **Zeitplan**.
-2. Wählen Sie unter **Geplanter Versand am** eine der folgenden Optionen:
+1. Wählen Sie unter **Geplanter Versand am** eine der folgenden Optionen:
     * Klicken Sie auf das Symbol **Datum auswählen** (<i class="ph ph-calendar-blank" aria-hidden="true"></i>) und wählen Sie das Datum und die Uhrzeit für den Start der Kampagne.
     * Klicken Sie auf **Auf jetzt festlegen**, um das heutige Datum und die aktuelle Uhrzeit einzugeben.
-3. Klicken Sie auf **OK**. Der Workflow wird abgeschlossen und Sie gelangen wieder zur Registerkarte **Kampagnen**.
+1. Klicken Sie auf **OK**. Der Workflow wird abgeschlossen und Sie gelangen wieder zur Registerkarte **Kampagnen**.
 
 ### Was geschieht jetzt?
 

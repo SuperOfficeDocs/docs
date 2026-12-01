@@ -3,9 +3,9 @@ uid: help-de-tracked-links-reset
 title: Zähler für Links zurückstellen
 description: Zähler für Links zurückstellen
 keywords: ['Marketing', 'Aussendung']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -20,8 +20,8 @@ Manchmal ist es erforderlich, die Anzahl der Klicks auf null zurückzusetzen. Di
 
 1. Wählen Sie die Registerkarte **Überwachte Links**.
 
-2. Klicken Sie auf **Alle Links**, wenn Ihr Link nicht in der Liste angezeigt wird. Gehen Sie zuerst zum Ordner mit dem Link, wenn Sie Ordner für Links verwenden.
+1. Klicken Sie auf **Alle Links**, wenn Ihr Link nicht in der Liste angezeigt wird. Gehen Sie zuerst zum Ordner mit dem Link, wenn Sie Ordner für Links verwenden.
 
-3. Klicken Sie auf <i class="ph ph-list" aria-label="Aufgabe"></i> neben dem Link und wählen Sie **Zurücksetzen** aus. Der Zählerwert in der Zeile **Klicks** wird auf 0 geändert. Außerdem werden die Daten zu den Kunden gelöscht, die auf diesen Link geklickt haben.
+1. Klicken Sie auf <i class="ph ph-list" aria-label="Aufgabe"></i> neben dem Link und wählen Sie **Zurücksetzen** aus. Der Zählerwert in der Zeile **Klicks** wird auf 0 geändert. Außerdem werden die Daten zu den Kunden gelöscht, die auf diesen Link geklickt haben.
 
 [6]: ../../mailing/learn/create/send-test-email

@@ -29,15 +29,15 @@ You have the flexibility to determine the placement and wording of this unsubscr
     or
     Go to the **Blocks** section and click and drag a footer to the bottom of the message.
 
-2. Type and select the text which the recipient has to click, for example "Click here to unsubscribe" or "Click here to manage your subscriptions".
+1. Type and select the text which the recipient has to click, for example "Click here to unsubscribe" or "Click here to manage your subscriptions".
 
-3. Click the **Insert/edit link** button (<i class="ph ph-link" aria-hidden="true"></i>) in the toolbar.
+1. Click the **Insert/edit link** button (<i class="ph ph-link" aria-hidden="true"></i>) in the toolbar.
 
-4. Click **Special links** and select one of the following options:
+1. Click **Special links** and select one of the following options:
     * **Manage subscriptions**: Inserts a link to a web page where the recipients can select which mailing types they want to receive. The link is valid for 21 days by default.
     * **Unsubscribe from this type of mailing**: Inserts a link to unsubscribe to this mailing type. The recipient will still receive mailings of other types. The mailing type is selected in Step 1: Setup.
 
-5. Click **Save**. The link is inserted in the message.
+1. Click **Save**. The link is inserted in the message.
 
 ## What happens now?
 

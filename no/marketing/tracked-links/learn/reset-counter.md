@@ -3,9 +3,9 @@ uid: help-no-tracked-links-reset
 title: Nullstille tellere for koblinger
 description: Nullstille tellere for koblinger
 keywords: ['Markedsføring', 'utsendelse', 'kobling', 'teller']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -20,8 +20,8 @@ Noen ganger er det behov for å nullstille antall klikk. Dette kan f.eks. være 
 
 1. Velg fanen **Sporede koblinger**.
 
-2. Klikk på **Alle koblinger** hvis koblingen ikke vises i listen. Hvis du bruker mapper for koblinger, går du først til mappen som inneholder koblingen.
+1. Klikk på **Alle koblinger** hvis koblingen ikke vises i listen. Hvis du bruker mapper for koblinger, går du først til mappen som inneholder koblingen.
 
-3. Klikk på <i class="ph ph-list" aria-label="Task menu"></i> ved siden av koblingen og velg **Nullstill**. Telleren i **Klikk**-kolonnen endres til 0. Informasjonen om hvilke kunder som har klikket på koblingen, blir også fjernet.
+1. Klikk på <i class="ph ph-list" aria-label="Task menu"></i> ved siden av koblingen og velg **Nullstill**. Telleren i **Klikk**-kolonnen endres til 0. Informasjonen om hvilke kunder som har klikket på koblingen, blir også fjernet.
 
 [6]: ../../mailing/learn/create/send-test-email

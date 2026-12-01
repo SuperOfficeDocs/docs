@@ -21,11 +21,11 @@ Het is raadzaam een goede mapstructuur te definiëren voor een beter overzicht v
 
 1. Selecteer een van de hoofdtabbladen in SuperOffice Marketing.
 
-2. Klik op de knop **Map toevoegen**.
+1. Klik op de knop **Map toevoegen**.
 
-3. Voer in het veld **Naam** een beschrijvende naam in voor de map.
+1. Voer in het veld **Naam** een beschrijvende naam in voor de map.
 
-4. Klik op **OK**. Als de nieuwe map niet in de lijst verschijnt, selecteer dan het tabblad **Mijn ...** of **Alle ...**.
+1. Klik op **OK**. Als de nieuwe map niet in de lijst verschijnt, selecteer dan het tabblad **Mijn ...** of **Alle ...**.
 
 ## Submappen
 

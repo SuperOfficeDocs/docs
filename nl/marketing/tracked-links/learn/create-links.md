@@ -3,9 +3,9 @@ uid: help-nl-mailing-create-tracked-link
 title: Gevolgde links maken
 description: Gevolgde links maken
 keywords: ['Marketing', 'koppelingen', 'mailing', 'gevolgde links']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -24,15 +24,15 @@ U kunt ook nieuwe links maken op het moment dat u de inhoud bewerkt.
 
 1. Selecteer het tabblad **Gevolgde links**.
 
-2. Optioneel: Selecteer een map of [maak een nieuwe map][2].
+1. Optioneel: Selecteer een map of [maak een nieuwe map][2].
 
-3. Klik op **Toevoegen**.
+1. Klik op **Toevoegen**.
 
-4. Voer in een herkenbare **Naam** voor de link.
+1. Voer in een herkenbare **Naam** voor de link.
 
-5. Bij **Linkacties** onder in het scherm kunt u [aangeven wat er moet gebeuren][1] wanneer de ontvanger op de link in het bericht klikt.
+1. Bij **Linkacties** onder in het scherm kunt u [aangeven wat er moet gebeuren][1] wanneer de ontvanger op de link in het bericht klikt.
 
-6. Klik op **OK** wanneer u klaar bent.
+1. Klik op **OK** wanneer u klaar bent.
 
 Een kleine stip op de linkactietabbladen geeft aan welke linkacties actief zijn. Er kunnen meerdere linkacties actief zijn voor een link.
 

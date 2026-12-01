@@ -4,9 +4,9 @@ title: Tellers voor koppelingen opnieuw instellen
 sidebarTitle: "Tellers opnieuw instellen"
 description: Tellers voor koppelingen opnieuw instellen
 keywords: ['Marketing', 'koppelingen']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -21,8 +21,8 @@ Soms moet u het aantal klikken terugzetten op nul. Dit is bijvoorbeeld het geval
 
 1. Selecteer het tabblad **Gevolgde links**.
 
-2. Klik op **Alle links** als uw link niet wordt weergegeven in de lijst. Als u mappen gebruikt voor koppelingen, gaat u eerst naar de map waarin de koppeling zich bevindt.
+1. Klik op **Alle links** als uw link niet wordt weergegeven in de lijst. Als u mappen gebruikt voor koppelingen, gaat u eerst naar de map waarin de koppeling zich bevindt.
 
-3. Klik op <i class="ph ph-list" aria-label="Task menu"></i> naast de koppeling en selecteer **Opnieuw instellen**. De teller in de kolom **Klikken** gaat naar 0. Informatie over klanten die op de link hebben geklikt, wordt ook verwijderd.
+1. Klik op <i class="ph ph-list" aria-label="Task menu"></i> naast de koppeling en selecteer **Opnieuw instellen**. De teller in de kolom **Klikken** gaat naar 0. Informatie over klanten die op de link hebben geklikt, wordt ook verwijderd.
 
 [6]: ../../mailing/learn/create/send-test-email

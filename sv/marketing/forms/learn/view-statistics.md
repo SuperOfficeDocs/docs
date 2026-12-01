@@ -4,9 +4,9 @@ title: Spåra formulärinlämningar och visa statistik
 sidebarTitle: "Formulärstatistik"
 description: Spåra formulärinlämningar och visa statistik
 keywords: ['Formulär']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -54,6 +54,6 @@ Att ha en [dashboard för formulärinlämning][3] gör det enkelt att mäta och 
 [2]: ../../mailing/learn/view-statistics
 [3]: ../../../dashboard/learn/show-marketing
 
-[img1]: ../../../../media/loc/en/marketing/form-submissions-filter.png
-[img3]: ../../../../media/loc/en/marketing/view-form-screen.png
-[img2]: ../../../../media/loc/en/marketing/form-report-dx.png
+[img1]: /media/loc/en/marketing/form-submissions-filter.png
+[img3]: /media/loc/en/marketing/view-form-screen.png
+[img2]: /media/loc/en/marketing/form-report-dx.png

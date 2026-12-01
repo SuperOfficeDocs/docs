@@ -21,11 +21,11 @@ It is always a good idea to define a well-organized folder structure to get a be
 
 1. Select one of the main tabs in SuperOffice Marketing.
 
-2. Click the **Add folder** button.
+1. Click the **Add folder** button.
 
-3. Enter a descriptive name for the folder in the **Name** field.
+1. Enter a descriptive name for the folder in the **Name** field.
 
-4. Click **OK**. If the new folder does not appear in the list, select the **My ...** or **All ...** tab.
+1. Click **OK**. If the new folder does not appear in the list, select the **My ...** or **All ...** tab.
 
 ## Sub-folders
 

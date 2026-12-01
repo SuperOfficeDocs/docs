@@ -26,9 +26,9 @@ Erstellen Sie eine kleine Selektion, die aus Ihnen und einigen Ihrer Kollegen be
 ## Schritte
 
 1. Gehen Sie zum Schritt **Inhalt**.
-2. Klicken Sie in der unteren linken Ecke auf die Schaltfläche **Testnachricht senden**.
-3. Geben Sie eine E-Mail-Adresse ein. Sie können mehrere E-Mail-Adressen mit ; als Trennzeichen hinzufügen.
-4. Klicken Sie auf **OK**. Die E-Mail wird an die angegebenen E-Mail-Adressen gesendet.
+1. Klicken Sie in der unteren linken Ecke auf die Schaltfläche **Testnachricht senden**.
+1. Geben Sie eine E-Mail-Adresse ein. Sie können mehrere E-Mail-Adressen mit ; als Trennzeichen hinzufügen.
+1. Klicken Sie auf **OK**. Die E-Mail wird an die angegebenen E-Mail-Adressen gesendet.
 
 ## Was sollte getestet werden?
 
@@ -48,8 +48,8 @@ Wenn Sie eine Kampagne testen, ist es wichtig, folgende Punkte zu überprüfen:
 Wenn Sie eine Testkampagne verschickt haben, müssen Sie die Zähler für die in der Meldung enthaltenen Links zurückstellen. Andernfalls werden in der Liste Ihre eigenen und die Klicks anderer auf die Links während des Tests angezeigt.
 
 1. Wechseln Sie zur Links-Registerkarte **Überwachte Links**.
-2. Klicken Sie auf die Menüschaltfläche neben dem entsprechenden Link und wählen Sie **Zurücksetzen** aus. Die Spalte **Klicks** wird auf **0** gesetzt. Außerdem werden die Daten zu den Kunden gelöscht, die auf diesen Link geklickt haben.
+1. Klicken Sie auf die Menüschaltfläche neben dem entsprechenden Link und wählen Sie **Zurücksetzen** aus. Die Spalte **Klicks** wird auf **0** gesetzt. Außerdem werden die Daten zu den Kunden gelöscht, die auf diesen Link geklickt haben.
 
 [1]: ../../../learn/best-practices#mobile
 
-[img2]: ../../../../../media/loc/en/marketing/test-mailing.png
+[img2]: /media/loc/en/marketing/test-mailing.png

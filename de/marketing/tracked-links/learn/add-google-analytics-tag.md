@@ -4,9 +4,9 @@ title: Wie man Ihr Google Analytics-Tag zu einer Kampagne hinzufügt
 sidebarTitle: "Google Analytics-Tag"
 description: In dieser Anleitung lernen Sie, wie Sie Ihre Besucher nachverfolgen können.
 keywords: ['Marketing', 'Google Analytics', 'verfolgen', 'Kampagne', 'Aussendung', 'Datenverfolgungsstrategie']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -29,14 +29,14 @@ Um die [Google Analytics-Funktion][2] nutzen zu können, benötigen Sie ein Goog
 
     ![Aktivieren Sie das Kontrollkästchen für Google Analytics und verfolgen Sie alle Links -screenshot][img1]
 
-2. **Google Analytics Tracking:** "E-Mail" ist als Mittel voreingestellt, sodass nachverfolgte E-Mails aus SuperOffice CRM in Google Channel-Berichten unter **E-Mails** angezeigt werden.
+1. **Google Analytics Tracking:** "E-Mail" ist als Mittel voreingestellt, sodass nachverfolgte E-Mails aus SuperOffice CRM in Google Channel-Berichten unter **E-Mails** angezeigt werden.
 
-3. **Quelle und Kampagne:** Identifizieren Sie eine bestimmte Kampagne, indem Sie die Felder **Quelle** und **Kampagne** ausfüllen.
+1. **Quelle und Kampagne:** Identifizieren Sie eine bestimmte Kampagne, indem Sie die Felder **Quelle** und **Kampagne** ausfüllen.
 
     * Das **Quelle**-Feld kann verschiedene E-Marketing-Abonnements wie Monatlicher Newsletter oder Werbekampagne enthalten.
     * Das **Kampagne**-Feld kann Kampagnennamen wie Weihnachtsverkaufskampagne oder Herbstverkaufskampagne enthalten.
 
-4. **Folgen Sie dem Kampagnen-Assistenten:** Nachdem Sie die Verfolgungsdetails eingerichtet haben, fahren Sie mit dem Assistenten fort. Wählen Sie Ihre Vorlage aus, fügen Sie Inhalte hinzu, fügen Sie Empfänger hinzu und senden Sie die Kampagne.
+1. **Folgen Sie dem Kampagnen-Assistenten:** Nachdem Sie die Verfolgungsdetails eingerichtet haben, fahren Sie mit dem Assistenten fort. Wählen Sie Ihre Vorlage aus, fügen Sie Inhalte hinzu, fügen Sie Empfänger hinzu und senden Sie die Kampagne.
 
     * Alle Links, die Sie im dritten Schritt (Inhalt) hinzufügen, werden automatisch verfolgt.
 
@@ -45,4 +45,4 @@ Sobald Ihre Empfänger auf die Links zu Ihrer Website klicken, können Sie deren
 [1]: ../../mailing/learn/create/tutorial-email-mailing
 [2]: ./index#google
 
-[img1]: ../../../../media/loc/en/marketing/google-analytics-tag.png
+[img1]: /media/loc/en/marketing/google-analytics-tag.png

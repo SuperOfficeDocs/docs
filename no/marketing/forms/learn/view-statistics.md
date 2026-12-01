@@ -4,9 +4,9 @@ title: Spore skjemainnsendinger og vise statistikk
 sidebarTitle: "Skjemastatistikk"
 description: Spore skjemainnsendinger og vise statistikk
 keywords: ['skjema', 'innsending', 'skjemainnsending']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -54,6 +54,6 @@ Når du har et [dashbord for skjemainnsending][3], blir det enkelt å måle og v
 [2]: ../../mailing/learn/view-statistics
 [3]: ../../../dashboard/learn/show-marketing
 
-[img1]: ../../../../media/loc/en/marketing/form-submissions-filter.png
-[img3]: ../../../../media/loc/en/marketing/view-form-screen.png
-[img2]: ../../../../media/loc/en/marketing/form-report-dx.png
+[img1]: /media/loc/en/marketing/form-submissions-filter.png
+[img3]: /media/loc/en/marketing/view-form-screen.png
+[img2]: /media/loc/en/marketing/form-report-dx.png
