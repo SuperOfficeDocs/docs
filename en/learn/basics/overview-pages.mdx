@@ -2,7 +2,7 @@
 title: Work with overview pages
 sidebarTitle: "Overview pages"
 description: Overview pages combine a left panel of vertical tabs, selections in list or board view, and the record you are working on.
-keywords: ['overview page', 'sales overview', 'landing page', 'Sale screen', 'sales screen', 'new Sale screen', 'request screen', 'Overview', 'left panel', 'vertical tabs', 'search in tabs', 'sidebar', 'pinned', 'pin', 'unpin', 'selection', 'board view', 'list view', 'filter', 'current', 'recent', 'tabs', 'open tabs', 'active tab', 'search in requests and selections', 'search in sales and selections']
+keywords: ['overview page', 'sales overview', 'landing page', 'Sale screen', 'sales screen', 'new Sale screen', 'request screen', 'Marketing screen', 'Overview', 'left panel', 'vertical tabs', 'search in tabs', 'sidebar', 'pinned', 'pin', 'unpin', 'selection', 'board view', 'list view', 'filter', 'current', 'recent', 'tabs', 'open tabs', 'active tab', 'search in requests and selections', 'search in sales and selections']
 author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
@@ -16,6 +16,7 @@ related:
   - Use board view in selections: /en/search-options/selection/learn/board-view
   - The Navigator: /en/learn/getting-started/main-screen/navigator
   - Request screen: /en/request/learn/index#request-screen
+  - Marketing screen: /en/marketing/learn/index#marketing-screen
   - /en/learn/basics/history
 language: en
 ---
@@ -24,7 +25,7 @@ An overview page is a screen where you can see your selections, pick a record, a
 
 <Note>
 
-Overview pages are being introduced gradually, starting with the [Sale screen][2] and the [Request screen][9]. If you do not see the Sale screen yet, sales open on their own card, without a left panel. You can find a board view of your sales under **Selections**. If you do not see the Request screen yet, you work with several requests in horizontal tabs, without a left panel.
+Overview pages are being introduced gradually. If you do not see an overview page yet, the screen works as before, without a left panel. The guide for each screen describes what you see instead.
 
 </Note>
 
@@ -34,18 +35,21 @@ Overview pages are being introduced gradually, starting with the [Sale screen][2
 |---|---|
 | Sale | [Sale (User guide)][2] |
 | Request | [Requests and SuperOffice Service][9] |
+| Marketing | [SuperOffice Marketing][13] |
 
 ## Open an overview page {#open}
 
-* **Select the icon in the Navigator.** The overview page opens with the content you last viewed. The record or selection you last worked with is shown, and its tab is highlighted. On the Request screen, if you have nothing open yet, the [**Overview** tab](#overview) opens.
+* **Select the icon in the Navigator.** The overview page opens with the content you last viewed. The record or selection you last worked with is shown, and its tab is highlighted. On screens with an [**Overview** tab](#overview), the **Overview** tab opens if you have nothing open yet.
 
 * **Select the name in the Navigator.** The history, favorites, and search options open, as before. Choose a record or a selection, and it opens in the overview page.
 
 * **Click a link to a record anywhere in SuperOffice CRM.** For example, in the board view, a section tab, or the side panel. The record opens in the overview page and becomes your current record.
 
-* **Click the New button to create a record of the type the screen is for.** The new record opens in a new tab at the top of the **Tabs** group. When you save it, it becomes your current record.
+* **Click New in the top bar to create a record.** The new record opens in a new tab at the top of the **Tabs** group. When you save it, it becomes your current record.
 
-    On the Request screen, the tab is called **New request**. You can have only one **New request** tab open at a time, and it cannot be pinned. When you save, the tab becomes the saved request.
+    The tab is named after the record type, for example **New sale** or **New request**. You can have only one such tab open at a time, and it cannot be pinned. When you save, the tab becomes the saved record.
+
+    The Marketing screen has its own **New** button in the page header, separate from **New** in the top bar. Use it to create a mailing, a form, a flow, a template, a link, or an image.
 
 ## Overview page layout {#areas}
 
@@ -53,7 +57,7 @@ Overview pages are being introduced gradually, starting with the [Sale screen][2
 
 | Number | Area | Description |
 |:-:|---|---|
-| 1 | **Left panel** | A search field, plus vertical tabs for the selections and records you have open or pinned. The panel is named after the screen, for example **Sales** or **Requests**. |
+| 1 | **Left panel** | A search field, plus vertical tabs for the selections and records you have open or pinned. Some screens also have a navigation section above the tabs. The panel is named after the screen, for example **Sales**, **Requests**, or **Marketing**. |
 | 2 | **Main area** | Shows a selection in [board view][4] or list view when a selection is open. Shows the record with its section tabs when a record is open. |
 | 3 | **Side panel** | The [side panel][1] on the right, with a preview of the selected record or the view you have chosen. |
 
@@ -71,7 +75,19 @@ Click a tab name to open it in the main area. The tab for the selection or recor
 
 Pinned tabs stay until you close them. Click a group heading to hide or show its tabs. Drag and drop tabs to rearrange them, or drag a tab to the other group to pin or unpin it.
 
-On the Request screen, **Overview**, **Find request**, and **Mentions** are listed above the groups. For more about request tabs, see [Work with the tabs in the left panel][11].
+You can have up to 50 tabs open, counting the tabs in both groups. When you open one more, the oldest tab closes automatically.
+
+On the Sale and Request screens, the tabs hold selections and records of the screen's type. On the Marketing screen, the tabs hold mailings, forms, flows, and selections, and an icon on each tab shows what it is.
+
+#### Navigation above the tabs {#navigation}
+
+Some screens have a navigation section above **Pinned** and **Tabs**. Select an entry to open it in the main area.
+
+| Screen | Navigation entries |
+|---|---|
+| Sale | None |
+| Request | **Overview**, **Find request**, and **Mentions**. See [The left panel of the Request screen][11]. |
+| Marketing | **Overview**, **Mailings**, **Forms**, **Flows**, and **Assets**. Some entries have pages below them. See [The left panel of the Marketing screen][14]. |
 
 ### Show or hide the left panel {#collapse}
 
@@ -79,7 +95,7 @@ On the Request screen, **Overview**, **Find request**, and **Mentions** are list
 
 1. Click the toggle button (<i class="ph ph-sidebar-simple" aria-label="Sidebar icon"></i>) again to show the panel. The panel does not open when you point to it.
 
-When the panel is hidden, it shows a column of buttons instead, starting with the search field. On the Request screen, it also has buttons for the **Overview** tab, Find request, and [Mentions][12].
+When the panel is hidden, it shows a column of buttons instead, starting with the search field. On screens with a [navigation section](#navigation), it also has a button for each navigation entry, for example **Overview**, Find request, and [Mentions][12] on the Request screen.
 
 ![The hidden left panel with buttons for the search field and the tabs -screenshot][img7]
 
@@ -87,13 +103,17 @@ The side panel also has a button for showing and hiding it, in the upper-right c
 
 ## Start from the Overview tab {#overview}
 
-Screens that have an **Overview** tab in the left panel, such as the Request screen, start there. The Sale screen has no **Overview** tab. The **Overview** tab shows your work at a glance, and you open the item you want to work on from there.
+The Request and Marketing screens have an **Overview** tab in the left panel. The Sale screen has none. The **Overview** tab shows your work at a glance, and you open the item you want to work on from there.
 
 1. Click **Overview** in the left panel. The **Overview** tab opens in the main area.
 
-1. Click an item on the **Overview** tab to view it, or double-click it to open it in a tab.
+1. Open the item you want to work on:
 
-The **Overview** tab also opens when you have nothing open yet, and when you close the last open tab. What the **Overview** tab shows depends on the screen. For requests, see [Get an overview of your requests][10].
+    * On the Request screen, click an item to view it, or double-click it to open it in a tab.
+
+    * On the Marketing screen, click a row to open the item in a new tab.
+
+The **Overview** tab also opens when you have nothing open yet, and when you close the last open tab. What the **Overview** tab shows depends on the screen. See [Get an overview of your requests][10] and [Get an overview of your marketing work][15].
 
 ## Find a selection or record {#search}
 
@@ -220,6 +240,9 @@ Selecting a card to preview it in the side panel does not open a tab. Double-cli
 [10]: /en/request/learn/work-with-requests#overview
 [11]: /en/request/learn/work-with-requests#tabs
 [12]: /en/request/learn/mentions
+[13]: /en/marketing/learn/index#marketing-screen
+[14]: /en/marketing/learn/index#the-left-panel
+[15]: /en/marketing/learn/index#get-an-overview-of-your-marketing-work
 
 [img1]: /media/loc/en/learn/overview-page-areas.png
 [img2]: /media/loc/en/learn/left-panel.png

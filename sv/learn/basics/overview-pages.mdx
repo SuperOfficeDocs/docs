@@ -2,7 +2,7 @@
 title: Arbeta med översiktssidor
 sidebarTitle: "Översiktssidor"
 description: Översiktssidor kombinerar en vänsterpanel med vertikala flikar, urval i list- eller tavlevy och posten du arbetar med.
-keywords: ['översiktssida', 'försäljningsöversikt', 'startsida', 'Sale screen', 'försäljningsskärm', 'ny försäljningsskärm', 'ärendeskärm', 'Översikt', 'vänsterpanel', 'vertikala flikar', 'sök i flikar', 'sidofält', 'fastnålad', 'nåla fast', 'ta bort fastnålning', 'urval', 'tavlevy', 'listvy', 'filter', 'aktuell', 'senaste', 'flikar', 'öppna flikar', 'aktiv flik', 'sök i ärenden och urval', 'sök i försäljningar och urval']
+keywords: ['översiktssida', 'försäljningsöversikt', 'startsida', 'Sale screen', 'försäljningsskärm', 'ny försäljningsskärm', 'ärendeskärm', 'marknadsföringsskärm', 'Översikt', 'vänsterpanel', 'vertikala flikar', 'sök i flikar', 'sidofält', 'fastnålad', 'nåla fast', 'ta bort fastnålning', 'urval', 'tavlevy', 'listvy', 'filter', 'aktuell', 'senaste', 'flikar', 'öppna flikar', 'aktiv flik', 'sök i ärenden och urval', 'sök i försäljningar och urval']
 author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
@@ -16,6 +16,7 @@ related:
   - Använd tavlevy i urval: /sv/search-options/selection/learn/board-view
   - Navigatorn: /sv/learn/getting-started/main-screen/navigator
   - Ärendeskärmen: /sv/request/learn/index#request-screen
+  - Marknadsföringsskärmen: /sv/marketing/learn/index
   - /sv/learn/basics/history
 language: sv
 ---
@@ -24,7 +25,7 @@ En översiktssida är en skärm där du kan se dina urval, välja en post och ar
 
 <Note>
 
-Översiktssidor introduceras gradvis, med början i [försäljningsskärmen][2] och [ärendeskärmen][9]. Om du inte ser försäljningsskärmen ännu öppnas försäljningar på sitt eget kort, utan vänsterpanel. Du hittar en tavlevy över dina försäljningar under **Urval**. Om du inte ser ärendeskärmen ännu arbetar du med flera ärenden på horisontella flikar, utan vänsterpanel.
+Översiktssidor introduceras gradvis. Om du inte ser en översiktssida ännu fungerar skärmen som tidigare, utan vänsterpanel. Guiden för varje skärm beskriver vad du ser i stället.
 
 </Note>
 
@@ -34,18 +35,21 @@ En översiktssida är en skärm där du kan se dina urval, välja en post och ar
 |---|---|
 | Försäljning | [Försäljning (Användarguide)][2] |
 | Ärende | [Ärenden och SuperOffice Service][9] |
+| Marknadsföring | [SuperOffice Marknadsföring][13] |
 
 ## Öppna en översiktssida {#open}
 
-* **Välj ikonen i navigatorn.** Översiktssidan öppnas med det innehåll du senast tittade på. Posten eller urvalet du senast arbetade med visas, och dess flik är markerad. På ärendeskärmen öppnas [fliken **Översikt**](#overview) om du inte har något öppet ännu.
+* **Välj ikonen i navigatorn.** Översiktssidan öppnas med det innehåll du senast tittade på. Posten eller urvalet du senast arbetade med visas, och dess flik är markerad. På skärmar med en [flik **Översikt**](#overview) öppnas fliken **Översikt** om du inte har något öppet ännu.
 
 * **Välj namnet i navigatorn.** Historik, favoriter och sökalternativ öppnas som tidigare. Välj en post eller ett urval så öppnas det i översiktssidan.
 
 * **Klicka på en länk till en post var som helst i SuperOffice CRM.** Till exempel i tavlevyn, på ett detaljkort eller i sidopanelen. Posten öppnas i översiktssidan och blir din aktuella post.
 
-* **Klicka på knappen Ny för att skapa en post av den typ som skärmen gäller.** Den nya posten öppnas på en ny flik överst i gruppen **Flikar**. När du sparar den blir den din aktuella post.
+* **Klicka på Ny på toppraden för att skapa en post.** Den nya posten öppnas på en ny flik överst i gruppen **Flikar**. När du sparar den blir den din aktuella post.
 
-    På ärendeskärmen heter fliken **Nytt ärende**. Du kan bara ha en flik med **Nytt ärende** öppen åt gången, och den kan inte nålas fast. När du sparar blir fliken det sparade ärendet.
+    Fliken har namn efter posttypen, till exempel **Nytt ärende**. Du kan bara ha en sådan flik öppen åt gången, och den kan inte nålas fast. När du sparar blir fliken den sparade posten.
+
+    Marknadsföringsskärmen har en egen knapp **Ny** i sidhuvudet, skild från **Ny** på toppraden. Använd den för att skapa ett utskick, ett formulär, ett flöde, en mall, en länk eller en bild.
 
 ## Layout för en översiktssida {#areas}
 
@@ -53,7 +57,7 @@ En översiktssida är en skärm där du kan se dina urval, välja en post och ar
 
 | Nummer | Område | Beskrivning |
 |:-:|---|---|
-| 1 | **Vänsterpanel** | Ett sökfält samt vertikala flikar för urval och de poster du har öppna eller fastnålade. Panelen är uppkallad efter skärmen, till exempel **Försäljning** eller **Ärenden**. |
+| 1 | **Vänsterpanel** | Ett sökfält samt vertikala flikar för urval och de poster du har öppna eller fastnålade. Vissa skärmar har också ett navigeringsavsnitt ovanför flikarna. Panelen är uppkallad efter skärmen, till exempel **Försäljning** eller **Ärenden**. |
 | 2 | **Huvudområde** | Visar ett urval i [tavlevy][4] eller listvy när ett urval är öppet. Visar posten med dess detaljkort när en post är öppen. |
 | 3 | **Sidopanel** | [Sidopanelen][1] till höger, med en förhandsgranskning av den markerade posten eller den vy du har valt. |
 
@@ -71,7 +75,19 @@ Klicka på ett fliknamn för att öppna det i huvudområdet. Fliken för det urv
 
 Fastnålade flikar ligger kvar tills du stänger dem. Klicka på en gruppsrubrik för att dölja eller visa dess flikar. Dra och släpp flikar för att ordna om dem, eller dra en flik till den andra gruppen för att nåla fast den eller ta bort fastnålningen.
 
-På ärendeskärmen visas **Översikt**, **Sök ärende** och **Omnämnanden** ovanför grupperna. Mer om ärendeflikar finns i [Arbeta med flikarna i vänsterpanelen][11].
+Du kan ha upp till 50 flikar öppna, flikarna i båda grupperna inräknade. När du öppnar en till stängs den äldsta fliken automatiskt.
+
+På försäljningsskärmen och ärendeskärmen innehåller flikarna urval och poster av skärmens typ. På marknadsföringsskärmen innehåller flikarna utskick, formulär, flöden och urval, och en ikon på varje flik visar vad det är.
+
+#### Navigering ovanför flikarna {#navigation}
+
+Vissa skärmar har ett navigeringsavsnitt ovanför **Fastnålad** och **Flikar**. Välj ett alternativ för att öppna det i huvudområdet.
+
+| Skärm | Navigeringsalternativ |
+|---|---|
+| Försäljning | Inga |
+| Ärende | **Översikt**, **Sök ärende** och **Omnämnanden**. Se [Vänsterpanelen på ärendeskärmen][11]. |
+| Marknadsföring | **Översikt** och ett alternativ för varje del av Marknadsföring, till exempel utskick och formulär. Vissa alternativ har sidor under sig. Se [Vänsterpanelen på marknadsföringsskärmen][14]. |
 
 ### Visa eller dölj vänsterpanelen {#collapse}
 
@@ -79,7 +95,7 @@ På ärendeskärmen visas **Översikt**, **Sök ärende** och **Omnämnanden** o
 
 1. Klicka på växlingsknappen (<i class="ph ph-sidebar-simple" aria-label="Sidebar icon"></i>) igen för att visa panelen. Panelen öppnas inte när du håller muspekaren över den.
 
-När panelen är dold visas i stället en kolumn med knappar, med sökfältet först. På ärendeskärmen finns också knappar för fliken **Översikt**, Sök ärende och [Omnämnanden][12].
+När panelen är dold visas i stället en kolumn med knappar, med sökfältet först. På skärmar med ett [navigeringsavsnitt](#navigation) finns också en knapp för varje navigeringsalternativ, till exempel **Översikt**, Sök ärende och [Omnämnanden][12] på ärendeskärmen.
 
 ![Den dolda vänsterpanelen med knappar för sökfältet och flikarna -screenshot][img7]
 
@@ -87,13 +103,17 @@ Sidopanelen har också en knapp för att visa och dölja den, längst upp till h
 
 ## Börja från fliken Översikt {#overview}
 
-Skärmar som har en flik **Översikt** i vänsterpanelen, till exempel ärendeskärmen, startar där. Försäljningsskärmen har ingen flik **Översikt**. Fliken **Översikt** ger en snabb överblick över ditt arbete, och därifrån öppnar du det du vill arbeta med.
+Ärendeskärmen och marknadsföringsskärmen har en flik **Översikt** i vänsterpanelen. Försäljningsskärmen har ingen. Fliken **Översikt** ger en snabb överblick över ditt arbete, och därifrån öppnar du det du vill arbeta med.
 
 1. Klicka på **Översikt** i vänsterpanelen. Fliken **Översikt** öppnas i huvudområdet.
 
-1. Klicka på ett objekt på fliken **Översikt** för att se det, eller dubbelklicka på det för att öppna det på en flik.
+1. Öppna det du vill arbeta med:
 
-Fliken **Översikt** öppnas också när du inte har något öppet ännu, och när du stänger den sista öppna fliken. Vad fliken **Översikt** visar beror på skärmen. För ärenden, se [Få en överblick över dina ärenden][10].
+    * På ärendeskärmen klickar du på ett objekt för att se det, eller dubbelklickar på det för att öppna det på en flik.
+
+    * På marknadsföringsskärmen klickar du på en rad för att öppna objektet på en ny flik.
+
+Fliken **Översikt** öppnas också när du inte har något öppet ännu, och när du stänger den sista öppna fliken. Vad fliken **Översikt** visar beror på skärmen. Se [Få en överblick över dina ärenden][10] och [Få en överblick över ditt marknadsföringsarbete][15].
 
 ## Hitta ett urval eller en post {#search}
 
@@ -220,6 +240,9 @@ Om du väljer ett kort för att förhandsgranska det i sidopanelen öppnas ingen
 [10]: /sv/request/learn/work-with-requests#overview
 [11]: /sv/request/learn/work-with-requests#tabs
 [12]: /sv/request/learn/mentions
+[13]: /sv/marketing/learn/index
+[14]: /sv/marketing/learn/index
+[15]: /sv/marketing/learn/index
 
 [img1]: /media/loc/en/learn/overview-page-areas.png
 [img2]: /media/loc/en/learn/left-panel.png
