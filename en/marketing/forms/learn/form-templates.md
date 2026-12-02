@@ -22,14 +22,14 @@ language: en
 
 ## Using form templates
 
-1. Select the **Form templates** tab.
+1. On the Marketing screen, click <i class="ph ph-rows" aria-hidden="true"></i> **Forms** > **Form templates** in the left panel.
 1. Click **All templates**.
 1. Click the <i class="ph ph-list" aria-label="Task menu"></i> menu button next to the template you want to use.
 1. Select **Copy to new form**. The template opens in the **Edit form** dialog. See [Create a new form][1].
 
 ## Create a new form template from scratch
 
-1. Go to the **Form templates** tab.
+1. On the Marketing screen, click <i class="ph ph-rows" aria-hidden="true"></i> **Forms** > **Form templates** in the left panel.
 1. If required, click **Add folder** to create a folder for the template.
 1. Click **Add form**. The **Edit form** screen displays.
 1. Enter a descriptive name for the template in the **Form name** field.
@@ -38,7 +38,7 @@ language: en
 
 ## Create a template based on existing form
 
-1. Go to the **Forms** tab.
+1. On the Marketing screen, click <i class="ph ph-rows" aria-hidden="true"></i> **Forms** in the left panel.
 1. Click the <i class="ph ph-list" aria-label="Task menu"></i> menu button next to the form you want to use as a basis for the template.
 1. Select **Copy to template**.
 1. In the **Edit form** screen, enter a descriptive name for the template in the **Form name** field.

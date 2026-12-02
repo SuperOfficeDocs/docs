@@ -16,13 +16,13 @@ audience_tooltip: SuperOffice Marketing
 language: en
 ---
 
-You can create trackable URLs in the **Tracked links** tab. These links will then be available when you and other users edit the contents of your mailings. This allows for efficient tracking of user interaction with the emails.
+You can create trackable URLs on the **Tracked links** page, under **Assets** on the Marketing screen. These links will then be available when you and other users edit the contents of your mailings. This allows for efficient tracking of user interaction with the emails.
 
 You can also create new links while editing the content.
 
 ## Steps
 
-1. Select the **Tracked links** tab.
+1. On the Marketing screen, click <i class="ph ph-image" aria-hidden="true"></i> **Assets** > **Tracked links** in the left panel.
 
 1. Optional: Select a folder or [create a new folder][2].
 
