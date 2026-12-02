@@ -10,9 +10,7 @@ Het scherm Bevestigen geeft u een overzicht van de vorige stappen die u hebt gez
 
 ## De mailing nu verzenden
 
-Klik op **Nu verzenden** om de mailing onmiddellijk te verzenden. De workflow wordt gesloten en u gaat terug naar het tabblad **Mailings**.
-
-Klik op de mailing in de lijst om de verzendstatus en de statistieken weer te geven. [De mailing traceren en statistieken weergeven][1527].
+Klik op **Nu verzenden** om de mailing onmiddellijk te verzenden. De workflow wordt gesloten en de mailing wordt geopend. Het tabblad **Overzicht** toont de voortgang van de verzending. [De mailing traceren en statistieken weergeven][1527].
 
 ## Plannen voor verzenden
 
@@ -22,7 +20,7 @@ Om uw servers niet te overbelasten tijdens werkuren, is het een goed idee om een
 1. Bij **Gepland voor verzenden om** selecteert u een van de volgende opties:
     * Klik op het pictogram **Datum kiezen** (<i class="ph ph-calendar-blank" aria-hidden="true"></i>) en selecteer de datum en de tijd waarop de mailing moet starten.
     * Klik op **Nu instellen** om de huidige datum en tijd in te voegen.
-1. Klik op **OK**. De workflow wordt gesloten en u gaat terug naar het tabblad **Mailings**.
+1. Klik op **OK**. De workflow wordt gesloten en de mailing wordt geopend.
 
 ## Wat gebeurt er nu?
 

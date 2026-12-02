@@ -18,7 +18,9 @@ language: en
 
 Sometimes, you need to reset the number of clicks back to zero. This would be the case, for example, after you have [sent out a test message][6], so that your own and others' clicking of links during testing are not included in your results.
 
-1. On the Marketing screen, click <i class="ph ph-image" aria-hidden="true"></i> **Assets** > **Tracked links** in the left panel.
+1. On the Marketing screen, click <i class="ph ph-image" aria-hidden="true"></i> **Assets** in the left panel.
+
+1. Click **Tracked links**.
 
 1. Click **All links** if your link is not displayed in the list. If you use folders for links, first go to the folder the link is in.
 

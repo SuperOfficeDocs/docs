@@ -10,9 +10,7 @@ I skærmbilledet Bekræft får du en oversigt over de forudgående trin, du har 
 
 ### Sende udsendelsen med det samme
 
-Klik på **Send nu** for at afsende udsendelsen med det samme. Workflowet lukker, og du kommer tilbage til fanebladet **Udsendelser**.
-
-Klik på udsendelsen på listen for at se status og statistik for din afsendelse. [Spor udsendelsen og få vist statistik][1327].
+Klik på **Send nu** for at afsende udsendelsen med det samme. Workflowet lukker, og udsendelsen åbnes. Fanen **Oversigt** viser, hvor langt afsendelsen er nået. [Spor udsendelsen og få vist statistik][1327].
 
 ### Tidsindstilling af udsendelsen
 
@@ -22,7 +20,7 @@ For ikke at overbelaste serverne i arbejdstiden kan det være en god idé at væ
 1. Under **Tidsplan**, vælg en af de følgende valgmuligheder:
     * Klik på **Vælg dato** (<i class="ph ph-calendar-blank" aria-hidden="true"></i>) og vælg dato og klokkeslæt for afsendelsen.
     * Klik på **Sæt til nu** for at indsætte dags-dato og klokkeslæt.
-1. Klik på **OK**. Workflowet lukker, og du kommer tilbage til fanebladet **Udsendelser**.
+1. Klik på **OK**. Workflowet lukker, og udsendelsen åbnes.
 
 ### Hvad sker der så nu?
 

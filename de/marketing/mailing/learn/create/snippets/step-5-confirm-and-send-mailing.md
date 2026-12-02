@@ -10,9 +10,7 @@ Auf der Anzeige Bestätigen erhalten Sie eine Zusammenfassung der vorherigen unt
 
 ### Kampagne jetzt senden
 
-Klicken Sie auf **Jetzt senden**, um die Kampagne sofort zu senden. Der Workflow wird abgeschlossen und Sie gelangen wieder zur Registerkarte **Kampagnen**.
-
-Klicken Sie auf die Kampagne in der Liste, um sich den Sendestatus und die Statistiken anzeigen zu lassen. [Wie man die Kampagne überwacht und Statistiken anzeigt][1427].
+Klicken Sie auf **Jetzt senden**, um die Kampagne sofort zu senden. Der Workflow wird abgeschlossen, und die Kampagne wird geöffnet. Die Registerkarte **Zusammenfassung** zeigt den Fortschritt des Versands. [Wie man die Kampagne überwacht und Statistiken anzeigt][1427].
 
 ### Geplanter Versand
 
@@ -22,7 +20,7 @@ Um Ihre E-Mail-Server während der Arbeitszeit nicht zu überlasten, wird empfoh
 1. Wählen Sie unter **Geplanter Versand am** eine der folgenden Optionen:
     * Klicken Sie auf das Symbol **Datum auswählen** (<i class="ph ph-calendar-blank" aria-hidden="true"></i>) und wählen Sie das Datum und die Uhrzeit für den Start der Kampagne.
     * Klicken Sie auf **Auf jetzt festlegen**, um das heutige Datum und die aktuelle Uhrzeit einzugeben.
-1. Klicken Sie auf **OK**. Der Workflow wird abgeschlossen und Sie gelangen wieder zur Registerkarte **Kampagnen**.
+1. Klicken Sie auf **OK**. Der Workflow wird abgeschlossen, und die Kampagne wird geöffnet.
 
 ### Was geschieht jetzt?
 

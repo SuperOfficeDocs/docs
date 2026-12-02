@@ -10,9 +10,7 @@ Skärmen Bekräfta ger dig en sammanfattning av de tidigare stegen du har tagit 
 
 ### Skicka utskicket nu
 
-Klicka på **Skicka nu** om du vill skicka utskicket omedelbart. Arbetsflödet stängs och du kommer tillbaka till fliken **Utskick**.
-
-Klicka på utskicket i listan om du vill visa skickningsstatus och statistik för utskicket. [Så här spårar du utskick och visar statistik][1727].
+Klicka på **Skicka nu** om du vill skicka utskicket omedelbart. Arbetsflödet stängs och utskicket öppnas. Fliken **Sammanfattning** visar hur långt utskicket har kommit. [Så här spårar du utskick och visar statistik][1727].
 
 ### Schemalägga för utskick
 
@@ -22,7 +20,7 @@ För att inte överbelasta servrarna under arbetstid kan det vara en bra idé at
 1. Under **Schemalägg att skicka**, välj ett av följande alternativ:
     * Klicka på **Välj datum** (<i class="ph ph-calendar-blank" aria-hidden="true"></i>) och välj det datum och klockslag som utskicket ska starta.
     * Klicka på **Ange som nuvärde** om du vill infoga dagens datum och aktuellt klockslag.
-1. Klicka på **OK**. Arbetsflödet stängs och du kommer tillbaka till fliken **Utskick**.
+1. Klicka på **OK**. Arbetsflödet stängs och utskicket öppnas.
 
 ### Vad händer nu?
 

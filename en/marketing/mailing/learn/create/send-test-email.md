@@ -47,7 +47,8 @@ When you are testing a mailing, it is important to check the following:
 
 When you have sent a test mailing, you must reset the counters for the link(s) in the message. Otherwise, the list will display both your own and others' clicking of links done during testing.
 
-1. On the Marketing screen, click <i class="ph ph-image" aria-hidden="true"></i> **Assets** > **Tracked links** in the left panel.
+1. On the Marketing screen, click <i class="ph ph-image" aria-hidden="true"></i> **Assets** in the left panel.
+1. Click **Tracked links**.
 1. Click the menu button next to the relevant link and select **Reset**. The **Clicks** column is set to **0**. Data about which customers clicked the link are also removed.
 
 [1]: ../../../learn/best-practices#mobile

@@ -22,7 +22,9 @@ You can also create new links while editing the content.
 
 ## Steps
 
-1. On the Marketing screen, click <i class="ph ph-image" aria-hidden="true"></i> **Assets** > **Tracked links** in the left panel.
+1. On the Marketing screen, click <i class="ph ph-image" aria-hidden="true"></i> **Assets** in the left panel.
+
+1. Click **Tracked links**.
 
 1. Optional: Select a folder or [create a new folder][2].
 
