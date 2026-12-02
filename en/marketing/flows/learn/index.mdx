@@ -83,6 +83,13 @@ Screenshot to take: The Flows page on the Marketing screen
 
 To create a flow, click **New** on the **Flows** page. See [Create a new flow][1].
 
+To switch between tile view and list view, use the buttons in the lower-right corner of the list:
+
+| Icon | View | Description |
+|:-:|---|---|
+| <i class="ph ph-squares-four" aria-label="Tile view"></i> | Tile | Shows a thumbnail of each flow with essential data. Click <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i> to open, edit, copy, or delete the flow. |
+| <i class="ph ph-list" aria-label="List view"></i> | List | Shows the flows in columns. You can group, filter, and customize the columns as in [section tabs][12]. Right-click a flow to open, edit, copy, or delete it. |
+
 ## The View flow screen {#view}
 
 At the top, you can see the flow's name and its location within the folder structure. You have the following options:
@@ -124,14 +131,25 @@ It is advisable for most automated flows to set success criteria for enrolled pa
 
 ## Requirements {#req}
 
-* The **Plus** plan, or a **Marketing Premium** license
-* SMS connector - to send SMS
+<Tabs>
+<Tab title="CRM Suite">
 
-With licenses rather than a CRM Suite plan, a flow that creates a sale also needs a **Sales Essentials** or **Sales Premium** license, and a flow that creates a request needs a **Service Essentials** or **Service Premium** license.
+* The CRM Suite **Plus** or **Super** plan
+* An SMS connector, to send SMS
 
-<Note>
-**CRM Suite (Plus plan):** Your plan includes a maximum of 10 active flows at any one time. Both running and paused flows count toward this limit. When you approach the limit, a warning appears in the flow header. When the limit is reached, the **Running** toggle is unavailable for inactive flows. See [Plan limits][13] for details.
-</Note>
+The **Plus** plan includes a maximum of 10 active flows at any one time. Both running and paused flows count toward this limit. When you approach the limit, a warning appears in the flow header. When the limit is reached, the **Running** toggle is unavailable for inactive flows. See [Plan limits][13].
+
+</Tab>
+
+<Tab title="Module-based subscriptions">
+
+* A **Marketing Premium** license
+* An SMS connector, to send SMS
+* For a flow that creates a sale: a **Sales Essentials** or **Sales Premium** license
+* For a flow that creates a request: a **Service Essentials** or **Service Premium** license
+
+</Tab>
+</Tabs>
 
 ### Functional rights
 
@@ -154,5 +172,6 @@ Access to flows and flow content is controlled by a user's role and [functional 
 [7]: /en/marketing/flows/learn/content
 [9]: /en/marketing/forms/learn/tutorial-contact-me
 [11]: /en/admin/user-management/role/functional-rights
+[12]: /en/learn/section-tabs/index
 [14]: /en/marketing/learn/work-with-marketing#lists
 [img2]: /media/loc/en/marketing/flow-editor-with-step-menu.png
