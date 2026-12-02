@@ -1,9 +1,9 @@
 ---
 title: Set up order sync
 description: How to configure the sales order synchronization between SuperOffice CRM and Visma Business NXT.
-keywords: ['ConnectERP', 'Business NXT', 'sale', 'quote', 'user-defined fields', 'DataBridge', 'CRMScript', 'Visma Business NXT', 'udef']
+keywords: ['ConnectERP', 'sale', 'quote', 'user-defined fields', 'DataBridge', 'CRMScript', 'Visma Business NXT', 'udef']
 author: marcelspapens
-date: 11.25.2026
+date: 12.02.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -22,9 +22,9 @@ Order sync is available only in **CRM Suite Growth and higher**. Skip these step
 Order sync synchronizes sales orders in both directions:
 
 * From SuperOffice to Business NXT on demand, when a user clicks **Create Order in Business NXT** on the Sale card. The complete quote, including all quote lines, is sent to Business NXT and created as a sales order.
-* From Business NXT to SuperOffice every hour, for orders that originate in Business NXT.
+* From Business NXT to SuperOffice every hour. This creates sales for orders that originate in Business NXT, and updates the sales that were sent from SuperOffice.
 
-An order that a user sends from SuperOffice can't be updated from SuperOffice afterwards. After the order is created in Business NXT, Business NXT is the leading system for it.
+After the order is created in Business NXT, Business NXT is the leading system for it. Changes that you make in SuperOffice afterwards are not sent again.
 
 ## 1. Create user-defined fields on the Sale card
 
@@ -65,6 +65,7 @@ Keep `allowOnlySaleWithStatusSold = true` to prevent accidental order creation i
 The script only sends an order when all of these conditions are met:
 
 * The quote of the sale is marked as sold with the **Place order** feature.
+* The sale has the status **Sold**, if `allowOnlySaleWithStatusSold` is `true`.
 * The company on the sale is linked to Business NXT.
 * The sale has a contact, and the contact is linked to Business NXT.
 * The sale isn't sent to Business NXT yet.
@@ -87,7 +88,7 @@ The script only sends an order when all of these conditions are met:
 1. Assign the layout to the user roles that need the extra Business NXT functionality.
 1. In the **ERP (Business NXT)** tab, change the tab layout to 2 columns.
 1. In the second column, add a label **Business NXT Actions**.
-1. Below the label, add a **button** with the name **Create Order in Business NXT**. Set **Action** to **Execute CRMScript**, select the **Order to Business NXT** script, and set **Mode** to **Always**. Enter **Create the order in Business NXT** as the tooltip.
+1. Below the label, add a **button** with the name **Create Order in Business NXT**. Set **Action** to **Execute CRMScript**, click the **Order to Business NXT** script, and set **Mode** to **Always**. Enter **Create the order in Business NXT** as the tooltip.
 1. Save and publish the layout.
 
 ![Sale card: admin layout with Create Order in Business NXT button -screenshot][img3]
@@ -98,11 +99,11 @@ Assign the admin layout only to user groups that should be able to push data to 
 
 ## 4. Create the product selection
 
-DataBridge uses this selection as the field template for the **Business NXT Sales Orders (Button)** integration. It only gives DataBridge access to example data and to the fields and objects.
+DataBridge uses this selection as the field template for the **Business NXT Sales Orders (Button)** integration. DataBridge only uses it to read example data and the available fields.
 
-1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and select **SuperOffice CRM**.
+1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and click **SuperOffice CRM**.
 1. Click **New** > **Selection** to [create a selection][5].
-1. Select **Find Product**.
+1. Click **Find Product**.
 1. [Add a criterion][3] with **Code** as the field, **Is not** as the operator, and a single space character as the value.
 1. Run the search and confirm that at least one result appears. DataBridge needs at least one result to work.
 1. Save as a **dynamic selection** with the name **DB – Template: Quote**.
@@ -117,20 +118,20 @@ This integration is triggered manually when a user clicks **Create Order in Busi
 
 1. In DataBridge, import the *Business NXT Sales Orders (Button).ndb* file.
 1. Click **Connect** on the destination side, log in to Business NXT, and accept the information on screen.
-1. Back in DataBridge, select your Business NXT company (administration) and click **Next**.
-1. In the **Source** tab, select the **DB – Template: Quote** selection as the data source and click **Next**.
+1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
+1. In the **Source** tab, choose the **DB – Template: Quote** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields and make sure there are no error messages.
-1. In the **Destination** tab, check the **Default values** section on the **Sales Order** and **Sales Order Line** tabs, and select a value for each field.
-1. In the **Process** tab, copy the **Instant Job URL** by clicking the copy icon. Save it as the order URL. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
+1. In the **Destination** tab, check the **Default values** section on the **Sales Order** and **Sales Order Line** tabs, and choose a value for each field.
+1. In the **Process** tab, copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the order URL. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
 1. Click **Next** and then **Save**.
 
-### Integration 7: Business NXT Sales Orders (Hourly)
+### Integration 7: Business NXT Sales Orders (hourly)
 
-This integration runs automatically every hour to pull sales orders from Business NXT into SuperOffice. It creates a sale with a quote and its quote lines, and links it to the company on the ERP customer number.
+This integration runs automatically every hour to pull sales orders from Business NXT into SuperOffice. It creates a sale with a quote and its quote lines. It matches the order on the ERP order number: an order that was sent from SuperOffice is updated, not duplicated. It links the sale to the company on the ERP customer number, and it doesn't set a contact person.
 
 1. In DataBridge, import the *Business NXT Sales Orders (hourly).ndb* file.
 1. Click **Connect** on the source side, log in to Business NXT, and accept the information on screen.
-1. Back in DataBridge, select your Business NXT company (administration) and click **Next**.
+1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
 1. In the **Source** tab, check that data from Business NXT is shown in the preview.
 1. In the **Data** tab, verify the fields and make sure there are no error messages. Check that the static values in the transformations, such as the price list, the currency, and the sale heading, match values in SuperOffice.
 1. In the **Process** tab, verify the schedule and set **Start on** to a future date, so that the job doesn't start immediately after you save.

@@ -1,9 +1,9 @@
 ---
 title: Set up contact sync
 description: How to configure the contact synchronization between SuperOffice and Visma Business NXT.
-keywords: ['ConnectERP', 'Business NXT', 'person sync', 'user-defined fields', 'DataBridge', 'CRMScript', 'Visma Business NXT', 'udef', 'contact person']
+keywords: ['ConnectERP', 'person sync', 'user-defined fields', 'DataBridge', 'CRMScript', 'Visma Business NXT', 'udef', 'contact person']
 author: marcelspapens
-date: 11.25.2026
+date: 12.02.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -44,14 +44,14 @@ The **Business NXT Person Sync (Hourly)** integration uses the selection **DB �
 
 **Before creating this selection:**
 
-1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and select **SuperOffice CRM**.
+1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and click **SuperOffice CRM**.
 1. Open a (test) contact card in SuperOffice.
 1. Manually set the field **Linked to ERP** to **Yes/True**.
 
 **Create the selection:**
 
 1. Click **New** > **Selection** to [create a selection][9].
-1. Select **Find Contact**.
+1. Click **Find Contact**.
 1. [Add a criterion][7] with **Linked to ERP** as the field, **Equals** as the operator, and **Yes/True** as the value.
 1. Run the search and confirm the contact you just updated appears in the results.
 1. Save as a **dynamic selection** with the name **DB – Linked ERP Contact Persons**.
@@ -100,7 +100,7 @@ The script only works for a contact on a company that is already linked to Busin
 1. Assign the layout to the user roles that need the extra Business NXT functionality.
 1. In the **ERP (Business NXT)** tab, change the tab layout to 2 columns.
 1. In the second column, add a label **Business NXT Actions**.
-1. Below the label, add a **button** with the name **Create/Update Person in Business NXT**. Set **Action** to **Execute CRMScript**, select the **Contact to Business NXT** script, and set **Mode** to **Always**. Enter **Create/update this contact in Business NXT** as the tooltip.
+1. Below the label, add a **button** with the name **Create/update Person in Business NXT**. Set **Action** to **Execute CRMScript**, choose the **Contact to Business NXT** script, and set **Mode** to **Always**. Enter **Create/update this contact in Business NXT** as the tooltip.
 1. Save and publish the layout.
 
 ![Contact card: admin layout with Create/update Person in Business NXT button -screenshot][img3]
@@ -113,15 +113,15 @@ Assign the admin layout only to user groups that should be able to push data to 
 
 ### Integration 3: Business NXT Person Sync (Button)
 
-This integration is triggered manually when a user clicks **Create/Update Person in Business NXT**.
+This integration is triggered manually when a user clicks **Create/update Person in Business NXT**.
 
 1. In DataBridge, import the *Business NXT Person Sync (Button).ndb* file.
 1. Click **Connect** on the destination side, log in to Business NXT, and accept the information on screen.
-1. Back in DataBridge, select your Business NXT company (administration) and click **Next**.
-1. In the **Source** tab, select the **DB – Template: Companies** selection as the data source and click **Next**.
+1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
+1. In the **Source** tab, choose the **DB – Template: Companies** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields. DataBridge shows a warning that not all fields needed to create a company are mapped. This is expected: only the customer number is mapped, to link the contact to the customer.
 1. Click **Next** twice to go to the **Process** page.
-1. Copy the **Instant Job URL** by clicking the copy icon. Save it as the person URL. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
+1. Copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the person URL. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
 1. Click **Next** and then **Save**.
 
 ### Integration 4: Business NXT Person Sync (Hourly)
@@ -130,8 +130,8 @@ This integration runs automatically every hour to synchronize linked contacts fr
 
 1. Import the *Business NXT Person Sync (Hourly).ndb* file.
 1. Click **Connect** on the destination side, log in to Business NXT, and accept the information on screen.
-1. Back in DataBridge, select your Business NXT company (administration) and click **Next**.
-1. In the **Source** tab, select the **DB – Linked ERP Contact Persons** selection as the data source and click **Next**.
+1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
+1. In the **Source** tab, choose the **DB – Linked ERP Contact Persons** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields. The same expected warning about the unmapped company fields shows. Check that the values in the Map List transformations match values in the Business NXT lists.
 1. In the **Process** tab, verify the schedule and set **Start on** to a future date, so that the job doesn't start immediately after you save.
 1. Click **Save**.

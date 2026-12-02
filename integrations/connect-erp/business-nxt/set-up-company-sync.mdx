@@ -1,9 +1,9 @@
 ---
 title: Set up company sync
 description: How to configure the company synchronization between SuperOffice and Visma Business NXT.
-keywords: ['ConnectERP', 'Business NXT', 'user-defined fields', 'DataBridge', 'CRMScript', 'screen designer', 'Visma Business NXT', 'udef', 'customer']
+keywords: ['ConnectERP', 'user-defined fields', 'DataBridge', 'CRMScript', 'screen designer', 'Visma Business NXT', 'udef', 'customer']
 author: marcelspapens
-date: 11.25.2026
+date: 12.02.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -48,11 +48,11 @@ Note the SuperOffice **template variables** generated for field #2 (ERP Cust. Nu
 
 ## 2. Create the company selection
 
-DataBridge uses this selection as its "field template" for the integrations. It only gives DataBridge access to example data and to the fields and objects.
+DataBridge uses this selection as its "field template" for the integrations. DataBridge only uses it to read example data and the available fields.
 
-1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and select **SuperOffice CRM**.
+1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and click **SuperOffice CRM**.
 1. Click **New** > **Selection** to [create a selection][7].
-1. Select **Find Company**.
+1. Click **Find Company**.
 1. [Add a criterion][5] with **Company name** as the field, **Is not** as the operator, and a single space character as the value.
 1. Run the search and confirm that at least one result appears. DataBridge needs at least one result to work. If your company list is very large, use another criterion that still gives at least one result.
 1. Save as a **dynamic selection** with the name **DB – Template: Companies**.
@@ -96,7 +96,7 @@ Create two screen layouts in SuperOffice: one for standard users (read-only ERP 
 1. Assign the layout to the user roles that need the extra Business NXT functionality.
 1. In the **ERP (Business NXT)** tab, change the tab layout to 2 columns.
 1. In the second column, add a label **Business NXT Actions**.
-1. Below the label, add a **button** with the name **Create Company in Business NXT**. Set **Action** to **Execute CRMScript**, select the **Company to Business NXT** script, and set **Mode** to **Always**. Enter **Create Company in Business NXT** as the tooltip.
+1. Below the label, add a **button** with the name **Create Company in Business NXT**. Set **Action** to **Execute CRMScript**, choose the **Company to Business NXT** script, and set **Mode** to **Always**. Enter **Create Company in Business NXT** as the tooltip.
 1. Save and publish the layout.
 
 ![Company card: admin layout with Business NXT Actions label showing the Create Company in Business NXT button -screenshot][img3]
@@ -121,14 +121,14 @@ DataBridge can show warnings (yellow background) and errors (red background) whi
 
 This integration is triggered manually when a user clicks **Create Company in Business NXT**.
 
-1. In DataBridge, go to the **Integrations** page, click **import** in the **Start new integration** tile, and select the *Business NXT Customer Sync (Button).ndb* file.
+1. In DataBridge, go to the **Integrations** page, click **import** in the **Start new integration** tile, and choose the *Business NXT Customer Sync (Button).ndb* file.
 1. Click **Connect** on the destination side, log in to Business NXT, and accept the information on screen.
-1. Back in DataBridge, select your Business NXT company (administration) and click **Next**.
-1. In the **Source** tab, select the **DB – Template: Companies** selection as the data source and click **Next**.
+1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
+1. In the **Source** tab, choose the **DB – Template: Companies** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields and make sure there are no error messages.
 1. Check that the values in the Map List transformations match values in the Business NXT lists, as prepared in the [value mappings][2].
 1. Click **Next** twice to go to the **Process** page.
-1. Copy the **Instant Job URL** by clicking the copy icon. Save it as the company URL. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
+1. Copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the company URL. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
 1. Click **Next** and then **Save**.
 
 ### Integration 2: Business NXT Customer Sync (Hourly)
@@ -137,10 +137,10 @@ This integration runs automatically every hour to pull new and updated customers
 
 1. Import the *Business NXT Customer Sync (Hourly).ndb* file.
 1. Click **Connect** on the source side, log in to Business NXT, and accept the information on screen.
-1. Back in DataBridge, select your Business NXT company (administration) and click **Next**.
+1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
 1. In the **Source** tab, check that data from Business NXT is shown in the preview.
 1. In the **Data** tab, verify the fields and make sure there are no error messages. Check that the values in the Map List and static field transformations match values in the SuperOffice lists.
-1. In the **Destination** tab, check the **Default values** section on the **Company** tab, and select a value for each field.
+1. In the **Destination** tab, check the **Default values** section on the **Company** tab, and choose a value for each field.
 1. In the **Process** tab, verify the schedule and set **Start on** to a future date, so that the job doesn't start immediately after you save.
 1. Click **Save**.
 1. **Disable the integration immediately** to prevent it from running before the setup is complete. You'll enable it in [Verify and finalize][3].
