@@ -18,7 +18,9 @@ language: sv
 
 Ibland kan du behöva nollställa antalet klick. Detta kan t.ex. vara aktuellt om du har [skickat ut ett testmeddelande][6] så att dina egna och andra personers klick på länkarna under testningen inte kommer med i resultaten.
 
-1. Välj fliken **Spårade länkar**.
+1. Klicka på <i class="ph ph-image" aria-hidden="true"></i> **Assets** i vänsterpanelen på marknadsföringsskärmen.
+
+1. Klicka på **Spårade länkar**.
 
 1. Klicka på **Alla länkar** om din länk inte visas i listan. Om du använder mappar för länkar går du först till mappen där länken finns.
 

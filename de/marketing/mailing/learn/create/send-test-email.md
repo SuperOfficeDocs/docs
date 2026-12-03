@@ -47,7 +47,8 @@ Wenn Sie eine Kampagne testen, ist es wichtig, folgende Punkte zu überprüfen:
 
 Wenn Sie eine Testkampagne verschickt haben, müssen Sie die Zähler für die in der Meldung enthaltenen Links zurückstellen. Andernfalls werden in der Liste Ihre eigenen und die Klicks anderer auf die Links während des Tests angezeigt.
 
-1. Wechseln Sie zur Links-Registerkarte **Überwachte Links**.
+1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-image" aria-hidden="true"></i> **Assets**.
+1. Klicken Sie auf **Überwachte Links**.
 1. Klicken Sie auf die Menüschaltfläche neben dem entsprechenden Link und wählen Sie **Zurücksetzen** aus. Die Spalte **Klicks** wird auf **0** gesetzt. Außerdem werden die Daten zu den Kunden gelöscht, die auf diesen Link geklickt haben.
 
 [1]: ../../../learn/best-practices#mobile

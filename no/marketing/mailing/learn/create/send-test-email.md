@@ -45,7 +45,8 @@ Når du tester en utsendelse, er det viktig å kontrollere følgende:
 
 Når du har sendt en testutsendelse, må du nullstille tellerne for koblingen(e) i meldingen. Ellers viser oversikten dine egne og andres klikk på koblinger under testingen.
 
-1. Gå til koblingene i fanen **Sporede koblinger**
+1. Klikk på <i class="ph ph-image" aria-hidden="true"></i> **Assets** i venstrepanelet på Marketing-skjermen.
+1. Klikk på **Sporede koblinger**.
 1. Klikk på menyknappen ved siden av den aktuelle koblingen, og velg **Nullstill**. Kolonnen **Klikk** angis til **0**. Informasjonen om hvilke kunder som har klikket på koblingen, fjernes også.
 
 [1]: ../../../learn/best-practices#mobile

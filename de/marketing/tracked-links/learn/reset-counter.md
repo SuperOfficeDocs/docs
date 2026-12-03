@@ -18,7 +18,9 @@ language: de
 
 Manchmal ist es erforderlich, die Anzahl der Klicks auf null zurückzusetzen. Dieser Fall tritt zum Beispiel ein, nachdem Sie eine [Testnachricht gesendet][6] haben, damit Ihre eigenen Klicks und die Klicks der anderen während des Tests nicht in die Ergebnisse einfließen.
 
-1. Wählen Sie die Registerkarte **Überwachte Links**.
+1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-image" aria-hidden="true"></i> **Assets**.
+
+1. Klicken Sie auf **Überwachte Links**.
 
 1. Klicken Sie auf **Alle Links**, wenn Ihr Link nicht in der Liste angezeigt wird. Gehen Sie zuerst zum Ordner mit dem Link, wenn Sie Ordner für Links verwenden.
 
