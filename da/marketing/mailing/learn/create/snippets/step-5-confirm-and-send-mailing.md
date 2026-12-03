@@ -24,7 +24,7 @@ For ikke at overbelaste serverne i arbejdstiden kan det være en god idé at væ
 
 ### Hvad sker der så nu?
 
-Klik på udsendelsen på listen for at [se status og statistik for din afsendelse][1327].
+I udsendelsen, der åbnes, kan du [se status og statistik for din afsendelse][1327].
 
 For at standse udsendelsen eller påbegynde en planlagt udsendelse før planlagt tid, skal du klikke på de respektive **Stop** eller **Start** - knapper.
 

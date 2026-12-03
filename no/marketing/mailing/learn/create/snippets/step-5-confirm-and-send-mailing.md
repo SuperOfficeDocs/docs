@@ -24,7 +24,7 @@ For ikke å overbelaste serverne i arbeidstiden kan det være hensiktsmessig å 
 
 ### Hva skjer nå?
 
-Du kan klikke på utsendelsen i listen for å [vise sendestatus og statistikk][1627].
+I utsendelsen som åpnes, kan du [vise sendestatus og statistikk][1627].
 
 Hvis du vil stoppe utsendelsen eller starte en planlagt utsendelse før planen, klikker du på henholdsvis **Stopp**- eller **Start**-knappen.
 

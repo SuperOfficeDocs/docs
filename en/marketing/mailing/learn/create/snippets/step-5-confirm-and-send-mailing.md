@@ -24,7 +24,7 @@ To not overload your servers during working hours, it would be a good idea to ch
 
 ### What happens now?
 
-You can click the mailing in the list to [view sending status and statistics][1159].
+In the mailing that opens, you can [view sending status and statistics][1159].
 
 To stop the mailing or start a planned mailing ahead of schedule, click the **Stop** or **Start** button respectively.
 

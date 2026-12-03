@@ -24,7 +24,7 @@ För att inte överbelasta servrarna under arbetstid kan det vara en bra idé at
 
 ### Vad händer nu?
 
-Du kan klicka på utskicket i listan om du vill [visa sändningsstatus och statistik för utskicket][1727].
+I utskicket som öppnas kan du [visa sändningsstatus och statistik för utskicket][1727].
 
 Om du vill stoppa utskicket eller starta ett schemalagt utskick före den planerade tidpunkten kan du klicka på knappen **Stopp** respektive **Start**.
 

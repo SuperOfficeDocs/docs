@@ -24,7 +24,7 @@ Um Ihre E-Mail-Server während der Arbeitszeit nicht zu überlasten, wird empfoh
 
 ### Was geschieht jetzt?
 
-Durch einen Klick auf die Kampagne in der Liste können sich den [Sendestatus und die Statistiken anzeigen][1427] lassen.
+In der Kampagne, die sich öffnet, können Sie sich den [Sendestatus und die Statistiken anzeigen][1427] lassen.
 
 Klicken Sie auf **Stopp** oder **Start**, um die geplante Kampagne anzuhalten oder vorzeitig zu starten.
 

@@ -20,7 +20,7 @@ language: en
 
 ## Steps
 
-To view statistics about your form, click <i class="ph ph-rows" aria-hidden="true"></i> **Forms** in the left panel of the Marketing screen, and click the form in the list.
+To view statistics about your form, click <i class="ph ph-rows" aria-hidden="true"></i> **Forms** in the left panel of the Marketing screen, and select the form.
 
 ## Tabs with form statistics
 

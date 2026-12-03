@@ -24,7 +24,7 @@ Om uw servers niet te overbelasten tijdens werkuren, is het een goed idee om een
 
 ## Wat gebeurt er nu?
 
-U kunt klikken op de mailing in de lijst om de [verzendstatus en de statistieken weer te geven][1527].
+In de mailing die wordt geopend, kunt u de [verzendstatus en de statistieken weergeven][1527].
 
 Als u de mailing wilt stoppen of een geplande mailing eerder dan gepland wilt starten, klikt u respectievelijk op de knop **Stoppen** of **Starten**.
 
