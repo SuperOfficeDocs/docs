@@ -13,6 +13,8 @@ category: marketing
 topic: mailing
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Skapa en ny mapp: /sv/marketing/learn/create-folder
 language: sv
 ---
 
@@ -26,8 +28,6 @@ Du kan även skapa nya länkar medan du redigerar innehållet.
 
 1. Klicka på **Spårade länkar**.
 
-1. Tillval: Välj en mapp eller [skapa en ny mapp][2].
-
 1. Klicka på knappen **Lägg till**.
 
 1. Ange ett beskrivande **Namn** på länken.
@@ -39,4 +39,3 @@ Du kan även skapa nya länkar medan du redigerar innehållet.
 En liten prick på flikarna för länkningsåtgärderna anger vilka länkningsåtgärder som är aktiva. Flera länkningsåtgärder kan vara aktiva för en länk.
 
 [1]: ./define-link-actions
-[2]: ../../learn/create-folder

@@ -13,6 +13,8 @@ category: marketing
 topic: mailing
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Create a new folder: /en/marketing/learn/create-folder
 language: en
 ---
 
@@ -26,8 +28,6 @@ You can also create new links while editing the content.
 
 1. Click **Tracked links**.
 
-1. Optional: Select a folder or [create a new folder][2].
-
 1. Click the **Add** button.
 
 1. Enter a descriptive **Name** for the link.
@@ -39,4 +39,3 @@ You can also create new links while editing the content.
 A small dot on the link action tabs indicates which actions are active. Multiple link actions can be active for a link.
 
 [1]: ./define-link-actions
-[2]: ../../learn/create-folder

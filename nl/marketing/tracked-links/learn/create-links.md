@@ -13,6 +13,8 @@ category: marketing
 topic: mailing
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Een nieuwe map maken: /nl/marketing/learn/create-folder
 language: nl
 ---
 
@@ -26,8 +28,6 @@ U kunt ook nieuwe links maken op het moment dat u de inhoud bewerkt.
 
 1. Klik op **Gevolgde koppelingen**.
 
-1. Optioneel: Selecteer een map of [maak een nieuwe map][2].
-
 1. Klik op **Toevoegen**.
 
 1. Voer in een herkenbare **Naam** voor de link.
@@ -39,4 +39,3 @@ U kunt ook nieuwe links maken op het moment dat u de inhoud bewerkt.
 Een kleine stip op de linkactietabbladen geeft aan welke linkacties actief zijn. Er kunnen meerdere linkacties actief zijn voor een link.
 
 [1]: ./define-link-actions
-[2]: ../../learn/create-folder

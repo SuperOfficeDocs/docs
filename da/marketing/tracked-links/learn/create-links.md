@@ -13,6 +13,8 @@ category: marketing
 topic: mailing
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Opret ny mappe: /da/marketing/learn/create-folder
 language: da
 ---
 
@@ -26,8 +28,6 @@ Du kan også oprette nye links, mens du redigerer indholdet.
 
 1. Klik på **Sporede links**.
 
-1. Valgfrit: Vælg mappe eller [opret ny mappe][2].
-
 1. Klik på **Tilføj**.
 
 1. Angiv et beskrivende **Navn** for linket.
@@ -39,4 +39,3 @@ Du kan også oprette nye links, mens du redigerer indholdet.
 En lille prik på fanen linkhandlinger viser, hvilke linkhandlinger der er aktive. Flere linkhandlinger kan være aktive for det samme link.
 
 [1]: ./define-link-actions
-[2]: ../../learn/create-folder

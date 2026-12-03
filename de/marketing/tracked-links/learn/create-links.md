@@ -13,6 +13,8 @@ category: marketing
 topic: mailing
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Einen neuen Ordner erstellen: /de/marketing/learn/create-folder
 language: de
 ---
 
@@ -26,8 +28,6 @@ Sie können neue Links auch während der Bearbeitung des Inhalts erstellen.
 
 1. Klicken Sie auf **Überwachte Links**.
 
-1. Optional: Wählen Sie einen Ordner aus oder [erstellen Sie einen neuen Ordner][2].
-
 1. Klicken Sie auf der Schaltfläche **Hinzufügen**.
 
 1. Geben Sie einen aussagekräftigen **Namen** für den Link ein.
@@ -39,4 +39,3 @@ Sie können neue Links auch während der Bearbeitung des Inhalts erstellen.
 Ein kleiner Punkt auf den Registerkarten für Verknüpfungsaktionen gibt an, welche Verknüpfungsaktionen aktiv sind. Für einen Link können mehrere Verknüpfungsaktionen aktiv sein.
 
 [1]: ./define-link-actions
-[2]: ../../learn/create-folder

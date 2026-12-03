@@ -13,6 +13,8 @@ category: marketing
 topic: mailing
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Opprett en ny mappe: /no/marketing/learn/create-folder
 language: no
 ---
 
@@ -26,8 +28,6 @@ Du kan også opprette nye koblinger mens du redigerer innholdet.
 
 1. Klikk på **Sporede lenker**.
 
-1. Valgfritt: Velg en mappe eller [opprett en ny mappe][2].
-
 1. Klikk på **Legg til**-knappen.
 
 1. Angi et beskrivende **Navn** på koblingen.
@@ -39,4 +39,3 @@ Du kan også opprette nye koblinger mens du redigerer innholdet.
 En liten prikk på fanene for koblingshandlinger indikerer hvilke handlinger som er aktive. Flere koblingshandlinger kan være aktive for en kobling.
 
 [1]: ./define-link-actions
-[2]: ../../learn/create-folder
