@@ -22,26 +22,29 @@ language: sv
 
 ## Använda formulärmallar
 
-1. Välj fliken **Formulärmallar**.
-1. Klicka på **Alla mallar**.
-1. Klicka på <i class="ph ph-list" aria-label="Task menu"></i> bredvid den mall som du vill använda.
-1. Välj **Kopiera till nytt formulär**. Mallen öppnas i dialogrutan **Redigera formulär**. Se [Skapa nytt formulär][1].
+1. Klicka på <i class="ph ph-rows" aria-hidden="true"></i> **Formulär** i vänsterpanelen på marknadsföringsskärmen.
+1. Välj **Formulärmallar**.
+1. Välj **Alla mallar**.
+1. Klicka på <i class="ph ph-list" aria-label="Task menu"></i> bredvid den mall som du vill använda och välj sedan **Kopiera till nytt formulär**. Mallen öppnas som ett nytt formulär. Se [Skapa nytt formulär][1].
 
 ## Skapa en helt ny formulärmall
 
-1. Gå till fliken **Formulärmallar**.
+1. Klicka på <i class="ph ph-rows" aria-hidden="true"></i> **Formulär** i vänsterpanelen på marknadsföringsskärmen.
+1. Välj **Formulärmallar**.
 1. Klicka eventuellt på **Lägg till mapp** för att skapa en mapp för mallen.
-1. Klicka på **Lägg till formulär**. Skärmen **Redigera formulär** visas.
+1. Klicka på **Lägg till formulär**.
 1. Ange ett beskrivande namn på mallen i fältet **Formulärnamn**.
-1. Fyll i dialogrutan **Redigera formulär** enligt beskrivningen i [Skapa ett nytt formulär][1].
+1. Fyll i formuläret enligt beskrivningen i [Skapa ett nytt formulär][1].
 1. Klicka på **Spara** när du är klar. Den nya formulärmallen visas då i mallistan.
 
 ## Skapa en mall utifrån ett befintligt formulär
 
-1. Gå till fliken **Formulär**.
-1. Klicka på <i class="ph ph-list" aria-label="Task menu"></i> bredvid det formulär som du vill använda som utgångspunkt för mallen.
+1. Klicka på <i class="ph ph-rows" aria-hidden="true"></i> **Formulär** i vänsterpanelen på marknadsföringsskärmen.
+1. Öppna menyn för det formulär som du vill använda som utgångspunkt för mallen:
+    * **Rutvy:** Klicka på <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> på formuläret.
+    * **Listvy:** Dubbelklicka på formuläret för att öppna det och klicka sedan på **Uppgift** längst ned.
 1. Välj **Kopiera till mall**.
-1. Ange i fönstret **Redigera formulär** ett beskrivande namn på mallen i fältet **Formulärnamn**.
+1. Ange ett beskrivande namn på mallen i fältet **Formulärnamn**.
 1. Klicka eventuellt på **Mapp** för att välja en mapp för mallen.
 1. [Gör de ändringar som behövs][1].
 1. Klicka på **Spara**.

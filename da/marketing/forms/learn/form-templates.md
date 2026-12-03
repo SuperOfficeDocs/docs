@@ -22,26 +22,29 @@ language: da
 
 ## Brug af formularskabeloner
 
-1. Vælg fanen **Formularskabeloner**.
-1. Klik på **Alle skabeloner**.
-1. Klik på <i class="ph ph-list" aria-label="Task menu"></i> ved siden af den skabelon, du vil bruge.
-1. Vælg **Kopier til ny formular**. Skabelonen åbnes i dialogboksen **Rediger formular**. Se [Opret en ny formular][1].
+1. Klik på <i class="ph ph-rows" aria-hidden="true"></i> **Formularer** i venstrepanelet på Markedsføringsskærmen.
+1. Vælg **Formularskabeloner**.
+1. Vælg **Alle skabeloner**.
+1. Klik på <i class="ph ph-list" aria-label="Task menu"></i> ved siden af den skabelon, du vil bruge, og vælg derefter **Kopier til ny formular**. Skabelonen åbnes som en ny formular. Se [Opret en ny formular][1].
 
 ## Opret en ny formularskabelon fra bunden
 
-1. Gå til fanen **Formularskabeloner**.
+1. Klik på <i class="ph ph-rows" aria-hidden="true"></i> **Formularer** i venstrepanelet på Markedsføringsskærmen.
+1. Vælg **Formularskabeloner**.
 1. Klik eventuelt på **Tilføj mappe** for at oprette en mappe til skabelonen.
-1. Klik på **Tilføj formular**. Skærmbilledet **Rediger formular** vises.
+1. Klik på **Tilføj formular**.
 1. Angiv et beskrivende navn på skabelonen i feltet **Formularnavn**.
-1. Udfyld dialogboksen **Rediger formular** som beskrevet i [Opret en ny formular][1].
+1. Udfyld formularen som beskrevet i [Opret en ny formular][1].
 1. Klik på **Gem**, når du er færdig. Den nye formularskabelon vises i skabelonlisten.
 
 ## Opret en skabelon på grundlag af en eksisterende formular
 
-1. Gå til fanen **Formularer**.
-1. Klik på <i class="ph ph-list" aria-label="Task menu"></i> ved siden af formularen, som du vil bruge som grundlag for skabelonen.
+1. Klik på <i class="ph ph-rows" aria-hidden="true"></i> **Formularer** i venstrepanelet på Markedsføringsskærmen.
+1. Åbn menuen for den formular, du vil bruge som grundlag for skabelonen:
+    * **Flisevisning:** Klik på <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> på formularen.
+    * **Listevisning:** Dobbeltklik på formularen for at åbne den, og klik derefter på **Opgave** nederst.
 1. Vælg **Kopier til skabelon**.
-1. I skærmbilledet **Rediger formular** angiver du et beskrivende navn på skabelonen i feltet **Formularnavn**.
+1. Angiv et beskrivende navn på skabelonen i feltet **Formularnavn**.
 1. Klik eventuelt på **Mappe** for at vælge en mappe til skabelonen.
 1. [Foretag de nødvendige ændringer][1].
 1. Klik på **Gem**.
