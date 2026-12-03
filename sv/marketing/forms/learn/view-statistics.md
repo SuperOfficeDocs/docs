@@ -20,7 +20,7 @@ language: sv
 
 ## Steg
 
-Om du vill se statistik om ditt formulär kan du gå till fliken **Formulär** och klicka på formuläret i listan. Skärmen **Visa formulär** visas.
+Om du vill se statistik om ditt formulär klickar du på <i class="ph ph-rows" aria-hidden="true"></i> **Formulär** i vänsterpanelen på marknadsföringsskärmen och väljer formuläret.
 
 ## Flikar med formulärstatistik
 

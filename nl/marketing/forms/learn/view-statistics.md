@@ -20,7 +20,7 @@ language: nl
 
 ## Stappen
 
-Als u de statistieken over uw formulier wilt weergeven, gaat u naar het tabblad **Formulieren** en klikt u op het formulier in de lijst. Het scherm **Formulier weergeven** wordt geopend.
+Als u de statistieken over uw formulier wilt weergeven, klikt u op het Marketingscherm in het linkerpaneel op <i class="ph ph-rows" aria-hidden="true"></i> **Formulieren** en selecteert u het formulier.
 
 ## Tabbladen met formulierstatistieken
 

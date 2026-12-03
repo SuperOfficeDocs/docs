@@ -20,7 +20,7 @@ language: de
 
 ## Schritte
 
-Um sich Statistiken zum Formular anzeigen zu lassen, gehen Sie zur Registerkarte **Formulare** und klicken auf das Formular in der Liste. Die Ansicht **Formular anzeigen** wird angezeigt.
+Um Statistiken zu Ihrem Formular anzuzeigen, klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-rows" aria-hidden="true"></i> **Formulare** und wählen Sie das Formular aus.
 
 ## Registerkarten die Formularstatistik zeigt
 

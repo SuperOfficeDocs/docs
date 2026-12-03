@@ -20,7 +20,7 @@ language: no
 
 ## Trinn
 
-For å vise statistikk om skjemaet, går til fanen **Skjemaer** og klikk på skjemaet i listen. Skjermen **Vis skjema** åpnes.
+For å se statistikk om skjemaet ditt klikker du på <i class="ph ph-rows" aria-hidden="true"></i> **Skjemaer** i venstrepanelet på Markedsføringsskjermen og velger skjemaet.
 
 ## Faner med skjemastatistikk
 

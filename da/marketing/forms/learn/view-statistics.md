@@ -20,7 +20,7 @@ language: da
 
 ## Trin
 
-For at se statistik om din formular skal du gå til fanen **Formularer** og klikke på formularen på listen. Skærmbilledet **Vis formular** åbnes.
+For at se statistik om din formular skal du klikke på <i class="ph ph-rows" aria-hidden="true"></i> **Formularer** i venstrepanelet på Markedsføringsskærmen og vælge formularen.
 
 ## Faner med formularstatistik
 
