@@ -22,7 +22,7 @@ Er zijn twee manieren waarop u uw mailing opnieuw kunt verzenden.
 
 ## Optie 1 - Opnieuw laden en verzenden
 
-U kunt uw mailing opnieuw laden en verzenden op het tabblad **Mailings**. Zoek de mailing die u opnieuw wilt verzenden door ernaar te zoeken of door het tabblad **Recent** of **Alles** te doorlopen.
+Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-target" aria-hidden="true"></i> **Mailings**. Zoek de mailing die u opnieuw wilt verzenden door ernaar te zoeken of door [de lijst te filteren][2].
 
 In de rechterbenedenhoek van de mailing kunt u op de menuknop klikken. Hier kunt u kiezen voor **Opnieuw laden en opnieuw verzenden**.
 
@@ -51,6 +51,7 @@ Nadat de mailing is verzonden, kunt u naar de mailing gaan en de nieuwe resultat
 SuperOffice Marketing stuurt nu uw mailing naar alle geselecteerde ontvangers.
 
 [1]: ../../recipients/learn/manage-bounces
+[2]: /nl/marketing/learn/work-with-marketing#lists
 
 [img1]: /media/loc/en/marketing/reload-resend.png
 [img2]: /media/loc/en/marketing/filter-recipients.png

@@ -24,7 +24,7 @@ There are two ways you can resend your mailing.
 
 On the Marketing screen, click <i class="ph ph-target" aria-hidden="true"></i> **Mailings** in the left panel. Find the mailing you want to resend by searching for it or by [filtering the list][2].
 
-In the bottom-right corner of the mailing you can click on the menu button. Here you can choose **Reload and resend**.
+Open the [menu][2] for the mailing, and select **Reload and resend**.
 
 ![The menu button lets you resend the mailing from your folder -screenshot][img1]
 

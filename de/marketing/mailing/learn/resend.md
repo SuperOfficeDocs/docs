@@ -22,7 +22,7 @@ Es gibt zwei Möglichkeiten, wie Sie Ihre Kampagne erneut versenden können.
 
 ## Option 1 - Erneut laden und senden
 
-Sie können Ihre Kampagne in der Registerkarte **Kampagnen** erneut laden und versenden. Suchen Sie die Kampagne, die Sie erneut senden möchten, mit der Suchfunktion oder gehen Sie in die Registerkarte **Kürzlich** **Alle** durch.
+Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-target" aria-hidden="true"></i> **Kampagnen**. Suchen Sie die Kampagne, die Sie erneut senden möchten, mit der Suchfunktion oder [filtern Sie die Liste][2].
 
 In der rechten unteren Ecke der Kampagne können Sie auf die Menüschaltfläche klicken. Hier können Sie **Neu laden und Erneut senden** auswählen.
 
@@ -51,6 +51,7 @@ Nachdem die Kampagne versendet wurde, können Sie in die Kampagne gehen und die 
 SuperOffice Marketing versendet Ihre Kampagne nun an alle ausgewählten Empfänger.
 
 [1]: ../../recipients/learn/manage-bounces
+[2]: /de/marketing/learn/work-with-marketing#lists
 
 [img1]: /media/loc/en/marketing/reload-resend.png
 [img2]: /media/loc/en/marketing/filter-recipients.png

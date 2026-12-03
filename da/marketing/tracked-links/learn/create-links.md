@@ -16,13 +16,15 @@ audience_tooltip: SuperOffice Marketing
 language: da
 ---
 
-Du kan oprette sporbare URL'er i fanen **Sporede links**. Disse links vil derefter være tilgængelige, når du og andre brugere redigerer indholdet af dine udsendelser. Dette muliggør effektiv sporing af brugerinteraktion med e-mails.
+Du kan oprette sporbare URL'er på siden **Sporede links** under **Assets** på Marketing-skærmen. Disse links vil derefter være tilgængelige, når du og andre brugere redigerer indholdet af dine udsendelser. Dette muliggør effektiv sporing af brugerinteraktion med e-mails.
 
 Du kan også oprette nye links, mens du redigerer indholdet.
 
 ## Trin
 
-1. Vælg fanen **Sporede links**.
+1. Klik på <i class="ph ph-image" aria-hidden="true"></i> **Assets** i venstrepanelet på Marketing-skærmen.
+
+1. Klik på **Sporede links**.
 
 1. Valgfrit: Vælg mappe eller [opret ny mappe][2].
 

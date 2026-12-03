@@ -16,13 +16,15 @@ audience_tooltip: SuperOffice Marketing
 language: nl
 ---
 
-Je kunt traceerbare URL's aanmaken in het tabblad **Gevolgde links**. Deze links zijn dan beschikbaar wanneer jij en andere gebruikers de inhoud van je mailings bewerken. Dit maakt een efficiënte bijhouden van de gebruikersinteractie met de e-mails mogelijk.
+Je kunt traceerbare URL's aanmaken op de pagina **Gevolgde links**, onder **Assets** op het Marketingscherm. Deze links zijn dan beschikbaar wanneer jij en andere gebruikers de inhoud van je mailings bewerken. Dit maakt een efficiënte bijhouden van de gebruikersinteractie met de e-mails mogelijk.
 
 U kunt ook nieuwe links maken op het moment dat u de inhoud bewerkt.
 
 ## Stappen
 
-1. Selecteer het tabblad **Gevolgde links**.
+1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-image" aria-hidden="true"></i> **Assets**.
+
+1. Klik op **Gevolgde links**.
 
 1. Optioneel: Selecteer een map of [maak een nieuwe map][2].
 

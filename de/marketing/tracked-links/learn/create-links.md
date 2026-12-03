@@ -16,13 +16,15 @@ audience_tooltip: SuperOffice Marketing
 language: de
 ---
 
-Sie können überwachbaren URLs im Tab **Überwachte Links** erstellen. Diese Links stehen dann zur Verfügung, wenn Sie und andere Benutzer des Inhalts der Kampagne bearbeiten. Dies ermöglicht eine effiziente Verfolgung der Benutzerinteraktion mit den E-Mails.
+Sie können überwachbare URLs auf der Seite **Überwachte Links** unter **Assets** in der Marketing-Ansicht erstellen. Diese Links stehen dann zur Verfügung, wenn Sie und andere Benutzer des Inhalts der Kampagne bearbeiten. Dies ermöglicht eine effiziente Verfolgung der Benutzerinteraktion mit den E-Mails.
 
 Sie können neue Links auch während der Bearbeitung des Inhalts erstellen.
 
 ## Schritte
 
-1. Wählen Sie die Registerkarte **Überwachte Links**.
+1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-image" aria-hidden="true"></i> **Assets**.
+
+1. Klicken Sie auf **Überwachte Links**.
 
 1. Optional: Wählen Sie einen Ordner aus oder [erstellen Sie einen neuen Ordner][2].
 
