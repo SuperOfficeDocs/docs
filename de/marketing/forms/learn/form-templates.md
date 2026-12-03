@@ -13,6 +13,8 @@ category: marketing
 topic: forms
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Einen Ordner für die Vorlage erstellen: /de/marketing/learn/create-folder
 language: de
 ---
 
@@ -31,7 +33,6 @@ language: de
 
 1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-rows" aria-hidden="true"></i> **Formulare**.
 1. Wählen Sie **Formularvorlagen** aus.
-1. Falls erforderlich, klicken Sie auf **Ordner hinzufügen**, um einen Ordner für die Vorlage zu erstellen.
 1. Klicken Sie auf **Formular hinzufügen**.
 1. Geben Sie einen aussagekräftigen Namen für die Vorlage in das Feld **Formularname** ein.
 1. Füllen Sie das Formular wie in [Ein neues Formular erstellen][1] beschrieben aus.

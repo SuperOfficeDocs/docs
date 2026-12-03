@@ -13,6 +13,8 @@ category: marketing
 topic: forms
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Create a folder for the template: /en/marketing/learn/create-folder
 language: en
 ---
 
@@ -31,7 +33,6 @@ language: en
 
 1. On the Marketing screen, click <i class="ph ph-rows" aria-hidden="true"></i> **Forms** in the left panel.
 1. Select **Form templates**.
-1. If required, click **Add folder** to create a folder for the template.
 1. Click **Add form**.
 1. Enter a descriptive name for the template in the **Form name** field.
 1. Fill in the form as described in [Create a new form][1].

@@ -13,6 +13,8 @@ category: marketing
 topic: forms
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Oprette en mappe til skabelonen: /da/marketing/learn/create-folder
 language: da
 ---
 
@@ -31,7 +33,6 @@ language: da
 
 1. Klik på <i class="ph ph-rows" aria-hidden="true"></i> **Formularer** i venstrepanelet på Markedsføringsskærmen.
 1. Vælg **Formularskabeloner**.
-1. Klik eventuelt på **Tilføj mappe** for at oprette en mappe til skabelonen.
 1. Klik på **Tilføj formular**.
 1. Angiv et beskrivende navn på skabelonen i feltet **Formularnavn**.
 1. Udfyld formularen som beskrevet i [Opret en ny formular][1].

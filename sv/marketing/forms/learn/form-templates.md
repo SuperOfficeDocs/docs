@@ -13,6 +13,8 @@ category: marketing
 topic: forms
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Skapa en mapp för mallen: /sv/marketing/learn/create-folder
 language: sv
 ---
 
@@ -31,7 +33,6 @@ language: sv
 
 1. Klicka på <i class="ph ph-rows" aria-hidden="true"></i> **Formulär** i vänsterpanelen på marknadsföringsskärmen.
 1. Välj **Formulärmallar**.
-1. Klicka eventuellt på **Lägg till mapp** för att skapa en mapp för mallen.
 1. Klicka på **Lägg till formulär**.
 1. Ange ett beskrivande namn på mallen i fältet **Formulärnamn**.
 1. Fyll i formuläret enligt beskrivningen i [Skapa ett nytt formulär][1].

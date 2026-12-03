@@ -13,6 +13,8 @@ category: marketing
 topic: forms
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Een map voor de sjabloon maken: /nl/marketing/learn/create-folder
 language: nl
 ---
 
@@ -31,7 +33,6 @@ language: nl
 
 1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-rows" aria-hidden="true"></i> **Formulieren**.
 1. Selecteer **Formuliersjablonen**.
-1. Als u een map voor de sjabloon wilt maken, klikt u op **Map toevoegen**.
 1. Klik op **Formulier toevoegen**.
 1. Voer in het veld **Naam formulier** een herkenbare naam in voor de sjabloon.
 1. Vul het formulier in zoals beschreven in [Een nieuw formulier maken][1].

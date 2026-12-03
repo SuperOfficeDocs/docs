@@ -13,6 +13,8 @@ category: marketing
 topic: forms
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Opprette en mappe for malen: /no/marketing/learn/create-folder
 language: no
 ---
 
@@ -31,7 +33,6 @@ language: no
 
 1. Klikk på <i class="ph ph-rows" aria-hidden="true"></i> **Skjemaer** i venstrepanelet på Markedsføringsskjermen.
 1. Velg **Skjemamaler**.
-1. Klikk eventuelt på **Legg til mappe** for å opprette en mappe for malen.
 1. Klikk på **Legg til skjema**.
 1. Angi et beskrivende navn på malen i feltet **Skjemanavn**.
 1. Fyll ut skjemaet som beskrevet i [Opprette et nytt skjema][1].
