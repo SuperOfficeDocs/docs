@@ -24,7 +24,7 @@ Es gibt zwei Möglichkeiten, wie Sie Ihre Kampagne erneut versenden können.
 
 Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-target" aria-hidden="true"></i> **Kampagnen**. Suchen Sie die Kampagne, die Sie erneut senden möchten, mit der Suchfunktion oder [filtern Sie die Liste][2].
 
-In der rechten unteren Ecke der Kampagne können Sie auf die Menüschaltfläche klicken. Hier können Sie **Neu laden und Erneut senden** auswählen.
+Öffnen Sie das [Menü][2] der Kampagne und wählen Sie **Neu laden und Erneut senden** aus.
 
 ![Über die Menüschaltfläche können Sie die Kampagne von Ihrem Ordner erneut versenden -screenshot][img1]
 

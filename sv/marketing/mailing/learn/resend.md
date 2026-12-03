@@ -24,7 +24,7 @@ Det finns två sätt att skicka ditt utskick på nytt.
 
 Klicka på <i class="ph ph-target" aria-hidden="true"></i> **Utskick** i vänsterpanelen på marknadsföringsskärmen. Hitta det utskick du vill skicka på nytt genom att söka efter det eller genom att [filtrera listan][2].
 
-I nedre högra hörnet av utskicket kan du klicka på menyknappen. Här kan du välja **Ladda igen och skicka på nytt**.
+Öppna [menyn][2] för utskicket och välj **Ladda igen och skicka på nytt**.
 
 ![Med menyknappen kan du skicka om utskicket från din mapp -screenshot][img1]
 

@@ -24,7 +24,7 @@ Der er to måder, du kan sende din mail på igen.
 
 Klik på <i class="ph ph-target" aria-hidden="true"></i> **Udsendelser** i venstrepanelet på Markedsføringsskærmen. Find den mail, du vil genudsende, ved at søge efter den eller ved at [filtrere listen][2].
 
-I nederste højre hjørne af udsendelsen kan du klikke på menuknappen. Her kan du vælge **Genindlæs og genudsend**.
+Åbn [menuen][2] for udsendelsen og vælg **Genindlæs og genudsend**.
 
 ![Med menuknappen kan du genudsende mailen fra din mappe -screenshot][img1]
 

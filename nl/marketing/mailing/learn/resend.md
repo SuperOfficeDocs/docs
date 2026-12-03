@@ -24,7 +24,7 @@ Er zijn twee manieren waarop u uw mailing opnieuw kunt verzenden.
 
 Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-target" aria-hidden="true"></i> **Mailings**. Zoek de mailing die u opnieuw wilt verzenden door ernaar te zoeken of door [de lijst te filteren][2].
 
-In de rechterbenedenhoek van de mailing kunt u op de menuknop klikken. Hier kunt u kiezen voor **Opnieuw laden en opnieuw verzenden**.
+Open het [menu][2] van de mailing en selecteer **Opnieuw laden en opnieuw verzenden**.
 
 ![Met de menuknop kunt u de mailing opnieuw verzenden vanuit uw map -screenshot][img1]
 
