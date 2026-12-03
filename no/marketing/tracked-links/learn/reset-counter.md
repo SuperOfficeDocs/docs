@@ -18,9 +18,9 @@ language: no
 
 Noen ganger er det behov for å nullstille antall klikk. Dette kan f.eks. være aktuelt etter at du har [sendt en testmelding][6], slik at ikke din egen og andres klikking på koblinger i forbindelse med testingen kommer med på oversikten.
 
-1. Klikk på <i class="ph ph-image" aria-hidden="true"></i> **Assets** i venstrepanelet på Marketing-skjermen.
+1. Klikk på <i class="ph ph-image" aria-hidden="true"></i> **Eiendeler** i venstrepanelet på Markedsføringsskjermen.
 
-1. Klikk på **Sporede koblinger**.
+1. Klikk på **Sporede lenker**.
 
 1. Klikk på **Alle koblinger** hvis koblingen ikke vises i listen. Hvis du bruker mapper for koblinger, går du først til mappen som inneholder koblingen.
 

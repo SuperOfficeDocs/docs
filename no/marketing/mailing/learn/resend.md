@@ -22,7 +22,7 @@ Det er to måter du kan sende utsendelsen på nytt på.
 
 ## Alternativ 1 - Last inn og send på nytt
 
-Klikk på <i class="ph ph-target" aria-hidden="true"></i> **Utsendelser** i venstrepanelet på Marketing-skjermen. Finn utsendelsen du vil sende på nytt ved å søke etter den, eller ved å [filtrere listen][2].
+Klikk på <i class="ph ph-target" aria-hidden="true"></i> **Utsendelser** i venstrepanelet på Markedsføringsskjermen. Finn utsendelsen du vil sende på nytt ved å søke etter den, eller ved å [filtrere listen][2].
 
 Nederst til høyre i utsendelsen kan du klikke på menyknappen. Her kan du velge **Last inn og send på nytt**.
 

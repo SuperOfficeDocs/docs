@@ -16,13 +16,13 @@ audience_tooltip: SuperOffice Marketing
 language: sv
 ---
 
-Du kan skapa spårbara URL:er på sidan **Spårade länkar** under **Assets** på marknadsföringsskärmen. Dessa länkar kommer sedan att vara tillgängliga när du och andra användare redigerar innehållet i dina utskick. Detta möjliggör effektiv spårning av användarinteraktion med e-postmeddelanden.
+Du kan skapa spårbara URL:er på sidan **Spårade länkar** under **Tillgångar** på marknadsföringsskärmen. Dessa länkar kommer sedan att vara tillgängliga när du och andra användare redigerar innehållet i dina utskick. Detta möjliggör effektiv spårning av användarinteraktion med e-postmeddelanden.
 
 Du kan även skapa nya länkar medan du redigerar innehållet.
 
 ## Steg
 
-1. Klicka på <i class="ph ph-image" aria-hidden="true"></i> **Assets** i vänsterpanelen på marknadsföringsskärmen.
+1. Klicka på <i class="ph ph-image" aria-hidden="true"></i> **Tillgångar** i vänsterpanelen på marknadsföringsskärmen.
 
 1. Klicka på **Spårade länkar**.
 

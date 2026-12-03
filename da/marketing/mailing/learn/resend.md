@@ -22,7 +22,7 @@ Der er to måder, du kan sende din mail på igen.
 
 ## Mulighed 1 - Genindlæse og genudsende
 
-Klik på <i class="ph ph-target" aria-hidden="true"></i> **Udsendelser** i venstrepanelet på Marketing-skærmen. Find den mail, du vil genudsende, ved at søge efter den eller ved at [filtrere listen][2].
+Klik på <i class="ph ph-target" aria-hidden="true"></i> **Udsendelser** i venstrepanelet på Markedsføringsskærmen. Find den mail, du vil genudsende, ved at søge efter den eller ved at [filtrere listen][2].
 
 I nederste højre hjørne af udsendelsen kan du klikke på menuknappen. Her kan du vælge **Genindlæs og genudsend**.
 

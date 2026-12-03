@@ -47,7 +47,7 @@ Wanneer u een mailing test, moet u de volgende zaken controleren:
 
 Wanneer u een testmailing hebt verzonden, moet u de tellers voor de koppeling(en) in het bericht opnieuw instellen. Als u dat niet doet, bevat de lijst zowel uw eigen klikken op koppelingen als die van anderen die tijdens het testen zijn uitgevoerd.
 
-1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-image" aria-hidden="true"></i> **Assets**.
+1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-image" aria-hidden="true"></i> **Activa**.
 1. Klik op **Gevolgde koppelingen**.
 1. Klik op de menuknop naast de desbetreffende koppeling en selecteer **Opnieuw instellen**. De kolom **Klikken** is op **0** gezet. Informatie over klanten die op de koppeling hebben geklikt, wordt ook verwijderd.
 

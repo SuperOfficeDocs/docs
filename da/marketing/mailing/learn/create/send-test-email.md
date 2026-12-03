@@ -47,7 +47,7 @@ Når du tester en udsendelse, er det vigtigt at kontrollere følgende:
 
 Når du har afsendt en testudsendelse, skal du nulstille links-tællerne i meddelelsen. Ellers vil listen vise både dine egne og andres klik på links i forbindelse med testen.
 
-1. Klik på <i class="ph ph-image" aria-hidden="true"></i> **Assets** i venstrepanelet på Marketing-skærmen.
+1. Klik på <i class="ph ph-image" aria-hidden="true"></i> **Aktiver** i venstrepanelet på Markedsføringsskærmen.
 1. Klik på **Sporede links**.
 1. Klik på menuknappen ud for det relevante link og vælg **Nulstil**. Kolonnen **Klik** indstilles på **0**. Oplysninger om hvilke kunder, der har klikket på linket, bliver også slettet.
 

@@ -19,9 +19,9 @@ language: nl
 
 Soms moet u het aantal klikken terugzetten op nul. Dit is bijvoorbeeld het geval wanneer u [een testbericht hebt verzonden][6], zodat het klikken op koppelingen door u en anderen tijdens het testen niet worden meegenomen in de resultaten.
 
-1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-image" aria-hidden="true"></i> **Assets**.
+1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-image" aria-hidden="true"></i> **Activa**.
 
-1. Klik op **Gevolgde links**.
+1. Klik op **Gevolgde koppelingen**.
 
 1. Klik op **Alle links** als uw link niet wordt weergegeven in de lijst. Als u mappen gebruikt voor koppelingen, gaat u eerst naar de map waarin de koppeling zich bevindt.
 

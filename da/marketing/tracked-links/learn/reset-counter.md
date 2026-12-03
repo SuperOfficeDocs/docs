@@ -18,7 +18,7 @@ language: da
 
 Nogle gange er man nødt til at nulstille antallet af klik. Det kan f.eks. være efter, at man har  [sendt en testbesked ud][6], så ens egne og andres klik på links under testen ikke indgår i beregningerne.
 
-1. Klik på <i class="ph ph-image" aria-hidden="true"></i> **Assets** i venstrepanelet på Marketing-skærmen.
+1. Klik på <i class="ph ph-image" aria-hidden="true"></i> **Aktiver** i venstrepanelet på Markedsføringsskærmen.
 
 1. Klik på **Sporede links**.
 

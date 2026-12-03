@@ -45,7 +45,7 @@ När du testar ett utskick är det viktigt att du kontrollerar följande:
 
 När du har skickat ett testutskick måste du nollställa räknarna för länkarna i meddelandet. Annars kommer listan att inkludera de klick på länkarna som du och andra personer gjorde under testet.
 
-1. Klicka på <i class="ph ph-image" aria-hidden="true"></i> **Assets** i vänsterpanelen på marknadsföringsskärmen.
+1. Klicka på <i class="ph ph-image" aria-hidden="true"></i> **Tillgångar** i vänsterpanelen på marknadsföringsskärmen.
 1. Klicka på **Spårade länkar**.
 1. Klicka på menyknappen bredvid den aktuella länken och välj **Nollställ**. Kolumnen **Klick** sätts då på **0**. Informationen om vilka kunder som klickat på länken tas också bort.
 

@@ -18,7 +18,7 @@ language: de
 
 Manchmal ist es erforderlich, die Anzahl der Klicks auf null zurückzusetzen. Dieser Fall tritt zum Beispiel ein, nachdem Sie eine [Testnachricht gesendet][6] haben, damit Ihre eigenen Klicks und die Klicks der anderen während des Tests nicht in die Ergebnisse einfließen.
 
-1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-image" aria-hidden="true"></i> **Assets**.
+1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-image" aria-hidden="true"></i> **Anlagen**.
 
 1. Klicken Sie auf **Überwachte Links**.
 
