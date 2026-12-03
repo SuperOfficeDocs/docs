@@ -210,61 +210,91 @@ Create new companies and contacts from an email with less typing. When you archi
 
 You find it in SuperOffice for Outlook. Select **Click to add new contact**, then **Create a new company and contact**. In the dialog, AI suggests values for the fields based on the content of the email. Review the suggestions, change what you need, and save.
 
-Learn more about [adding a contact in SuperOffice for Outlook][1].
+Learn more about [adding a contact in SuperOffice for Outlook][https://docs.superoffice.com/integrations/superoffice-for-outlook/add-contact-to-superoffice].
 
 ---
 
 We have also added SuperOffice Copilot AI features within the latest version of SuperOffice for Outlook. With it, you can get AI-based suggestions for data input in SuperOffice for Outlook. You find the feature under "new company" - when you click "create new company": Once you are in the "add new company" dialog - AI tries to identify the correct values for the fields - based upon info in the email you archive at the bottom.
 
-#### Auto-generated archive tabs (v1 Release 10.3.4)
+#### Custom objects - Auto-generated archive tabs (v1 Release 10.3.4)
 
-When adding a relational field to a standard entity or Custom object and enabling “Show one to many relations,” results in archives being automatically added to related standard entities.
-https://docs.superoffice.com/en/custom-objects/admin/create-extra-field#add-relation-foreign-key-fk
+**Show every entry that points to a record, right on the record itself.** When an extra field links one record to another, such as a lease that belongs to a company, you may also want to see all the leases from the company's side.
 
-#### Enhanced search in Selections (v1 Release 10.3.4)
+When you add a relation field (foreign key) to a standard entity or a custom object, select **Show one to many relations**. A tab is then added to the related record, listing all the entries that point to it, for example a **Leases** tab on a company or a sale. The tab works for related extra tables as well, such as a **Laptop** table. Enter a **Header for list**, as it is required and becomes the tab label.
 
-Our search capabilities now extend to Extra Tables, empowering you to create selections and search through custom objects directly from SuperOffice CRM. No longer confined to SuperOffice Service, you can effortlessly explore data across various Extra Tables pointing to an entity (Company, Contact, Sale, Project, Request, Activity).
-? https://docs.superoffice.com/en/custom-objects/admin/create-extra-field#field-properties
+The tab is available with CRM Suite Growth or higher.
 
-#### Extending search capabilities on relational fields (v1 Release 10.3.4)
+Learn more about [adding a relation field][X].
+[X]: https://docs.superoffice.com/en/custom-objects/admin/create-extra-field#add-relation-foreign-key-fk
 
-Enjoy the convenience of searching across multiple columns, whether it is an entity or a relational field linked. Included in the search is a preview to give users more insight into each entity in results and make it easier to select the correct one.
-? https://docs.superoffice.com/en/custom-objects/admin/create-extra-field#add-relation-foreign-key-fk
+#### Custom objects - Search and selections on custom data (v1 Release 10.3.4)
 
-#### Preview details of a Custom object in the Side Panel (v2 Release 10.3.7)
+Find the records that match your custom data, and keep the list for later. The information you store in custom objects is often what sets your customers apart, so it helps to search on it directly.
 
-With this feature, you can preview all data from a Custom object in the Side Panel by selecting preview from the drop-down. This also enables easy navigation to related standard or Custom objects directly from the Side Panel. 
-https://docs.superoffice.com/en/learn/getting-started/main-screen/side-panel
+You can use a custom object as search criteria when you search for companies, contacts, sales, projects, requests and follow-ups. Save the search as a selection of custom data, and make it dynamic to keep the list up to date as your data changes.
 
-#### Search/Selection/Dashboard on Custom object without a relation to a standard entity (v2 Release 10.3.7)
+Learn more about [custom objects in extra tables][Y].
+[Y]: https://docs.superoffice.com/en/custom-objects/learn/extra-table
 
-With this release, you can now search directly for your Custom tables/Custom objects and save them as selections or create Dashboards. This functionality no longer requires a relation to a standard entity, providing you with search results as a list of items from the Custom object. 
-https://docs.superoffice.com/en/custom-objects/learn/extra-table#new-from-version-10-3-4-pilot
-https://docs.superoffice.com/en/api/web-services/howto/custom-objects/custom-objects-search
+#### Custom objects - Pick the right record in relation fields (v1 Release 10.3.4)
 
-#### Customize Archive layout containing Custom objects in the Screen Designer (v3 Release 10.3.9)
+Choose the right related record the first time. When a custom object has a relation field, such as a company, several records can look alike.
 
-https://docs.superoffice.com/en/customization/screen-designer/admin/working-with-archives
-https://docs.superoffice.com/en/custom-objects/learn/index.html
+When you fill in the field, the list shows a preview of each match, so you can see more about each record before you select it. Administrators decide which fields are available as search fields in the list by selecting **View in relational choosers** on the field.
 
-#### New component to show, edit and delete an item from Extra table (v3 Release 10.3.9)
+Learn more about [creating custom data][Z1] and [field properties][Z2].
+[Z1]: https://docs.superoffice.com/en/custom-objects/learn/create
+[Z2]: https://docs.superoffice.com/en/custom-objects/admin/create-extra-field#field-properties
 
-[Tutorial - custom database and UI](https://docs.superoffice.com/en/ui/blogic/tutorials/custom-db-and-ui.html)
-[Third-party tables](https://docs.superoffice.com/en/custom-objects/learn/extra-table)
-[Custom screens](https://docs.superoffice.com/en/ui/blogic/custom-screens/index.html)
-[Add screen element](https://docs.superoffice.com/en/ui/blogic/custom-screens/add-screen-element.html)
-[Form elements](https://docs.superoffice.com/en/ui/blogic/custom-screens/form-elements)
-[Screen designer](https://docs.superoffice.com/en/customization/screen-designer/admin/index)
-[CustomObjectAgent](https://docs.superoffice.com/en/api/reference/webapi/SuperOffice.WebApi.Agents.CustomObjectAgent)
-[How to update a row in a custom object](https://docs.superoffice.com/en/api/web-services/howto/custom-objects/rest-update-custom-object-row)
+#### Custom objects - Preview custom data in the side panel (v2 Release 10.3.7)
 
-#### Create a trigger on loading a Custom object to pre-fill fields based on CRMScripts (v3 Release 10.3.9)
+See the details of a custom data row without leaving the list. When you work with custom objects on a section tab, you often need a quick look at a row before you open it.
+
+Select a row on the tab, and the side panel shows a preview of its data. From the preview, you can select a related record, such as a company, to go straight to it.
+
+Previewing related custom data is available with CRM Suite Growth or higher.
+
+Learn more about the [side panel][S1] and [custom objects in extra tables][S2].
+[S1]: https://docs.superoffice.com/en/learn/getting-started/main-screen/side-panel
+[S2]: https://docs.superoffice.com/en/custom-objects/learn/extra-table
+
+#### Custom objects - Search, selections and dashboards on custom data (v2 Release 10.3.7)
+
+Work with your custom data directly, as a list of its own. Custom objects often hold information that matters on its own, so it helps to find, save and follow it without starting from another record.
+
+Open **Custom objects** from the main menu, select a custom object, and add criteria on the **Criteria** tab. Click **Find** to see the matching custom data as a list on the **Results** tab. Save the search as a selection, and make it dynamic to keep the list up to date. You can also use a custom object as the data source of a dashboard tile.
+
+Learn more about [custom objects in extra tables][D1].
+[D1]: https://docs.superoffice.com/en/custom-objects/learn/extra-table
+
+#### Custom objects - Tailor archive tabs in the Screen Designer (v3 Release 10.3.9)
+
+**Show each user group the custom data tabs that matter to them.** Custom objects can add tabs to the cards you work with every day, and not every user group needs every tab.
+
+In the Screen Designer, you can add, edit, move or remove the archive (section) tabs on the main cards for Company, Contact, Sale, Project and Request, including tabs that show custom objects. A tab added automatically through **Show one to many relations**, such as an **Equipment** tab on the Company screen, can be edited, moved or removed like any other. Assign each layout to the user groups that need it.
+
+Learn more about [working with archives][L1] and [custom objects and fields][L2].
+[L1]: https://docs.superoffice.com/en/customization/screen-designer/admin/working-with-archives
+[L2]: https://docs.superoffice.com/en/custom-objects/learn/index
+
+#### Custom objects - Show, edit and delete custom data in custom screens - Settings and maintenance (v3 Release 10.3.9)
+
+**Let users view, change and remove an item from an extra table directly on a custom screen.** Information stored in extra tables is often needed right where users work, without opening a separate screen.
+
+Add the [component name - confirm] to a custom screen to show an item from an extra table, with options to edit or delete it. [One sentence on where to find the component in the screen design tool - confirm.]
+
+Learn more about [custom screens][C1], [adding a screen element][C2] and [extra tables][C3].
+[C1]: https://docs.superoffice.com/en/ui/blogic/custom-screens/index.html
+[C2]: https://docs.superoffice.com/en/ui/blogic/custom-screens/add-screen-element.html
+[C3]: https://docs.superoffice.com/en/custom-objects/learn/extra-table
+
+#### Custom objects - Create a trigger on loading a Custom object to pre-fill fields based on CRMScripts (v3 Release 10.3.9)
 
 https://docs.superoffice.com/en/automation/trigger/reference/CRMScript.Event.Trigger
 https://docs.superoffice.com/en/custom-objects/learn/extra-table
-https://docs.superoffice.com/en/automation/trigger/create-trigger-script.md
+https://docs.superoffice.com/en/automation/trigger/create-trigger-script
 
-#### Full Entity in Navigator (v4 Release 11.5)
+#### Custom objects - Full Entity in Navigator (v4 Release 11.5)
 
 You can now elevate your most important Custom Objects to full entity status in the Navigator. This means they appear alongside standard SuperOffice entities with complete search functionality, history tracking, and favorites support. They're also accessible from the New-icon in the top bar, making them as easy to work with as Contacts or Companies.
 [The Navigator](https://docs.superoffice.com/en/learn/getting-started/main-screen/navigator)
@@ -274,7 +304,7 @@ You can now elevate your most important Custom Objects to full entity status in 
 [customobjectfavourites](https://docs.superoffice.com/en/api/archive-providers/reference/customobjectfavourites)
 [Extra menus](https://docs.superoffice.com/en/ui/blogic/extra-menus)
 
-#### Available in Screen Designer (v4 Release 11.5)
+#### Custom objects - Available in Screen designer (v4 Release 11.5)
 
 Design the layout of your Custom Objects using the familiar Screen Designer interface. This gives you complete control over how information is presented and allows you to assign different layouts for the same Custom Object based on User Group. This flexibility works for both full entity Custom Objects and modal versions.
 [Screen designer](https://docs.superoffice.com/en/customization/screen-designer/admin/index)
@@ -283,7 +313,7 @@ Design the layout of your Custom Objects using the familiar Screen Designer inte
 [Custom objects and fields](https://docs.superoffice.com/en/custom-objects/learn/index.html)
 [Extra fields](https://docs.superoffice.com/en/custom-objects/learn/extra-field.html)
 
-#### Access Rights for each Custom Object (v4 Release 11.5)
+#### Custom objects - Access Rights for each Custom Object (v4 Release 11.5)
 
 Security and data governance get a major upgrade with role-based access controls for Custom Objects. You can now assign specific access rights (None, Read, Create, Update, Delete) to each Custom Object based on user roles, ensuring that team members see exactly what they need to see—and nothing they shouldn't.
 [Roles](https://docs.superoffice.com/en/admin/user-management/role/index.md)
