@@ -2,7 +2,7 @@
 uid: help-sv-marketing
 title: SuperOffice Marknadsföring
 description: Funktionerna för marknadsföring inkluderar utskick och webbformulär och hjälper användare att samla information och kommunicera bättre med potentiella och befintliga kunder. Tillsammans kan de hjälpa dig att generera fler potentiella kunder, sälja mer till befintliga kunder och bygga kundlojalitet.
-keywords: ['Marknadsföring']
+keywords: ['marknadsföringsskärm', 'ny marknadsföringsskärm', 'vänsterpanel', 'sök i marknadsföring och urval', 'fastnålade utskick', 'Tillgångar']
 author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
@@ -15,6 +15,7 @@ audience_tooltip: SuperOffice Marketing
 redirect_from: /sv/marketing/learn/screen/index
 boost: 1.5
 related:
+  - Arbeta med översiktssidor: /sv/learn/basics/overview-pages
   - Om utskick: /sv/marketing/mailing/learn/index
   - /sv/marketing/mailing/learn/create/index
   - /sv/marketing/forms/learn/create
@@ -26,13 +27,13 @@ language: sv
 
 SuperOffice Marknadsföring är till för att hantera utgående kommunikation och formulär. Utskick kan vara användbara för att informera kunderna om t.ex. uppgraderingar eller produktnyheter. Formulär kan vara användbara för produkt-/nyhetsbrevregistrering, kontaktformulär och datauppdateringar.
 
-Du öppnar SuperOffice Marknadsföring genom att klicka på ikonen **Marknadsföring** (<i class="ph ph-target" aria-hidden="true"></i>) i navigatorn.
-
 I SuperOffice Marknadsföring kan du skapa följande:
 
 * **Utskick** (e-postmeddelanden, SMS, dokument och formulärsvar). [Kom igång med ditt första utskick][5].
 * **Formulär**. [Kom igång med ditt första formulär][1].
 * **Flöden** (automatisering). [Kom igång med ditt första flöde][20].
+
+Du arbetar med utskick, formulär och flöden på [marknadsföringsskärmen](#marketing-screen).
 
 ## GDPR-funktioner i Marknadsföring
 
@@ -54,62 +55,95 @@ Det finns tre nyckelområden där GDPR påverkar marknadsförarnas arbete:
 * [Hantera e-postprenumerationer][8]
 * [Skicka ett e-postmeddelande om integritet som tar upp dina kontakters rätt att bli informerade][9]
 
-## Krav
+## Marknadsföringsskärmen {#marketing-screen}
+
+På marknadsföringsskärmen arbetar du med dina utskick, formulär och flöden. Den har två områden:
+
+* **Vänsterpanel:** Navigering till områdena i Marknadsföring, ett sökfält för hela Marknadsföring och vertikala flikar för de utskick, formulär, flöden och urval du arbetar med. Nåla fast de flikar du använder varje dag. Se [Växla mellan områdena i Marknadsföring][29] och [Arbeta med översiktssidor][21].
+
+* **Huvudområde:** Visar fliken **Översikt**, en lista med utskick, formulär eller flöden, ett urval eller ett enskilt objekt.
 
 <Note>
-Utskick ingår i alla CRM Suite-planer. Formulär, spårade länkar och rapporter för utskick kräver **Growth**-planen, och flöden kräver **Plus**-planen. Med licenser i stället för en CRM Suite-plan behöver du en **Marketing Essentials**-licens, eller **Marketing Premium** för flöden. Du behöver även funktionella rättigheter för att redigera och skicka utskick.
 
-Din plan inkluderar en kvot av marknadsföringsmejl. Se [Skalningsmått][26].
+Marknadsföringsskärmen introduceras gradvis. Om du inte ser den ännu öppnas Marknadsföring på **Utskick**, med sidorna i Marknadsföring som flikar högst upp på skärmen.
+
 </Note>
 
-SMS-utskick är inte tillgängligt om du använder CRM Online.
+![Marknadsföringsskärmen med vänsterpanelen och fliken Översikt -screenshot][img1]
+
+### Öppna marknadsföringsskärmen {#open}
+
+* Välj ikonen **Marknadsföring** (<i class="ph ph-target" aria-hidden="true"></i>) i [navigatorn][22]. Marknadsföringsskärmen öppnas på den sida du senast använde.
+
+* Öppna ett utskick, formulär eller flöde var som helst i SuperOffice CRM. Det öppnas på marknadsföringsskärmen, på en ny flik.
+
+### Vad du ser första gången {#first-time}
+
+Första gången du öppnar marknadsföringsskärmen:
+
+* Fliken **Översikt** visas. Om din plan eller licens inte inkluderar fliken **Översikt** visas **Utskick** i stället.
+
+* Vänsterpanelen listar de områden i Marknadsföring som ingår i din plan eller licens. Se [Krav](#requirements).
+
+Se [Arbeta med marknadsföringsskärmen][31] om du vill lära dig att röra dig på skärmen, skapa objekt och filtrera listorna.
+
+## Krav {#requirements}
+
+Vad du kan göra i Marknadsföring, och vad du ser på marknadsföringsskärmen, beror på din CRM Suite-plan eller dina licenser för Marknadsföring.
+
+<Tabs>
+<Tab title="CRM Suite">
+
+| Plan | Funktioner | I vänsterpanelen |
+|---|---|---|
+| Starter, Core | Utskick och bilder | **Utskick** och **Tillgångar** > **Bilder** |
+| Growth | Även formulär, spårade länkar och rapporter för utskick | Även **Översikt**, **Formulär** och **Tillgångar** > **Spårade länkar** |
+| Plus, Super | Även flöden | Även **Flöden** |
+
+Din plan inkluderar en kvot av marknadsföringsmejl. Se [Skalningsmått][26].
+
+</Tab>
+
+<Tab title="Användarplansbaserade licenser">
+
+| Licens | Funktioner | I vänsterpanelen |
+|---|---|---|
+| Marketing Essentials | Utskick, bilder, formulär, spårade länkar och rapporter för utskick | **Översikt**, **Utskick**, **Formulär** och **Tillgångar** > **Bilder** och **Spårade länkar** |
+| Marketing Premium | Även flöden | Även **Flöden** |
+
+</Tab>
+</Tabs>
+
+### Jämför planer och licenser {#levels}
+
+| Vad du kan göra | Starter, Core | Growth eller Marketing Essentials | Plus, Super eller Marketing Premium |
+|---|:-:|:-:|:-:|
+| Kundkommunikation | x | x | x |
+| Segmenterade e-postkampanjer | x | x | x |
+| Marknadsföring/försäljning-anpassning | x | x | x |
+| Lead capture (formulär) | | x | x |
+| Leadgenerering och leadnurturing | | | x |
+| Onboarding och adoption | | | x |
+| Automatisering av kundresor | | | x |
+| Cross-sell och up-sell-främjande | | | x |
+
+Du behöver även funktionella rättigheter för att redigera och skicka utskick. För att se **Flöden** behöver du den funktionella rättigheten **Flödesadministratör** eller **Kan redigera flödesinnehåll**. Med enbart **Kan redigera flödesinnehåll** ser du **Flöden** men kan inte skapa ett flöde. Se [Funktionella rättigheter för flöden][32].
 
 ## Nödvändiga färdigheter
 
 För att dra nytta av marknadsföringsfunktioner i SuperOffice behöver du ha en grundläggande förståelse för hur du registrerar grundläggande CRM-uppgifter, till exempel kategorier för företag och kontakter, intressen och abonnemangstyper på kontakter (läs mer om GDPR och integritet) och hur du använder urval. Dessa steg för att registrera uppgifter hjälper dig att segmentera din kundbas och skapa en effektiv mållista. Om du vill veta hur du konfigurerar marknadsföringsrelaterade funktioner, se avsnittet Hantera listor i Inställningar och underhåll.
 
-## Skillnader mellan Marketing Essentials och Marketing Premium
-
-* **Essentials:** Verktygen du behöver för att bättre rikta och kommunicera med potentiella kunder och kunder.
-
-* **Premium:** Låser upp kraften i CRM-data för personliga och automatiserade kundresor.
-
-| Funktion | Essentials | Premium |
-|---|:-:|:-:|
-| Lead capture | x | x |
-| Leadgenerering och leadnurturing | | x |
-| Kundkommunikation | x | x |
-| Segmenterade e-postkampanjer | x | x |
-| Onboarding och adoption | | x |
-| Automatisering av kundresor | | x |
-| Cross-sell och up-sell-främjande | | x |
-| Marknadsföring/försäljning-anpassning | x | x |
-
-## Detaljkort SuperOffice Marknadsföring
-
-| Flik | Beskrivning | Läs mer |
-|---|---|---|
-| Utskick | Innehåller alla utskick och skapa nya utskick. | [Skapa nytt utskick][5] |
-| Meddelandemallar | Innehåller standardmallarna i SuperOffice Marknadsföring och mallar som du har skapat, förutom ett brett utbud av mallar från online-mallbiblioteket. | [Arbeta med meddelandemallarna][13] |
-| Spårade länkar | Innehåller alla spårade länkar som används i dina utskick. Klicka på knappen **Lägg till** om du vill skapa en ny länk. | [Skapa spårade länkar][14] |
-| Bilder | Innehåller alla tillgängliga bilder i SuperOffice Marknadsföring. Klicka på knappen **Lägg till** om du vill lägga till nya bilder. | [Lägga till bilder][15] |
-| Blockerade e-postadresser | Hantera returnerade e-postmeddelanden och klagomål om skräppost. | [Blockerade e-postadresser][12], [skräppost][16] |
-| Formulär | Innehåller alla formulär och skapa nya formulär. | [Skapa nytt formulär][1] |
-| Formulärmallar | Innehåller alla formulärmallar. | [Arbeta med formulärmallarna][18] |
-| Formulärinlämningar | Innehåller inskickade formulär. | [Formulärinlämningar][19] |
-| Flöden | Innehåller alla flöden och skapar nya. | [Skapa ett nytt flöde][20] |
-
 [1]: /sv/marketing/forms/learn/create
 [5]: /sv/marketing/mailing/learn/create/index
+[20]: /sv/marketing/flows/learn/create
 [8]: /sv/marketing/recipients/learn/manage-email-subscriptions
 [7]: /sv/security/privacy/learn/index
 [9]: /sv/security/privacy/learn/send-privacy-confirmation-email
-[12]: /sv/marketing/recipients/learn/manage-bounces
-[16]: /sv/marketing/recipients/learn/spam-complaints
-[13]: /sv/marketing/learn/message-templates
-[14]: /sv/marketing/tracked-links/learn/create-links
-[15]: /sv/marketing/learn/add-images
-[18]: /sv/marketing/forms/learn/form-templates
-[19]: /sv/marketing/forms/learn/view-statistics
-[20]: /sv/marketing/flows/learn/create
+[21]: /sv/learn/basics/overview-pages
+[22]: /sv/learn/getting-started/main-screen/navigator
 [26]: /sv/admin/license/crm-suite#scaling
+[29]: /sv/marketing/learn/work-with-marketing#navigate
+[31]: /sv/marketing/learn/work-with-marketing
+[32]: /sv/marketing/flows/learn/index#functional-rights
+
+[img1]: /media/loc/en/marketing/marketing-screen-overview.png

@@ -2,7 +2,7 @@
 uid: help-no-marketing
 title: SuperOffice Marketing
 description: Funksjonene for markedsføring inkluderer utsendelser og webskjemaer, og hjelper brukerne med å samle inn informasjon og kommunisere bedre med potensielle kunder og kunder. Kombinert kan de hjelpe deg med å generere flere potensielle salgsmuligheter, selge mer til eksisterende kunder og bygge kundelojalitet.
-keywords: ['Markedsføring']
+keywords: ['Markedsføringsskjerm', 'ny Markedsføringsskjerm', 'venstrepanel', 'søk i markedsføring og utvalg', 'festede utsendelser', 'Eiendeler']
 author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
@@ -15,8 +15,9 @@ audience_tooltip: SuperOffice Marketing
 redirect_from: /no/marketing/learn/screen/index
 boost: 1.5
 related:
+  - Arbeid med oversiktssider: /no/learn/basics/overview-pages
   - Om utsendelser: /no/marketing/mailing/learn/index
-  - Lage ny utsendelse: /no/marketing/mailing/learn/create/index
+  - /no/marketing/mailing/learn/create/index
   - /no/marketing/forms/learn/create
   - Vise utsendelser og skjemaer i dashboard: /no/dashboard/learn/show-marketing
   - Se produktomvisningsvideoen for SuperOffice Marketing: https://www.superoffice.com/crm/marketing/#IDM25
@@ -26,13 +27,13 @@ language: no
 
 SuperOffice Marketing handler om utgående kommunikasjon og skjemaer. Bruk utsendelser til å informere kunder om for eksempel oppgraderinger og produktnyheter. Bruk skjemaer for produkt-/nyhetsbrevregistrering, samtykkestyring, dataoppdateringer og enkle "kontakt meg"-skjemaer.
 
-Du åpner SuperOffice Marketing ved å klikke på ikonet **Markedsføring** (<i class="ph ph-target" aria-hidden="true"></i>) i Navigatoren.
-
 Ved hjelp av SuperOffice Marketing kan du opprette følgende:
 
 * **Utsendelser** (e-post, SMS, dokumenter og skjemasvar). [Kom i gang med den første utsendelsen][5].
 * **Skjemaer**. [Kom i gang med det første skjemaet][1].
 * **Flyter** (automatisering). [Kom i gang med den første flyten][20].
+
+Du arbeider med utsendelser, skjemaer og flyter på [Markedsføringsskjermen](#marketing-screen).
 
 ## GDPR-funksjoner i Markedsføring
 
@@ -54,60 +55,95 @@ Det er tre hovedområder der GDPR påvirker arbeidet til markedsførere:
 * [Administrere e-postabonnementer][8]
 * [Send en e-post om personvern som beskriver retten personene dine har til å bli informert][9]
 
-## Krav
+## Markedsføringsskjermen {#marketing-screen}
+
+Markedsføringsskjermen er der du arbeider med utsendelser, skjemaer og flyter. Den har to områder:
+
+* **Venstrepanel:** Navigasjon til områdene i Markedsføring, et søkefelt for hele Markedsføring og vertikale faner for utsendelsene, skjemaene, flytene og utvalgene du arbeider med. Fest fanene du bruker hver dag. Se [Flytte mellom områdene i Markedsføring][29] og [Arbeid med oversiktssider][21].
+
+* **Hovedområde:** Viser fanen **Oversikt**, en liste over utsendelser, skjemaer eller flyter, et utvalg eller ett element.
 
 <Note>
-Utsendelser er inkludert i alle CRM Suite-planer. Skjemaer, sporede koblinger og rapporter for utsendelser krever **Growth**-planen, og flyter krever **Plus**-planen. Med lisenser i stedet for en CRM Suite-plan trenger du en **Marketing Essentials**-lisens, eller **Marketing Premium** for flyter. Du trenger også funksjonelle rettigheter for å kunne redigere og sende utsendelser.
+
+Markedsføringsskjermen innføres gradvis. Hvis du ikke ser den ennå, åpnes Markedsføring på **Utsendelser**, med sidene i Markedsføring som faner øverst på skjermen.
+
+</Note>
+
+![Markedsføringsskjermen med venstrepanelet og fanen Oversikt -screenshot][img1]
+
+### Åpne Markedsføringsskjermen {#open}
+
+* Velg ikonet **Markedsføring** (<i class="ph ph-target" aria-hidden="true"></i>) i [navigatoren][22]. Markedsføringsskjermen åpnes på siden du brukte sist.
+
+* Åpne en utsendelse, et skjema eller en flyt fra hvor som helst i SuperOffice CRM. Den åpnes på Markedsføringsskjermen, i en ny fane.
+
+### Det du ser første gang {#first-time}
+
+Første gang du åpner Markedsføringsskjermen:
+
+* Fanen **Oversikt** vises. Hvis planen eller lisensen din ikke inkluderer fanen **Oversikt**, vises **Utsendelser** i stedet.
+
+* Venstrepanelet viser områdene i Markedsføring som planen eller lisensen din inkluderer. Se [Krav](#requirements).
+
+Hvis du vil lære hvordan du beveger deg rundt på skjermen, oppretter elementer og filtrerer listene, kan du se [Arbeid med Markedsføringsskjermen][31].
+
+## Krav {#requirements}
+
+Hva du kan gjøre i Markedsføring, og hva du ser på Markedsføringsskjermen, avhenger av CRM Suite-planen eller Marketing-lisensene dine.
+
+<Tabs>
+<Tab title="CRM Suite">
+
+| Plan | Funksjoner | I venstrepanelet |
+|---|---|---|
+| Starter, Core | Utsendelser og bilder | **Utsendelser** og **Eiendeler** > **Bilder** |
+| Growth | Også skjemaer, sporede lenker og rapporter for utsendelser | Også **Oversikt**, **Skjemaer** og **Eiendeler** > **Sporede lenker** |
+| Plus, Super | Også flyter | Også **Flyter** |
 
 Planen din inkluderer en kvote med markedsførings-e-poster. Se [Skaleringsmålinger][26].
-</Note>
+
+</Tab>
+
+<Tab title="Brukerplanbaserte lisenser">
+
+| Lisens | Funksjoner | I venstrepanelet |
+|---|---|---|
+| Marketing Essentials | Utsendelser, bilder, skjemaer, sporede lenker og rapporter for utsendelser | **Oversikt**, **Utsendelser**, **Skjemaer** og **Eiendeler** > **Bilder** og **Sporede lenker** |
+| Marketing Premium | Også flyter | Også **Flyter** |
+
+</Tab>
+</Tabs>
+
+### Sammenlign planer og lisenser {#levels}
+
+| Hva du kan gjøre | Starter, Core | Growth eller Marketing Essentials | Plus, Super eller Marketing Premium |
+|---|:-:|:-:|:-:|
+| Kundekommunikasjon | x | x | x |
+| Segmenterte e-postkampanjer | x | x | x |
+| Markedsføring/salg samarbeid | x | x | x |
+| Fange salgsmuligheter (skjemaer) | | x | x |
+| Generere og bearbeide salgsmulighetene | | | x |
+| Onboarding og adopsjon | | | x |
+| Kundereiseautomatisering | | | x |
+| Kryss-salg og opp-salg | | | x |
+
+Du trenger også funksjonelle rettigheter for å kunne redigere og sende utsendelser. For å se **Flyter** trenger du den funksjonelle rettigheten **Flytadministrator** eller **Kan redigere flytinnhold**. Med bare **Kan redigere flytinnhold** ser du **Flyter**, men kan ikke opprette en flyt. Se [Funksjonelle rettigheter for flyter][32].
 
 ## Nødvendige kunnskaper
 
 For å kunne dra nytte av markedsføringsfunksjonene i SuperOffice trenger du en grunnleggende forståelse av hvordan du registrerer grunnleggende CRM-data. Det kan for eksempel være kategorier for firma og personer, interesser og abonnementstyper for personer (les mer om GDPR og personvern), og hvordan du bruker utvalg. Disse trinnene for å registrere data hjelper deg med å segmentere kundebasen og lage en effektiv målliste. Hvis du vil vite hvordan du konfigurerer funksjoner knyttet til markedsføring, kan du se seksjonen Administrere lister i Innstillinger og vedlikehold.
 
-## Forskjeller mellom Marketing Essentials og Marketing Premium
-
-* **Essentials:** Verktøyene du trenger for å bedre målrette og kommunisere med prospekter og kunder.
-
-* **Premium:** Låser opp kraften i CRM-data for personlig tilpassede og automatiserte kundereiser.
-
-| Funksjon | Essentials | Premium |
-|---|:-:|:-:|
-| Fange salgsmuligheter | x | x |
-| Generere og bearbeide salgsmulighetene | | x|
-| Kundekommunikasjon | x | x |
-| Segmenterte e-postkampanjer | x | x |
-| Onboarding og adopsjon | | x |
-| Kundereiseautomatisering | | x |
-| Kryss-salg og opp-salg | | x |
-| Markedsføring/salg samarbeid | x | x |
-
-## Faner i SuperOffice Marketing
-
-| Fane | Beskrivelse | Les mer |
-|---|---|---|
-| Utsendelser | Inneholder alle utsendelser og oppretter nye. | [Opprette ny utsendelse][5] |
-| Meldingsmaler | Inneholder standardmaler fra SuperOffice Marketing og maler du har opprettet, i tillegg til et bredt spekter av maler fra det elektroniske malbiblioteket. | [Arbeide med meldingsmaler][13] |
-| Sporede koblinger | Inneholder alle sporede koblinger som brukes i utsendelsene dine. Klikk på **Legg til-**knappen for å opprette en ny kobling. | [Opprette sporede koblinger][14] |
-| Bilder | Inneholder alle tilgjengelige bilder i SuperOffice Marketing. Klikk på **Legg til-** knappen for å legge til nye bilder. | [Legg til bilder][15] |
-| Blokkerte e-postadresser | Håndter returnerte e-poster og klager på søppelpost. | [Blokkerte e-postadresser][12], [søppelpost][16] |
-| Skjemaer | Inneholder alle skjemaer og oppretter nye. | [Opprette et nytt skjema][1] |
-| Skjemamaler | Inneholder alle skjemamaler. | [Arbeide med skjemamaler][18] |
-| Skjemainnsendinger | Inneholder innsendte skjemaer. | [Skjemainnsendinger][19] |
-| Flyter | Inneholder alle flyter og oppretter nye. | [Opprette ny flyt][20] |
-
 [1]: /no/marketing/forms/learn/create
 [5]: /no/marketing/mailing/learn/create/index
+[20]: /no/marketing/flows/learn/create
 [8]: /no/marketing/recipients/learn/manage-email-subscriptions
 [7]: /no/security/privacy/learn/index
 [9]: /no/security/privacy/learn/send-privacy-confirmation-email
-[12]: /no/marketing/recipients/learn/manage-bounces
-[16]: /no/marketing/recipients/learn/spam-complaints
-[13]: /no/marketing/learn/message-templates
-[14]: /no/marketing/tracked-links/learn/create-links
-[15]: /no/marketing/learn/add-images
-[18]: /no/marketing/forms/learn/form-templates
-[19]: /no/marketing/forms/learn/view-statistics
-[20]: /no/marketing/flows/learn/create
+[21]: /no/learn/basics/overview-pages
+[22]: /no/learn/getting-started/main-screen/navigator
 [26]: /no/admin/license/crm-suite#scaling
+[29]: /no/marketing/learn/work-with-marketing#navigate
+[31]: /no/marketing/learn/work-with-marketing
+[32]: /no/marketing/flows/learn/index#functional-rights
+
+[img1]: /media/loc/en/marketing/marketing-screen-overview.png
