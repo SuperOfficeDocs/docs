@@ -1,8 +1,8 @@
 ---
 title: Arbeid med Markedsføringsskjermen
-sidebarTitle: "Arbeid med Marketing"
-description: Bytt mellom områdene i Marketing, se de siste utsendelsene, skjemaene og flytene dine, opprett nye elementer, og filtrer listene.
-keywords: ['venstrepanel', 'fanen Oversikt', 'knappen Ny', 'filtrer utsendelser', 'filtrer skjemaer', 'filtrer flyter', 'mapper', 'skjemainnsendinger', 'skjul venstrepanel', 'faner']
+sidebarTitle: "Arbeid med Markedsføring"
+description: Bytt mellom områdene i Markedsføring, se de siste utsendelsene, skjemaene og flytene dine, finn, åpne og organiser dem, og opprett nye.
+keywords: ['venstrepanel', 'fanen Oversikt', 'Søk i markedsføring og utvalg', 'knappen Ny', 'filtrer utsendelser', 'filtrer skjemaer', 'filtrer flyter', 'mapper', 'skjemainnsendinger', 'Eiendeler', 'skjul venstrepanel', 'festede utsendelser', 'faner']
 author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
@@ -22,8 +22,147 @@ related:
 language: no
 ---
 
-<Note>
-Denne siden er ikke oversatt ennå. Se den [engelske versjonen][1].
-</Note>
+Markedsføringsskjermen samler utsendelsene, skjemaene, flytene og eiendelene dine på ett sted. Denne siden viser hvordan du flytter mellom dem, fortsetter med nylig arbeid, finner, åpner og organiserer elementer, og oppretter nye.
 
-[1]: /en/marketing/learn/work-with-marketing
+## Flytte mellom områdene i Markedsføring {#navigate}
+
+Navigasjonen i venstrepanelet tar deg til områdene i Markedsføring. Hvilke områder du ser, [avhenger av planen og lisensen din][7].
+
+| Ikon | Klikk på | For å åpne |
+|:-:|---|---|
+| <i class="ph ph-squares-four" aria-label="Overview icon"></i> | Oversikt | De sist oppdaterte utsendelsene, skjemaene og flytene dine. Se [Få oversikt over markedsføringsarbeidet ditt](#overview). |
+| <i class="ph ph-target" aria-label="Mailings icon"></i> | Utsendelser | Listen over utsendelser. Under den: [**Meldingsmaler**][1] og [**Blokkerte e-postadresser**][2]. Se også [Klager på søppelpost][16]. |
+| <i class="ph ph-rows" aria-label="Forms icon"></i> | Skjemaer | Listen over skjemaer. Under den: [**Skjemamaler**][3] og [**Skjemainnsendinger**][4]. |
+| <i class="ph ph-path" aria-label="Flows icon"></i> | Flyter | Listen over flyter. |
+| <i class="ph ph-image" aria-label="Assets icon"></i> | Eiendeler | Bildene. Under den: [**Bilder**][5] og [**Sporede lenker**][6]. |
+
+**Utsendelser**, **Skjemaer** og **Eiendeler** har sider under seg, som vises når du åpner området. Hvis du vil vise eller skjule sidene under et område uten å forlate siden du er på, klikker du på pilen (<i class="ph ph-caret-right" aria-label="Arrow icon"></i>) foran navnet.
+
+### Skjule venstrepanelet {#collapse}
+
+Klikk på <i class="ph ph-sidebar-simple" aria-label="Sidebar icon"></i> til høyre for tittelen **Markedsføring** for å få mer plass til hovedområdet. Venstrepanelet blir en smal stripe med ikoner. Klikk på den samme knappen for å vise panelet igjen.
+
+Stripen har ikonene for områdene i [tabellen ovenfor](#navigate). Et område med sider under seg viser en meny med disse sidene. I tillegg:
+
+* Søkeikonet (<i class="ph ph-magnifying-glass" aria-label="Search icon"></i>) øverst åpner søket.
+
+* Det siste ikonet, under linjen, viser de festede og åpne fanene dine i én meny.
+
+## Få oversikt over markedsføringsarbeidet ditt {#overview}
+
+Fanen **Oversikt** har tre kolonner: **Utsendelser (nylig oppdatert)**, **Skjemaer (nylig oppdatert)** og **Flyter (nylig oppdatert)**. Hver kolonne viser de 20 elementene som sist ble opprettet eller endret, med de nyeste først. Du ser bare kolonnene som planen og lisensen din inkluderer. Kolonnene er faste: du kan ikke legge til, fjerne eller redigere dem.
+
+![Markedsføringsskjermen med venstrepanelet og fanen Oversikt -screenshot][img1]
+
+Hvert element viser navnet, statusen, når elementet sist ble oppdatert, og hvem som eier det. Skjemaer viser også den siste innsendingen og det totale antallet innsendinger. Flyter viser når de sist ble utløst, og hvor mange deltakere de har registrert.
+
+Klikk på et element for å åpne det og se alle detaljene. Se [Åpne et element i en fane](#tabs).
+
+Slik avgrenser eller sorterer du en kolonne:
+
+* **Filtrere etter status eller eier:** Klikk på filterknappen (<i class="ph ph-funnel" aria-label="Filter"></i>) i kolonneoverskriften, velg én eller flere statuser eller eiere, og klikk på **Ferdig**. Hvis du vil finne en eier i en lang liste, klikker du på søkeknappen (<i class="ph ph-magnifying-glass" aria-label="Search"></i>) over eierne. Fjern merket i avmerkingsboksen for å fjerne et filter. Klikk på **Fjern** for å fjerne alle filtre.
+
+* **Endre sorteringsrekkefølgen:** Klikk på sorteringsknappen (<i class="ph ph-arrows-down-up" aria-label="Sort"></i>) i kolonneoverskriften.
+
+Hvilke statuser du kan filtrere på, avhenger av kolonnen:
+
+| Kolonne | Statuser |
+|---|---|
+| Utsendelser | Under arbeid, Planlagt, Sender, Ferdig, Avbrutt, For mange mottakere |
+| Skjemaer | Aktiv, Inaktiv |
+| Flyter | Kjører ikke, Pauset, Kjører |
+
+### Se nye skjemainnsendinger {#form-submissions}
+
+Et tall på **Skjemaer** viser hvor mange skjemainnsendinger du ikke har behandlet ennå. Når sidene under **Skjemaer** vises, står tallet på **Skjemainnsendinger** i stedet. Tallet forsvinner når alle innsendingene er behandlet. Se [Behandle skjemainnsendinger][8].
+
+## Finne en utsendelse, et skjema eller en flyt {#find}
+
+Du kan søke i hele Markedsføring fra venstrepanelet, eller åpne et område og filtrere listen.
+
+### Søke i hele Markedsføring {#search}
+
+Bruk søkefeltet øverst i venstrepanelet, **Søk i markedsføring og utvalg**. Det finner utsendelser, skjemaer, flyter og utvalg av utsendelser og skjemainnsendinger etter navn eller beskrivelse. Se [Finne et utvalg eller en post][9] for hvordan søket fungerer.
+
+Resultatene er gruppert etter type, med antall treff etter hver overskrift. Klikk på **Vis alle** for å se alle treffene i en gruppe.
+
+Søket finner ikke bilder, sporede lenker eller blokkerte e-postadresser. Hvis du vil finne et utvalg av firmaer, personer, prosjekter eller salg, klikker du på **Finn** i toppfeltet. Under **Finn utvalg** klikker du på **Typiske søk** og velger deretter **Utvalg av en bestemt enhet**. Se [Søke-skjermen][10].
+
+### Filtrere listen på siden Utsendelser, Skjemaer eller Flyter {#lists}
+
+Hver av disse sidene har en filterlinje over listen.
+
+![Siden Utsendelser i listevisning med filteret Status åpent -screenshot][img2]
+
+* **Finne etter navn:** Skriv i navnefeltet i begynnelsen av filterlinjen. Bare listen på denne siden filtreres.
+
+* **Filtrere:** Åpne et filter og velg én eller flere verdier. Listen viser elementene som samsvarer med alle filtrene du har angitt. Fjern merket i avmerkingsboksen for å fjerne en verdi. Klikk på **Fjern** i filteret for å fjerne alle verdiene i det filteret. Klikk på <i class="ph ph-x" aria-label="X icon"></i> på slutten av filterlinjen for å fjerne alle filtre.
+
+* **Sortere:** Velg et felt og en retning i sorteringskontrollen. Listen er sortert etter siste endring, med de nyeste først, til du endrer det.
+
+| Side | Filtre |
+|---|---|
+| Utsendelser | Eier, Eiergruppe, Status, Type, Abonnementstype, Opprettet, Sist endret |
+| Skjemaer | Eier, Eiergruppe, Status, Opprettet, Sist endret |
+| Flyter | Eier, Eiergruppe, Status, Opprettet, Sist endret |
+
+Når et filter er angitt, skjules mappene, og listen viser samsvarende elementer fra alle mappene. Hver side husker filtrene sine. Teksten i navnefeltet beholdes mens du bytter mellom sider, og fjernes når du laster inn siden på nytt eller logger på igjen.
+
+## Åpne og organisere utsendelser, skjemaer og flyter {#work}
+
+### Åpne et element i en fane {#tabs}
+
+Klikk på en utsendelse, et skjema eller en flyt for å åpne det. Det åpnes i hovedområdet og får en fane i venstrepanelet. Du fester og lukker fanene på samme måte som på de andre oversiktssidene. Se [Fest og løsne faner][14]. Når du klikker på **Lukk** i et åpent element, lukkes også fanen.
+
+Sidene og elementene du åpner i Markedsføring, vises også i [Nylig navigasjon][15] i toppfeltet.
+
+### Bytte mellom fliser og liste {#view}
+
+Nederst til høyre i listen klikker du på <i class="ph ph-squares-four" aria-label="2x2 tiles"></i> for å se elementene som miniatyrer, eller på <i class="ph ph-list" aria-label="List"></i> for å se dem som en liste.
+
+### Åpne menyen for et element {#menu}
+
+I flisvisning klikker du på <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> nederst til høyre i miniatyren. I listevisning høyreklikker du på elementet. For en utsendelse har menyen **Vis**, **Last inn og send på nytt**, **Kopier til ny utsendelse**, **Kopier til mal** og **Flytt til mappe**.
+
+### Bruke mapper {#folders}
+
+Klikk på **Legg til mappe** nederst i listen for å opprette en mappe. Bruk banen over listen for å flytte mellom mapper. Hvis du vil flytte en utsendelse til en mappe, åpner du menyen for den og velger **Flytt til mappe**.
+
+## Opprette en utsendelse, et skjema eller en flyt {#new}
+
+Markedsføringsskjermen har sin egen **Ny**-knapp, øverst til høyre i fanen **Oversikt** og på sidene **Utsendelser**, **Skjemaer** og **Flyter**. Du kan ikke opprette elementer i Markedsføring fra **Ny** i toppfeltet.
+
+* På **Utsendelser**, **Skjemaer** eller **Flyter** klikker du på **Ny** for å opprette en e-postutsendelse, et skjema eller en flyt. Hvis du vil opprette noe annet, klikker du på pilen ved siden av **Ny**.
+
+* I fanen **Oversikt** klikker du på **Ny** og velger hva du vil opprette. Når en kolonne er tom, har den også en knapp for å opprette det første elementet, for eksempel **Opprett skjema**.
+
+| Velg | For å opprette | Les mer |
+|---|---|---|
+| Utsendelse > E-post, SMS, Dokument eller Skjemasvar | En utsendelse av den typen | [Opprette ny utsendelse][11] |
+| Skjema | Et webskjema | [Opprette et nytt skjema][12] |
+| Flyt | En automatisert flyt | [Opprette en ny flyt][13] |
+| Mal | En e-post-, SMS- eller skjemamal | [Arbeide med meldingsmaler][1], [Arbeide med skjemamaler][3] |
+| Lenke | En sporet lenke | [Opprette sporet kobling][6] |
+| Bilde | Et bilde til e-postene og skjemaene dine | [Legg til bilder som skal brukes i markedsførings-e-poster][5] |
+
+Menyen viser bare det planen og lisensen din lar deg opprette.
+
+[1]: /no/marketing/learn/message-templates
+[2]: /no/marketing/recipients/learn/manage-bounces
+[16]: /no/marketing/recipients/learn/spam-complaints
+[3]: /no/marketing/forms/learn/form-templates
+[4]: /no/marketing/forms/learn/view-statistics
+[5]: /no/marketing/learn/add-images
+[6]: /no/marketing/tracked-links/learn/create-links
+[7]: /no/marketing/learn/index#requirements
+[8]: /no/marketing/forms/learn/process-submissions
+[9]: /no/learn/basics/overview-pages#search
+[10]: /no/search-options/learn/find-screen
+[11]: /no/marketing/mailing/learn/create/index
+[12]: /no/marketing/forms/learn/create
+[13]: /no/marketing/flows/learn/create
+[14]: /no/learn/basics/overview-pages#pin-unpin
+[15]: /no/learn/basics/recent-navigation
+
+[img1]: /media/loc/en/marketing/marketing-screen-overview.png
+[img2]: /media/loc/en/marketing/marketing-screen-mailings-list.png

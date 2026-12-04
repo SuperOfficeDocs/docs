@@ -1,8 +1,8 @@
 ---
 title: Arbeta med marknadsföringsskärmen
 sidebarTitle: "Arbeta med Marknadsföring"
-description: Växla mellan områdena i Marknadsföring, se dina senaste utskick, formulär och flöden, skapa nya objekt och filtrera listorna.
-keywords: ['vänsterpanel', 'fliken Översikt', 'knappen Ny', 'filtrera utskick', 'filtrera formulär', 'filtrera flöden', 'mappar', 'formulärinskick', 'dölj vänsterpanel', 'flikar']
+description: Växla mellan områdena i Marknadsföring, se dina senaste utskick, formulär och flöden, hitta, öppna och ordna dem och skapa nya.
+keywords: ['vänsterpanel', 'fliken Översikt', 'Sök i marknadsföring och urval', 'knappen Nytt', 'filtrera utskick', 'filtrera formulär', 'filtrera flöden', 'mappar', 'formulärinlämningar', 'formulärinskick', 'Tillgångar', 'dölj vänsterpanel', 'fastnålade utskick', 'flikar']
 author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
@@ -22,8 +22,147 @@ related:
 language: sv
 ---
 
-<Note>
-Den här sidan är inte översatt ännu. Läs [den engelska versionen][1].
-</Note>
+Marknadsföringsskärmen samlar dina utskick, formulär, flöden och tillgångar på ett ställe. Den här sidan visar hur du växlar mellan dem, fortsätter med det du senast arbetade med, hittar, öppnar och ordnar objekt och skapar nya.
 
-[1]: /en/marketing/learn/work-with-marketing
+## Växla mellan områdena i Marknadsföring {#navigate}
+
+Navigeringen i vänsterpanelen tar dig till områdena i Marknadsföring. Vilka områden du ser [beror på din plan och licens][7].
+
+| Ikon | Klicka på | För att öppna |
+|:-:|---|---|
+| <i class="ph ph-squares-four" aria-label="Overview icon"></i> | Översikt | Dina senast uppdaterade utskick, formulär och flöden. Se [Få en överblick över ditt marknadsföringsarbete](#overview). |
+| <i class="ph ph-target" aria-label="Mailings icon"></i> | Utskick | Listan med utskick. Under den: [**Meddelandemallar**][1] och [**Blockerade e-postadresser**][2]. Se även [Klagomål om skräppost][16]. |
+| <i class="ph ph-rows" aria-label="Forms icon"></i> | Formulär | Listan med formulär. Under den: [**Formulärmallar**][3] och [**Formulärinlämningar**][4]. |
+| <i class="ph ph-path" aria-label="Flows icon"></i> | Flöden | Listan med flöden. |
+| <i class="ph ph-image" aria-label="Assets icon"></i> | Tillgångar | Bilderna. Under den: [**Bilder**][5] och [**Spårade länkar**][6]. |
+
+**Utskick**, **Formulär** och **Tillgångar** har sidor under sig, som visas när du öppnar området. Om du vill visa eller dölja sidorna under ett område utan att lämna sidan du är på klickar du på pilen (<i class="ph ph-caret-right" aria-label="Arrow icon"></i>) framför områdets namn.
+
+### Dölj vänsterpanelen {#collapse}
+
+Om du vill få mer utrymme för huvudområdet klickar du på <i class="ph ph-sidebar-simple" aria-label="Sidebar icon"></i> till höger om rubriken **Marknadsföring**. Vänsterpanelen blir en smal remsa med ikoner. Klicka på samma knapp för att visa panelen igen.
+
+Remsan har ikonerna för de områden som visas i [tabellen ovan](#navigate). Ett område med sidor under sig visar en meny med de sidorna. Dessutom:
+
+* Sökikonen (<i class="ph ph-magnifying-glass" aria-label="Search icon"></i>) högst upp öppnar sökningen.
+
+* Den sista ikonen, under linjen, visar dina fastnålade och öppna flikar i en meny.
+
+## Få en överblick över ditt marknadsföringsarbete {#overview}
+
+Fliken **Översikt** har tre kolumner: **Utskick (nyligen uppdaterade)**, **Formulär (nyligen uppdaterade)** och **Flöden (nyligen uppdaterade)**. Varje kolumn listar de 20 objekt som skapades eller ändrades senast, med det nyaste först. Du ser bara de kolumner som ingår i din plan och licens. Kolumnerna är fasta: du kan inte lägga till, ta bort eller redigera dem.
+
+![Marknadsföringsskärmen med vänsterpanelen och fliken Översikt -screenshot][img1]
+
+Varje objekt visar namnet, statusen, när objektet senast uppdaterades och vem som äger det. Formulär visar också den senaste inlämningen och det totala antalet inlämningar. Flöden visar när de senast utlöstes och hur många deltagare de har registrerat.
+
+Klicka på ett objekt för att öppna det och se all information om det. Se [Öppna ett objekt på en flik](#tabs).
+
+Så här begränsar eller ordnar du om en kolumn:
+
+* **Filtrera efter status eller ägare:** Klicka på filterknappen (<i class="ph ph-funnel" aria-label="Filter"></i>) i kolumnrubriken, välj en eller flera statusar eller ägare och klicka på **Klar**. Om du vill hitta en ägare i en lång lista klickar du på sökknappen (<i class="ph ph-magnifying-glass" aria-label="Search"></i>) ovanför ägarna. Om du vill ta bort ett filter avmarkerar du dess kryssruta. Om du vill ta bort alla filter klickar du på **Rensa**.
+
+* **Ändra sorteringsordningen:** Klicka på sorteringsknappen (<i class="ph ph-arrows-down-up" aria-label="Sort"></i>) i kolumnrubriken.
+
+Vilka statusar du kan filtrera på beror på kolumnen:
+
+| Kolumn | Statusar |
+|---|---|
+| Utskick | Under konstruktion, Schemalagt, Skickar, Avslutat, Avbrutet, För många mottagare |
+| Formulär | Aktiv, Inaktiv |
+| Flöden | Inte körande, Pausad, Körs |
+
+### Se nya formulärinlämningar {#form-submissions}
+
+En siffra på **Formulär** visar hur många formulärinlämningar du inte har behandlat ännu. När sidorna under **Formulär** visas står siffran på **Formulärinlämningar** i stället. Siffran försvinner när alla inlämningar är behandlade. Se [Behandla formulärinlämningar][8].
+
+## Hitta ett utskick, formulär eller flöde {#find}
+
+Du kan söka i hela Marknadsföring från vänsterpanelen, eller öppna ett område och filtrera dess lista.
+
+### Sök i hela Marknadsföring {#search}
+
+Använd sökfältet högst upp i vänsterpanelen, **Sök i marknadsföring och urval**. Det hittar utskick, formulär, flöden och urval av utskick och formulärinlämningar efter namn eller beskrivning. Se [Hitta ett urval eller en post][9] för att läsa hur sökningen fungerar.
+
+Resultaten grupperas efter typ, med antalet träffar efter varje rubrik. Om du vill se alla träffar i en grupp klickar du på **Visa alla**.
+
+Sökningen hittar inte bilder, spårade länkar eller blockerade e-postadresser. Om du vill hitta ett urval av företag, kontakter, projekt eller försäljningar klickar du på **Sök** på toppraden. Under **Sök urval** klickar du på **Vanliga sökningar** och väljer sedan **Urval av en specifik posttyp**. Se [Fönstret Sök][10].
+
+### Filtrera listan på sidan Utskick, Formulär eller Flöden {#lists}
+
+Var och en av de här sidorna har ett filterverktygsfält ovanför listan.
+
+![Sidan Utskick i listvy med filtret Status öppet -screenshot][img2]
+
+* **Hitta efter namn:** Skriv i namnfältet i början av filterverktygsfältet. Endast listan på den här sidan filtreras.
+
+* **Filtrera:** Öppna ett filter och välj ett eller flera värden. Listan visar de objekt som matchar alla filter du har ställt in. Om du vill ta bort ett värde avmarkerar du dess kryssruta. Om du vill ta bort alla värden i ett filter klickar du på **Rensa** i filtret. Om du vill ta bort alla filter klickar du på <i class="ph ph-x" aria-label="X icon"></i> i slutet av filterverktygsfältet.
+
+* **Sortera:** Välj ett fält och en riktning i sorteringskontrollen. Listan sorteras efter senaste ändring, med den nyaste först, tills du ändrar det.
+
+| Sida | Filter |
+|---|---|
+| Utskick | Ägare, Ägargrupp, Status, Typ, Prenumerationstyp, Skapad, Senast ändrad |
+| Formulär | Ägare, Ägargrupp, Status, Skapad, Senast ändrad |
+| Flöden | Ägare, Ägargrupp, Status, Skapad, Senast ändrad |
+
+När ett filter är inställt döljs mapparna, och listan visar matchande objekt från alla mappar. Varje sida kommer ihåg sina filter. Texten i namnfältet behålls när du växlar mellan sidor, och rensas när du läser in sidan på nytt eller loggar in igen.
+
+## Öppna och ordna utskick, formulär och flöden {#work}
+
+### Öppna ett objekt på en flik {#tabs}
+
+Klicka på ett utskick, formulär eller flöde för att öppna det. Det öppnas i huvudområdet och får en flik i vänsterpanelen. Du nålar fast och stänger flikarna på samma sätt som på de andra översiktssidorna. Se [Nåla fast och ta bort fastnålning][14]. Om du klickar på **Stäng** i ett öppet objekt stängs också dess flik.
+
+Sidorna i Marknadsföring och de objekt du öppnar listas också i [Senaste navigering][15] på toppraden.
+
+### Växla mellan rutvy och listvy {#view}
+
+Klicka på <i class="ph ph-squares-four" aria-label="2x2 tiles"></i> i det nedre högra hörnet av listan för att se objekten som miniatyrer, eller på <i class="ph ph-list" aria-label="List"></i> för att se dem som en lista.
+
+### Öppna menyn för ett objekt {#menu}
+
+I rutvy klickar du på <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> i det nedre högra hörnet av miniatyren. I listvy högerklickar du på objektet. För ett utskick har menyn **Visa**, **Ladda om och skicka på nytt**, **Kopiera till nytt utskick**, **Kopiera till mall** och **Flytta till mapp**.
+
+### Använd mappar {#folders}
+
+Klicka på **Lägg till mapp** längst ned i listan för att skapa en mapp. Använd sökvägen ovanför listan för att växla mellan mappar. Om du vill flytta ett utskick till en mapp öppnar du dess meny och väljer **Flytta till mapp**.
+
+## Skapa ett utskick, formulär eller flöde {#new}
+
+Marknadsföringsskärmen har en egen knapp **Nytt**, i det övre högra hörnet av fliken **Översikt** och av sidorna **Utskick**, **Formulär** och **Flöden**. Du kan inte skapa objekt för Marknadsföring från **Nytt** på toppraden.
+
+* På **Utskick**, **Formulär** eller **Flöden** klickar du på **Nytt** för att skapa ett e-postutskick, ett formulär eller ett flöde. Om du vill skapa något annat klickar du på pilen bredvid **Nytt**.
+
+* På fliken **Översikt** klickar du på **Nytt** och väljer vad du vill skapa. När en kolumn är tom har den också en knapp för att skapa det första objektet, till exempel **Skapa formulär**.
+
+| Välj | För att skapa | Läs mer |
+|---|---|---|
+| Utskick > E-post, SMS, Dokument eller Formulärsvar | Ett utskick av den typen | [Skapa nytt utskick][11] |
+| Formulär | Ett webbformulär | [Skapa nytt formulär][12] |
+| Flöde | Ett automatiserat flöde | [Skapa ett nytt flöde][13] |
+| Mall | En mall för e-post, SMS eller formulär | [Arbeta med meddelandemallarna][1], [Arbeta med formulärmallar][3] |
+| Länk | En spårad länk | [Skapa spårade länkar][6] |
+| Bild | En bild för dina e-postmeddelanden och formulär | [Lägg till bilder som ska användas i marknadsföringsmeddelanden][5] |
+
+Menyn visar bara det som din plan och licens låter dig skapa.
+
+[1]: /sv/marketing/learn/message-templates
+[2]: /sv/marketing/recipients/learn/manage-bounces
+[16]: /sv/marketing/recipients/learn/spam-complaints
+[3]: /sv/marketing/forms/learn/form-templates
+[4]: /sv/marketing/forms/learn/view-statistics
+[5]: /sv/marketing/learn/add-images
+[6]: /sv/marketing/tracked-links/learn/create-links
+[7]: /sv/marketing/learn/index#requirements
+[8]: /sv/marketing/forms/learn/process-submissions
+[9]: /sv/learn/basics/overview-pages#search
+[10]: /sv/search-options/learn/find-screen
+[11]: /sv/marketing/mailing/learn/create/index
+[12]: /sv/marketing/forms/learn/create
+[13]: /sv/marketing/flows/learn/create
+[14]: /sv/learn/basics/overview-pages#pin-unpin
+[15]: /sv/learn/basics/recent-navigation
+
+[img1]: /media/loc/en/marketing/marketing-screen-overview.png
+[img2]: /media/loc/en/marketing/marketing-screen-mailings-list.png
