@@ -3,12 +3,12 @@ uid: help-sv-marketing-create-folder
 title: Så skapar du en mapp
 description: Så här skapar du en mapp i Marknadsföring
 keywords: ['lägg till mapp']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
@@ -20,9 +20,9 @@ Det är alltid en bra idé att definiera en välorganiserad mappstruktur för at
 ## Steg
 
 1. Välj en av huvudflikarna i SuperOffice Marketing.
-2. Klicka på knappen **Lägg till mapp**.
-3. Ange ett beskrivande namn för mappen i fältet **Namn**.
-4. Klicka på **OK**. Om den nya mappen inte visas i listan, välj fliken **Min ...** eller **Alla ...**.
+1. Klicka på knappen **Lägg till mapp**.
+1. Ange ett beskrivande namn för mappen i fältet **Namn**.
+1. Klicka på **OK**. Om den nya mappen inte visas i listan, välj fliken **Min ...** eller **Alla ...**.
 
 ## Undermappar
 

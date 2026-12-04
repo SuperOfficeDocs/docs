@@ -4,12 +4,12 @@ title: Een koppeling toevoegen om het bericht weer te geven in een browser
 sidebarTitle: "Weergeven in browser"
 description: Een koppeling toevoegen om het bericht weer te geven in een browser
 keywords: ['Marketing', 'koppeling', 'mailing']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
@@ -22,10 +22,10 @@ Als de ontvanger problemen heeft met het weergeven van het bericht in zijn of ha
 
 1. Ga naar de inhoud van het bericht en klik op de sectie waar u de koppeling wilt invoegen.
 
-2. Voer de tekst in of selecteer de tekst waarop de ontvanger moet klikken, bijvoorbeeld "Klik hier voor meer informatie".
+1. Voer de tekst in of selecteer de tekst waarop de ontvanger moet klikken, bijvoorbeeld "Klik hier voor meer informatie".
 
-3. Klik op de knop **Koppeling invoegen/bewerken** (<i class="ph ph-link" aria-hidden="true"></i>) op de werkbalk.
+1. Klik op de knop **Koppeling invoegen/bewerken** (<i class="ph ph-link" aria-hidden="true"></i>) op de werkbalk.
 
-4. Klik op **Speciale links** en selecteer **Link voor online weergave van bericht**.
+1. Klik op **Speciale links** en selecteer **Link voor online weergave van bericht**.
 
-5. Klik op **Opslaan**. De link wordt in het bericht ingevoegd.
+1. Klik op **Opslaan**. De link wordt in het bericht ingevoegd.

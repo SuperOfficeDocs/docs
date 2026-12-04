@@ -4,11 +4,12 @@ title: Skicka ett testmejl för e-postutskick och formulärsvar
 sidebarTitle: "Skicka testmejl"
 description: I den här guiden förklarar vi hur du skickar ett testutskick.
 keywords: ['Marknadsföring']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 language: sv
@@ -23,9 +24,9 @@ Skapa ett litet urval som består av dig och några av dina kollegor. Du kan ski
 ## Steg
 
 1. Gå till steget **Innehåll**.
-2. Klicka på knappen **Skicka test** i nedre vänstra hörnet.
-3. Ange en e-postadress. Du kan lägga till flera e-postadresser genom att använda ; som avgränsare.
-4. Klicka på **OK**. Meddelandet skickas till de angivna e-postadresserna.
+1. Klicka på knappen **Skicka test** i nedre vänstra hörnet.
+1. Ange en e-postadress. Du kan lägga till flera e-postadresser genom att använda ; som avgränsare.
+1. Klicka på **OK**. Meddelandet skickas till de angivna e-postadresserna.
 
 ## Vad bör jag testa?
 
@@ -44,9 +45,10 @@ När du testar ett utskick är det viktigt att du kontrollerar följande:
 
 När du har skickat ett testutskick måste du nollställa räknarna för länkarna i meddelandet. Annars kommer listan att inkludera de klick på länkarna som du och andra personer gjorde under testet.
 
-1. Gå till fliken **Spårade länkar**
-2. Klicka på menyknappen bredvid den aktuella länken och välj **Nollställ**. Kolumnen **Klick** sätts då på **0**. Informationen om vilka kunder som klickat på länken tas också bort.
+1. Klicka på <i class="ph ph-image" aria-hidden="true"></i> **Tillgångar** i vänsterpanelen på marknadsföringsskärmen.
+1. Klicka på **Spårade länkar**.
+1. Klicka på menyknappen bredvid den aktuella länken och välj **Nollställ**. Kolumnen **Klick** sätts då på **0**. Informationen om vilka kunder som klickat på länken tas också bort.
 
 [1]: ../../../learn/best-practices#mobile
 
-[img2]: ../../../../../media/loc/en/marketing/test-mailing.png
+[img2]: /media/loc/en/marketing/test-mailing.png

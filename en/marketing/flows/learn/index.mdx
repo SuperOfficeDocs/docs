@@ -3,9 +3,9 @@ uid: help-en-flows
 title: Marketing automation - flows
 description: Introduction to SuperOffice marketing automation and flows.
 keywords: ['flow', 'campaign', 'success criteria', 'segment']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 06.10.2026
-so_version: 12.0
+author: digitaldiina, Trude Lien Smedbråten
+date: 12.08.2026
+so_version: 12.8
 content_type: concept
 boost: 1.5
 license: marketingpremium
@@ -69,20 +69,20 @@ Marketing automation follows roughly this workflow:
 
 Flows support different ways of working. Plan and create content before the flow is set up, then connect already prepared content to a specific flow. Or, begin by setting up the flow and leave room for the emails, which will come from content writers later.
 
-## Where to find flows
+## Where to find flows {#find}
 
-SuperOffice Marketing has 1 tab pertaining to flows.
+On the Marketing screen, click <i class="ph ph-path" aria-hidden="true"></i> **Flows** in the left panel to see the list of flows. To find a flow, search for it or filter the list, for example by **Status** to see only running flows. See [Filter the list on the Mailings, Forms, or Flows page][14]. Click a flow to open it.
 
-![Marketing Flows panel -screenshot][img1]
+![The Flows page on the Marketing screen -screenshot][img1]
 
-The **Flows tab** allows you to create new flows and view previously created ones. Use the secondary row of tabs (All, Recent, Running) and the search box to explore the available flows. Double-click a flow to view details about it.
+To create a flow, click **New** on the **Flows** page. See [Create a new flow][1].
 
-Choose between list or tile **view mode** in the lower-right corner.
+To switch between tile view and list view, use the buttons in the lower-right corner of the list:
 
 | Icon | Mode | Description |
 |:-:|---|---|
-| <i class="ph ph-squares-four" aria-label="2x2 tiles"></i> | Tile (thumbnail) | Shows a thumbnail of each flow with essential data. Click <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i> to open, edit, copy, or delete the flow. |
-| <i class="ph ph-list" aria-label="List"></i> | List (archive, grid) | Shows a list of all flows with information presented in columns. You can group, filter, and customize the columns similar to columns in [section tabs][12]. Right-click to open the context menu to open, edit, copy, or delete the flow. |
+| <i class="ph ph-squares-four" aria-label="2x2 tiles"></i> | Tile | Shows a thumbnail of each flow with essential data. Click <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i> to open, edit, copy, or delete the flow. |
+| <i class="ph ph-list" aria-label="List"></i> | List | Shows the flows in columns. You can group, filter, and customize the columns as in [section tabs][12]. Right-click a flow to open, edit, copy, or delete it. |
 
 ## The View flow screen {#view}
 
@@ -125,16 +125,27 @@ It is advisable for most automated flows to set success criteria for enrolled pa
 
 ## Requirements {#req}
 
-* **Marketing Premium** license or the **Plus** plan
-* **Sales Essentials or Premium** license to create a sale
-* **Service Essentials or Premium** license to create a request
-* SMS connector - to send SMS
+<Tabs>
+<Tab title="CRM Suite">
 
-<Note>
-**CRM Suite (Plus plan):** Your plan includes a maximum of 10 active flows at any one time. Both running and paused flows count toward this limit. When you approach the limit, a warning appears in the flow header. When the limit is reached, the **Running** toggle is unavailable for inactive flows. See [Plan limits][13] for details.
-</Note>
+* The CRM Suite **Plus** or **Super** plan
+* An SMS connector, to send SMS
 
-### Functional rights
+The **Plus** plan includes a maximum of 10 active flows at any one time. Both running and paused flows count toward this limit. When you approach the limit, a warning appears in the flow header. When the limit is reached, the **Running** toggle is unavailable for inactive flows. See [Plan limits][13].
+
+</Tab>
+
+<Tab title="User-plan based licenses">
+
+* A **Marketing Premium** license
+* An SMS connector, to send SMS
+* For a flow that creates a sale: a **Sales Essentials** or **Sales Premium** license
+* For a flow that creates a request: a **Service Essentials** or **Service Premium** license
+
+</Tab>
+</Tabs>
+
+### Functional rights {#functional-rights}
 
 Access to flows and flow content is controlled by a user's role and [functional rights][11].
 
@@ -156,5 +167,6 @@ Access to flows and flow content is controlled by a user's role and [functional 
 [9]: /en/marketing/forms/learn/tutorial-contact-me
 [11]: /en/admin/user-management/role/functional-rights
 [12]: /en/learn/section-tabs/index
-[img1]: /media/loc/en/marketing/flows-panel.png
+[14]: /en/marketing/learn/work-with-marketing#lists
+[img1]: /media/loc/en/marketing/marketing-screen-flows.png
 [img2]: /media/loc/en/marketing/flow-editor-with-step-menu.png

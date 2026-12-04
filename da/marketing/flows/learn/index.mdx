@@ -1,12 +1,12 @@
 ---
 uid: help-da-flows
-title: Marketing automation - flows
-description: Introduktion til SuperOffice Marketing automatisering og flows.
-keywords: ['Marketing', 'flow', 'kundesegment', 'kunderejse', 'kommunikation']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 06.10.2026
-so_version: 12.0
-content_type: howto
+title: Marketingautomatisering - flows
+description: Introduktion til SuperOffice marketingautomatisering og flows.
+keywords: ['flow', 'kampagne', 'succeskriterier', 'segment', 'kundesegment', 'kunderejse', 'kommunikation']
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
+content_type: concept
 boost: 1.5
 license: marketingpremium
 tier: plus
@@ -39,18 +39,18 @@ Træk og slip flowdesigner er dit værktøj til at bygge disse dynamiske flows.
 
 ![Træk og slip-flowdesigner -screenshot][img2]
 
-## Use cases {#ex}
+## Eksempler på brug {#ex}
 
 * **Byde nye kunder velkommen:** Send personlige e-mails, rabatter og del din brandhistorie. Støt onboarding af nye produkter.
 * **Engagement-kampagner:** Hold aktive kunder engagerede og informerede med relevant indhold, produktopdateringer og eksklusive tilbud.
 * **Up/cross sell kampagner:** Anbefal relaterede varer baseret på købshistorik eller adfærd for at øge indtægterne.
-* **Event-tilmeldingsprocesser:** Inkluder person via SMS, webinar-påmindelser og opfølgning.
+* **Event-tilmeldingsprocesser:** Herunder kontakt via SMS, webinar-påmindelser og opfølgning.
 
 ## Hvad er et flow
 
 Et flow er en automatiseret sekvens af marketing-relaterede trin, såsom at sende en besked, opdatere deltageroplysninger eller oprette en aktivitet.
 
-En **trigger** fungerer som flowets startpunkt og definerer HVORNÅR en person foreslås som deltager i et flow. For eksempel, når en person indsender en [Person mig formular][9]. Du kan også [manuelt tilmelde SuperOffice personer][4].
+En **trigger** fungerer som flowets startpunkt og definerer HVORNÅR en person foreslås som deltager i et flow. For eksempel, når en person indsender en ["Kontakt mig"-formular][9]. Du kan også [manuelt tilmelde SuperOffice personer][4].
 
 Yderligere **filtre** anvendes derefter for at afgøre, om personen tilhører det segment, flowet målretter mod. Filtre afgør HVEM der tilføjes som deltagere. For eksempel et lead-capturing flow, der kun målretter potentielle kunder og ikke eksisterende kunder.
 
@@ -69,20 +69,20 @@ Marketing automation følger omtrent denne workflow:
 
 Flows understøtter forskellige måder at arbejde på. Planlæg og opret indhold før flowet er sat op, og forbind derefter allerede forberedt indhold til et specifikt flow. Eller, begynd med at sætte flowet op og lad plads til e-mails, som vil komme fra indholdsskribenter senere.
 
-## Hvor finder man flows
+## Hvor finder du flows {#find}
 
-SuperOffice Marketing har én fane, der vedrører flows.
+Klik på <i class="ph ph-path" aria-hidden="true"></i> **Flows** i venstrepanelet på Markedsføringsskærmen for at se listen over flows. For at finde et flow kan du søge efter det eller filtrere listen, for eksempel efter **Status** for kun at se flows, der kører. Se [Filtrer listen på siden Udsendelser, Formularer eller Flows][14]. Klik på et flow for at åbne det.
 
-![Marketing Flows panel -screenshot][img1]
+![Siden Flows på Markedsføringsskærmen -screenshot][img1]
 
-**Flows fanen** giver dig mulighed for at oprette nye flows og se tidligere oprettede. Brug den sekundære række af faner (Alle, Seneste, I gang) og søgefeltet for at udforske de tilgængelige flows. Dobbeltklik på et flow for at se detaljer om det.
+For at oprette et flow skal du klikke på **Ny** på siden **Flows**. Se [Opret et nyt flow][1].
 
-Vælg mellem liste eller flise **visningstilstand** i nederste højre hjørne.
+For at skifte mellem flisevisning og listevisning skal du bruge knapperne i nederste højre hjørne af listen:
 
 | Ikon | Tilstand | Beskrivelse |
 |:-:|---|---|
-| <i class="ph ph-squares-four" aria-label="2x2 fliser"></i> | Flise (thumbnail) | Viser et miniaturebillede af hvert flow med essentielle data. Klik på <i class="ph ph-dots-three-circle-vertical" aria-label="Opgavemenu"></i> for at åbne, redigere, kopiere eller slette flowet. |
-| <i class="ph ph-list" aria-label="Liste"></i> | Liste (arkiv, gitter) | Viser en liste over alle flows med information præsenteret i kolonner. Du kan gruppere, filtrere og tilpasse kolonnerne ligesom i [sektion faner][12]. Højreklik for at åbne kontekstmenuen for at åbne, redigere, kopiere eller slette flowet. |
+| <i class="ph ph-squares-four" aria-label="2x2 tiles"></i> | Flise | Viser et miniaturebillede af hvert flow med essentielle data. Klik på <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i> for at åbne, redigere, kopiere eller slette flowet. |
+| <i class="ph ph-list" aria-label="List"></i> | Liste | Viser flowene i kolonner. Du kan gruppere, filtrere og tilpasse kolonnerne som i [detaljefaner][12]. Højreklik på et flow for at åbne, redigere, kopiere eller slette det. |
 
 ## Vis flow-skærmen {#view}
 
@@ -99,7 +99,7 @@ Skærmen **Vis flow** består af følgende faner:
 * **Flow:** Tilbyder en skrivebeskyttet visning af flowet, der tillader brugere at få et overblik uden at pause og redigere flowet. Klik på et trin for at se detaljerne.
 * **Rapporter:** Viser diagrammer med statistikker for flowet, brugt til at overvåge dets ydeevne.
 * **Deltagere:** Præsenterer en liste over alle deltagere i flowet, der viser deres e-mailadresse, firmasaffiliation, tilmeldingsdato, nuværende status, nuværende trin, sidste afsendte, dato for sidste afsendte og status for sidste afsendte.
-* **Flowindhold:** Indeholder flow mailinger og formularer brugt af flowet.
+* **Flowindhold:** Indeholder flowudsendelser og formularer brugt af flowet.
 
 ## Succeskriterier {#success}
 
@@ -107,7 +107,7 @@ Succeskriterier etablerer parametrene for at bestemme flowets succes. For eksemp
 
 * Person opdateret
 * Salg oprettet på person eller firma
-* Aftale oprettet
+* Opfølgning oprettet
 * Sag oprettet
 * Deltager tilføjet til udvalg eller projekt
 * Formular indsendt
@@ -117,7 +117,7 @@ Ved at definere succeskriterier kan du vurdere flowets effektivitet: Opnår vi v
 
 Et succeskriterium kan indebære en ændring i en persons kategori (såsom overgang til en salgsmoden lead), mens de er engageret i flowet. Alle interaktioner med personen bidrager til denne ændring.
 
-Enhver medarbeider kan opfylde succeskriterier ved at ændre data i CRM-databasen. Flow-automation vil reagere passende, uanset hvordan succeskriterierne blev opfyldt. Uanset om data opdateres automatisk af flowet eller manuelt af en salgsrepræsentant, fungerer systemet konsistent.
+Enhver medarbejder kan opfylde succeskriterier ved at ændre data i CRM-databasen. Flow-automation vil reagere passende, uanset hvordan succeskriterierne blev opfyldt. Uanset om data opdateres automatisk af flowet eller manuelt af en salgsrepræsentant, fungerer systemet konsistent.
 
 Ved opfyldelse af et succeskriterium kan kampagnen enten stoppe eller fortsætte for deltageren. I begge tilfælde anses deltageren for at være succesfuld. Du kan bestemme, om disse succesfulde deltagere skal overgå til et mere relevant flow.
 
@@ -125,16 +125,27 @@ Det er tilrådeligt for de fleste automatiserede flows at sætte succeskriterier
 
 ## Krav {#req}
 
-* **Marketing Premium**-licens eller **Plus**-planen
-* **Sales Essentials eller Premium**-licens for at oprette et salg
-* **Service Essentials eller Premium**-licens for at oprette en sag
-* SMS connector - for at sende SMS
+<Tabs>
+<Tab title="CRM Suite">
 
-<Note>
-**CRM Suite (Plus-plan):** Din plan inkluderer maksimalt 10 aktive flows ad gangen. Både kørende og pausede flows tæller med i denne grænse. Når du nærmer dig grænsen, vises en advarsel i flowets sidehoved. Når grænsen er nået, er til/fra-knappen **I gang** ikke tilgængelig for inaktive flows. Se [Plangrænser][13] for detaljer.
-</Note>
+* CRM Suite-planen **Plus** eller **Super**
+* En SMS-connector for at sende SMS
 
-### Funktionelle rettigheder
+**Plus**-planen inkluderer maksimalt 10 aktive flows ad gangen. Både kørende og pausede flows tæller med i denne grænse. Når du nærmer dig grænsen, vises en advarsel i flowets sidehoved. Når grænsen er nået, er til/fra-knappen **I gang** ikke tilgængelig for inaktive flows. Se [Plangrænser][13].
+
+</Tab>
+
+<Tab title="Licenser baseret på brugerplaner">
+
+* En **Marketing Premium**-licens
+* En SMS-connector for at sende SMS
+* For et flow, der opretter et salg: en **Sales Essentials**- eller **Sales Premium**-licens
+* For et flow, der opretter en sag: en **Service Essentials**- eller **Service Premium**-licens
+
+</Tab>
+</Tabs>
+
+### Funktionelle rettigheder {#functional-rights}
 
 Adgang til flows og flowindhold styres af en brugers rolle og [funktionelle rettigheder][11].
 
@@ -146,6 +157,7 @@ Adgang til flows og flowindhold styres af en brugers rolle og [funktionelle rett
 | Opret/rediger flow (åbn flow-editor, gem) | X | |
 | Kør/pause/stop flow | X | |
 
+[13]: /da/admin/license/crm-suite
 [1]: /da/marketing/flows/learn/create
 [3]: /da/marketing/flows/learn/view-statistics
 [4]: /da/marketing/flows/learn/participants
@@ -155,6 +167,6 @@ Adgang til flows og flowindhold styres af en brugers rolle og [funktionelle rett
 [9]: /da/marketing/forms/learn/tutorial-contact-me
 [11]: /da/admin/user-management/role/functional-rights
 [12]: /da/learn/section-tabs/index
-[13]: /da/admin/license/crm-suite
-[img1]: /media/loc/en/marketing/flows-panel.png
+[14]: /da/marketing/learn/work-with-marketing#lists
+[img1]: /media/loc/en/marketing/marketing-screen-flows.png
 [img2]: /media/loc/en/marketing/flow-editor-with-step-menu.png

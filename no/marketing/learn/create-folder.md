@@ -3,12 +3,12 @@ uid: help-no-marketing-create-folder
 title: Hvordan opprette en mappe
 description: Slik oppretter du en mappe i Markedsføring
 keywords: ['legg til mappe']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
@@ -21,11 +21,11 @@ Det er alltid en god idé å definere en godt organisert mappestruktur for å f�
 
 1. Velg en av hovedfanene i SuperOffice Marketing.
 
-2. Klikk på knappen **Legg til mappe**.
+1. Klikk på knappen **Legg til mappe**.
 
-3. Angi et beskrivende mappenavn i feltet **Navn**.
+1. Angi et beskrivende mappenavn i feltet **Navn**.
 
-4. Klikk på **OK**. Hvis den nye mappen ikke vises i listen, velg enten **Mine ...** eller **Alle ...**-fanen.
+1. Klikk på **OK**. Hvis den nye mappen ikke vises i listen, velg enten **Mine ...** eller **Alle ...**-fanen.
 
 ## Undermapper
 

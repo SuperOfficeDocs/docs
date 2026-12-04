@@ -4,9 +4,9 @@ title: Uw Google Analytics-tag toevoegen aan een mailing
 sidebarTitle: "Google Analytics-tag"
 description: In deze handleiding leert u hoe u uw bezoekers kunt volgen.
 keywords: ['Marketing', 'koppelingen', 'Google Analytics', 'mailing', 'volgen']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -29,14 +29,14 @@ Als u de [functie Google Analytics][2] wilt gebruiken, heeft u een Google Analyt
 
     ![Vink het vakje voor Google Analytics aan en traceer alle koppelingen -screenshot][img1]
 
-2. **Google Analytics traceren:** "E-mail" is vooraf ingesteld als medium, zodat gevolgde e-mails vanuit SuperOffice CRM worden weergegeven onder **E-mail** in Google Channel-rapporten.
+1. **Google Analytics traceren:** "E-mail" is vooraf ingesteld als medium, zodat gevolgde e-mails vanuit SuperOffice CRM worden weergegeven onder **E-mail** in Google Channel-rapporten.
 
-3. **Bron en campagne:** Identificeer een specifieke mailing door de velden **Bron** en **Campagne** in te vullen.
+1. **Bron en campagne:** Identificeer een specifieke mailing door de velden **Bron** en **Campagne** in te vullen.
 
     * Het **Bron**-veld kan verschillende E-marketingabonnementen bevatten, zoals Maandelijkse nieuwsbrief of Promotiemailing.
     * Het **Campagne**-veld kan campagnenamen bevatten zoals Kerstverkoopcampagne of Herfstverkoopcampagne.
 
-4. **Volg de mailingwizard:** Nadat u de volgdetails hebt ingesteld, gaat u verder met de wizard. Kies uw sjabloon, voeg inhoud toe, voeg ontvangers toe en verzend de mailing.
+1. **Volg de mailingwizard:** Nadat u de volgdetails hebt ingesteld, gaat u verder met de wizard. Kies uw sjabloon, voeg inhoud toe, voeg ontvangers toe en verzend de mailing.
 
     * Alle koppelingen die u in de derde stap (Inhoud) toevoegt, worden automatisch bijgehouden.
 
@@ -45,4 +45,4 @@ Zodra uw ontvangers op de koppelingen naar uw website klikken, kunt u hun bezoek
 [1]: ../../mailing/learn/create/tutorial-email-mailing
 [2]: ./index#google
 
-[img1]: ../../../../media/loc/en/marketing/google-analytics-tag.png
+[img1]: /media/loc/en/marketing/google-analytics-tag.png

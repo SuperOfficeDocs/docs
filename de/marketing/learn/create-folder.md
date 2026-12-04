@@ -3,12 +3,12 @@ uid: help-de-marketing-create-folder
 title: Wie man einen Ordner erstellt
 description: Wie man einen Ordner in Marketing erstellt
 keywords: ['Ordner', 'Unterordner', 'Ordner hinzufügen']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
@@ -21,11 +21,11 @@ Eine gut organisierte Ordnerhierarchie ist empfehlenswert, um Kampagnen, Formula
 
 1. Wählen Sie eine der Hauptregisterkarten in SuperOffice Marketing.
 
-2. Klicken Sie auf die Schaltfläche **Ordner hinzufügen**.
+1. Klicken Sie auf die Schaltfläche **Ordner hinzufügen**.
 
-3. Geben Sie einen aussagekräftigen Namen für den Ordner im Feld **Name** ein.
+1. Geben Sie einen aussagekräftigen Namen für den Ordner im Feld **Name** ein.
 
-4. Klicken Sie auf **OK**. Wenn der Ordner nicht in der Liste erscheint, klicken Sie auf die Schaltfläche **Meine ...** oder **Alle ...**.
+1. Klicken Sie auf **OK**. Wenn der Ordner nicht in der Liste erscheint, klicken Sie auf die Schaltfläche **Meine ...** oder **Alle ...**.
 
 ## Unterordner
 

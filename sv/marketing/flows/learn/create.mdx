@@ -3,9 +3,9 @@ uid: help-sv-flow-create
 title: Skapa ett nytt flöde
 description: Hur man skapar ett nytt flöde och definierar flödesinställningar i SuperOffice Marketing
 keywords: ['flöde', 'Flödesredigerare', 'flödesfält', 'trigger', 'flödeskontroll', 'exkluderingslista', 'prenumerationstyp', 'tidsram', 'framgångskriterier', 'väntetid', 'vänta på åtgärd', 'flödesschem', 'kontaktfilter']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 09.26.2025
-so_version: 11.3
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -18,15 +18,19 @@ related:
   - Definiera flödets åtgärder: /sv/marketing/flows/learn/define-flow-actions
   - Dela flöde: /sv/marketing/flows/learn/split
   - Starta flöde: /sv/marketing/flows/learn/run-pause-end
+  - Skapa en mapp för flödet: /sv/marketing/learn/create-folder
 language: sv
 ---
 
 ## Steg
 
-1. Välj **Marknadsföring** i Navigatorn.
-1. Gå till fliken **Flöden**.
-1. Om det behövs, klicka på **Lägg till mapp** för att [skapa en mapp för flödet][8].
-1. Klicka på knappen **Flöde** under **Skapa nytt** på höger sida av skärmen.
+1. Välj **Marknadsföring** i navigatorn.
+1. Klicka på <i class="ph ph-path" aria-hidden="true"></i> **Flöden** i vänsterpanelen.
+
+    Du kan också börja från knappen **Nytt** på fliken **Översikt** eller på någon annan sida på marknadsföringsskärmen.
+
+1. Klicka på pilen på knappen **Nytt** längst upp till höger.
+1. Välj **Flöde**.
 1. I dialogrutan **Flödesredigerare**, ange ett kort, beskrivande **Namn**.
 1. [Fyll i fälten](#fields) enligt beskrivningen nedan. Kom ihåg att klicka på **Spara** regelbundet för att spara ditt arbete. Flödet sparas inte automatiskt.
 1. [Definiera flödets triggers och filter.](#trigger)
@@ -199,13 +203,13 @@ Använd ett åtgärdsbaserat väntesteg för att vänta på att deltagaren ska g
 
 1. Dra rutan **Vänta på åtgärd** från stegmenyn och släpp den i en tillgänglig plats i flödesschemat.
 
-2. Klicka på **Lägg till åtgärd** och välj vilken åtgärd att vänta på.
+1. Klicka på **Lägg till åtgärd** och välj vilken åtgärd att vänta på.
 
-3. Från listan, välj namnet på länken eller formuläret att vänta på.
+1. Från listan, välj namnet på länken eller formuläret att vänta på.
 
-4. Ange hur länge du är villig att vänta på någon åtgärd (en timeout). Standard maximal väntetid är 7 dagar. Om du avmarkerar denna inställning, kommer deltagare som inte svarar att vara fast vid detta steg på obestämd tid.
+1. Ange hur länge du är villig att vänta på någon åtgärd (en timeout). Standard maximal väntetid är 7 dagar. Om du avmarkerar denna inställning, kommer deltagare som inte svarar att vara fast vid detta steg på obestämd tid.
 
-5. Välj eventuellt **Avsluta flöde om inga åtgärder vidtas inom maximal väntetid**. Deltagare som inte svarar kommer att lämna flödet med status *Bortfall*. Du kan välja att flytta dem till ett annat flöde och/eller lägga till dem i ett statisk urval.
+1. Välj eventuellt **Avsluta flöde om inga åtgärder vidtas inom maximal väntetid**. Deltagare som inte svarar kommer att lämna flödet med status *Bortfall*. Du kan välja att flytta dem till ett annat flöde och/eller lägga till dem i ett statisk urval.
 
 ![Flödessteg vänta på åtgärd -screenshot][img8]
 
@@ -224,15 +228,14 @@ Efter att ha designat ett flöde och sparat det, stängs **Flödesredigeraren** 
 [10]: ./define-flow-actions#internal
 [7]: ./index#success
 [9]: ./step-settings
-[8]: ../../learn/create-folder
 [12]: ../../mailing/admin/add-domain
 [13]: ../../../search-options/learn/search-criteria
 [14]: ../../../search-options/selection/learn/index
-[img1]: ../../../../media/loc/en/marketing/flow-settings.png
-[img2]: ../../../../media/loc/en/marketing/flow-email-settings.png
-[img3]: ../../../../media/loc/en/marketing/flow-success-form-submission.png
-[img4]: ../../../../media/loc/en/marketing/flow-steps-initial.png
-[img5]: ../../../../media/loc/en/marketing/trigger-form-submitted.png
-[img6]: ../../../../media/loc/en/marketing/flow-trigger-filter-contact.png
-[img7]: ../../../../media/loc/en/marketing/flow-wait-time.png
-[img8]: ../../../../media/loc/en/marketing/flow-wait-action.png
+[img1]: /media/loc/en/marketing/flow-settings.png
+[img2]: /media/loc/en/marketing/flow-email-settings.png
+[img3]: /media/loc/en/marketing/flow-success-form-submission.png
+[img4]: /media/loc/en/marketing/flow-steps-initial.png
+[img5]: /media/loc/en/marketing/trigger-form-submitted.png
+[img6]: /media/loc/en/marketing/flow-trigger-filter-contact.png
+[img7]: /media/loc/en/marketing/flow-wait-time.png
+[img8]: /media/loc/en/marketing/flow-wait-action.png

@@ -10,23 +10,21 @@ The Confirm screen will give you a summary of the previous steps you have taken 
 
 ### Send the mailing now
 
-Click **Send now** to send the mailing immediately. The workflow closes and you are returned to the **Mailings** tab.
-
-Click the mailing in the list to view sending status and statistics. [How to track the mailing and view statistics][1159].
+Click **Send now** to send the mailing immediately. The workflow closes, and the mailing opens. The **Summary** tab shows the sending progress. [How to track the mailing and view statistics][1159].
 
 ### Schedule to send
 
 To not overload your servers during working hours, it would be a good idea to choose a time during the evening. This option is not available for mailings that have already started, temporarily stopped or have finished.
 
 1. Click **Schedule**.
-2. Under **Schedule to send at**, select one of the following options:
+1. Under **Schedule to send at**, select one of the following options:
     * Click the **Choose date** icon (<i class="ph ph-calendar-blank" aria-hidden="true"></i>), and select the date and time the mailing is to start.
     * Click **Set to now** to insert today's date and the time.
-3. Click **OK**. The workflow closes and you are returned to the **Mailings** tab.
+1. Click **OK**. The workflow closes, and the mailing opens.
 
 ### What happens now?
 
-You can click the mailing in the list to [view sending status and statistics][1159].
+In the mailing that opens, you can [view sending status and statistics][1159].
 
 To stop the mailing or start a planned mailing ahead of schedule, click the **Stop** or **Start** button respectively.
 

@@ -2,10 +2,10 @@
 uid: help-no-flows
 title: Markedsføringsautomatisering - flyter
 description: Introduksjon til markedsføringsautomatisering og flyter.
-keywords: ['flyt', 'markedsføringsautomatisering', 'kampanje', 'suksesskriterie', 'segment']
-author: Bergfrid Dias
-date: 06.10.2026
-so_version: 12.0
+keywords: ['flyt', 'kampanje', 'suksesskriterium', 'segment']
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: concept
 boost: 1.5
 license: marketingpremium
@@ -50,7 +50,7 @@ Dra-og-slipp-flytdesigneren er ditt verktøy for å bygge disse dynamiske flyten
 
 En flyt er en automatisert sekvens av markedsføringsrelaterte trinn, som å sende en melding, oppdatere deltakerinformasjon eller opprette en aktivitet.
 
-En **trigger** fungerer som startpunktet for flyten, og definerer NÅR en person foreslås som deltaker i en flyt. For eksempel når en person sender inn et [kontaktskjema][9]. Du kan også [manuelt registrere SuperOffice-kontakter][4].
+En **trigger** fungerer som startpunktet for flyten, og definerer NÅR en person foreslås som deltaker i en flyt. For eksempel når en person sender inn et [kontaktskjema][9]. Du kan også [registrere SuperOffice-personer manuelt][4].
 
 Deretter anvendes ytterligere **filtre** for å avgjøre om den personen tilhører segmentet flyten retter seg mot. Filtre bestemmer HVEM som legges til som deltakere. For eksempel en salgsmulighetsflyt som kun retter seg mot potensielle kunder og ikke eksisterende kunder.
 
@@ -69,20 +69,20 @@ Markedsføringsautomatisering følger omtrent denne arbeidsflyten:
 
 Flyter støtter forskjellige måter å arbeide på. Planlegg og lag innhold før flyten settes opp, og koble deretter ferdig forberedt innhold til en spesifikk flyt. Eller begynn med å sette opp flyten og la det være rom for e-postene, som vil komme fra innholdsforfattere senere.
 
-## Hvor finner du flyter
+## Hvor finner du flyter {#find}
 
-SuperOffice Marketing har én fane som gjelder flyter.
+Klikk på <i class="ph ph-path" aria-hidden="true"></i> **Flyter** i venstrepanelet på Markedsføringsskjermen for å se listen over flyter. Du finner en flyt ved å søke etter den eller filtrere listen, for eksempel etter **Status** for å se bare flyter som kjører. Se [Filtrere listen på siden Utsendelser, Skjemaer eller Flyter][14]. Klikk på en flyt for å åpne den.
 
-![Markedsføringsflyter-panel -screenshot][img1]
+![Siden Flyter på Markedsføringsskjermen -screenshot][img1]
 
-**Flyter-fanen** lar deg opprette nye flyter og se tidligere opprettede flyter. Bruk den sekundære raden med faner (Alle, Nylig, Kjører) og søkeboksen for å utforske de tilgjengelige flytene. Dobbeltklikk på en flyt for å se detaljer om den.
+Klikk på **Ny** på siden **Flyter** for å opprette en flyt. Se [Opprette en ny flyt][1].
 
-Velg **visningsmodus** i nedre høyre hjørne.
+Bruk knappene nederst til høyre i listen for å bytte mellom flisvisning og listevisning:
 
 | Ikon | Modus | Beskrivelse |
 |:-:|---|---|
-| <i class="ph ph-squares-four" aria-hidden="true"></i> | Flis (miniatyrbilde) | Viser en miniatyr av hver flyt med essensielle data. Klikk på <i class="ph ph-dots-three-circle-vertical" aria-label="Oppgavemeny"></i> for å åpne, redigere, kopiere eller slette flyten. |
-| <i class="ph ph-list" aria-hidden="true"></i> | Liste (arkiv, rutenett) | Viser en liste av alle flyter med informasjon presentert i kolonner. Du kan gruppere, filtrere og tilpasse kolonnene på samme måte som kolonner i [detaljkort][12]. Høyreklikk for å åpne kontekstmenyen for å åpne, redigere, kopiere eller slette flyten. |
+| <i class="ph ph-squares-four" aria-label="2x2 tiles"></i> | Flis | Viser en miniatyr av hver flyt med essensielle data. Klikk på <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i> for å åpne, redigere, kopiere eller slette flyten. |
+| <i class="ph ph-list" aria-label="List"></i> | Liste | Viser flytene i kolonner. Du kan gruppere, filtrere og tilpasse kolonnene som i [detaljkort][12]. Høyreklikk på en flyt for å åpne, redigere, kopiere eller slette den. |
 
 ## Skjermbildet Vis flyt {#view}
 
@@ -93,7 +93,7 @@ Velg **visningsmodus** i nedre høyre hjørne.
 | Kjører | Veksle denne skyveknappen for å starte eller pause flyten. |
 | Rediger | Åpner flyten i redigeringsmodus. |
 
-**Vis flyt**-skjermen består av følgende faner:
+Skjermbildet **Vis flyt** består av følgende faner:
 
 * **Oversikt:** Gir grunnleggende informasjon om flyten og forskjellige statistikker.
 * **Flyt:** Tilbyr en skrivebeskyttet visning av flyten, slik at du kan få en oversikt uten å pause og redigere flyten. Klikk på et trinn for å se detaljene.
@@ -107,7 +107,7 @@ Suksesskriterier etablerer parametrene for å bestemme suksessen til en flyt. Fo
 
 * Person oppdatert
 * Salg opprettet på person eller firma
-* Avtale opprettet
+* Oppfølging opprettet
 * Sak opprettet
 * Deltaker lagt til utvalg eller prosjekt
 * Skjema innsendt
@@ -125,16 +125,27 @@ Det er tilrådelig for de fleste automatiserte flyter å sette suksesskriterier 
 
 ## Krav {#req}
 
-* **Marketing Premium**-lisens eller **Plus**-planen
-* **Sales Essentials eller Premium**-lisens for å opprette et salg
-* **Service Essentials eller Premium**-lisens for å opprette en sak
-* SMS-modul - for å sende SMS
+<Tabs>
+<Tab title="CRM Suite">
 
-<Note>
-**CRM Suite (Plus-plan):** Planen din inkluderer maksimalt 10 aktive flyter om gangen. Både kjørende og pauserte flyter teller mot denne grensen. Når du nærmer deg grensen, vises en advarsel i flytens overskrift. Når grensen er nådd, er bryteren **Kjører** ikke tilgjengelig for inaktive flyter. Se [Plangrenser][13] for detaljer.
-</Note>
+* CRM Suite-planen **Plus** eller **Super**
+* En SMS-kobling, for å sende SMS
 
-### Funksjonelle rettigheter
+**Plus**-planen inkluderer maksimalt 10 aktive flyter om gangen. Både kjørende og pauserte flyter teller mot denne grensen. Når du nærmer deg grensen, vises en advarsel i flytens overskrift. Når grensen er nådd, er bryteren **Kjører** ikke tilgjengelig for inaktive flyter. Se [Plangrenser][13].
+
+</Tab>
+
+<Tab title="Brukerplanbaserte lisenser">
+
+* En **Marketing Premium**-lisens
+* En SMS-kobling, for å sende SMS
+* For en flyt som oppretter et salg: en **Sales Essentials**- eller **Sales Premium**-lisens
+* For en flyt som oppretter en sak: en **Service Essentials**- eller **Service Premium**-lisens
+
+</Tab>
+</Tabs>
+
+### Funksjonelle rettigheter {#functional-rights}
 
 Tilgang til flyter og flytinnhold kontrolleres av en brukers rolle og [funksjonelle rettigheter][11].
 
@@ -146,6 +157,7 @@ Tilgang til flyter og flytinnhold kontrolleres av en brukers rolle og [funksjone
 | Opprette/redigere flyt (åpne dialogvindu for å redigere flyt, lagre) | X | |
 | Kjøre/pause/avslutte flyt | X | |
 
+[13]: /no/admin/license/crm-suite
 [1]: /no/marketing/flows/learn/create
 [3]: /no/marketing/flows/learn/view-statistics
 [4]: /no/marketing/flows/learn/participants
@@ -155,6 +167,6 @@ Tilgang til flyter og flytinnhold kontrolleres av en brukers rolle og [funksjone
 [9]: /no/marketing/forms/learn/tutorial-contact-me
 [11]: /no/admin/user-management/role/functional-rights
 [12]: /no/learn/section-tabs/index
-[13]: /no/admin/license/crm-suite
-[img1]: /media/loc/en/marketing/flows-panel.png
+[14]: /no/marketing/learn/work-with-marketing#lists
+[img1]: /media/loc/en/marketing/marketing-screen-flows.png
 [img2]: /media/loc/en/marketing/flow-editor-with-step-menu.png

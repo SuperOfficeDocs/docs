@@ -10,23 +10,21 @@ På Bekreft-bildet finner du et sammendrag av trinnene du har gjennomført så l
 
 ### Sende utsendelsen nå
 
-Klikk på **Send nå** for å sende utsendelsen med det samme. Arbeidsflyten lukkes, og du returneres til fanen **Utsendelser**.
-
-Klikk på utsendelsen i listen for å vise sendestatus og statistikk. [Slik sporer du utsendelsen og viser statistikk][1627].
+Klikk på **Send nå** for å sende utsendelsen med det samme. Arbeidsflyten lukkes, og utsendelsen åpnes. Fanen **Sammendrag** viser hvor langt sendingen har kommet. [Slik sporer du utsendelsen og viser statistikk][1627].
 
 ### Planlegge utsendelse
 
 For ikke å overbelaste serverne i arbeidstiden kan det være hensiktsmessig å velge et tidspunkt på kvelden. Dette alternativet er ikke tilgjengelig for utsendelser som allerede er startet, midlertidig stoppet eller ferdige.
 
 1. Klikk på **Planlegg**.
-2. Under **Planlegg utsendelse** velger du et av følgende alternativer:
+1. Under **Planlegg utsendelse** velger du et av følgende alternativer:
     * Klikk på **Velg dato**-ikonet (<i class="ph ph-calendar-blank" aria-hidden="true"></i>), og velg datoen og klokkeslettet da utsendelsen skal starte.
     * Klikk på **Sett til nå** for å sette inn dagens dato og gjeldende klokkeslett.
-3. Klikk på **OK**. Arbeidsflyten lukkes, og du returneres til fanen **Utsendelser**.
+1. Klikk på **OK**. Arbeidsflyten lukkes, og utsendelsen åpnes.
 
 ### Hva skjer nå?
 
-Du kan klikke på utsendelsen i listen for å [vise sendestatus og statistikk][1627].
+I utsendelsen som åpnes, kan du [vise sendestatus og statistikk][1627].
 
 Hvis du vil stoppe utsendelsen eller starte en planlagt utsendelse før planen, klikker du på henholdsvis **Stopp**- eller **Start**-knappen.
 
