@@ -24,7 +24,7 @@ Det finns två sätt att skicka ditt utskick på nytt.
 
 Klicka på <i class="ph ph-target" aria-hidden="true"></i> **Utskick** i vänsterpanelen på marknadsföringsskärmen. Hitta det utskick du vill skicka på nytt genom att söka efter det eller genom att [filtrera listan][2].
 
-Öppna [menyn][2] för utskicket och välj **Ladda igen och skicka på nytt**.
+Öppna [menyn][9] för utskicket och välj **Ladda igen och skicka på nytt**.
 
 ![Med menyknappen kan du skicka om utskicket från din mapp -screenshot][img1]
 
@@ -52,6 +52,7 @@ SuperOffice Marknadsföring skickar nu ditt utskick till alla valda mottagare.
 
 [1]: ../../recipients/learn/manage-bounces
 [2]: /sv/marketing/learn/work-with-marketing#lists
+[9]: /sv/marketing/learn/work-with-marketing#menu
 
 [img1]: /media/loc/en/marketing/reload-resend.png
 [img2]: /media/loc/en/marketing/filter-recipients.png

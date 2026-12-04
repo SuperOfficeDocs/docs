@@ -24,7 +24,7 @@ Der er to måder, du kan sende din mail på igen.
 
 Klik på <i class="ph ph-target" aria-hidden="true"></i> **Udsendelser** i venstrepanelet på Markedsføringsskærmen. Find den mail, du vil genudsende, ved at søge efter den eller ved at [filtrere listen][2].
 
-Åbn [menuen][2] for udsendelsen og vælg **Genindlæs og genudsend**.
+Åbn [menuen][9] for udsendelsen og vælg **Genindlæs og genudsend**.
 
 ![Med menuknappen kan du genudsende mailen fra din mappe -screenshot][img1]
 
@@ -52,6 +52,7 @@ SuperOffice Marketing sender nu din mail til alle de udvalgte modtagere.
 
 [1]: ../../recipients/learn/manage-bounces
 [2]: /da/marketing/learn/work-with-marketing#lists
+[9]: /da/marketing/learn/work-with-marketing#menu
 
 [img1]: /media/loc/en/marketing/reload-resend.png
 [img2]: /media/loc/en/marketing/filter-recipients.png

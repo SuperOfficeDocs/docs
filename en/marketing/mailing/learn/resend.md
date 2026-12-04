@@ -24,7 +24,7 @@ There are two ways you can resend your mailing.
 
 On the Marketing screen, click <i class="ph ph-target" aria-hidden="true"></i> **Mailings** in the left panel. Find the mailing you want to resend by searching for it or by [filtering the list][2].
 
-Open the [menu][2] for the mailing, and select **Reload and resend**.
+Open the [menu][9] for the mailing, and select **Reload and resend**.
 
 ![The menu button lets you resend the mailing from your folder -screenshot][img1]
 
@@ -52,6 +52,7 @@ SuperOffice Marketing will now send your mailing to all the selected recipients.
 
 [1]: ../../recipients/learn/manage-bounces
 [2]: ../../learn/work-with-marketing#lists
+[9]: ../../learn/work-with-marketing#menu
 
 [img1]: /media/loc/en/marketing/reload-resend.png
 [img2]: /media/loc/en/marketing/filter-recipients.png

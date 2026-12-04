@@ -24,7 +24,7 @@ Det er to måter du kan sende utsendelsen på nytt på.
 
 Klikk på <i class="ph ph-target" aria-hidden="true"></i> **Utsendelser** i venstrepanelet på Markedsføringsskjermen. Finn utsendelsen du vil sende på nytt ved å søke etter den, eller ved å [filtrere listen][2].
 
-Åpne [menyen][2] for utsendelsen, og velg **Last inn og send på nytt**.
+Åpne [menyen][9] for utsendelsen, og velg **Last inn og send på nytt**.
 
 ![Du kan bruke menyknappen til å sende utsendelsen fra mappen på nytt -screenshot][img1]
 
@@ -52,6 +52,7 @@ SuperOffice Marketing vil nå sende utsendelsen din til alle de valgte mottakern
 
 [1]: ../../recipients/learn/manage-bounces
 [2]: /no/marketing/learn/work-with-marketing#lists
+[9]: /no/marketing/learn/work-with-marketing#menu
 
 [img1]: /media/loc/en/marketing/reload-resend.png
 [img2]: /media/loc/en/marketing/filter-recipients.png
