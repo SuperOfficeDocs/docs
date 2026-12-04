@@ -2,11 +2,11 @@
 uid: help-sv-flows
 title: Marknadsföringsautomatisering - flöden
 description: Introduktion till SuperOffice marknadsföringsautomatisering och flöden.
-keywords: ['flöde', 'marknadsföringsautomatisering', 'kundsegment', 'kundresa', 'kampanj', 'framgångskriterier', 'segmentera', 'flödespanel', 'Marketing premium', 'flödesadministratör']
+keywords: ['flöde', 'kampanj', 'framgångskriterier', 'segment', 'kundsegment', 'kundresa', 'segmentera', 'Marketing Premium', 'flödesadministratör']
 author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
-content_type: howto
+content_type: concept
 boost: 1.5
 license: marketingpremium
 tier: plus
@@ -16,7 +16,7 @@ audience: person
 audience_tooltip: SuperOffice Marketing
 related:
   - Skapa flöde: /sv/marketing/flows/learn/create
-  - Hur man kör, pausar och avslutar ett flöde: /sv/marketing/flows/learn/run-pause-end
+  - Hur du kör, pausar och avslutar ett flöde: /sv/marketing/flows/learn/run-pause-end
   - Visa statistik: /sv/marketing/flows/learn/view-statistics
 language: sv
 ---
@@ -39,7 +39,7 @@ Dra och släpp-flödesredigeraren är ditt verktyg för att bygga dessa dynamisk
 
 ![Dra och släpp-flödesredigeraren -screenshot][img2]
 
-## Use cases {#ex}
+## Användningsfall {#ex}
 
 * **Välkomna nya kunder:** Skicka personliga e-postmeddelanden, rabatter och dela din varumärkesberättelse. Stöd onboarding av nya produkter.
 * **Engagemangskampanjer:** Håll aktiva kunder engagerade och informerade med relevant innehåll, produktuppdateringar och exklusiva erbjudanden.
@@ -69,22 +69,28 @@ Marknadsföringsautomatisering följer ungefär detta arbetsflöde:
 
 Flöden stöder olika arbetsmetoder. Planera och skapa innehåll innan flödet sätts upp och koppla sedan redan förberett innehåll till ett specifikt flöde. Eller, börja med att ställa in flödet och lämna utrymme för e-postmeddelanden, som innehållsförfattarna kommer att skapa senare.
 
-## Var hittar man flöden
+## Var du hittar flöden {#find}
 
-SuperOffice Marketing har en flik som rör flöden.
+På marknadsföringsskärmen klickar du på <i class="ph ph-path" aria-hidden="true"></i> **Flöden** i vänsterpanelen för att se listan med flöden. Om du vill hitta ett flöde söker du efter det eller filtrerar listan, till exempel efter **Status** för att bara se flöden som körs. Se [Hitta och filtrera utskick, formulär och flöden][14]. Klicka på ett flöde för att öppna det.
 
-![Flödespanel för marknadsföring -screenshot][img1]
+{/*
 
-Fliken **Flöden** låter dig skapa nya flöden och visa tidigare skapade. Använd den sekundära raden med flikar (Alla, Senaste, Körs) och sökrutan för att utforska tillgängliga flöden. Dubbelklicka på ett flöde för att se detaljer om det.
+Screenshot to take: The Flows page on the Marketing screen
 
-Välj mellan lista eller tiles **vy-läge** i det nedre högra hörnet.
+![The Flows page on the Marketing screen -screenshot](/media/loc/en/marketing/marketing-screen-flows.png)
+
+*/}
+
+Om du vill skapa ett flöde klickar du på **Nytt** på sidan **Flöden**. Se [Skapa ett nytt flöde][1].
+
+Om du vill växla mellan rutvy och listvy använder du knapparna i det nedre högra hörnet av listan:
 
 | Ikon | Läge | Beskrivning |
 |:-:|---|---|
-| <i class="ph ph-squares-four" aria-hidden="true"></i> | Tile (miniatyr) | Visar en miniatyr av varje flöde med viktig data. Klicka på <i class="ph ph-dots-three-circle-vertical" aria-label="Uppgiftsmeny"></i> för att öppna, redigera, kopiera eller radera flödet. |
-| <i class="ph ph-list" aria-hidden="true"></i> | Lista (arkiv, rutnät) | Visar en lista över alla flöden med information presenterad i kolumner. Du kan gruppera, filtrera och anpassa kolumnerna liknande kolumner i [detaljkorten][12]. Högerklicka för att öppna snabbmenyn för att öppna, redigera, kopiera eller radera flödet. |
+| <i class="ph ph-squares-four" aria-label="2x2 tiles"></i> | Rutvy | Visar en miniatyr av varje flöde med viktig data. Klicka på <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i> för att öppna, redigera, kopiera eller radera flödet. |
+| <i class="ph ph-list" aria-label="List"></i> | Listvy | Visar flödena i kolumner. Du kan gruppera, filtrera och anpassa kolumnerna som i [detaljkort][12]. Högerklicka på ett flöde för att öppna, redigera, kopiera eller radera det. |
 
-## Skärmen Flöde {#view}
+## Skärmen Visa flöde {#view}
 
 Överst kan du se flödets namn och dess plats i mappstrukturen. Du har följande alternativ:
 
@@ -93,7 +99,7 @@ Välj mellan lista eller tiles **vy-läge** i det nedre högra hörnet.
 | Körs | Växla denna reglageknapp för att starta eller pausa flödet. |
 | Redigera | Öppnar flödet i redigeringsläge. |
 
-Skärmen **Flöde** består av följande flikar:
+Skärmen **Visa flöde** består av följande flikar:
 
 * **Sammanfattning:** Ger grundläggande information om flödet och olika statistik.
 * **Flöde:** Erbjuder en skrivskyddad vy av flödet, vilket gör det möjligt för användare att få en översikt utan att pausa och redigera flödet. Klicka på ett steg för att visa detaljerna.
@@ -107,32 +113,43 @@ Framgångskriterier fastställer parametrarna för att bestämma framgången fö
 
 * Kontakt uppdaterad
 * Försäljning skapad på kontakt eller företag
-* Bokning skapad
+* Uppföljning skapad
 * Ärende skapat
 * Deltagare tillagd i urval eller projekt
 * Formulär inskickat
 * Länk klickad
 
-Genom att definiera framgångskriterier kan du bedöma flödets effektivitet: Uppnår vi våra mål medan kontakten förblir engagerad i flödet? Framgångsfrekvensen representerar procentandelen av registrerade deltagare i flödet som slutför det med framgångskriterierna uppfyllda.
+Genom att definiera framgångskriterier kan du bedöma flödets effektivitet: Uppnår vi våra mål medan kontakten förblir engagerad i flödet? **Framgångsfrekvensen** representerar procentandelen av registrerade deltagare i flödet som slutför det med framgångskriterierna uppfyllda.
 
 Ett framgångskriterium kan innebära en förändring i en kontakts kategori (till exempel att övergå till ett försäljningsklart lead) medan de är engagerade i flödet. Alla interaktioner med kontakten bidrar till denna förändring.
 
 Vilken medarbetare som helst kan uppfylla framgångskriterier genom att ändra data i CRM-databasen. Flödesautomatiseringen kommer att reagera på lämpligt sätt, oavsett hur framgångskriterierna uppfylldes. Oavsett om data uppdateras automatiskt av flödet eller manuellt av en försäljningsrepresentant, fungerar systemet konsekvent.
 
-När ett framgångskriterium uppfylls kan kampanjen antingen stanna eller fortsätta för deltagaren. I båda fallen anses deltagaren vara slutförd. Du kan avgöra om dessa deltagare ska övergå till ett mer relevant flöde.
+När ett framgångskriterium uppfylls kan kampanjen antingen stanna eller fortsätta för deltagaren. I båda fallen anses deltagaren vara framgångsrik. Du kan avgöra om dessa framgångsrika deltagare ska övergå till ett mer relevant flöde.
 
 Det är tillrådligt för de flesta automatiserade flöden att sätta framgångskriterier för registrerade deltagare. Men det är inte obligatoriskt att definiera sådana kriterier.
 
 ## Krav {#req}
 
-* **Plus**-planen eller en **Marketing Premium**-licens
-* SMS-kontakt - för att skicka SMS
+<Tabs>
+<Tab title="CRM Suite">
 
-Med licenser i stället för en CRM Suite-plan behöver ett flöde som skapar en försäljning även en **Sales Essentials**- eller **Sales Premium**-licens, och ett flöde som skapar ett ärende behöver en **Service Essentials**- eller **Service Premium**-licens.
+* CRM Suite-planen **Plus** eller **Super**
+* En SMS-koppling, för att skicka SMS
 
-<Note>
-**CRM Suite (Plus-plan):** Din plan inkluderar maximalt 10 aktiva flöden åt gången. Både körande och pausade flöden räknas mot denna gräns. När du närmar dig gränsen visas en varning i flödets rubrik. När gränsen nås är reglaget **Körs** inte tillgängligt för inaktiva flöden. Se [Plangränser][13] för mer information.
-</Note>
+Planen **Plus** inkluderar maximalt 10 aktiva flöden åt gången. Både flöden som körs och pausade flöden räknas mot denna gräns. När du närmar dig gränsen visas en varning i flödets rubrik. När gränsen nås är reglaget **Körs** inte tillgängligt för inaktiva flöden. Se [Plangränser][13].
+
+</Tab>
+
+<Tab title="Användarplansbaserade licenser">
+
+* En **Marketing Premium**-licens
+* En SMS-koppling, för att skicka SMS
+* För ett flöde som skapar en försäljning: en **Sales Essentials**- eller **Sales Premium**-licens
+* För ett flöde som skapar ett ärende: en **Service Essentials**- eller **Service Premium**-licens
+
+</Tab>
+</Tabs>
 
 ### Funktionella rättigheter {#functional-rights}
 
@@ -146,6 +163,7 @@ Med licenser i stället för en CRM Suite-plan behöver ett flöde som skapar en
 | Skapa/redigera flöde (öppna flödesredigerare, spara) | X | |
 | Köra/pausa/avsluta flöde | X | |
 
+[13]: /sv/admin/license/crm-suite
 [1]: /sv/marketing/flows/learn/create
 [3]: /sv/marketing/flows/learn/view-statistics
 [4]: /sv/marketing/flows/learn/participants
@@ -155,6 +173,5 @@ Med licenser i stället för en CRM Suite-plan behöver ett flöde som skapar en
 [9]: /sv/marketing/forms/learn/tutorial-contact-me
 [11]: /sv/admin/user-management/role/functional-rights
 [12]: /sv/learn/section-tabs/index
-[13]: /sv/admin/license/crm-suite
-[img1]: /media/loc/en/marketing/flows-panel.png
+[14]: /sv/marketing/learn/work-with-marketing#lists
 [img2]: /media/loc/en/marketing/flow-editor-with-step-menu.png

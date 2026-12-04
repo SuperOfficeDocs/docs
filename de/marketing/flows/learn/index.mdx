@@ -2,11 +2,11 @@
 uid: help-de-flows
 title: Marketing-Automatisierung - Flows
 description: Einführung in die Marketing-Automatisierung und Flows von SuperOffice.
-keywords: ['Marketing', 'Flow', 'Automatisierung', 'Kampagne', 'Segmentieren', 'Kundenreise']
+keywords: ['Flow', 'Kampagne', 'Erfolgskriterien', 'Segment', 'Segmentieren', 'Kundenreise']
 author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
-content_type: howto
+content_type: concept
 boost: 1.5
 license: marketingpremium
 tier: plus
@@ -54,7 +54,7 @@ Ein **Trigger** dient als Ausgangspunkt des Flow und definiert, WANN eine Person
 
 Zusätzliche **Filter** werden dann angewendet, um festzustellen, ob diese Person zu dem Segment gehört, das der Flow anspricht. Filter bestimmen, WER als Teilnehmer hinzugefügt wird. Zum Beispiel ein Lead-Erfassungsflow, der nur potenzielle Kunden und nicht bestehende Kunden anspricht.
 
-Nach der Einschreibung bewegen sich die Teilnehmer entlang des definierten Pfades. Nach Abgeschlossen eines Schritts gehen sie zum nächsten über. Der Teilnehmerstatus wird vor jeder Aktion in einem Schritt neu bewertet. Erfahren Sie mehr über [Einschreibung und Flowlogik][5].
+Nach der Einschreibung bewegen sich die Teilnehmer entlang des definierten Pfades. Nach Abschluss eines Schritts gehen sie zum nächsten über. Der Teilnehmerstatus wird vor jeder Aktion in einem Schritt neu bewertet. Erfahren Sie mehr über [Einschreibung und Flowlogik][5].
 
 ## Workflow
 
@@ -69,24 +69,30 @@ Die Marketing-Automatisierung folgt ungefähr diesem Workflow:
 
 Flows unterstützen verschiedene Arbeitsweisen. Planen und erstellen Sie den Inhalt, bevor der Flow eingerichtet ist, und verbinden Sie bereits vorbereiteten Inhalt mit einem bestimmten Flow. Oder beginnen Sie damit, den Flow aufzubauen, und lassen Sie Platz für die E-Mails, die später von den Content-Erstellern kommen.
 
-## Wo Sie Flows finden
+## Wo Sie Flows finden {#find}
 
-SuperOffice Marketing hat 1 Registerkarte, die sich auf Flows bezieht.
+Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-path" aria-hidden="true"></i> **Flows**, um die Liste der Flows anzuzeigen. Um einen Flow zu finden, suchen Sie danach oder filtern Sie die Liste, zum Beispiel nach **Status**, um nur laufende Flows anzuzeigen. Siehe [Kampagnen, Formulare und Flows suchen und filtern][14]. Klicken Sie auf einen Flow, um ihn zu öffnen.
 
-![Marketing-Flow-Panel -screenshot][img1]
+{/*
 
-Die registerkarte **Flows** ermöglicht es Ihnen, neue Flows zu erstellen und zuvor erstellte einzusehen. Verwenden Sie die sekundäre Zeile von Registerkarten (Alle, Kürzlich, Wird ausgefürt) und das Suchfeld, um die verfügbaren Flows zu erkunden. Doppelklicken Sie auf einen Flow, um Details dazu anzuzeigen.
+Screenshot to take: The Flows page on the Marketing screen
 
-Wählen Sie zwischen der Listen- oder Kachelansicht im unteren rechten Bereich aus.
+![The Flows page on the Marketing screen -screenshot](/media/loc/en/marketing/marketing-screen-flows.png)
+
+*/}
+
+Um einen Flow zu erstellen, klicken Sie auf der Seite **Flows** auf **Neu**. Siehe [Einen neuen Flow erstellen][1].
+
+Um zwischen der Kachelansicht und der Listenansicht zu wechseln, verwenden Sie die Schaltflächen in der unteren rechten Ecke der Liste:
 
 | Symbol | Modus | Beschreibung |
 |:-:|---|---|
-| <i class="ph ph-squares-four" aria-hidden="true"></i> | Kachel (Thumbnail) | Zeigt eine Miniaturansicht jedes Flow mit wichtigen Daten an. Klicken Sie auf <i class="ph ph-dots-three-circle-vertical" aria-label="Aufgaben-Menü"></i>, um den Flow zu öffnen, zu bearbeiten, zu kopieren oder zu löschen. |
-| <i class="ph ph-list" aria-hidden="true"></i> | Liste (Archiv, Gitter) | Zeigt eine Liste aller Flows mit Informationen in Spalten an. Sie können ähnlich wie in [Bereichsregisterkarten][12] gruppieren, filtern und die Spalten anpassen. Klicken Sie mit der rechten Maustaste, um das Kontextmenü zu öffnen, um den Flow zu öffnen, zu bearbeiten, zu kopieren oder zu löschen. |
+| <i class="ph ph-squares-four" aria-label="2x2 tiles"></i> | Kachel | Zeigt eine Miniaturansicht jedes Flows mit wichtigen Daten an. Klicken Sie auf <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i>, um den Flow zu öffnen, zu bearbeiten, zu kopieren oder zu löschen. |
+| <i class="ph ph-list" aria-label="List"></i> | Liste | Zeigt die Flows in Spalten an. Sie können die Spalten wie in [Bereichsregisterkarten][12] gruppieren, filtern und anpassen. Klicken Sie mit der rechten Maustaste auf einen Flow, um ihn zu öffnen, zu bearbeiten, zu kopieren oder zu löschen. |
 
 ## Die Ansicht Flow anzeigen {#view}
 
-Oben sehen Sie der Name des Flow und seinen Speicherort innerhalb der Ordnerstruktur. Sie haben die folgenden Optionen:
+Oben sehen Sie den Namen des Flows und seinen Speicherort innerhalb der Ordnerstruktur. Sie haben die folgenden Optionen:
 
 | Option | Beschreibung |
 |---|---|
@@ -96,7 +102,7 @@ Oben sehen Sie der Name des Flow und seinen Speicherort innerhalb der Ordnerstru
 Der Bildschirm **Flow anzeigen** besteht aus den folgenden Registerkarten:
 
 * **Zusammenfassung:** Bietet grundlegende Informationen zum Flow und verschiedene Statistiken.
-* **Flow:** Bietet eine nur-Lese-Ansicht des Flow , sodass Benutzer einen Überblick erhalten können, ohne den Flow anzuhalten und zu bearbeiten. Klicken Sie auf einen Schritt, um die Details anzuzeigen.
+* **Flow:** Bietet eine nur-Lese-Ansicht des Flows, sodass Benutzer einen Überblick erhalten können, ohne den Flow anzuhalten und zu bearbeiten. Klicken Sie auf einen Schritt, um die Details anzuzeigen.
 * **Berichte:** Zeigt Diagramme mit Statistiken für den Flow an, die zur Überwachung seiner Leistung verwendet werden.
 * **Teilnehmer:** Präsentiert eine Liste aller Teilnehmer im Flow, zeigt ihre E-Mail-Adresse, Firmenzugehörigkeit, Einschreibedatum, aktuellen Status, aktuellen Schritt, zuletzt empfangene Sendung, Datum der letzten Sendung und Status der letzten Sendung an.
 * **Inhalt des Flows:** Enthält E-Mail-Kampagnen und Formulare, die vom Flow verwendet werden.
@@ -113,11 +119,11 @@ Erfolgskriterien legen die Parameter für die Bestimmung des Erfolgs eines Flow 
 * Formular eingereicht
 * Link geklickt
 
-Durch die Definition von Erfolgskriterien können Sie die Wirksamkeit des Flow messen: Erreichen wir unsere Ziele, während der Person im Flow engagiert bleibt? Die **Erfolgsquote** stellt den Prozentsatz der eingeschriebenen Teilnehmer im Flow dar, die ihn mit erfüllten Erfolgskriterien abschließen.
+Durch die Definition von Erfolgskriterien können Sie die Wirksamkeit des Flow messen: Erreichen wir unsere Ziele, während die Person im Flow engagiert bleibt? Die **Erfolgsquote** stellt den Prozentsatz der eingeschriebenen Teilnehmer im Flow dar, die ihn mit erfüllten Erfolgskriterien abschließen.
 
-Ein Erfolgskriterium kann eine Änderung der Kategorie eines Persons (z. B. der Übergang zu einem verkaufsbereiten Lead) während seiner Teilnahme am Flow beinhalten. Alle Interaktionen mit dem Person tragen zu dieser Änderung bei.
+Ein Erfolgskriterium kann eine Änderung der Kategorie einer Person (z. B. der Übergang zu einem verkaufsbereiten Lead) während ihrer Teilnahme am Flow beinhalten. Alle Interaktionen mit der Person tragen zu dieser Änderung bei.
 
-Jeder Mitarbeiter kann Erfolgskriterien erfüllen, indem er Daten in der CRM-Datenbank ändert. Die automatisierung reagiert entsprechend, unabhängig davon, wie die Erfolgskriterien erfüllt wurden. Ob Daten automatisch durch den Flow aktualisiert werden oder manuell durch einen Vertriebsmitarbeiter, das System funktioniert konsistent.
+Jeder Mitarbeiter kann Erfolgskriterien erfüllen, indem er Daten in der CRM-Datenbank ändert. Die Flow-Automatisierung reagiert entsprechend, unabhängig davon, wie die Erfolgskriterien erfüllt wurden. Ob Daten automatisch durch den Flow aktualisiert werden oder manuell durch einen Vertriebsmitarbeiter, das System funktioniert konsistent.
 
 Nach Erfüllung eines Erfolgskriteriums kann die Kampagne entweder gestoppt oder für den Teilnehmer fortgesetzt werden. In beiden Fällen gilt der Teilnehmer als erfolgreich. Sie können festlegen, ob diese erfolgreichen Teilnehmer zu einem relevanteren Flow übergehen sollen.
 
@@ -125,14 +131,25 @@ Für die meisten automatisierten Flows ist es ratsam, Erfolgskriterien für eing
 
 ## Anforderungen {#req}
 
-* Der **Plus**-Plan oder eine **Marketing Premium**-Lizenz
-* SMS-Connector - zum Senden von SMS
+<Tabs>
+<Tab title="CRM Suite">
 
-Mit Lizenzen statt eines CRM Suite-Plans benötigt ein Flow, der einen Verkauf erstellt, zusätzlich eine **Sales Essentials**- oder **Sales Premium**-Lizenz, und ein Flow, der eine Anfrage erstellt, eine **Service Essentials**- oder **Service Premium**-Lizenz.
+* Der CRM Suite-Plan **Plus** oder **Super**
+* Ein SMS-Connector, um SMS zu senden
 
-<Note>
-**CRM Suite (Plus-Plan):** Ihr Plan umfasst maximal 10 aktive Flows gleichzeitig. Sowohl laufende als auch angehaltene Flows werden auf dieses Limit angerechnet. Wenn Sie sich dem Limit nähern, erscheint eine Warnung in der Flow-Kopfzeile. Wenn das Limit erreicht ist, ist der Umschalter **Wird ausgeführt** für inaktive Flows nicht verfügbar. Siehe [Plangrenzen][13] für Details.
-</Note>
+Der **Plus**-Plan umfasst maximal 10 aktive Flows gleichzeitig. Sowohl laufende als auch angehaltene Flows werden auf dieses Limit angerechnet. Wenn Sie sich dem Limit nähern, erscheint eine Warnung in der Flow-Kopfzeile. Wenn das Limit erreicht ist, ist der Umschalter **Wird ausgeführt** für inaktive Flows nicht verfügbar. Siehe [Plangrenzen][13].
+
+</Tab>
+
+<Tab title="Lizenzen auf Basis von Benutzerplänen">
+
+* Eine **Marketing Premium**-Lizenz
+* Ein SMS-Connector, um SMS zu senden
+* Für einen Flow, der einen Verkauf erstellt: eine **Sales Essentials**- oder **Sales Premium**-Lizenz
+* Für einen Flow, der eine Anfrage erstellt: eine **Service Essentials**- oder **Service Premium**-Lizenz
+
+</Tab>
+</Tabs>
 
 ### Funktionale Rechte {#functional-rights}
 
@@ -146,6 +163,7 @@ Der Zugriff auf Flows und Flow-Inhalte wird durch die Rolle und die [funktionale
 | Flow erstellen/bearbeiten (Floweditor öffnen, speichern) | X | |
 | Flow ausführen/anhalten/beenden | X | |
 
+[13]: /de/admin/license/crm-suite
 [1]: /de/marketing/flows/learn/create
 [3]: /de/marketing/flows/learn/view-statistics
 [4]: /de/marketing/flows/learn/participants
@@ -155,6 +173,5 @@ Der Zugriff auf Flows und Flow-Inhalte wird durch die Rolle und die [funktionale
 [9]: /de/marketing/forms/learn/tutorial-contact-me
 [11]: /de/admin/user-management/role/functional-rights
 [12]: /de/learn/section-tabs/index
-[13]: /de/admin/license/crm-suite
-[img1]: /media/loc/en/marketing/flows-panel.png
+[14]: /de/marketing/learn/work-with-marketing#lists
 [img2]: /media/loc/en/marketing/flow-editor-with-step-menu.png
