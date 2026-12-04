@@ -3,7 +3,7 @@ uid: help-en-marketing-create-folder
 title: How to create a folder
 description: How to create a folder in Marketing
 keywords: ['Marketing']
-author: SuperOffice Product and Engineering
+author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
 content_type: howto

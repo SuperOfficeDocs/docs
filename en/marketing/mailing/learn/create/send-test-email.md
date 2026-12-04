@@ -4,7 +4,7 @@ title: Send a test email for email mailings and form responses
 sidebarTitle: "Send a test email"
 description: In this how-to guide you will learn how to send a test mailing.
 keywords: ['Marketing']
-author: SuperOffice Product and Engineering
+author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
 content_type: howto

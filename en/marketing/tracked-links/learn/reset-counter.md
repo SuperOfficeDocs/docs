@@ -3,7 +3,7 @@ uid: help-en-tracked-links-reset
 title: Reset counters for links
 description: Reset counters for links
 keywords: ['Marketing']
-author: SuperOffice Product and Engineering
+author: digitaldiina
 date: 12.08.2026
 so_version: 12.8
 content_type: howto
