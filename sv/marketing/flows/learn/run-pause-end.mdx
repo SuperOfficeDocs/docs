@@ -3,9 +3,9 @@ uid: help-sv-flow-run-pause-end
 title: Kör, pausa och avsluta flöde
 description: Kör, pausa och avsluta flöde
 keywords: ['flöde', 'flödestatus', 'starta flöde', 'pausa flöde', 'körs']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 06.10.2026
-so_version: 12.0
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -33,8 +33,8 @@ language: sv
 För att starta ett nytt flöde:
 
 1. Gå till **Marknadsföring** > **Flöden**.
-2. Välj det flöde du vill starta.
-3. I headern, växla omkopplaren till **PÅ**. Status ändras till **Körs**.
+1. Välj det flöde du vill starta.
+1. I headern, växla omkopplaren till **PÅ**. Status ändras till **Körs**.
 
 Detta aktiverar flödets triggers. Nya deltagare läggs till i flödets deltagarlista baserat på dessa triggers. Flödesdeltagare kommer att fortskrida genom flödet, åtgärder kommer att utföras tills de uppfyller flödets framgångskriterier, når slutförsteget eller faller bort.
 
@@ -43,7 +43,7 @@ Detta aktiverar flödets triggers. Nya deltagare läggs till i flödets deltagar
 För att tillfälligt stoppa ett pågående flöde:
 
 1. Öppna det flöde du vill pausa.
-2. I headern, växla omkopplaren till **AV**. Status ändras till **Pausad**.
+1. I headern, växla omkopplaren till **AV**. Status ändras till **Pausad**.
 
 * Denna åtgärd fryser den aktuella statusen för alla deltagare, som förblir på sitt nuvarande steg.
 * **Triggers förblir aktiva**, vilket gör att deltagarlistan fortsätter att växa. Nya deltagare registreras men placeras i kö.
@@ -62,7 +62,7 @@ För att återstarta ett pausat flöde, växla omkopplaren till **PÅ** i **Visa
 För att avsluta flödet:
 
 1. Öppna flödet.
-2. Välj **Uppgift** > **Avsluta flöde**.
+1. Välj **Uppgift** > **Avsluta flöde**.
 
 * Flödets status ändras till **Inte igång**.
 * Alla triggers för detta flöde avaktiveras och registreringen upphör. Inga nya deltagare kommer att läggas till i flödet.
@@ -106,4 +106,4 @@ När gränsen nås:
 För att frigöra kapacitet, avsluta några flöden så att deras status ändras till **Inte igång**. Om du behöver fler aktiva flöden uppgraderar du till **Super**-planen. Se [Plangränser][2].
 
 [2]: ../../../admin/license/crm-suite
-[img1]: ../../../../media/loc/en/marketing/flow-status.png
+[img1]: /media/loc/en/marketing/flow-status.png

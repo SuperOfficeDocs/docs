@@ -4,9 +4,9 @@ title: Vejledning - simpel Google Analytics e-mail sporing
 sidebarTitle: "Google Analytics-sporing"
 description: Denne vejledning vil forklare, hvordan du kan spore resultater fra en udsendelse ved hjælp af SuperOffice og slå det op i Google Analytics sammen med alle dine andre data.
 keywords: ['Marketing', 'udsendelse', 'Google Analytics', 'sporing', 'sporingslinks', 'UTM', 'kampagne', 'nyhedsbrev']
-author: Alex Pelan
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: tutorial
 license: marketingessentials
 tier: growth
@@ -88,11 +88,11 @@ Begynd at udforske mulighederne!
 [1]: http://analytics.google.com
 [2]: https://support.google.com/analytics/answer/1033867
 
-[img2]: ../../../../media/loc/en/marketing/new-account.png
-[img3]: ../../../../media/loc/en/marketing/setting-up-property.png
-[img4]: ../../../../media/loc/en/marketing/tracking-id.png
-[img5]: ../../../../media/loc/en/marketing/overview-right-now.png
-[img6]: ../../../../media/loc/en/marketing/so-trackable-links.png
-[img7]: ../../../../media/loc/en/marketing/generated-link.png
-[img8]: ../../../../media/loc/en/marketing/insert-url.png
-[img9]: ../../../../media/loc/en/marketing/google-analytics.png
+[img2]: /media/loc/en/marketing/new-account.png
+[img3]: /media/loc/en/marketing/setting-up-property.png
+[img4]: /media/loc/en/marketing/tracking-id.png
+[img5]: /media/loc/en/marketing/overview-right-now.png
+[img6]: /media/loc/en/marketing/so-trackable-links.png
+[img7]: /media/loc/en/marketing/generated-link.png
+[img8]: /media/loc/en/marketing/insert-url.png
+[img9]: /media/loc/en/marketing/google-analytics.png

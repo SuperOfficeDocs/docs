@@ -3,12 +3,12 @@ uid: help-da-mailings-resend
 title: Genudsende din mailing
 description: Når du har håndteret de afviste e-mails, er det en god ide at genudsende din e-mailudsendelse.
 keywords: ['resend mailing', 'recipients']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -22,9 +22,9 @@ Der er to måder, du kan sende din mail på igen.
 
 ## Mulighed 1 - Genindlæse og genudsende
 
-Du kan genindlæse og genudsende din mailing under fanen **Udsendelser**. Find den mail, du vil genudsende, ved at søge efter den eller ved at gå gennem fanen **Seneste** eller **Alle**.
+Klik på <i class="ph ph-target" aria-hidden="true"></i> **Udsendelser** i venstrepanelet på Markedsføringsskærmen. Find den mail, du vil genudsende, ved at søge efter den eller ved at [filtrere listen][2].
 
-I nederste højre hjørne af udsendelsen kan du klikke på menuknappen. Her kan du vælge **Genindlæs og genudsend**.
+Åbn [menuen][9] for udsendelsen og vælg **Genindlæs og genudsend**.
 
 ![Med menuknappen kan du genudsende mailen fra din mappe -screenshot][img1]
 
@@ -51,7 +51,9 @@ Når mailudsendelsen er sendt afsted, kan du gå ind i den og se de nye resultat
 SuperOffice Marketing sender nu din mail til alle de udvalgte modtagere.
 
 [1]: ../../recipients/learn/manage-bounces
+[2]: /da/marketing/learn/work-with-marketing#lists
+[9]: /da/marketing/learn/work-with-marketing#menu
 
-[img1]: ../../../../media/loc/en/marketing/reload-resend.png
-[img2]: ../../../../media/loc/en/marketing/filter-recipients.png
-[img3]: ../../../../media/loc/en/marketing/resend-to-selected.png
+[img1]: /media/loc/en/marketing/reload-resend.png
+[img2]: /media/loc/en/marketing/filter-recipients.png
+[img3]: /media/loc/en/marketing/resend-to-selected.png
