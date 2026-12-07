@@ -2,9 +2,9 @@
 uid: mirroring_requirements
 title: Database Mirroring requirements
 description: Prerequisites for running the Database Mirroring client on a customer-managed host.
-keywords: ['prerequisites', '.NET 8', 'SQL Server']
+keywords: ['prerequisites', '.NET 10', 'self-contained', 'SQL Server']
 author: SuperOffice Product and Engineering
-date: 05.27.2026
+date: 12.04.2026
 so_version: 12
 content_type: reference
 platform: web
@@ -18,7 +18,7 @@ A SuperOffice Online subscription that includes the **Database Mirroring** add-o
 
 ## Host
 
-* Any Windows host that can run a .NET 8 application.
+* Any Windows host supported by .NET 10.
 * **Local administrator rights** for the initial provisioning and Windows Service installation.
 
 Sizing depends on the size of the source database and the throughput required:
@@ -31,9 +31,11 @@ Sizing depends on the size of the source database and the throughput required:
 
 ## Software
 
-* **.NET 8 runtime**, or use the self-contained build that ships with its own runtime.
+* **No .NET runtime to install.** The client (`SuperOffice.Online.Replication.Client.exe`) is published as a self-contained, single `.exe` with the .NET runtime bundled inside it, so you don't need to install .NET on the host.
 * **Microsoft SQL Server** for the replica database. An empty database is recommended for the initial setup. SQL Server Express Edition is sufficient for small tenants; use Standard Edition (or higher) when you need SQL Agent, larger databases, or higher throughput.
 * The SQL login used by the client needs **`db_owner`** on the replica database, so it can create and alter tables and maintain the internal `_ReplicationState` table.
+
+The client moved from .NET 8 to .NET 10 in March 2026. .NET 10 is a long-term support (LTS) release, supported by Microsoft until November 2028.
 
 ## Network
 

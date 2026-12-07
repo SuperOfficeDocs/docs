@@ -4,7 +4,7 @@ title: Set up the Database Mirroring client
 description: Step-by-step setup and provisioning of the SuperOffice Database Mirroring client (outbound-only Replication Client).
 keywords: ['replication', 'setup', 'provisioning', 'windows service', 'appsettings', 'technical contact']
 author: Margrethe Romnes
-date: 11.27.2026
+date: 12.04.2026
 so_version: 12
 content_type: howto
 platform: web
@@ -39,7 +39,7 @@ This guide walks you through the complete setup:
 
 Make sure the following are in place before starting:
 
-* **.NET 8 runtime** installed on the host machine (or use the self-contained build).
+* **No .NET runtime to install.** Since March 2026, the client is built on .NET 10 (a long-term support release, supported until November 2028) and published as a self-contained, single `.exe` with the .NET runtime bundled inside it.
 * **SQL Server** instance accessible from the host. An empty database is recommended for the initial setup.
 * The SQL user needs **`db_owner`** permissions on the replica database, so the client can manage tables and the internal `_ReplicationState` table.
 * **Outbound HTTPS** access from the host to the SuperOffice Replication Dispatcher and Service URLs.
