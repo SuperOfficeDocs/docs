@@ -25,7 +25,7 @@ language: en
 
 From this version, all feature updates are available to SuperOffice Online customers only. Onsite installations will receive security updates only.
 
-The introduction of CRM Suite changes the access to some features and functions. This means that some features and functions mentioned here might not apply to your CRM Suite plan. Check out our five plans to learn more about [CRM Suite][22] and what's available.
+The introduction of CRM Suite changes the access to some features and functions. This means that some features and functions mentioned here might not apply to your CRM Suite plan. Check out our five plans to learn more about [CRM Suite][22] and what's available. Features from the AI Lab and Custom objects pilot programs that are now part of the CRM Suite plans are listed under version 12.5.
 
 <Accordion title="Features released in Version 12">
 
@@ -49,8 +49,8 @@ The introduction of CRM Suite changes the access to some features and functions.
   * Requests - Oldest request becomes the primary request when merging
   * System design - Extra fields - URLs shown as clickable links - Settings and maintenance
   * Licences - See your available apps in App Store - Settings and maintenance
-  * Company Insight, Duplicate check, Side panel, Summary of request, Follow-up - suggest text (Writing Assist), Request - text help (Reply Assist), Outlook - prefill data input (available for CRM Suite)
-  * Custom Object: Auto-generated archive tabs, Enhanced search in Selections, Extending search capabilities on relational fields, Preview details in the Side Panel, Search/Selection/Dashboard, Customize Archive layout containing Custom objects in the Screen Designer, New component to show, edit and delete an item from Extra table, Create a trigger on loading a Custom object to pre-fill fields based on CRMScripts, Full Entity in Navigator, Custom objects Available in Screen Designer, Access Rights (available for CRM Suite Growth and higher)
+  * AI - Writing Assist, Summary Assist, Workspace Assist, Company Insight, and Reply Assist (available for CRM Suite)
+  * Custom objects - Available for CRM Suite Growth and higher
 * Version 12.4 - 17.09.2026
   * Requests - Reply to requests directly from the preview
   * Forms - Conditional fields in Forms
@@ -276,211 +276,75 @@ See all the apps available for your CRM Suite license in one overview. Select **
 
 ![In Settings and maintenance Licences screen shows a button for My Apps -screenshot][img23]
 
-</Update>
+### AI - Writing Assist for follow-ups
 
-<Update label="12.5" description="13.10.2026" tags={["Core", "Sales", "Marketing", "Service", "Settings and maintenance"]}>
-<a id="12.5"></a>
+**Write clear, precise follow-ups in less time.** Follow-ups often hold the details your colleagues rely on later, but choosing the best wording takes time when you are between meetings. In the **Follow-up** dialog, select the [Writing Assist][35] button in the footer of the **Agenda** tab. Ask it to create text, fix the spelling, translate, rewrite, change the style, or make the text longer or shorter. Keep adjusting until the text suits you: nothing is saved until you decide.
 
-### Additional information for the pilot programs: AI Lab and Custom Objects
+![Writing Assist menu in the footer of the Agenda tab -screenshot][img35]
 
-There are multiple features added through these pilot programs. Since these features are now included in CRM Suite plans, they are mentioned with 12.5 release.
+Writing Assist is available from CRM Suite Starter.
 
-Here is the list of the features:
+### AI - Summary Assist for requests
 
-* AI Lab pilot (available in CRM Suite plans, depending on the feature):
-  * Company Insight - CRM Suite Growth and higher
-  * Duplicate check - CRM Suite Growth and higher
-  * Side panel - Workspace Assist - CRM Suite Core
-  * Summary of request (Summary Assist) - CRM Suite Core, or a Text Services licence
-  * Follow-up - suggest text (Writing Assist) - CRM Suite all
-  * Request - text help (Reply Assist) - CRM Suite Plus and higher
-  * Outlook - prefill data input - CRM Suite all
-* Custom Objects pilot (available for CRM Suite Growth and higher):
-  * Auto-generated archive tabs
-  * Enhanced search in Selections
-  * Extending search capabilities on relational fields
-  * Preview details of a Custom object in the Side Panel
-  * Search/Selection/Dashboard on Custom object without a relation to a standard entity
-  * Customize Archive layout containing Custom objects in the Screen Designer
-  * New component to show, edit and delete an item from Extra table
-  * Create a trigger on loading a Custom object to pre-fill fields based on CRMScripts
-  * Full Entity in Navigator
-  * Custom objects available in Screen Designer
-  * Access Rights for each Custom Object
+**Get up to speed on a request in seconds.** Long request threads take time to read, especially when you pick up a request from a colleague or return to one after a break. [Summary Assist][33] summarizes the messages in a request, so you can act on it without reading the full thread. In the **Request properties** panel, select <i class="ph ph-sparkle" aria-label="Sparkle icon"></i> in the icon bar on the right, and then select **Summarise**.
 
-#### Company Insight
+Summary Assist is available from CRM Suite Core.
 
-**Add a company with the right details from the start, without typing or copy-pasting them.** Registering a company by hand takes time and makes it easy to pick the wrong company or create a duplicate.
+### AI - Workspace Assist in the side panel
 
-When you enter a name in the **Company name** field, Company Insight shows matching companies from official business registries, such as Brreg (Norway), Virk, Companies House and Zefix. By default it checks your own country's registry. Select a match to preview its details, such as address, phone number and website, then save to add the company with those details. If none of the matches fits, cancel and keep entering the details yourself.
+**Get answers about the record you are working on, without leaving it.** Before a call or a meeting, finding what you need often means opening several screens and piecing the information together. Select [Workspace Assist][31] from the list of views in the side panel. The chat (formerly known as SuperOffice Copilot) answers questions about the company, contact, sale, project, or request you are viewing, using only the CRM data you have access to. Start with a ready-made question, such as **Proposal** on a sale, or ask your own. You can then ask for more or less text, copy the result, or ask a follow-up question.
 
-If a company similar to the one you enter is already in SuperOffice the company icon shows in front of the company name, and the **Duplicates** dialog lets you continue with the new record or switch to the existing one.
+![Workspace Assist in the side panel answering a question about a company -screenshot][img34]
 
-![Use the Company Insight to easy add new companies with all details -screenshot][img33]
+Workspace Assist is available from CRM Suite Core, with additional capability on the Growth and Plus plans. An administrator must [enable AI functions][32] first.
 
-Company Insight is available with CRM Suite Growth or higher.
+### AI - Company Insight
 
-Learn more about [Company Insight][30].
+**Add a company with the correct details from the start.** Registering a company by hand takes time and makes it easy to pick the wrong company or to create a duplicate. When you enter a name in the **Company name** field, [Company Insight][30] shows matching companies from official business registries, such as Brreg (Norway). Select a match to preview its address, phone number, and website, and then save to add the company with those details.
 
-#### Side panel - Workspace Assist
+![Company Insight suggesting matching companies from a business registry -screenshot][img33]
 
-**Get answers about the record you are working on, without leaving it.** Before a call or a meeting, finding what you need often means opening several screens and piecing the information together.
+Company Insight is available from CRM Suite Growth.
 
-The [Workspace Assist][31] chat in the side panel answers questions about the company, contact, sale, project or request you are viewing, using your own CRM data, and helps you write content such as a pitch or a proposal. It finds only the data your user already has access to. If an administrator allows it, it can also use information from the web.
+### AI - Reply Assist for requests
 
-![Use the Workspace assist to write questions about anything inside your SuperOffice -screenshot][img34]
+**Reply to requests faster, starting from a draft instead of a blank page.** You spend less time writing and more time helping your customer. In the **Request properties** panel, select <i class="ph ph-sparkle" aria-label="Sparkle icon"></i> in the icon bar on the right, and then select **Generate reply**. [Reply Assist][36] drafts a reply from your own CRM content: previous requests, reply templates, FAQ entries, documents, and, optionally, web content. Review and edit the suggestion: nothing is saved or sent until you decide.
 
-The chat offers ready-made questions that match the screen you are on, so you can start with a single click instead of thinking up the right wording. For example, on a sale you can pick **Proposal** to get a draft proposal for the sale's opportunity, and on a company you can ask whether there are incomplete tasks for that customer. You can also ask your own questions. Select **Workspace Assist** from the list of views in the side panel, and after each answer you can ask for more or less text, copy the result or ask a follow-up question.
+![Reply Assist suggesting a reply to a request -screenshot][img36]
 
-Workspace Assist is available from the CRM Suite Core plan, with additional capability on the Growth and Plus plans. An administrator enables AI functions under **Settings and maintenance** > **Preferences** > **Global preferences** > **AI**. AI is available in CRM Online only.
+Reply Assist is available from CRM Suite Plus.
 
-Learn more about [Workspace Assist][31] and [setting up AI services][32].
+### Custom objects in CRM Suite
 
-#### Summary of request
+Custom objects started as a pilot program. They are now included in CRM Suite, from the Growth plan.
 
-Get up to speed on a request in seconds. Long request threads can be time-consuming to read, especially when you pick up a request from a colleague or return to one after a break. [Summary Assist][33] summarises the messages in a request, so you can act on it without reading the full thread.
+**See every entry that points to a record directly on that record.** When you [add a relation field][38] to a standard entity or a custom object, select **Show one-to-many relations**. A tab is then added to the related record, listing all the entries that point to it, for example a **Leases** tab on a company. The **Header for list** becomes the tab label.
 
-You find it in the request panel, in the same place as **Reply Assist**. Select **Summarize** and review the summary of the request's messages.
+**Find the companies, contacts, and other records that match your custom data.** You can use a custom object as a criterion when you search for companies, contacts, sales, projects, requests, and follow-ups. For example, find the companies that have rented a specific piece of equipment. Save the result as a dynamic selection to keep the list up to date as your data changes.
 
-Summary Assist requires a Text Services licence or CRM Suite Core. If you do not see it, ask your administrator to [enable text analysis][34].
+**Work with your custom data directly, as a list of its own.** Open **Custom objects** from the main menu, select a custom object, and add criteria on the **Criteria** tab. Click **Find** to see the matching custom data on the **Results** tab, and save the search as a selection. You can also use a custom object as the data source of a dashboard tile.
 
-#### Follow-up - suggest text with Writing assist
+![Find Company with fields from the Equipment custom object as criteria -screenshot][img39]
 
-Write clear, precise follow-ups in less time. [Writing Assist][35] drafts follow-ups for you to edit and send, so you stay in control of the wording.
+**Choose the correct related record the first time.** When you fill in a relation field, such as a company, the list shows a preview of each match before you select it.
 
-Follow-ups often hold the details your colleagues rely on later, but finding the right words takes time when you are between meetings. Writing Assist helps you draft and polish the text, so you can move on to your next task.
+**See the details of a custom data row without leaving the list.** Select a row on a section tab, and the [side panel][42] shows a preview of its data. From the preview, you can go straight to a related record, such as a company.
 
-You find it in the **Follow-up** dialog as a button in the footer of the Agenda tab. You decide what to ask for: add more text, make it shorter, choose a different style, or have your text corrected or rewritten. You can keep adjusting until the text suits you, and you decide what to save.
+**Show each user group the custom data tabs that matter to them.** In the **Screen designer**, you can add, edit, move, or remove the [archive (section) tabs][43] on the main cards for Company, Contact, Sale, Project, and Request. This includes tabs that show custom objects, and the tabs that **Show one-to-many relations** adds automatically.
 
-![Use the Writing assist to fine tune your agenda -screenshot][img35]
+**Start every new custom object record with the correct values already filled in.** An administrator adds a CRMScript trigger for the [SalesLoadCustomObject][47] event, which runs just before a custom object screen opens. The script knows whether the record is new and which custom object it belongs to. It also knows which company, contact, sale, project, or request the user came from. For example, when a user creates a rental item from a company card, the **Company** field is already filled in with that company.
 
-Writing Assist is available from the CRM Suite Starter plan.
+**Open your most important custom objects from the Navigator, just like companies and contacts.** In **Settings and maintenance** > **System design** > **Tables**, open the custom object and select **Show in navigator** and **Show table in Find**. The custom object is then listed in the [Navigator][49] below the standard screens, with search, history, and favorites. Users can also create a new record from the **New** button in the top bar. Which users see it depends on the access rights of their role.
 
-#### Request - text help with Reply Assist
+**Design the layout of a custom object the same way as for companies and sales.** In the **Screen designer**, select **Custom objects** at the top and then the custom object, and place its fields on a [layout][51]. Assign layouts to user groups, so the sales team sees prices and availability while the service team sees service dates. The Screen designer requires the **Field administrator** functional right.
 
-Reply to requests faster, starting from a draft instead of a blank page. [Reply Assist][36] suggests a tailored reply to an incoming request, so you can spend less time writing and more time helping your customer.
+![Screen designer with the Custom objects menu open -screenshot][img37]
 
-Reply Assist builds the draft from your own CRM content: earlier requests, reply templates, FAQ entries, documents and, optionally, web content. You find it in the **Reply Assist** section of the request panel. Review and edit the suggestion. Nothing is saved or sent until you decide.
-
-![Use the Reply assist to formulate a quicker answer to a request -screenshot][img36]
-
-Reply Assist is available with CRM Suite Plus or above.
-
-#### Outlook - prefill data input
-
-Create new companies and contacts from an email with less typing. When you archive an email from someone who is not yet in SuperOffice, AI reads the email and suggests values for the fields when you create the company, so you can start from a filled-in form instead of an empty one.
-
-You find it in SuperOffice for Outlook. Select **Click to add new contact**, then **Create a new company and contact**. In the dialog, AI suggests values for the fields based on the content of the email. Review the suggestions, change what you need, and save.
-
-Learn more about [adding a contact in SuperOffice for Outlook][37].
-
-#### Custom objects - Auto-generated archive tabs
-
-**Show every entry that points to a record, right on the record itself.** When an extra field links one record to another, such as a lease that belongs to a company, you may also want to see all the leases from the company's side.
-
-When you add a relation field (foreign key) to a standard entity or a custom object, select **Show one to many relations**. A tab is then added to the related record, listing all the entries that point to it, for example a **Leases** tab on a company or a sale. The tab works for related extra tables as well, such as a **Laptop** table. Enter a **Header for list**, as it is required and becomes the tab label.
-
-The tab is available with CRM Suite Growth or higher.
-
-Learn more about [adding a relation field][38].
-
-#### Custom objects - Search and selections on custom data
-
-Find the companies, contacts and other records that match your custom data. The information you store in custom objects is often what sets your customers apart, so it helps to use it as a search criterion.
-
-You can use a custom object as search criteria when you search for companies, contacts, sales, projects, requests and follow-ups. For example, find the companies that have rented a specific piece of equipment. Save the result as a selection to keep working with those records, and make it dynamic to keep the list up to date as your data changes.
-
-![Use your Custom objects as search criteria -screenshot][img39]
-
-Learn more about [custom objects in extra tables][39].
-
-#### Custom objects - Pick the right record in relation fields
-
-Choose the right related record the first time. When a custom object has a relation field, such as a company, several records can look alike.
-
-When you fill in the field, the list shows a preview of each match, so you can see more about each record before you select it. Administrators decide which fields are available as search fields in the list by selecting **View in relational choosers** on the field.
-
-Learn more about [creating custom data][40] and [field properties][41].
-
-#### Custom objects - Preview custom data in the side panel
-
-See the details of a custom data row without leaving the list. When you work with custom objects on a section tab, you often need a quick look at a row before you open it.
-
-Select a row on the tab, and the side panel shows a preview of its data. From the preview, you can select a related record, such as a company, to go straight to it.
-
-Previewing related custom data is available with CRM Suite Growth or higher.
-
-Learn more about the [side panel][42] and [custom objects in extra tables][39].
-
-#### Custom objects - Search, selections and dashboards on custom data
-
-Work with your custom data directly, as a list of its own. Custom objects often hold information that matters on its own, so it helps to find, save and follow it without starting from another record.
-
-Open **Custom objects** from the main menu, select a custom object, and add criteria on the **Criteria** tab. Click **Find** to see the matching custom data as a list on the **Results** tab. Save the search as a selection of custom data. You can also use a custom object as the data source of a dashboard tile.
-
-Learn more about [custom objects in extra tables][39].
-
-#### Custom objects - Tailor archive tabs in the Screen Designer
-
-**Show each user group the custom data tabs that matter to them.** Custom objects can add tabs to the cards you work with every day, and not every user group needs every tab.
-
-In the Screen Designer, you can add, edit, move or remove the archive (section) tabs on the main cards for Company, Contact, Sale, Project and Request, including tabs that show custom objects. This includes the tabs that **Show one to many relations** adds automatically, such as an **Equipment** tab on the Company screen.
-
-Learn more about [working with archives][43] and [custom objects and fields][21].
-
-#### Custom objects - Show, edit and delete custom data in custom screens
-
-**Let users view, change and remove an item from an extra table directly on a custom screen.** Information stored in extra tables is often needed right where users work, without opening a separate screen.
-
-Add the component name to a custom screen to show an item from an extra table, with options to edit or delete it. Go to **Settings and maintenance > Screen designer > Custom objects**.
-
-Learn more about [custom screens][45], [adding a screen element][46] and [extra tables][39].
-
-#### Custom objects - Triggers - Pre-fill fields when a custom object opens
-
-**Start every new custom object record with the right values already filled in.** Users who register the same information again and again lose time, and mistakes creep in.
-
-An administrator adds a CRMScript trigger that runs just before a custom object screen opens, and the script sets default values in its fields. The trigger can tell whether the record is new, which custom object it belongs to, and which company, contact, sale, project or request the user came from, so the values can follow the context. It can also apply simple business rules. For example, when a user creates a rental item from a company card, the **Company** field can start with that company, and a **Status** field can start with a default value.
-
-Go to **Settings and maintenance** > **CRMScript**, open the triggers and add a script for the custom object load event, **SalesLoadCustomObject**. [CONFIRM: the name shown in the trigger list, and the exact path.] The script reads the context with the event data and sets field values on the screen. The fields are the database fields of the custom object, usually named like **x_myfield**.
-
-Learn more about the [SalesLoadCustomObject trigger][47] and [how to create a trigger][48].
-
-#### Custom objects - Full Entity in Navigator
-
-**Give your most important custom objects the same place in SuperOffice as companies and contacts.** A custom object that your team uses every day is slow to reach if it can only be opened from a list or a link on another record.
-
-Administrators decide which custom objects are listed. Go to **Settings and maintenance** > **System design** > **Tables**, open the custom object and select **Show in navigator**. Select **Show table in Find** as well, so users can search it, and choose an icon to make it easy to spot. Which users see it depends on the access rights of their role.
-
-The custom object is then listed in the Navigator below the standard screens, with search, history and favourites. Users can also create a new record from the **New** button in the top bar. For example, a rental company can list **Equipment** in the Navigator, so every sales representative finds and creates equipment records as easily as they do companies.
-
-Learn more about [showing a custom object in the Navigator][49] and [the Navigator][50].
-
-#### Custom objects - Layouts in the Screen designer
-
-**Design the layout of a custom object the same way as for companies and sales.** Different teams need different information from the same record, and one layout for everyone buries what each team works with.
-
-Open the **Screen designer** in **Settings and maintenance**, select **Custom objects** at the top and then the custom object. All fields of the custom object can be placed on the layout. You assign layouts to user groups, so one team sees the fields it needs while another team sees a different selection of the same custom object. A layout is a draft until you publish it, so you can work on it without affecting users. This works for custom objects listed in the Navigator as full entities and for custom objects opened in a dialog.
-
-![Go to Screen designer to find your Custom objects in the section tab -screenshot][img37]
-
-For example, a rental company can give the sales team an **Equipment** layout with prices and availability, and the service team a layout with service dates and technician.
-
-The Screen designer requires the Development Tools licence or the CRM Suite Core plan, and the **Field administrator** functional right.
-
-Learn more about [layouts for custom objects][51] and [assigning layouts][52].
-
-#### Custom objects - Access rights for each custom object (v4 Release 11.5)
-
-**Decide, role by role, who can see and change each custom object.** Custom objects can hold business-critical or sensitive information, and not every team should see or change all of it.
-
-Select **Roles** in the Navigator in **Settings and maintenance**, choose a role and open the **Custom objects rights** tab. Next to each custom object, choose a permission: **None**, **Read**, **Create**, **Update** or **Delete**. Each permission includes the ones before it, so **Update** also allows reading and creating, and **None** hides the custom object and its data. Unlike the data rights for companies and sales, these rights apply to all the data of a custom object, whoever owns it. For example, the service team can have **Update** on **Equipment** while the sales team has **Read**.
-
-Users see a custom object only if their role gives them access, so set the permissions after you create the table and its fields. Access rights for custom objects are available from the CRM Suite Growth plan.
+**Decide, role by role, who can see and change each custom object.** In **Settings and maintenance** > **Roles**, choose a role and open the **Custom objects rights** tab. Choose a permission for each custom object. **None** hides it. **Read** lets users see its data, **Create** also lets them add data, **Update** also lets them change it, and **Delete** gives full access. Unlike the [data rights][53] for companies and sales, these rights apply to all the data of a custom object, whoever owns it.
 
 ![Custom objects rights tab for a role -screenshot][img38]
 
-Learn more about [data rights for custom objects][53] and [giving roles access][54].
+Learn more about [custom objects][21].
 
 </Update>
 
@@ -748,26 +612,15 @@ Some features are available to selected customers as part of ongoing pilots. See
 [31]: /en/ai/learn/workspace-assist
 [32]: /en/ai/admin/index
 [33]: /en/request/learn/index#summary
-[34]: /en/ai/admin/index#enable-text-analysis
 [35]: /en/ai/learn/index
-[36]: /en/request/learn/handle-request-ai#reply-assist
-[37]: /integrations/superoffice-for-outlook/add-contact-to-superoffice
+[36]: /en/request/learn/reply#reply-assist
 [38]: /en/custom-objects/admin/create-extra-field#add-relation-foreign-key-fk
-[39]: /en/custom-objects/learn/extra-table
-[40]: /en/custom-objects/learn/create
-[41]: /en/custom-objects/admin/create-extra-field#field-properties
 [42]: /en/learn/getting-started/main-screen/side-panel
 [43]: /en/customization/screen-designer/admin/working-with-archives
-[45]: /en/ui/blogic/custom-screens/index.html
-[46]: /en/ui/blogic/custom-screens/add-screen-element.html
 [47]: /en/automation/trigger/reference/CRMScript.Event.Trigger#salesloadcustomobject
-[48]: /en/automation/trigger/create-trigger-script
 [49]: /en/custom-objects/admin/create-extra-table#navigator
-[50]: /en/learn/getting-started/main-screen/navigator
 [51]: /en/customization/screen-designer/admin/add-layout#custom-objects
-[52]: /en/customization/screen-designer/admin/assign-layout
 [53]: /en/admin/user-management/role/set-data-rights-for-role#custom-objects
-[54]: /en/custom-objects/admin/create-extra-table#access-rights
 
 [img1]: /media/loc/en/dashboard/dashboard-sale-sycle-tiles.png
 [img2]: /media/loc/en/dashboard/dashboard-edit-sale-cycle-tile.png
@@ -805,6 +658,6 @@ Some features are available to selected customers as part of ongoing pilots. See
 [img34]: /media/loc/en/ai/copilot-about-superoffice.png
 [img35]: /media/loc/en/diary/follow-up-agenda-format-writing-assist.png
 [img36]: /media/loc/en/request/reply-assist.png
-[img37]: /media/loc/en/admin/admin-screen-designer-custom-objects.png
-[img38]: /media/loc/en/admin/admin-roles-custom-objects-rights.png
+[img37]: /media/loc/en/customization/screen-designer-custom-objects-menu.png
+[img38]: /media/loc/en/custom-objects/role-custom-object-rights.png
 [img39]: /media/loc/en/custom-objects/selection-criteria-custom-objects.png
