@@ -30,7 +30,7 @@ Open the [menu][9] for the mailing, and select **Reload and resend**.
 
  you click **Reload and resend**, SuperOffice Marketing will update the recipients list that was used in the same mailing before. Overwriting all the email addresses that you have changed or added to the selection you have used as your recipients list.
 
-The system will only send the mailing to those recipients who haven't received it yet.
+The system will only send the mailing to those recipients who have not received it yet.
 
 After the mailing is sent, you can go into the mailing and see the new results in the **Summary** and **Recipients** tab.
 

@@ -27,7 +27,7 @@ language: sv
 1. Klicka på <i class="ph ph-rows" aria-hidden="true"></i> **Formulär** i vänsterpanelen på marknadsföringsskärmen.
 1. Välj **Formulärmallar**.
 1. Välj **Alla mallar**.
-1. Klicka på <i class="ph ph-list" aria-label="Task menu"></i> bredvid den mall som du vill använda och välj sedan **Kopiera till nytt formulär**. Mallen öppnas som ett nytt formulär. Se [Skapa nytt formulär][1].
+1. Klicka på menyknappen (<i class="ph ph-list" aria-label="Task menu"></i>) bredvid den mall som du vill använda och välj sedan **Kopiera till nytt formulär**. Mallen öppnas som ett nytt formulär. Se [Skapa nytt formulär][1].
 
 ## Skapa en helt ny formulärmall
 

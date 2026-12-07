@@ -16,7 +16,7 @@ audience_tooltip: SuperOffice Marketing
 language: en
 ---
 
-If the recipient has problems displaying the message in their email program (maybe images aren't displayed, for example), or prefers to read the message in a browser, you can add a link to display the message as a web page. Links of this type are normally placed at the top of the message.
+If the recipient has problems displaying the message in their email program (maybe images are not displayed, for example), or prefers to read the message in a browser, you can add a link to display the message as a web page. Links of this type are normally placed at the top of the message.
 
 ## Steps
 

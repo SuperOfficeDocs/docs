@@ -27,7 +27,7 @@ language: nl
 1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-rows" aria-hidden="true"></i> **Formulieren**.
 1. Selecteer **Formuliersjablonen**.
 1. Selecteer **Alle sjablonen**.
-1. Klik op <i class="ph ph-list" aria-label="Task menu"></i> naast de sjabloon die u wilt gebruiken en selecteer vervolgens **Kopiëren naar nieuw formulier**. De sjabloon wordt geopend als een nieuw formulier. Zie [Een nieuw formulier maken][1].
+1. Klik op de menuknop (<i class="ph ph-list" aria-label="Task menu"></i>) naast de sjabloon die u wilt gebruiken en selecteer vervolgens **Kopiëren naar nieuw formulier**. De sjabloon wordt geopend als een nieuw formulier. Zie [Een nieuw formulier maken][1].
 
 ## Een geheel nieuwe formuliersjabloon maken
 
