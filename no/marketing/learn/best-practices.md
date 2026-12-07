@@ -3,12 +3,12 @@ uid: help-no-marketing-best-practices
 title: Beste praksis
 description: Beste praksis
 keywords: ['Markedsføring', 'beste praksis', 'sjekkliste']
-author: Bergfrid Dias, Jeanette Small Strøm
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
@@ -101,6 +101,6 @@ Hvis du vil justere mobilspesifikke innstillinger for en melding, velger du en s
 [4]: ../mailing/learn/create/send-test-email
 [5]: ../../security/privacy/admin/add-legal-base
 [6]: ../mailing/admin/add-domain
-[7]: ../../../en/online/mail-services/mailgun/spf/index
+[7]: /en/online/mail-services/mailgun/spf/index
 [10]: https://mailtrap.io/
 [11]: https://putsmail.com/

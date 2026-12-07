@@ -3,12 +3,12 @@ uid: help-no-mailings-resend
 title: Sende utsendelsen på nytt
 description: Etter at du har håndtert de returnerte e-postene, er det lurt å sende utsendelsen på nytt.
 keywords: ['resend mailing', 'recipients']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -22,9 +22,9 @@ Det er to måter du kan sende utsendelsen på nytt på.
 
 ## Alternativ 1 - Last inn og send på nytt
 
-Du kan laste inn utsendelsen igjen og sende den på nytt i fanen **Utsendelser**. Finn utsendelsen du vil sende på nytt ved å søke etter den, eller ved å gå gjennom fanen **Nylige** eller **Alle**.
+Klikk på <i class="ph ph-target" aria-hidden="true"></i> **Utsendelser** i venstrepanelet på Markedsføringsskjermen. Finn utsendelsen du vil sende på nytt ved å søke etter den, eller ved å [filtrere listen][2].
 
-Nederst til høyre i utsendelsen kan du klikke på menyknappen. Her kan du velge **Last inn og send på nytt**.
+Åpne [menyen][9] for utsendelsen, og velg **Last inn og send på nytt**.
 
 ![Du kan bruke menyknappen til å sende utsendelsen fra mappen på nytt -screenshot][img1]
 
@@ -51,7 +51,9 @@ Etter at utsendelsen er sendt, kan du gå inn i utsendelsen og se de nye resulta
 SuperOffice Marketing vil nå sende utsendelsen din til alle de valgte mottakerne.
 
 [1]: ../../recipients/learn/manage-bounces
+[2]: /no/marketing/learn/work-with-marketing#lists
+[9]: /no/marketing/learn/work-with-marketing#menu
 
-[img1]: ../../../../media/loc/en/marketing/reload-resend.png
-[img2]: ../../../../media/loc/en/marketing/filter-recipients.png
-[img3]: ../../../../media/loc/en/marketing/resend-to-selected.png
+[img1]: /media/loc/en/marketing/reload-resend.png
+[img2]: /media/loc/en/marketing/filter-recipients.png
+[img3]: /media/loc/en/marketing/resend-to-selected.png

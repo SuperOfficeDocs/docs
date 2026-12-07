@@ -3,9 +3,9 @@ uid: help-de-flow-create
 title: Neuen Flow erstellen
 description: Neuen Flow erstellen
 keywords: ['Marketing', 'Flow']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 11.3
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -18,15 +18,18 @@ related:
   - /de/marketing/flows/learn/define-flow-actions
   - Flow aufteilen: /de/marketing/flows/learn/split
   - Flow starten: /de/marketing/flows/learn/run-pause-end
+  - Einen Ordner für den Flow erstellen: /de/marketing/learn/create-folder
 language: de
 ---
 
 ## Schritte
 
-1. Wählen Sie **Marketing** im Navigator aus.
-1. Gehen Sie zur Registerkarte **Flows**.
-1. Klicken Sie ggf. auf **Ordner hinzufügen**, um [einen Ordner für den Flow zu erstellen][8].
-1. Klicken Sie auf die Schaltfläche **Flow** unter **Neu erstellen** auf der rechten Seite des Bildschirms.
+1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-path" aria-hidden="true"></i> **Flows**.
+
+    Sie können auch über die Schaltfläche **Neu** auf der Registerkarte **Überblick** oder auf jeder anderen Seite der Marketing-Ansicht beginnen.
+
+1. Klicken Sie auf den Pfeil der Schaltfläche **Neu** in der oberen rechten Ecke.
+1. Wählen Sie **Flow** aus.
 1. Geben Sie im Dialogfeld **Flow bearbeiten** einen aussagekräftigen **Namen** ein.
 1. [Füllen Sie die Felder](#fields) wie unten beschrieben aus. Denken Sie daran, regelmäßig auf **Speichern** zu klicken, um Ihre Arbeit zu sichern. Der Flow wird nicht automatisch gespeichert.
 1. [Definieren Sie den Flow-Trigger und Filter.](#trigger)
@@ -201,13 +204,13 @@ Verwenden Sie einen aktionsbasierten Warte-Schritt, um darauf zu warten, dass de
 
 1. Ziehen Sie das **Auf Aktion warten**-Feld aus dem Schrittmenü und lassen Sie es in einem verfügbaren Slot im Diagramm fallen.
 
-2. Klicken Sie auf **Aktion hinzufügen** und wählen Sie aus, auf welche Aktion gewartet werden soll.
+1. Klicken Sie auf **Aktion hinzufügen** und wählen Sie aus, auf welche Aktion gewartet werden soll.
 
-3. Wählen Sie aus der Liste den Namen des Links oder Formulars, auf den gewartet werden soll.
+1. Wählen Sie aus der Liste den Namen des Links oder Formulars, auf den gewartet werden soll.
 
-4. Geben Sie an, wie lange Sie bereit sind, auf eine Aktion zu warten (ein Timeout). Die maximale Wartezeit beträgt standardmäßig 7 Tage. Wenn Sie diese Einstellung deaktivieren, bleiben Teilnehmer, die nicht antworten, unbegrenzt an diesem Schritt.
+1. Geben Sie an, wie lange Sie bereit sind, auf eine Aktion zu warten (ein Timeout). Die maximale Wartezeit beträgt standardmäßig 7 Tage. Wenn Sie diese Einstellung deaktivieren, bleiben Teilnehmer, die nicht antworten, unbegrenzt an diesem Schritt.
 
-5. Optional wählen Sie **Flow beenden, wenn innerhalb der maximalen Wartezeit keine Aktionen ausgeführt werden**. Teilnehmer, die nicht antworten, verlassen den Flow mit dem Status *Abbruch*. Sie können diese Teilnehmer einem anderen Flow hinzufügen und/oder einer statischen Selektion hinzufügen.
+1. Optional wählen Sie **Flow beenden, wenn innerhalb der maximalen Wartezeit keine Aktionen ausgeführt werden**. Teilnehmer, die nicht antworten, verlassen den Flow mit dem Status *Abbruch*. Sie können diese Teilnehmer einem anderen Flow hinzufügen und/oder einer statischen Selektion hinzufügen.
 
 ![Flow-Schritt auf Aktion warten -screenshot][img8]
 
@@ -226,15 +229,14 @@ Nach dem Entwerfen eines Flows und dem Speichern schließt sich der **Flow-Edito
 [10]: ./define-flow-actions#internal
 [7]: ./index#success
 [9]: ./step-settings
-[8]: ../../learn/create-folder
 [12]: ../../mailing/admin/add-domain
 [13]: ../../../search-options/learn/search-criteria
 [14]: ../../../search-options/selection/learn/index
-[img1]: ../../../../media/loc/en/marketing/flow-settings.png
-[img2]: ../../../../media/loc/en/marketing/flow-email-settings.png
-[img3]: ../../../../media/loc/en/marketing/flow-success-form-submission.png
-[img4]: ../../../../media/loc/en/marketing/flow-steps-initial.png
-[img5]: ../../../../media/loc/en/marketing/trigger-form-submitted.png
-[img6]: ../../../../media/loc/en/marketing/flow-trigger-filter-contact.png
-[img7]: ../../../../media/loc/en/marketing/flow-wait-time.png
-[img8]: ../../../../media/loc/en/marketing/flow-wait-action.png
+[img1]: /media/loc/en/marketing/flow-settings.png
+[img2]: /media/loc/en/marketing/flow-email-settings.png
+[img3]: /media/loc/en/marketing/flow-success-form-submission.png
+[img4]: /media/loc/en/marketing/flow-steps-initial.png
+[img5]: /media/loc/en/marketing/trigger-form-submitted.png
+[img6]: /media/loc/en/marketing/flow-trigger-filter-contact.png
+[img7]: /media/loc/en/marketing/flow-wait-time.png
+[img8]: /media/loc/en/marketing/flow-wait-action.png

@@ -4,12 +4,12 @@ title: Send a test email for email mailings and form responses
 sidebarTitle: "Send a test email"
 description: In this how-to guide you will learn how to send a test mailing.
 keywords: ['Marketing']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -26,9 +26,9 @@ Create a small selection that consists of you and some of your colleagues. You c
 ## Steps
 
 1. Go to the **Content** step.
-2. Click the **Send test** button in the lower left corner.
-3. Enter an email address. You can add multiple email addresses by using ; as separator.
-4. Click **OK**. The email is sent to the specified addresses.
+1. Click the **Send test** button in the lower left corner.
+1. Enter an email address. You can add multiple email addresses by using ; as separator.
+1. Click **OK**. The email is sent to the specified addresses.
 
 ## What should I test?
 
@@ -47,8 +47,9 @@ When you are testing a mailing, it is important to check the following:
 
 When you have sent a test mailing, you must reset the counters for the link(s) in the message. Otherwise, the list will display both your own and others' clicking of links done during testing.
 
-1. Go to the links **Tracked links** tab
-2. Click the menu button next to the relevant link and select **Reset**. The **Clicks** column is set to **0**. Data about which customers clicked the link are also removed.
+1. On the Marketing screen, click <i class="ph ph-image" aria-hidden="true"></i> **Assets** in the left panel.
+1. Click **Tracked links**.
+1. Click the menu button next to the relevant link and select **Reset**. The **Clicks** column is set to **0**. Data about which customers clicked the link are also removed.
 
 [1]: ../../../learn/best-practices#mobile
 

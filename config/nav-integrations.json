@@ -18,7 +18,8 @@
           "integrations/connect-erp/visma-net/add-panels",
           "integrations/connect-erp/visma-net/initial-match",
           "integrations/connect-erp/visma-net/verify-finalize",
-          "integrations/connect-erp/visma-net/troubleshooting"
+          "integrations/connect-erp/visma-net/troubleshooting",
+          "integrations/connect-erp/visma-net/supported-fields"
         ]
       }
     ]
@@ -117,6 +118,7 @@
       "integrations/superoffice-for-outlook/deploy",
       "integrations/superoffice-for-outlook/pin-add-in",
       "integrations/superoffice-for-outlook/settings",
+      "integrations/superoffice-for-outlook/stay-up-to-date",
       "integrations/superoffice-for-outlook/add-contact-to-superoffice",
       "integrations/superoffice-for-outlook/view-contact-details",
       {

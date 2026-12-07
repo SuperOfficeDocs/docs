@@ -110,7 +110,9 @@
             "group": "Voor beheerders",
             "root": "nl/ai/admin/index",
             "pages": [
-              "nl/ai/admin/set-up-categorization"
+              "nl/ai/admin/set-agent-limits",
+              "nl/ai/admin/set-up-categorization",
+              "nl/ai/admin/set-up-reply-assist"
             ]
           }
         ]
@@ -385,6 +387,7 @@
         "root": "nl/marketing/learn/index",
         "pages": [
           "nl/marketing/index",
+          "nl/marketing/learn/work-with-marketing",
           "nl/marketing/learn/create-folder",
           "nl/marketing/learn/add-images",
           "nl/marketing/learn/message-templates",

@@ -4,9 +4,9 @@ title: Formulierverzendingen traceren en statistieken weergeven
 sidebarTitle: "Formulierstatistieken"
 description: Formulierverzendingen traceren en statistieken weergeven
 keywords: ['formulier', 'formulierverzending', 'formulier weergeven']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -20,7 +20,7 @@ language: nl
 
 ## Stappen
 
-Als u de statistieken over uw formulier wilt weergeven, gaat u naar het tabblad **Formulieren** en klikt u op het formulier in de lijst. Het scherm **Formulier weergeven** wordt geopend.
+Als u de statistieken over uw formulier wilt weergeven, klikt u op het Marketingscherm in het linkerpaneel op <i class="ph ph-rows" aria-hidden="true"></i> **Formulieren** en selecteert u het formulier.
 
 ## Tabbladen met formulierstatistieken
 
@@ -54,6 +54,6 @@ Met een [dashboard voor formulierverzending][3] is het eenvoudig om de bijbehore
 [2]: ../../mailing/learn/view-statistics
 [3]: ../../../dashboard/learn/show-marketing
 
-[img1]: ../../../../media/loc/en/marketing/form-submissions-filter.png
-[img3]: ../../../../media/loc/en/marketing/view-form-screen.png
-[img2]: ../../../../media/loc/en/marketing/form-report-dx.png
+[img1]: /media/loc/en/marketing/form-submissions-filter.png
+[img3]: /media/loc/en/marketing/view-form-screen.png
+[img2]: /media/loc/en/marketing/form-report-dx.png
