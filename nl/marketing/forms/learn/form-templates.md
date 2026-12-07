@@ -43,7 +43,7 @@ language: nl
 1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-rows" aria-hidden="true"></i> **Formulieren**.
 1. Open het menu van het formulier dat u wilt gebruiken als basis voor de sjabloon:
     * **Tegelweergave:** Klik op <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> op het formulier.
-    * **Lijstweergave:** Dubbelklik op het formulier om het te openen en klik vervolgens onderaan op **Taak**.
+    * **Lijstweergave:** Klik met de rechtermuisknop op het formulier.
 1. Selecteer **Kopiëren naar sjabloon**.
 1. Voer in het veld **Naam formulier** een beschrijvende naam voor de sjabloon in.
 1. Als u een map voor de sjabloon wilt selecteren, klikt u op **Map**.

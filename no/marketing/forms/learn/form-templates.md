@@ -43,7 +43,7 @@ language: no
 1. Klikk på <i class="ph ph-rows" aria-hidden="true"></i> **Skjemaer** i venstrepanelet på Markedsføringsskjermen.
 1. Åpne menyen for skjemaet du vil bruke som grunnlag for malen:
     * **Flisvisning:** Klikk på <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> på skjemaet.
-    * **Listevisning:** Dobbeltklikk på skjemaet for å åpne det, og klikk deretter på **Oppgave** nederst.
+    * **Listevisning:** Høyreklikk på skjemaet.
 1. Velg **Kopier til mal**.
 1. Angi et beskrivende navn på malen i feltet **Skjemanavn**.
 1. Klikk eventuelt på **Mappe** for å velge en mappe for malen.

@@ -24,6 +24,6 @@ Manchmal ist es erforderlich, die Anzahl der Klicks auf null zurückzusetzen. Di
 
 1. Klicken Sie auf **Alle Links**, wenn Ihr Link nicht in der Liste angezeigt wird. Gehen Sie zuerst zum Ordner mit dem Link, wenn Sie Ordner für Links verwenden.
 
-1. Klicken Sie auf <i class="ph ph-list" aria-label="Aufgabe"></i> neben dem Link und wählen Sie **Zurücksetzen** aus. Der Zählerwert in der Zeile **Klicks** wird auf 0 geändert. Außerdem werden die Daten zu den Kunden gelöscht, die auf diesen Link geklickt haben.
+1. Klicken Sie auf <i class="ph ph-list" aria-label="Task menu"></i> neben dem Link und wählen Sie **Zurücksetzen** aus. Der Zählerwert in der Zeile **Klicks** wird auf 0 geändert. Außerdem werden die Daten zu den Kunden gelöscht, die auf diesen Link geklickt haben.
 
 [6]: ../../mailing/learn/create/send-test-email

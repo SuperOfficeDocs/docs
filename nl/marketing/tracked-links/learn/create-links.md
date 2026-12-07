@@ -18,7 +18,7 @@ related:
 language: nl
 ---
 
-Je kunt traceerbare URL's aanmaken op de pagina **Gevolgde koppelingen**, onder **Activa** op het Marketingscherm. Deze links zijn dan beschikbaar wanneer jij en andere gebruikers de inhoud van je mailings bewerken. Dit maakt een efficiënte bijhouden van de gebruikersinteractie met de e-mails mogelijk.
+U kunt traceerbare URL's aanmaken op de pagina **Gevolgde koppelingen**, onder **Activa** op het Marketingscherm. Deze links zijn dan beschikbaar wanneer u en andere gebruikers de inhoud van uw mailings bewerken. Dit maakt een efficiënte bijhouden van de gebruikersinteractie met de e-mails mogelijk.
 
 U kunt ook nieuwe links maken op het moment dat u de inhoud bewerkt.
 

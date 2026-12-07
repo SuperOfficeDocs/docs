@@ -43,7 +43,7 @@ language: da
 1. Klik på <i class="ph ph-rows" aria-hidden="true"></i> **Formularer** i venstrepanelet på Markedsføringsskærmen.
 1. Åbn menuen for den formular, du vil bruge som grundlag for skabelonen:
     * **Flisevisning:** Klik på <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> på formularen.
-    * **Listevisning:** Dobbeltklik på formularen for at åbne den, og klik derefter på **Opgave** nederst.
+    * **Listevisning:** Højreklik på formularen.
 1. Vælg **Kopier til skabelon**.
 1. Angiv et beskrivende navn på skabelonen i feltet **Formularnavn**.
 1. Klik eventuelt på **Mappe** for at vælge en mappe til skabelonen.

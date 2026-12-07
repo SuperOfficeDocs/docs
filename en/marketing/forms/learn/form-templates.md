@@ -43,7 +43,7 @@ language: en
 1. On the Marketing screen, click <i class="ph ph-rows" aria-hidden="true"></i> **Forms** in the left panel.
 1. Open the menu for the form you want to use as a basis for the template:
     * **Tile view:** Click <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> on the form.
-    * **List view:** Double-click the form to open it, and then click **Task** at the bottom.
+    * **List view:** Right-click the form.
 1. Select **Copy to template**.
 1. Enter a descriptive name for the template in the **Form name** field.
 1. If required, click **Folder** to select a folder for the template.

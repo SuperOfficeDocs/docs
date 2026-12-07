@@ -27,7 +27,7 @@ language: de
 1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-rows" aria-hidden="true"></i> **Formulare**.
 1. Wählen Sie **Formularvorlagen** aus.
 1. Wählen Sie **Alle Vorlagen** aus.
-1. Klicken Sie neben der Vorlage, die Sie verwenden möchten, auf <i class="ph ph-list" aria-label="Aufgabe"></i> und wählen Sie dann **Kopie in neues Formular** aus. Die Vorlage wird als neues Formular geöffnet. Siehe [Ein neues Formular erstellen][1].
+1. Klicken Sie neben der Vorlage, die Sie verwenden möchten, auf <i class="ph ph-list" aria-label="Task menu"></i> und wählen Sie dann **Kopie in neues Formular** aus. Die Vorlage wird als neues Formular geöffnet. Siehe [Ein neues Formular erstellen][1].
 
 ## Vollkommen neue Formularvorlage erstellen
 
@@ -43,7 +43,7 @@ language: de
 1. Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-rows" aria-hidden="true"></i> **Formulare**.
 1. Öffnen Sie das Menü des Formulars, das Sie als Grundlage für die Vorlage verwenden möchten:
     * **Kachelansicht:** Klicken Sie auf dem Formular auf <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i>.
-    * **Listenansicht:** Doppelklicken Sie auf das Formular, um es zu öffnen, und klicken Sie dann unten auf **Aufgabe**.
+    * **Listenansicht:** Klicken Sie mit der rechten Maustaste auf das Formular.
 1. Wählen Sie **Kopie in Vorlage** aus.
 1. Geben Sie einen aussagekräftigen Namen für die Vorlage in das Feld **Formularname** ein.
 1. Falls erforderlich, klicken Sie auf **Ordner**, um einen Ordner für die Vorlage auszuwählen.

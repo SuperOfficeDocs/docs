@@ -43,7 +43,7 @@ language: sv
 1. Klicka på <i class="ph ph-rows" aria-hidden="true"></i> **Formulär** i vänsterpanelen på marknadsföringsskärmen.
 1. Öppna menyn för det formulär som du vill använda som utgångspunkt för mallen:
     * **Rutvy:** Klicka på <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> på formuläret.
-    * **Listvy:** Dubbelklicka på formuläret för att öppna det och klicka sedan på **Uppgift** längst ned.
+    * **Listvy:** Högerklicka på formuläret.
 1. Välj **Kopiera till mall**.
 1. Ange ett beskrivande namn på mallen i fältet **Formulärnamn**.
 1. Klicka eventuellt på **Mapp** för att välja en mapp för mallen.
