@@ -1,10 +1,10 @@
 ---
 title: Arbeta med ärenden
 description: Få en överblick över dina ärenden, arbeta med flera ärenden i flikar och se hur ett ärende går från att det kommer in tills det stängs.
-keywords: ['arbeta med ärenden', 'fliken Översikt', 'ärendeöversikt', 'förhandsgranska ärende', 'förhandsgranskningspanel', 'flikar', 'fastnålade ärenden', 'osparade ändringar', 'Live UI', 'stäng flik automatiskt', 'ärendehantering', 'scenarier']
+keywords: ['arbeta med ärenden', 'fliken Översikt', 'ärendeöversikt', 'förhandsgranska ärende', 'förhandsgranskningspanel', 'flikar', 'fastnålade ärenden', 'osparade ändringar', 'Live UI', 'olästa ärenden', 'ändrade ärenden', 'blå prick', 'fetstilt titel', 'stäng flik automatiskt', 'ärendehantering', 'scenarier']
 author: digitaldiina
-date: 11.25.2026
-so_version: 12.7
+date: 12.07.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -35,6 +35,8 @@ Fliken **Översikt** visar ditt arbete i upp till fyra kolumner med ärendekort.
 
 1. Använd korten för att hitta de ärenden som behöver din uppmärksamhet. En färgad bricka på ikonen för ärendetyp visar statusen. Röd betyder att tidsfristen har passerat, grön betyder avslutat och grå betyder uppskjutet.
 
+    En fetstilt titel betyder att ingen har öppnat ärendet ännu. En blå prick i slutet av titeln betyder att ärendet har ändrats sedan du senast öppnade det. Se [Känn igen olästa och ändrade ärenden](#unread-changed).
+
 1. Klicka på ett kort för att [förhandsgranska och uppdatera ärendet](#slide-in), eller dubbelklicka på det för att öppna det på en flik.
 
 Så här arbetar du med fliken **Översikt**:
@@ -45,9 +47,35 @@ Så här arbetar du med fliken **Översikt**:
 
 * **Öppna en kontakt eller ett företag:** Klicka på namnet på ett kort.
 
-* **Läs in fliken Översikt på nytt:** Klicka på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolumn läses också in på nytt när du ändrar ett av dess ärenden i samma webbläsare. Ändringar som andra användare gör visas inte förrän du läser in på nytt.
+* **Läs in fliken Översikt på nytt:** Klicka på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolumn läses också in på nytt när du ändrar ett av dess ärenden i samma webbläsare.
+
+* **Se ändringar när de sker:** Om Live UI är aktiverat i ditt system uppdateras kolumnerna automatiskt när ett ärende ändras. Det gäller oavsett om du, en annan användare eller en automatisk process har ändrat ärendet.
+
+Med Live UI flyttas ärenden in i och ut ur kolumnerna, och antalet ärenden i varje kolumn uppdateras. Kolumnerna uppdateras diskret, utan någon laddningsindikator. Ändringar som sker medan du är på en annan flik visas när du går tillbaka till fliken **Översikt**. Utan Live UI visas ändringar som andra användare gör inte förrän du läser in på nytt.
 
 Se [Anpassa ärendehanteringen][1] om du vill ändra kolumnerna eller vad korten visar.
+
+### Känn igen olästa och ändrade ärenden {#unread-changed}
+
+Korten visar två saker om ett ärende: om någon har öppnat det och om det har ändrats sedan du senast öppnade det.
+
+**Olästa ärenden har en fetstilt titel.** Ett ärende är oläst tills en användare öppnar det. När en användare öppnar det är det läst för alla, på samma sätt som en delad brevlåda.
+
+* **Markera som läst:** Dubbelklicka på kortet för att öppna ärendet på en flik. Titeln är inte längre fetstilt på fliken **Översikt**, utan att du behöver läsa in på nytt. Om du förhandsgranskar ärendet i panelen till höger markeras det inte som läst.
+
+**Ändrade ärenden har en blå prick.** En blå prick i slutet av titeln på ett kort visar att ärendet har ändrats sedan du senast öppnade det, till exempel för att en kund har svarat eller en kollega har ändrat statusen. Peka på pricken för att se texten **Ändrad**.
+
+* **Personlig:** Pricken jämför ärendet med senaste gången du öppnade det. Dina kolleger kan se en prick på ett ärende där du inte ser någon.
+
+* **Dina egna ändringar:** Ett ärende får ingen prick när det är du som har ändrat det.
+
+* **Ta bort pricken:** Dubbelklicka på kortet för att öppna ärendet på en flik. Om du förhandsgranskar ärendet i panelen till höger tas pricken inte bort.
+
+* **Inte öppnat nyligen:** Ärenden som du aldrig har öppnat får ingen prick. Det gäller också när det är mer än två månader sedan du senast öppnade ärendet.
+
+En ny prick visas när kolumnen läses in på nytt. [Läs in fliken Översikt på nytt](#overview), eller aktivera Live UI så att kolumnerna uppdateras automatiskt.
+
+Flikarna i vänsterpanelen visar inte fetstilta titlar eller prickar. Ärendelistor utanför fliken **Översikt**, till exempel [Söka ärenden][16], har sin egen markering, som baseras på om ägaren har läst ärendet.
 
 ### Förhandsgranska och uppdatera ett ärende från fliken Översikt {#slide-in}
 

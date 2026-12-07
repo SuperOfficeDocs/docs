@@ -1,10 +1,10 @@
 ---
 title: Werken met verzoeken
 description: Krijg een overzicht van uw verzoeken, werk met meerdere verzoeken in tabbladen en bekijk hoe een verzoek verloopt van binnenkomst tot afsluiting.
-keywords: ['werken met verzoeken', 'tabblad Overzicht', 'verzoekoverzicht', 'verzoek bekijken', 'uitschuifpaneel', 'tabbladen', 'vastgemaakte verzoeken', 'niet-opgeslagen wijzigingen', 'Live UI', 'tabblad automatisch sluiten', 'verzoekbeheer', 'scenario']
+keywords: ['werken met verzoeken', 'tabblad Overzicht', 'verzoekoverzicht', 'verzoek bekijken', 'uitschuifpaneel', 'tabbladen', 'vastgemaakte verzoeken', 'niet-opgeslagen wijzigingen', 'Live UI', 'ongelezen verzoeken', 'gewijzigde verzoeken', 'blauwe stip', 'vetgedrukte titel', 'tabblad automatisch sluiten', 'verzoekbeheer', 'scenario']
 author: digitaldiina
-date: 11.25.2026
-so_version: 12.7
+date: 12.07.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -35,6 +35,8 @@ Het tabblad **Overzicht** toont uw werk in maximaal vier kolommen met verzoekkaa
 
 1. Gebruik de kaarten om de verzoeken te vinden die uw aandacht nodig hebben. Een gekleurde badge op het pictogram van het verzoektype toont de status. Rood betekent dat de deadline is verstreken, groen dat het verzoek is gesloten en grijs dat het is uitgesteld.
 
+    Een vetgedrukte titel betekent dat nog niemand het verzoek heeft geopend. Een blauwe stip aan het einde van de titel betekent dat het verzoek is gewijzigd sinds u het voor het laatst opende. Zie [Ongelezen en gewijzigde verzoeken herkennen](#unread-changed).
+
 1. Klik op een kaart om [het verzoek te bekijken en bij te werken](#slide-in), of dubbelklik erop om het in een tabblad te openen.
 
 Zo werkt u met het tabblad **Overzicht**:
@@ -45,9 +47,35 @@ Zo werkt u met het tabblad **Overzicht**:
 
 * **Een persoon of bedrijf openen:** Klik op de naam op een kaart.
 
-* **Het tabblad Overzicht opnieuw laden:** Klik op <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. Een kolom wordt ook opnieuw geladen wanneer u in dezelfde browser een van de verzoeken in de kolom wijzigt. Wijzigingen van andere gebruikers verschijnen pas nadat u opnieuw hebt geladen.
+* **Het tabblad Overzicht opnieuw laden:** Klik op <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. Een kolom wordt ook opnieuw geladen wanneer u in dezelfde browser een van de verzoeken in de kolom wijzigt.
+
+* **Wijzigingen direct zien:** Als Live UI in uw systeem is ingeschakeld, worden de kolommen automatisch bijgewerkt wanneer een verzoek wijzigt. Dit werkt ongeacht of u, een andere gebruiker of een automatisch proces het verzoek heeft gewijzigd.
+
+Met Live UI verschijnen verzoeken in de kolommen of verdwijnen ze eruit, en wordt het aantal verzoeken in elke kolom bijgewerkt. De kolommen worden onopvallend bijgewerkt, zonder laadindicator. Wijzigingen die plaatsvinden terwijl u op een ander tabblad bent, worden getoond wanneer u terugkeert naar het tabblad **Overzicht**. Zonder Live UI verschijnen wijzigingen van andere gebruikers pas nadat u opnieuw hebt geladen.
 
 Zie [Verzoekafhandeling personaliseren][1] om de kolommen of de inhoud van de kaarten te wijzigen.
+
+### Ongelezen en gewijzigde verzoeken herkennen {#unread-changed}
+
+De kaarten tonen twee dingen over een verzoek: of iemand het heeft geopend en of het is gewijzigd sinds u het voor het laatst opende.
+
+**Ongelezen verzoeken hebben een vetgedrukte titel.** Een verzoek is ongelezen totdat een gebruiker het opent. Wanneer één gebruiker het opent, is het voor iedereen gelezen, net zoals bij een gedeelde mailbox.
+
+* **Als gelezen markeren:** Dubbelklik op de kaart om het verzoek in een tabblad te openen. De titel is dan niet meer vetgedrukt op het tabblad **Overzicht**, zonder dat u opnieuw hoeft te laden. Als u het verzoek bekijkt in het paneel aan de rechterkant, wordt het niet als gelezen gemarkeerd.
+
+**Gewijzigde verzoeken hebben een blauwe stip.** Een blauwe stip aan het einde van de titel van een kaart geeft aan dat het verzoek is gewijzigd sinds u het voor het laatst opende, bijvoorbeeld omdat een klant heeft geantwoord of een collega de status heeft gewijzigd. Plaats de muisaanwijzer op de stip om de tekst **Gewijzigd** te zien.
+
+* **Persoonlijk:** De stip vergelijkt het verzoek met de laatste keer dat u het opende. Uw collega's kunnen een stip zien bij een verzoek waar u er geen ziet.
+
+* **Uw eigen wijzigingen:** Een verzoek krijgt geen stip als u het zelf hebt gewijzigd.
+
+* **De stip verwijderen:** Dubbelklik op de kaart om het verzoek in een tabblad te openen. Als u het verzoek bekijkt in het paneel aan de rechterkant, wordt de stip niet verwijderd.
+
+* **Niet recent geopend:** Verzoeken die u nooit hebt geopend, krijgen geen stip. Dit geldt ook als u het verzoek meer dan twee maanden geleden voor het laatst hebt geopend.
+
+Een nieuwe stip verschijnt wanneer de kolom opnieuw wordt geladen. [Laad het tabblad Overzicht opnieuw](#overview), of schakel Live UI in zodat de kolommen automatisch worden bijgewerkt.
+
+De tabbladen in het linkerpaneel tonen geen vetgedrukte titels of stippen. Verzoeklijsten buiten het tabblad **Overzicht**, zoals [Verzoeken zoeken][16], hebben hun eigen markering, die gebaseerd is op of de eigenaar het verzoek heeft gelezen.
 
 ### Een verzoek bekijken en bijwerken vanuit het tabblad Overzicht {#slide-in}
 
