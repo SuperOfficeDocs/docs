@@ -19,10 +19,10 @@ Det är alltid en bra idé att definiera en välorganiserad mappstruktur för at
 
 ## Steg
 
-1. Välj en av huvudflikarna i SuperOffice Marketing.
+1. Öppna sidan på marknadsföringsskärmen där du vill ha mappen, till exempel **Utskick** eller **Bilder** under **Tillgångar**.
 1. Klicka på knappen **Lägg till mapp**.
 1. Ange ett beskrivande namn för mappen i fältet **Namn**.
-1. Klicka på **OK**. Om den nya mappen inte visas i listan, välj fliken **Min ...** eller **Alla ...**.
+1. Klicka på **OK**.
 
 ## Undermappar
 
@@ -30,5 +30,5 @@ Du kan skapa undermappar i alla mappar, och du kan placera relevant marknadsför
 
 Gör ett av följande:
 
-* Öppna en befintlig mapp innan du klickar på **Lägg till mapp**. Du kan behöva välja fliken **Alla ...** först.
+* Öppna en befintlig mapp innan du klickar på **Lägg till mapp**.
 * Klicka först på **Lägg till mapp** och välj sedan en huvudmapp från listan **Skapa som undermapp till**.

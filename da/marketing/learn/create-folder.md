@@ -19,13 +19,13 @@ Det er altid en god idé at definere en velorganiseret mappestruktur for at få 
 
 ## Trin
 
-1. Vælg en af hovedfanerne i SuperOffice Marketing.
+1. Åbn den side på Markedsføringsskærmen, hvor du vil have mappen, for eksempel **Udsendelser** eller **Billeder** under **Aktiver**.
 
 1. Klik på knappen **Tilføj mappe**.
 
 1. Angiv et beskrivende navn til mappen i feltet **Navn**.
 
-1. Klik på **OK**. Hvis den nye mappe ikke vises i listen, skal du vælge fanen **Min ...** eller **Alle ...**.
+1. Klik på **OK**.
 
 ## Undermapper
 
@@ -33,6 +33,6 @@ Du kan oprette undermapper i alle mapper, og du kan placere det relevante market
 
 Gør ét af følgende:
 
-* Åbn en eksisterende mappe, før du klikker på **Tilføj mappe**. Du skal muligvis først vælge fanen **Alle ...**.
+* Åbn en eksisterende mappe, før du klikker på **Tilføj mappe**.
 
 * Klik først på **Tilføj mappe** og vælg derefter en overordnet mappe fra listen **Opret som undermappe af**.

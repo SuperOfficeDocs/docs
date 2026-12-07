@@ -19,13 +19,13 @@ It is always a good idea to define a well-organized folder structure to get a be
 
 ## Steps
 
-1. Select one of the main tabs in SuperOffice Marketing.
+1. On the Marketing screen, open the page where you want the folder, for example **Mailings**, or **Images** below **Assets**.
 
-1. Click the **Add folder** button.
+1. Click **Add folder**.
 
 1. Enter a descriptive name for the folder in the **Name** field.
 
-1. Click **OK**. If the new folder does not appear in the list, select the **My ...** or **All ...** tab.
+1. Click **OK**.
 
 ## Sub-folders
 
@@ -33,6 +33,6 @@ You can create sub-folders in all folders, and you can place the appropriate mar
 
 Do one of the following:
 
-* Open an existing folder before you click **Add folder**. You may have to select the **All ...** tab first.
+* Open an existing folder before you click **Add folder**.
 
 * First, click **Add folder** and then select a parent folder from the **Create as subfolder of** list.
