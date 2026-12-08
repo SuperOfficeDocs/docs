@@ -3,8 +3,8 @@ uid: release-notes-12
 title: What's new in SuperOffice 12
 description: Release notes. What's new in SuperOffice 12
 keywords: ['SuperOffice CRM 12']
-author: kirstiaa
-date: 12.04.2026
+author: kirstiaa, egidijus-maz
+date: 12.07.2026
 so_version: 12
 content_type: release-note
 audience: person
@@ -29,6 +29,9 @@ The introduction of CRM Suite changes the access to some features and functions.
 
 <Accordion title="Features released in Version 12">
 
+* Version 12.8 - 15.12.2026
+  * Requests - See unread and changed requests on the Overview tab
+  * Requests - Overview tab updates by itself with Live UI
 * Version 12.7 - 24.11.2026
   * Mailings - Filtering and grouping in list view
   * Requests - Preview attachments before adding them to a reply
@@ -70,6 +73,39 @@ The introduction of CRM Suite changes the access to some features and functions.
 </Accordion>
 
 ## Feature updates
+
+<Update label="12.8" description="15.12.2026" tags={["Service"]}>
+<a id="12.8"></a>
+
+### Requests - See unread and changed requests on the Overview tab <Badge icon="ticket" color="green">Service</Badge>
+
+See at a glance which requests no one has opened yet, and which ones have changed since you last looked. On the **Overview** tab of the [Request screen][56], unread requests have a bold title, and changed requests have a blue dot.
+
+New requests arrive all the time, and requests keep moving after you have read them: a customer replies, a colleague adds an internal message or changes the status. Until now, all requests on the **Overview** tab looked the same, whatever had happened.
+
+Click <i class="ph ph-ticket" aria-label="Request icon"></i> **Requests** in the Navigator, and then **Overview** in the left panel.
+
+* **Bold title:** No one has opened the request yet. When one user opens it, it is read for everyone, the same way a shared mailbox works.
+
+* **Blue dot:** The request has changed since you last opened it, for example because a customer replied. The dot is personal, so a colleague can see a dot where you see none.
+
+![Requests on the Overview tab, one with a bold title and one with a blue dot -screenshot][img40]
+
+Open the request in a tab to clear the bold title and the blue dot. Previewing it in the side panel does not clear them.
+
+Learn more about [spotting unread and changed requests][54].
+
+### Requests - Overview tab updates by itself with Live UI <Badge icon="ticket" color="green">Service</Badge>
+
+Keep the **Overview** tab up to date without reloading it. If your system has Live UI turned on, the columns on the **Overview** tab update by themselves when a request changes.
+
+Until now, the **Overview** tab only showed changes made by other users after you clicked reload (<i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>). Now a column picks up a change as soon as it happens. This works whether you, a colleague, or an automated process changed the request. Requests move into and out of the columns, and the number of requests in each column stays correct.
+
+The columns update quietly, without a loading indicator. Changes that happen while you work on another tab are shown when you return to the **Overview** tab.
+
+Learn more about [the Overview tab][55].
+
+</Update>
 
 <Update label="12.7" description="24.11.2026" tags={["Marketing", "Service", "Settings and maintenance"]}>
 <a id="12.7"></a>
@@ -621,6 +657,9 @@ Some features are available to selected customers as part of ongoing pilots. See
 [49]: /en/custom-objects/admin/create-extra-table#navigator
 [51]: /en/customization/screen-designer/admin/add-layout#custom-objects
 [53]: /en/admin/user-management/role/set-data-rights-for-role#custom-objects
+[54]: /en/request/learn/work-with-requests#unread-changed
+[55]: /en/request/learn/work-with-requests#overview
+[56]: /en/learn/basics/overview-pages#overview
 
 [img1]: /media/loc/en/dashboard/dashboard-sale-sycle-tiles.png
 [img2]: /media/loc/en/dashboard/dashboard-edit-sale-cycle-tile.png
@@ -661,3 +700,4 @@ Some features are available to selected customers as part of ongoing pilots. See
 [img37]: /media/loc/en/customization/screen-designer-custom-objects-menu.png
 [img38]: /media/loc/en/custom-objects/role-custom-object-rights.png
 [img39]: /media/loc/en/custom-objects/selection-criteria-custom-objects.png
+[img40]: /media/loc/en/request/request-overview-unread-changed.png

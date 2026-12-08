@@ -1,10 +1,10 @@
 ---
 title: Arbeid med saker
 description: Få oversikt over sakene dine, arbeid med flere saker i faner, og se hvordan en sak går fra den kommer inn til den lukkes.
-keywords: ['arbeid med saker', 'fanen Oversikt', 'saksoversikt', 'forhåndsvis sak', 'forhåndsvisningspanel', 'faner', 'festede saker', 'ulagrede endringer', 'Live UI', 'lukk fane automatisk', 'sakshåndtering', 'scenarier']
+keywords: ['arbeid med saker', 'fanen Oversikt', 'saksoversikt', 'forhåndsvis sak', 'forhåndsvisningspanel', 'faner', 'festede saker', 'ulagrede endringer', 'Live UI', 'ulest sak', 'endret sak', 'blå prikk', 'fet tittel', 'lukk fane automatisk', 'sakshåndtering', 'scenarier']
 author: digitaldiina
-date: 11.25.2026
-so_version: 12.7
+date: 12.07.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -35,7 +35,15 @@ Fanen **Oversikt** viser arbeidet ditt i opptil fire kolonner med sakskort. Som 
 
 1. Bruk kortene til å finne sakene som trenger oppmerksomhet. Et farget merke på sakstypeikonet viser statusen. Rødt betyr at fristen er passert, grønt betyr avsluttet, og grått betyr utsatt.
 
+    En fet tittel betyr at en sak er ulest, og en blå prikk betyr at den er endret. Se [Kjenn igjen uleste og endrede saker](#unread-changed).
+
 1. Klikk på et kort for å [forhåndsvise og oppdatere saken](#slide-in), eller dobbeltklikk på det for å åpne det i en fane.
+
+<Note>
+
+Hvis Live UI er slått på i systemet ditt, oppdateres fanen **Oversikt** av seg selv når en sak endres. Dette gjelder enten det er du, en annen bruker eller en automatisk prosess som har endret den. Saker flyttes inn i og ut av kolonnene, og antallet saker i hver kolonne oppdateres, uten en lasteindikator. Endringer som skjer mens du er på en annen fane, vises når du går tilbake til fanen **Oversikt**. Uten Live UI må du laste fanen **Oversikt** på nytt for å se endringer fra andre brukere. Live UI viser også [hvem andre som jobber med en sak](#row-status).
+
+</Note>
 
 Slik jobber du med fanen **Oversikt**:
 
@@ -45,13 +53,31 @@ Slik jobber du med fanen **Oversikt**:
 
 * **Åpne en person eller et firma:** Klikk på navnet på et kort.
 
-* **Last fanen Oversikt på nytt:** Klikk på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolonne lastes også på nytt når du endrer en av sakene i samme nettleser. Endringer fra andre brukere vises ikke før du laster på nytt.
+* **Last fanen Oversikt på nytt:** Klikk på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolonne lastes også på nytt når du endrer en av sakene i samme nettleser.
 
 Se [Tilpass saksbehandlingen][1] for å endre kolonnene eller det kortene viser.
 
+### Kjenn igjen uleste og endrede saker {#unread-changed}
+
+På fanen **Oversikt** ser du raskt hvilke saker ingen har åpnet ennå, og hvilke som er endret siden du sist åpnet dem.
+
+![Saker på fanen Oversikt, én med fet tittel og én med blå prikk -screenshot][img5]
+
+* **Fet tittel:** Ingen har åpnet saken ennå (ulest). Når én bruker åpner den, er den lest for alle, på samme måte som i en delt innboks.
+
+* **Blå prikk:** Saken er endret siden du sist åpnet den, for eksempel fordi en kunde har svart eller en kollega har endret statusen. Prikken står ved siden av statusen.
+
+Du fjerner begge deler ved å dobbeltklikke på saken og åpne den i en fane. Hvis du forhåndsviser saken i sidepanelet, blir de stående.
+
+Den blå prikken er personlig. Den viser endringer siden du sist åpnet saken, så en kollega kan se en prikk der du ikke ser noen. Prikken vises ikke for dine egne endringer, for saker du aldri har åpnet, eller for saker du sist åpnet for mer enn to måneder siden.
+
+Fete titler og blå prikker forsvinner så snart du åpner en sak, men nye prikker vises først når en kolonne lastes på nytt. Klikk på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i> for å laste på nytt. Med Live UI skjer dette av seg selv.
+
+Fete titler og blå prikker vises bare på fanen **Oversikt**. Faner i venstrepanelet og andre sakslister har sin egen merking. I [Finne saker][16] er merkingen for eksempel basert på om eieren har lest saken.
+
 ### Forhåndsvise og oppdatere en sak fra fanen Oversikt {#slide-in}
 
-1. Klikk på et kort. Saken åpnes i et panel til høyre, med de nyeste meldingene, saksdetaljene og svarknappene.
+1. Klikk på et kort. Saken åpnes i sidepanelet, med de nyeste meldingene, saksdetaljene og svarknappene.
 
 1. Endre eier, status, kategori, prioritet eller emneknagger direkte i panelet.
 
@@ -162,3 +188,4 @@ Ulike firmaer har ulike rutiner for saksbehandling og kan bruke SuperOffice Serv
 [img2]: /media/loc/en/request/request-screen-left-panel.png
 [img3]: /media/loc/en/request/request-screen-tab-menu.png
 [img4]: /media/loc/en/request/service-dashboard.png
+[img5]: /media/loc/en/request/request-overview-unread-changed.png

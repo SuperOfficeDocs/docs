@@ -1,10 +1,10 @@
 ---
 title: Arbejd med sager
 description: Få overblik over dine sager, arbejd med flere sager i faner, og se, hvordan en sag forløber, fra den kommer ind, til den lukkes.
-keywords: ['arbejd med sager', 'fanen Oversigt', 'sagsoversigt', 'forhåndsvis sag', 'panel til forhåndsvisning', 'faner', 'fastgjorte sager', 'ikke-gemte ændringer', 'Live UI', 'luk fane automatisk', 'sagshåndtering', 'scenarier']
+keywords: ['arbejd med sager', 'fanen Oversigt', 'sagsoversigt', 'forhåndsvis sag', 'panel til forhåndsvisning', 'faner', 'fastgjorte sager', 'ikke-gemte ændringer', 'Live UI', 'ulæst sag', 'ændret sag', 'blå prik', 'fed titel', 'luk fane automatisk', 'sagshåndtering', 'scenarier']
 author: digitaldiina
-date: 11.25.2026
-so_version: 12.7
+date: 12.07.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -35,7 +35,15 @@ Fanen **Oversigt** viser dit arbejde i op til fire kolonner med sagskort. Som st
 
 1. Brug kortene til at finde de sager, der kræver din opmærksomhed. Et farvet badge på sagstypeikonet viser status. Rød betyder, at tidsfristen er overskredet, grøn betyder afsluttet, og grå betyder udsat.
 
+    En fed titel betyder, at en sag er ulæst, og en blå prik betyder, at den er ændret. Se [Genkend ulæste og ændrede sager](#unread-changed).
+
 1. Klik på et kort for at [se og opdatere sagen](#slide-in), eller dobbeltklik på det for at åbne det i en fane.
+
+<Note>
+
+Hvis dit system har Live UI slået til, opdateres fanen **Oversigt** af sig selv, når en sag ændres. Det gælder, uanset om du, en anden bruger eller en automatisk proces har ændret den. Sager flytter ind i og ud af kolonnerne, og antallet af sager i hver kolonne opdateres, uden en indlæsningsindikator. Ændringer, der sker, mens du er på en anden fane, vises, når du vender tilbage til fanen **Oversigt**. Uden Live UI skal du genindlæse fanen **Oversigt** for at se ændringer foretaget af andre brugere. Live UI viser også, [hvem der ellers arbejder på en sag](#row-status).
+
+</Note>
 
 Sådan arbejder du med fanen **Oversigt**:
 
@@ -45,13 +53,31 @@ Sådan arbejder du med fanen **Oversigt**:
 
 * **Åbn en person eller et firma:** Klik på navnet på et kort.
 
-* **Genindlæs fanen Oversigt:** Klik på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolonne genindlæses også, når du ændrer en af dens sager i samme browser. Ændringer foretaget af andre brugere vises ikke, før du genindlæser.
+* **Genindlæs fanen Oversigt:** Klik på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolonne genindlæses også, når du ændrer en af dens sager i samme browser.
 
 Se [Tilpas sagsbehandlingen][1] for at ændre kolonnerne eller det, kortene viser.
 
+### Genkend ulæste og ændrede sager {#unread-changed}
+
+På fanen **Oversigt** kan du med et blik se, hvilke sager ingen har åbnet endnu, og hvilke der er ændret, siden du sidst åbnede dem.
+
+![Sager på fanen Oversigt, en med fed titel og en med blå prik -screenshot][img5]
+
+* **Fed titel:** Ingen har åbnet sagen endnu (ulæst). Når én bruger åbner den, er den læst for alle, på samme måde som i en delt postkasse.
+
+* **Blå prik:** Sagen er ændret, siden du sidst åbnede den, for eksempel fordi en kunde har svaret, eller en kollega har ændret statussen. Prikken står ved siden af statussen.
+
+Du fjerner begge dele ved at dobbeltklikke på sagen og åbne den i en fane. Hvis du ser sagen i sidepanelet, fjernes de ikke.
+
+Den blå prik er personlig. Den viser ændringer, siden du sidst åbnede sagen, så en kollega kan se en prik, hvor du ikke ser nogen. Prikken vises ikke for dine egne ændringer, for sager, du aldrig har åbnet, eller for sager, du sidst åbnede for mere end to måneder siden.
+
+Fede titler og blå prikker forsvinder, så snart du åbner en sag, men nye prikker vises først, når en kolonne genindlæses. Klik på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i> for at genindlæse. Med Live UI sker det af sig selv.
+
+Fede titler og blå prikker vises kun på fanen **Oversigt**. Faner i venstrepanelet og andre sagslister har deres egen markering. I [Find sager][16] bygger markeringen for eksempel på, om ejeren har læst sagen.
+
 ### Se og opdater en sag fra fanen Oversigt {#slide-in}
 
-1. Klik på et kort. Sagen åbnes i et panel til højre med de seneste meddelelser, sagsdetaljerne og svarknapperne.
+1. Klik på et kort. Sagen åbnes i sidepanelet med de seneste meddelelser, sagsdetaljerne og svarknapperne.
 
 1. Skift ejer, status, kategori, prioritet eller tags direkte i panelet.
 
@@ -162,3 +188,4 @@ Forskellige firmaer har forskellige rutiner for sagsbehandling og kan bruge Supe
 [img2]: /media/loc/en/request/request-screen-left-panel.png
 [img3]: /media/loc/en/request/request-screen-tab-menu.png
 [img4]: /media/loc/en/request/service-dashboard.png
+[img5]: /media/loc/en/request/request-overview-unread-changed.png
