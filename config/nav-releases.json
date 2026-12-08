@@ -684,7 +684,8 @@
       "release-notes/eol/pagebuilder",
       "release-notes/eol/reports",
       "release-notes/eol/service-compact-mode",
-      "release-notes/eol/soap"
+      "release-notes/eol/soap",
+      "release-notes/eol/mail-link"
     ]
   }
 ]
