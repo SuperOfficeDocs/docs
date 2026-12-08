@@ -23,6 +23,12 @@ language: no
 
 Få oversikt over sakene dine, hold flere saker åpne samtidig, og følg en sak fra den kommer inn til du lukker den.
 
+<Note>
+
+Hvis Live UI er slått på i systemet ditt, oppdateres fanen **Oversikt** av seg selv når en sak endres. Dette gjelder enten det er du, en annen bruker eller en automatisk prosess som har endret den. Saker flyttes inn i og ut av kolonnene, og antallet saker i hver kolonne oppdateres, uten en lasteindikator. Endringer som skjer mens du er på en annen fane, vises når du går tilbake til fanen **Oversikt**. Uten Live UI må du laste fanen **Oversikt** på nytt for å se endringer fra andre brukere. Live UI viser også [hvem andre som jobber med en sak](#row-status).
+
+</Note>
+
 ## Få oversikt over sakene dine {#overview}
 
 Fanen **Oversikt** viser arbeidet ditt i opptil fire kolonner med sakskort. Som standard er kolonnene **Ufordelte saker**, **Egne aktive saker**, **Mine favoritter** og **Siste saker**. Hvert kort viser sakstype, saks-ID, tittel, firma og status.
@@ -35,7 +41,7 @@ Fanen **Oversikt** viser arbeidet ditt i opptil fire kolonner med sakskort. Som 
 
 1. Bruk kortene til å finne sakene som trenger oppmerksomhet. Et farget merke på sakstypeikonet viser statusen. Rødt betyr at fristen er passert, grønt betyr avsluttet, og grått betyr utsatt.
 
-    En fet tittel betyr at ingen har åpnet saken ennå. En blå prikk til høyre på kortet betyr at saken er endret siden du sist åpnet den. Se [Kjenn igjen uleste og endrede saker](#unread-changed).
+    En fet tittel eller en blå prikk viser at en sak er ulest eller endret. Se [Kjenn igjen uleste og endrede saker](#unread-changed).
 
 1. Klikk på et kort for å [forhåndsvise og oppdatere saken](#slide-in), eller dobbeltklikk på det for å åpne det i en fane.
 
@@ -49,35 +55,25 @@ Slik jobber du med fanen **Oversikt**:
 
 * **Last fanen Oversikt på nytt:** Klikk på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolonne lastes også på nytt når du endrer en av sakene i samme nettleser.
 
-* **Se endringer mens de skjer:** Hvis Live UI er slått på i systemet ditt, oppdateres kolonnene av seg selv når en sak endres. Dette gjelder enten det er du, en annen bruker eller en automatisk prosess som har endret saken.
-
-Med Live UI flyttes saker inn i og ut av kolonnene, og antallet saker i hver kolonne oppdateres. Kolonnene oppdateres i det stille, uten en lasteindikator. Endringer som skjer mens du er på en annen fane, vises når du går tilbake til fanen **Oversikt**. Uten Live UI vises ikke endringer fra andre brukere før du laster på nytt.
-
 Se [Tilpass saksbehandlingen][1] for å endre kolonnene eller det kortene viser.
 
 ### Kjenn igjen uleste og endrede saker {#unread-changed}
 
-Kortene viser to ting om en sak: om noen har åpnet den, og om den er endret siden du sist åpnet den.
+På fanen **Oversikt** ser du raskt hvilke saker ingen har åpnet ennå, og hvilke som er endret siden du sist åpnet dem.
 
-![Sakskort på fanen Oversikt, ett med fet tittel og ett med blå prikk -screenshot][img5]
+![Saker på fanen Oversikt, én med fet tittel og én med blå prikk -screenshot][img5]
 
-**Uleste saker har fet tittel.** En sak er ulest til en bruker åpner den. Når én bruker åpner den, er den lest for alle, på samme måte som en delt innboks. Hold musepekeren over tittelen for å se teksten **Ulest**.
+* **Fet tittel:** Ingen har åpnet saken ennå. Når én bruker åpner den, er den lest for alle, på samme måte som i en delt innboks. Hold musepekeren over tittelen for å se **Ulest**.
 
-* **Merk som lest:** Dobbeltklikk på kortet for å åpne saken i en fane. Tittelen er ikke lenger fet på fanen **Oversikt**, uten at du trenger å laste på nytt. Hvis du forhåndsviser saken i panelet til høyre, blir den ikke merket som lest.
+* **Blå prikk:** Saken er endret siden du sist åpnet den, for eksempel fordi en kunde har svart eller en kollega har endret statusen. Prikken står til høyre, etter statusen. Hold musepekeren over den for å se **Endret**.
 
-**Endrede saker har en blå prikk.** En blå prikk til høyre på et kort, etter statusen, viser at saken er endret siden du sist åpnet den, for eksempel fordi en kunde har svart eller en kollega har endret statusen. Hold musepekeren over prikken for å se teksten **Endret**.
+Dobbeltklikk på saken for å åpne den i en fane og fjerne den fete tittelen og den blå prikken. Fanen **Oversikt** oppdateres uten at du laster på nytt. Hvis du forhåndsviser saken i panelet til høyre, blir de stående.
 
-* **Personlig:** Prikken sammenligner saken med forrige gang du åpnet den. Kollegene dine kan se en prikk på en sak der du ikke ser noen.
+Den blå prikken er personlig. Den sammenligner saken med forrige gang du åpnet den, så en kollega kan se en prikk der du ikke ser noen. Du får ingen prikk for dine egne endringer, for saker du aldri har åpnet, eller for saker du sist åpnet for mer enn to måneder siden.
 
-* **Dine egne endringer:** En sak får ingen prikk når det er du som har endret den.
+Nye prikker vises når en kolonne lastes på nytt. Klikk på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i> for å laste på nytt. Med Live UI skjer dette av seg selv.
 
-* **Fjern prikken:** Dobbeltklikk på kortet for å åpne saken i en fane. Hvis du forhåndsviser saken i panelet til høyre, blir prikken ikke fjernet.
-
-* **Ikke åpnet nylig:** Saker du aldri har åpnet, får ingen prikk. Dette gjelder også når det er mer enn to måneder siden du sist åpnet saken.
-
-En ny prikk vises når kolonnen lastes på nytt. [Last fanen Oversikt på nytt](#overview), eller slå på Live UI for at kolonnene skal oppdateres av seg selv.
-
-Fanene i venstrepanelet viser ikke fete titler eller prikker. Sakslister utenfor fanen **Oversikt**, for eksempel [Finne saker][16], har sin egen merking, som er basert på om eieren har lest saken.
+Fete titler og blå prikker vises bare på fanen **Oversikt**. Faner i venstrepanelet og andre sakslister har sin egen merking. I [Finne saker][16] er merkingen for eksempel basert på om eieren har lest saken.
 
 ### Forhåndsvise og oppdatere en sak fra fanen Oversikt {#slide-in}
 

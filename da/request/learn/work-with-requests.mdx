@@ -23,6 +23,12 @@ language: da
 
 Få overblik over dine sager, hold flere sager åbne på samme tid, og følg en sag, fra den kommer ind, til du lukker den.
 
+<Note>
+
+Hvis dit system har Live UI slået til, opdateres fanen **Oversigt** af sig selv, når en sag ændres. Det gælder, uanset om du, en anden bruger eller en automatisk proces har ændret den. Sager flytter ind i og ud af kolonnerne, og antallet af sager i hver kolonne opdateres, uden en indlæsningsindikator. Ændringer, der sker, mens du er på en anden fane, vises, når du vender tilbage til fanen **Oversigt**. Uden Live UI skal du genindlæse fanen **Oversigt** for at se ændringer foretaget af andre brugere. Live UI viser også, [hvem der ellers arbejder på en sag](#row-status).
+
+</Note>
+
 ## Få overblik over dine sager {#overview}
 
 Fanen **Oversigt** viser dit arbejde i op til fire kolonner med sagskort. Som standard er kolonnerne **Ufordelte sager**, **Egne aktive sager**, **Mine foretrukne** og **Seneste sager**. Hvert kort viser sagstypen, sags-ID'et, titlen, firmaet og statussen.
@@ -35,7 +41,7 @@ Fanen **Oversigt** viser dit arbejde i op til fire kolonner med sagskort. Som st
 
 1. Brug kortene til at finde de sager, der kræver din opmærksomhed. Et farvet badge på sagstypeikonet viser status. Rød betyder, at tidsfristen er overskredet, grøn betyder afsluttet, og grå betyder udsat.
 
-    En fed titel betyder, at ingen har åbnet sagen endnu. En blå prik til højre på kortet betyder, at sagen er ændret, siden du sidst åbnede den. Se [Genkend ulæste og ændrede sager](#unread-changed).
+    En fed titel eller en blå prik viser, at en sag er ulæst eller er ændret. Se [Genkend ulæste og ændrede sager](#unread-changed).
 
 1. Klik på et kort for at [se og opdatere sagen](#slide-in), eller dobbeltklik på det for at åbne det i en fane.
 
@@ -49,35 +55,25 @@ Sådan arbejder du med fanen **Oversigt**:
 
 * **Genindlæs fanen Oversigt:** Klik på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolonne genindlæses også, når du ændrer en af dens sager i samme browser.
 
-* **Se ændringer, når de sker:** Hvis dit system har Live UI slået til, opdateres kolonnerne af sig selv, når en sag ændres. Det gælder, uanset om du, en anden bruger eller en automatisk proces har ændret sagen.
-
-Med Live UI flytter sager ind i og ud af kolonnerne, og antallet af sager i hver kolonne opdateres. Kolonnerne opdateres diskret uden en indlæsningsindikator. Ændringer, der sker, mens du er på en anden fane, vises, når du vender tilbage til fanen **Oversigt**. Uden Live UI vises ændringer foretaget af andre brugere ikke, før du genindlæser.
-
 Se [Tilpas sagsbehandlingen][1] for at ændre kolonnerne eller det, kortene viser.
 
 ### Genkend ulæste og ændrede sager {#unread-changed}
 
-Kortene viser to ting om en sag: om nogen har åbnet den, og om den er ændret, siden du sidst åbnede den.
+På fanen **Oversigt** kan du med et blik se, hvilke sager ingen har åbnet endnu, og hvilke der er ændret, siden du sidst åbnede dem.
 
-![Sagskort på fanen Oversigt, et med fed titel og et med blå prik -screenshot][img5]
+![Sager på fanen Oversigt, en med fed titel og en med blå prik -screenshot][img5]
 
-**Ulæste sager har en fed titel.** En sag er ulæst, indtil en bruger åbner den. Når én bruger åbner den, er den læst for alle, på samme måde som en delt postkasse. Peg på titlen for at se teksten **Ulæst**.
+* **Fed titel:** Ingen har åbnet sagen endnu. Når én bruger åbner den, er den læst for alle, på samme måde som i en delt postkasse. Peg på titlen for at se **Ulæst**.
 
-* **Markér som læst:** Dobbeltklik på kortet for at åbne sagen i en fane. Titlen er ikke længere fed på fanen **Oversigt**, uden at du skal genindlæse. Hvis du ser sagen i panelet til højre, markeres den ikke som læst.
+* **Blå prik:** Sagen er ændret, siden du sidst åbnede den, for eksempel fordi en kunde har svaret, eller en kollega har ændret statussen. Prikken står til højre efter statussen. Peg på den for at se **Ændret**.
 
-**Ændrede sager har en blå prik.** En blå prik til højre på et kort, efter statussen, viser, at sagen er ændret, siden du sidst åbnede den, for eksempel fordi en kunde har svaret, eller en kollega har ændret statussen. Peg på prikken for at se teksten **Ændret**.
+Dobbeltklik på sagen for at åbne den i en fane og fjerne den fede titel og den blå prik. Fanen **Oversigt** opdateres uden genindlæsning. Hvis du ser sagen i panelet til højre, fjernes de ikke.
 
-* **Personlig:** Prikken sammenligner sagen med sidste gang, du åbnede den. Dine kolleger kan se en prik på en sag, hvor du ikke ser nogen.
+Den blå prik er personlig. Den sammenligner sagen med sidste gang, du åbnede den, så en kollega kan se en prik, hvor du ikke ser nogen. Du får ingen prik for dine egne ændringer, for sager, du aldrig har åbnet, eller for sager, du sidst åbnede for mere end to måneder siden.
 
-* **Dine egne ændringer:** En sag får ingen prik, når det er dig, der har ændret den.
+Nye prikker vises, når en kolonne genindlæses. Klik på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i> for at genindlæse. Med Live UI sker det af sig selv.
 
-* **Fjern prikken:** Dobbeltklik på kortet for at åbne sagen i en fane. Hvis du ser sagen i panelet til højre, fjernes prikken ikke.
-
-* **Ikke åbnet for nylig:** Sager, du aldrig har åbnet, får ingen prik. Det gælder også, når det er mere end to måneder siden, du sidst åbnede sagen.
-
-En ny prik vises, når kolonnen genindlæses. [Genindlæs fanen Oversigt](#overview), eller slå Live UI til, så kolonnerne opdateres af sig selv.
-
-Fanerne i venstrepanelet viser ikke fede titler eller prikker. Sagslister uden for fanen **Oversigt**, for eksempel [Find sager][16], har deres egen markering, som bygger på, om ejeren har læst sagen.
+Fede titler og blå prikker vises kun på fanen **Oversigt**. Faner i venstrepanelet og andre sagslister har deres egen markering. I [Find sager][16] bygger markeringen for eksempel på, om ejeren har læst sagen.
 
 ### Se og opdater en sag fra fanen Oversigt {#slide-in}
 

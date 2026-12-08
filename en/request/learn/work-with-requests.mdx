@@ -23,6 +23,12 @@ language: en
 
 Get an overview of your requests, keep several requests open at the same time, and follow a request from the moment it arrives until you close it.
 
+<Note>
+
+If your system has Live UI turned on, the **Overview** tab updates by itself when a request changes. This works whether you, another user, or an automated process changed it. Requests move into and out of the columns, and the number of requests in each column is updated, without a loading indicator. Changes made while you are on another tab are shown when you return to the **Overview** tab. Without Live UI, reload the **Overview** tab to see changes made by other users. Live UI also shows [who else works on a request](#row-status).
+
+</Note>
+
 ## Get an overview of your requests {#overview}
 
 The **Overview** tab shows your work in up to four columns of request cards. By default, the columns are **Unassigned requests**, **Own open requests**, **My favourites**, and **Last requests**. Each card shows the request type, the request ID, the title, the company, and the status.
@@ -35,7 +41,7 @@ The **Overview** tab shows your work in up to four columns of request cards. By 
 
 1. Use the cards to find the requests that need your attention. A colored badge on the request type icon shows the status. Red means the deadline has passed, green means closed, and gray means postponed.
 
-    A bold title means nobody has opened the request yet. A blue dot on the right of the card means the request has changed since you last opened it. See [Spot unread and changed requests](#unread-changed).
+    A bold title or a blue dot shows that a request is unread or has changed. See [Spot unread and changed requests](#unread-changed).
 
 1. Click a card to [preview and update the request](#slide-in), or double-click it to open it in a tab.
 
@@ -49,35 +55,25 @@ To work with the **Overview** tab:
 
 * **Reload the Overview tab:** Click <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. A column also reloads when you change one of its requests in the same browser.
 
-* **See changes as they happen:** If your system has Live UI turned on, the columns update by themselves when a request changes. This works whether you, another user, or an automated process changed the request.
-
-With Live UI, requests move into and out of the columns, and the number of requests in each column is updated. The columns update quietly, without a loading indicator. Changes that happen while you are on another tab are shown when you return to the **Overview** tab. Without Live UI, changes made by other users do not appear until you reload.
-
 To change the columns or what the cards show, see [Personalize request handling][1].
 
 ### Spot unread and changed requests {#unread-changed}
 
-The cards show two things about a request: whether anyone has opened it, and whether it has changed since you last opened it.
+On the **Overview** tab, you can see at a glance which requests nobody has opened yet, and which have changed since you last opened them.
 
-![Request cards on the Overview tab, one with a bold title and one with a blue dot -screenshot][img5]
+![Requests on the Overview tab, one with a bold title and one with a blue dot -screenshot][img5]
 
-**Unread requests have a bold title.** A request is unread until a user opens it. When one user opens it, it is read for everyone, the same way a shared mailbox works. Point to the title to see the text **Unread**.
+* **Bold title:** Nobody has opened the request yet. When one user opens it, it is read for everyone, the same way as in a shared mailbox. Point to the title to see **Unread**.
 
-* **Mark as read:** Double-click the card to open the request in a tab. The title is no longer bold on the **Overview** tab, without a reload. Previewing the request in the panel on the right does not mark it as read.
+* **Blue dot:** The request has changed since you last opened it, for example because a customer replied or a colleague changed the status. The dot is on the right, after the status. Point to it to see **Changed**.
 
-**Changed requests have a blue dot.** A blue dot on the right of a card, after the status, shows that the request has changed since you last opened it, for example because a customer replied or a colleague changed the status. Point to the dot to see the text **Changed**.
+Double-click the request to open it in a tab and clear the bold title and the blue dot. The **Overview** tab updates without a reload. Previewing the request in the panel on the right does not clear them.
 
-* **Personal:** The dot compares the request with the last time you opened it. Your colleagues can see a dot on a request where you see none.
+The blue dot is personal. It compares the request with the last time you opened it, so a colleague can see a dot where you see none. You get no dot for your own changes, for requests you have never opened, or for requests you last opened more than two months ago.
 
-* **Your own changes:** A request gets no dot when you are the one who changed it.
+New dots appear when a column reloads. Click <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i> to reload. With Live UI, this happens by itself.
 
-* **Remove the dot:** Double-click the card to open the request in a tab. Previewing the request in the panel on the right does not remove the dot.
-
-* **Not opened recently:** Requests you have never opened get no dot. This also applies when it is more than two months since you last opened the request.
-
-A new dot appears when the column reloads. [Reload the Overview tab](#overview), or turn on Live UI to have the columns update by themselves.
-
-The tabs in the left panel do not show bold titles or dots. Request lists outside the **Overview** tab, such as [Find request][16], keep their own marking, which is based on whether the owner has read the request.
+Bold titles and blue dots appear only on the **Overview** tab. Tabs in the left panel and other request lists have their own marking. In [Find request][16], for example, the marking is based on whether the owner has read the request.
 
 ### Preview and update a request from the Overview tab {#slide-in}
 

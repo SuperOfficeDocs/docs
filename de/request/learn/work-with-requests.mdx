@@ -23,6 +23,12 @@ language: de
 
 Verschaffen Sie sich einen Überblick über Ihre Anfragen, halten Sie mehrere Anfragen gleichzeitig geöffnet und verfolgen Sie eine Anfrage vom Eingang bis zum Abschluss.
 
+<Note>
+
+Wenn Live UI in Ihrem System aktiviert ist, wird die Registerkarte **Übersicht** automatisch aktualisiert, wenn sich eine Anfrage ändert. Das gilt unabhängig davon, ob Sie, ein anderer Benutzer oder ein automatischer Prozess sie geändert hat. Anfragen werden in die Spalten aufgenommen oder daraus entfernt, und die Anzahl der Anfragen in jeder Spalte wird aktualisiert, ohne Ladeanzeige. Änderungen, die erfolgen, während Sie sich auf einer anderen Registerkarte befinden, werden angezeigt, wenn Sie zur Registerkarte **Übersicht** zurückkehren. Ohne Live UI laden Sie die Registerkarte **Übersicht** neu, um Änderungen anderer Benutzer zu sehen. Live UI zeigt außerdem, [wer noch an einer Anfrage arbeitet](#row-status).
+
+</Note>
+
 ## Einen Überblick über Ihre Anfragen erhalten {#overview}
 
 Die Registerkarte **Übersicht** zeigt Ihre Arbeit in bis zu vier Spalten mit Anfragen als Karten. Standardmäßig sind die Spalten **Nicht zugeordnete Anfragen**, **Eigene unbearbeitete Anfragen**, **Meine Favoriten** und **Letzte Anfragen**. Jede Karte zeigt den Anfragetyp, die Anfrage-ID, den Titel, die Firma und den Status.
@@ -35,7 +41,7 @@ Die Registerkarte **Übersicht** zeigt Ihre Arbeit in bis zu vier Spalten mit An
 
 1. Finden Sie mit den Karten die Anfragen, die Ihre Aufmerksamkeit brauchen. Ein farbiges Badge am Symbol des Anfragetyps zeigt den Status. Rot bedeutet, dass die Bearbeitungsfrist abgelaufen ist, grün bedeutet geschlossen, und grau bedeutet aufgeschoben.
 
-    Ein fett formatierter Titel bedeutet, dass noch niemand die Anfrage geöffnet hat. Ein blauer Punkt rechts auf der Karte bedeutet, dass sich die Anfrage geändert hat, seit Sie sie zuletzt geöffnet haben. Siehe [Ungelesene und geänderte Anfragen erkennen](#unread-changed).
+    Ein fett formatierter Titel oder ein blauer Punkt zeigt, dass eine Anfrage ungelesen ist oder sich geändert hat. Siehe [Ungelesene und geänderte Anfragen erkennen](#unread-changed).
 
 1. Klicken Sie auf eine Karte, um die [Anfrage in der Vorschau anzuzeigen und zu aktualisieren](#slide-in), oder doppelklicken Sie darauf, um sie in einer Registerkarte zu öffnen.
 
@@ -49,35 +55,25 @@ So arbeiten Sie mit der Registerkarte **Übersicht**:
 
 * **Die Registerkarte Übersicht neu laden:** Klicken Sie auf <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. Eine Spalte wird auch neu geladen, wenn Sie eine ihrer Anfragen im selben Browser ändern.
 
-* **Änderungen sofort sehen:** Wenn Live UI in Ihrem System aktiviert ist, werden die Spalten automatisch aktualisiert, wenn sich eine Anfrage ändert. Das gilt unabhängig davon, ob Sie, ein anderer Benutzer oder ein automatischer Prozess die Anfrage geändert hat.
-
-Mit Live UI werden Anfragen in die Spalten aufgenommen oder daraus entfernt, und die Anzahl der Anfragen in jeder Spalte wird aktualisiert. Die Spalten werden unauffällig aktualisiert, ohne Ladeanzeige. Änderungen, die erfolgen, während Sie sich auf einer anderen Registerkarte befinden, werden angezeigt, wenn Sie zur Registerkarte **Übersicht** zurückkehren. Ohne Live UI werden Änderungen anderer Benutzer erst angezeigt, wenn Sie neu laden.
-
 Wie Sie die Spalten oder die Felder auf den Karten ändern, erfahren Sie unter [Anfragenbearbeitung anpassen][1].
 
 ### Ungelesene und geänderte Anfragen erkennen {#unread-changed}
 
-Die Karten zeigen zwei Dinge über eine Anfrage: ob sie schon jemand geöffnet hat und ob sie sich geändert hat, seit Sie sie zuletzt geöffnet haben.
+Auf der Registerkarte **Übersicht** sehen Sie auf einen Blick, welche Anfragen noch niemand geöffnet hat und welche sich geändert haben, seit Sie sie zuletzt geöffnet haben.
 
-![Anfragekarten auf der Registerkarte Übersicht, eine mit fett formatiertem Titel und eine mit blauem Punkt -screenshot][img5]
+![Anfragen auf der Registerkarte Übersicht, eine mit fett formatiertem Titel und eine mit blauem Punkt -screenshot][img5]
 
-**Ungelesene Anfragen haben einen fett formatierten Titel.** Eine Anfrage ist ungelesen, bis ein Benutzer sie öffnet. Wenn ein Benutzer sie öffnet, ist sie für alle gelesen, so wie bei einem gemeinsamen Postfach. Zeigen Sie auf den Titel, um den Text **Ungelesen** zu sehen.
+* **Fett formatierter Titel:** Noch niemand hat die Anfrage geöffnet. Wenn ein Benutzer sie öffnet, ist sie für alle gelesen, so wie bei einem gemeinsamen Postfach. Zeigen Sie auf den Titel, um **Ungelesen** zu sehen.
 
-* **Als gelesen markieren:** Doppelklicken Sie auf die Karte, um die Anfrage in einer Registerkarte zu öffnen. Der Titel ist auf der Registerkarte **Übersicht** nicht mehr fett, ohne dass Sie neu laden müssen. Wenn Sie die Anfrage im Panel rechts in der Vorschau anzeigen, wird sie nicht als gelesen markiert.
+* **Blauer Punkt:** Die Anfrage hat sich geändert, seit Sie sie zuletzt geöffnet haben, zum Beispiel weil ein Kunde geantwortet oder ein Kollege den Status geändert hat. Der Punkt steht rechts nach dem Status. Zeigen Sie darauf, um **Geändert** zu sehen.
 
-**Geänderte Anfragen haben einen blauen Punkt.** Ein blauer Punkt rechts auf einer Karte, nach dem Status, zeigt, dass sich die Anfrage geändert hat, seit Sie sie zuletzt geöffnet haben, zum Beispiel weil ein Kunde geantwortet oder ein Kollege den Status geändert hat. Zeigen Sie auf den Punkt, um den Text **Geändert** zu sehen.
+Doppelklicken Sie auf die Anfrage, um sie in einer Registerkarte zu öffnen und den fett formatierten Titel und den blauen Punkt zu entfernen. Die Registerkarte **Übersicht** wird ohne Neuladen aktualisiert. Wenn Sie die Anfrage im Panel rechts in der Vorschau anzeigen, bleiben beide erhalten.
 
-* **Persönlich:** Der Punkt vergleicht die Anfrage mit dem Stand, als Sie sie zuletzt geöffnet haben. Ihre Kollegen sehen möglicherweise einen Punkt bei einer Anfrage, bei der Sie keinen sehen.
+Der blaue Punkt ist persönlich. Er vergleicht die Anfrage mit dem Stand, als Sie sie zuletzt geöffnet haben. Ein Kollege sieht also möglicherweise einen Punkt, wo Sie keinen sehen. Sie erhalten keinen Punkt für Ihre eigenen Änderungen, für Anfragen, die Sie nie geöffnet haben, und für Anfragen, die Sie zuletzt vor mehr als zwei Monaten geöffnet haben.
 
-* **Ihre eigenen Änderungen:** Eine Anfrage erhält keinen Punkt, wenn Sie sie selbst geändert haben.
+Neue Punkte erscheinen, wenn eine Spalte neu geladen wird. Klicken Sie auf <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>, um neu zu laden. Mit Live UI geschieht das automatisch.
 
-* **Punkt entfernen:** Doppelklicken Sie auf die Karte, um die Anfrage in einer Registerkarte zu öffnen. Wenn Sie die Anfrage im Panel rechts in der Vorschau anzeigen, wird der Punkt nicht entfernt.
-
-* **Länger nicht geöffnet:** Anfragen, die Sie nie geöffnet haben, erhalten keinen Punkt. Das gilt auch, wenn Sie die Anfrage zuletzt vor mehr als zwei Monaten geöffnet haben.
-
-Ein neuer Punkt erscheint, wenn die Spalte neu geladen wird. [Laden Sie die Registerkarte Übersicht neu](#overview), oder aktivieren Sie Live UI, damit die Spalten automatisch aktualisiert werden.
-
-Die Registerkarten im linken Panel zeigen keine fett formatierten Titel oder Punkte. Anfragelisten außerhalb der Registerkarte **Übersicht**, wie [Anfragen suchen][16], haben ihre eigene Markierung, die darauf basiert, ob der Eigentümer die Anfrage gelesen hat.
+Fett formatierte Titel und blaue Punkte erscheinen nur auf der Registerkarte **Übersicht**. Registerkarten im linken Panel und andere Anfragelisten haben ihre eigene Markierung. In [Anfragen suchen][16] basiert die Markierung zum Beispiel darauf, ob der Eigentümer die Anfrage gelesen hat.
 
 ### Eine Anfrage auf der Registerkarte Übersicht in der Vorschau anzeigen und aktualisieren {#slide-in}
 
