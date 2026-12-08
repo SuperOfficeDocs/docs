@@ -2,55 +2,38 @@
 uid: help-en-marketing
 title: SuperOffice Marketing
 description: The features for marketing includes mailings and web forms, and help users to gather information and to communicate better with prospects and customers. Combined, they can help you generate more leads, sell more to existing customers, and build customer loyalty.
-author: SuperOffice Product and Engineering
-date: 06.10.2026
-so_version: 12.0
+keywords: ['Marketing screen', 'new Marketing screen', 'left panel', 'Search in marketing and selections', 'pinned mailings', 'Assets']
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: concept
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
 redirect_from: /en/marketing/learn/screen/index
 boost: 1.5
 related:
+  - Work with overview pages: /en/learn/basics/overview-pages
+  - About mailings: /en/marketing/mailing/learn/index
   - /en/marketing/mailing/learn/create/index
   - /en/marketing/forms/learn/create
   - View mailings and forms in dashboards: /en/dashboard/learn/show-marketing
   - Watch the SuperOffice Marketing product tour video: https://www.superoffice.com/crm/marketing/#IDM25
+  - Try the interactive demo of the Marketing screen: https://superoffice.storylane.io/share/gbbggswwskbn
 language: en
 ---
 
 SuperOffice Marketing is concerned with outbound communication and forms. Use mailings to inform customers about upgrades or product news, for example. Use forms for product/newsletter registration, consent management, data updates and simple "contact me" forms.
 
-To open SuperOffice Marketing, click the **Marketing** icon (<i class="ph ph-target" aria-hidden="true"></i>) in the Navigator.
-
 Using SuperOffice Marketing you can create the following:
 
 * **Mailings** (emails, SMS, documents and form responses). [Get started with your first mailing][5].
 * **Forms**. [Get started on your first form][1].
-* **Flows** (automation).
+* **Flows** (automation). [Get started with your first flow][20].
 
-## About mailings
-
-You can create the following mailings:
-
-* Emails to all or parts of your customer base
-* SMS messages to all or parts of your customer base by mobile phone
-* Merged documents (PDFs) to print and send by regular mail to all or parts of your customer base
-* Form responses to customers or prospects that submit a form via your website or customer centre
-
-<Note>
-Email mailings (and form responses) are the most feature-rich of these mailing types. Features such as [tracked links][11] and [subscription links][10] are not available in SMS mailings and document mailings. SMS mailings can only contain plain text (no images or tables).
-</Note>
-
-The messages you send out can be customized for each customer using [template variables][2]. Add links to your mailings, and add [actions][3] to these links to automate your marketing workflow.
-
-SuperOffice Marketing also deals with what happens after the mailing. You can get instant feedback on the success of the mailing: you can see how many and which customers received and opened the mailing, you can see data on click frequency and see which mailings led to sales.
-
-<Note>
-You can also initiate a mail merge from the Selection screen.
-</Note>
+You work with mailings, forms, and flows on the [Marketing screen](#marketing-screen).
 
 ## GDPR features in Marketing
 
@@ -72,61 +55,95 @@ There are three key areas in which the GDPR affects the work of marketeers:
 * [Manage email subscriptions][8]
 * [Send a privacy email for your contacts right to be informed][9]
 
-## Requirements
+## The Marketing screen {#marketing-screen}
+
+The Marketing screen is where you work with your mailings, forms, and flows. It has two areas:
+
+* **Left panel:** Navigation to the areas of Marketing, a search field for all of Marketing, and vertical tabs for the mailings, forms, flows, and selections you work with. Pin the tabs you use every day. See [Move between the areas of Marketing][29] and [Work with overview pages][21].
+
+* **Main area:** Shows the **Overview** tab, a list of mailings, forms, or flows, a selection, or one item.
 
 <Note>
-Tracked links and reporting features require a **Marketing Essentials** license or the **Growth** plan. You also need functional rights to edit and send mailings.
+
+The Marketing screen is being introduced gradually. If you do not see it yet, Marketing opens on **Mailings**, with the Marketing pages as tabs at the top of the screen.
+
 </Note>
+
+![The Marketing screen with the left panel and the Overview tab -screenshot][img1]
+
+### Open the Marketing screen {#open}
+
+* Select the **Marketing** icon (<i class="ph ph-target" aria-hidden="true"></i>) in the [Navigator][22]. The Marketing screen opens on the page you last used.
+
+* Open a mailing, form, or flow from anywhere in SuperOffice CRM. It opens in the Marketing screen, in a new tab.
+
+### What you see the first time {#first-time}
+
+The first time you open the Marketing screen:
+
+* The **Overview** tab is shown. If your plan or license does not include the **Overview** tab, **Mailings** is shown instead.
+
+* The left panel lists the areas of Marketing that your plan or license includes. See [Requirements](#requirements).
+
+To learn how to move around the screen, create items, and filter the lists, see [Work with the Marketing screen][31].
+
+## Requirements {#requirements}
+
+What you can do in Marketing, and what you see on the Marketing screen, depends on your CRM Suite plan or your Marketing licenses.
+
+<Tabs>
+<Tab title="CRM Suite">
+
+| Plan | Features | In the left panel |
+|---|---|---|
+| Starter, Core | Mailings and images | **Mailings** and **Assets** > **Images** |
+| Growth | Also forms, tracked links, and mailing reports | Also **Overview**, **Forms**, and **Assets** > **Tracked links** |
+| Plus, Super | Also flows | Also **Flows** |
+
+Your plan includes an allowance of marketing emails. See [Scaling metrics][26].
+
+</Tab>
+
+<Tab title="User-plan based licenses">
+
+| License | Features | In the left panel |
+|---|---|---|
+| Marketing Essentials | Mailings, images, forms, tracked links, and mailing reports | **Overview**, **Mailings**, **Forms**, and **Assets** > **Images** and **Tracked links** |
+| Marketing Premium | Also flows | Also **Flows** |
+
+</Tab>
+</Tabs>
+
+### Compare plans and licenses {#levels}
+
+| What you can do | Starter, Core | Growth or Marketing Essentials | Plus, Super or Marketing Premium |
+|---|:-:|:-:|:-:|
+| Customer communications | x | x | x |
+| Segmented email campaigns | x | x | x |
+| Marketing/sales alignment | x | x | x |
+| Lead capture (forms) | | x | x |
+| Lead generation and lead nurturing | | | x |
+| Onboarding and adoption | | | x |
+| Customer journey automation | | | x |
+| Cross-sell and up-sell enablement | | | x |
+
+You also need functional rights to edit and send mailings. To see **Flows**, you need the **Flow administrator** or **Can edit flow content** functional right. With only **Can edit flow content**, you see **Flows** but cannot create a flow. See [Functional rights for flows][32].
 
 ## Necessary skills
 
 To benefit from SuperOffice marketing features, you need a basic understanding of how to register basic CRM data, such as categories on company and contacts, interests and subscription types on contacts (read more about GDPR and privacy), and how to use selections. These steps of registering data help you segment your customer base and create an effective target list. If you want to know how to configure marketing related functions, please see the section for Manage lists in Settings and maintenance.
 
-## Differences between Marketing Essentials and Marketing Premium
-
-* **Essentials:** The tools you need to better target and communicate to prospects and customers.
-
-* **Premium:** Unlocks the power of CRM data for personalized and automated customer journeys.
-
-| Feature | Essentials | Premium |
-|---|:-:|:-:|
-| Lead capture | x | x |
-| Lead generation and lead nurturing | | x|
-| Customer communications | x | x |
-| Segmented email campaigns | x | x |
-| Onboarding and adoption | | x |
-| Customer journey automation | | x |
-| Cross-sell and up-sell enablement | | x |
-| Marketing/sales alignment | x | x |
-
-## SuperOffice Marketing tabs
-
-| Tab | Description | Read more |
-|---|---|---|
-| Mailings | Contains all mailings and create new ones. | [Create new mailing][5] |
-| Message templates | Contains the standard SuperOffice Marketing templates and templates you have created, in addition to a wide range of templates from the online template library. | [Work with the message templates][13] |
-| Tracked links | Contains all tracked links used in your mailings. Click the **Add** button to create a new link. | [Create tracked links][14] |
-| Images | Contains all available images in SuperOffice Marketing. Click the **Add** button to add new images. | [Add images][15] |
-| Blocked email addresses | Handle bounced emails and spam complaints. | [Blocked email addresses][12], [spam][16] |
-| Forms | Contains all forms and create new ones. | [Create a new form][1] |
-| Form templates | Contains all form templates. | [Work with the form templates][18] |
-| Form submissions | Contains submitted forms. | [Track form submissions][19] |
-| Flows | Contains all flows and create new ones. | [Create a flow][20] |
-
 [1]: /en/marketing/forms/learn/create
-[2]: /en/marketing/editor/learn/index#variables
-[11]: /en/marketing/tracked-links/learn/index
-[3]: /en/marketing/tracked-links/learn/define-link-actions
 [5]: /en/marketing/mailing/learn/create/index
+[20]: /en/marketing/flows/learn/create
 [8]: /en/marketing/recipients/learn/manage-email-subscriptions
-[10]: /en/marketing/editor/learn/add-unsubscribe-link
 [7]: /en/security/privacy/learn/index
 [9]: /en/security/privacy/learn/send-privacy-confirmation-email
-[12]: /en/marketing/recipients/learn/manage-bounces
-[16]: /en/marketing/recipients/learn/spam-complaints
-[13]: /en/marketing/learn/message-templates
-[14]: /en/marketing/tracked-links/learn/create-links
-[15]: /en/marketing/learn/add-images
-[18]: /en/marketing/forms/learn/form-templates
-[19]: /en/marketing/forms/learn/view-statistics
-[20]: /en/marketing/flows/learn/create
+[21]: /en/learn/basics/overview-pages
+[22]: /en/learn/getting-started/main-screen/navigator
+[26]: /en/admin/license/crm-suite#scaling
+[29]: /en/marketing/learn/work-with-marketing#navigate
+[31]: /en/marketing/learn/work-with-marketing
+[32]: /en/marketing/flows/learn/index#functional-rights
+
+[img1]: /media/loc/en/marketing/marketing-screen-overview.png

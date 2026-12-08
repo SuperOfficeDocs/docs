@@ -3,9 +3,9 @@ uid: help-en-flow-create
 title: Create a new flow
 description: How to create new flow and define flow setting in SuperOffice Marketing
 keywords: ['marketing automation', 'flow setting']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 09.26.2025
-so_version: 11.3
+author: digitaldiina, Trude Lien Smedbråten
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -18,15 +18,18 @@ related:
   - /en/marketing/flows/learn/define-flow-actions
   - Split flow: /en/marketing/flows/learn/split
   - Start flow: /en/marketing/flows/learn/run-pause-end
+  - Create a folder for the flow: /en/marketing/learn/create-folder
 language: en
 ---
 
 ## Steps
 
-1. Select **Marketing** in the Navigator.
-1. Go to the **Flows** tab.
-1. If required, click **Add folder** to [create a folder for the flow][8].
-1. Click the **Flow** button below **Create new** on the right side of the screen.
+1. On the Marketing screen, click <i class="ph ph-path" aria-hidden="true"></i> **Flows** in the left panel.
+
+    You can also start from the **New** button on the **Overview** tab or on any other page of the Marketing screen.
+
+1. Click the arrow on the **New** button in the upper-right corner.
+1. Select **Flow**.
 1. In the **Flow editor** dialog, enter a short, descriptive **Name**.
 1. [Fill in the fields](#fields) as described below. Remember to click **Save** regularly to save your work. The flow will not be auto-saved.
 1. [Define flow start trigger and filter.](#trigger)
@@ -199,13 +202,13 @@ Use an action-based waiting step to wait for the participant to do something (su
 
 1. Drag the **Wait for action** box from the step menu and drop it into an available slot in the flowchart.
 
-2. Click **Add action** and select which action to wait for.
+1. Click **Add action** and select which action to wait for.
 
-3. From the list, select the name of the link or form to wait for.
+1. From the list, select the name of the link or form to wait for.
 
-4. Specify how long you are willing to wait for any action (a timeout). The default maximum waiting time is 7 days. If you uncheck this setting, participants who do not respond will be stalled at this step indefinitely.
+1. Specify how long you are willing to wait for any action (a timeout). The default maximum waiting time is 7 days. If you uncheck this setting, participants who do not respond will be stalled at this step indefinitely.
 
-5. Optionally, select **Exit flow if no actions within max waiting time**. Participants who do not respond will leave the flow with the status *Drop out*. You may choose to move them to another flow and/or add them to a static selection.
+1. Optionally, select **Exit flow if no actions within max waiting time**. Participants who do not respond will leave the flow with the status *Drop out*. You may choose to move them to another flow and/or add them to a static selection.
 
 ![Flow step wait for action -screenshot][img8]
 
@@ -224,7 +227,6 @@ After designing a flow and saving it, the **Flow editor** closes, and the flow c
 [10]: ./define-flow-actions#internal
 [7]: ./index#success
 [9]: ./step-settings
-[8]: ../../learn/create-folder
 [12]: ../../mailing/admin/add-domain
 [13]: ../../../search-options/learn/search-criteria
 [14]: ../../../search-options/selection/learn/index

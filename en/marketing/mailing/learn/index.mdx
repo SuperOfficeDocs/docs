@@ -3,12 +3,12 @@ uid: help-en-mailing
 title: Work with mailings
 description: Work with mailings
 keywords: ['Marketing', 'mailing']
-author: SuperOffice Product and Engineering, Jeanette Small Strøm
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina, Jeanette Small Strøm
+date: 12.08.2026
+so_version: 12.8
 content_type: concept
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -25,14 +25,20 @@ A mailing is usually handled in two steps:
 
 ## Mailing types
 
-* Email
-* SMS
-* Document
-* Form response
+You can create the following mailings:
+
+* Emails to all or parts of your customer base
+* SMS messages to all or parts of your customer base by mobile phone
+* Merged documents (PDFs) to print and send by regular mail to all or parts of your customer base
+* Form responses to customers or prospects who submit a form via your website or customer centre
 
 <Note>
-Email mailings and form responses are the most feature-rich of these mailing types. Features such as [tracked links][7] and [subscription links][6] are not available in SMS mailings and document mailings.
+Email mailings and form responses are the most feature-rich of these mailing types. Features such as [tracked links][7] and [subscription links][6] are not available in SMS mailings and document mailings. SMS mailings can contain only plain text (no images or tables).
 </Note>
+
+The messages you send out can be customized for each customer using [template variables][10]. Add links to your mailings, and add [actions][15] to these links to automate your marketing workflow.
+
+You can also start a mail merge from the Selection screen.
 
 ## Define your goal
 
@@ -59,7 +65,7 @@ You can add recipients from multiple sources.
 When you add recipients, only contacts with a valid email address (or mobile phone number, in the case of SMS mailings) are added to the **Recipients** list.
 </Note>
 
-Imported recipients that ARE NOT found in the SuperOffice database, will only consist of a name and an email address (or just an email address). This means that only the placeholders **\[\[customer.name\]\]** and/or **\[\[customer.email\]\]** will work for these recipients. To avoid empty variables in your mailings, make sure to [preview the mailing][3] first.
+Imported recipients that ARE NOT found in the SuperOffice database, will consist only of a name and an email address (or just an email address). This means that only the placeholders **\[\[customer.name\]\]** and/or **\[\[customer.email\]\]** will work for these recipients. To avoid empty variables in your mailings, make sure to [preview the mailing][3] first.
 
 ## Linking mailings to selections or projects
 
@@ -83,6 +89,8 @@ Picture this scenario: you have meticulously created an email campaign with top-
 
 After your mailing is sent, it is always exciting to see how well your mailing has performed. To see if all your hard work has paid off. It is also a great opportunity to check and improve the quality of the information registered in your CRM database.
 
+You can see how many and which customers received and opened the mailing, view data on click frequency, and see which mailings led to sales.
+
 * [View the statistics][2] of the mailing and get information about any problems that occurred.
 * [Add recipients to selections and projects][12] for further processing.
 * [Check and correct the addresses of undelivered mails][11].
@@ -100,6 +108,8 @@ After your mailing is sent, it is always exciting to see how well your mailing h
 [12]: /en/marketing/recipients/learn/look-at-recipient-list#add-recipients
 [13]: /en/marketing/recipients/learn/manage-bounces
 [14]: /en/marketing/tracked-links/learn/explore-clicks
+[10]: /en/marketing/editor/learn/index#variables
+[15]: /en/marketing/tracked-links/learn/define-link-actions
 [7]: /en/marketing/tracked-links/learn/index
 [5]: https://www.superoffice.co.uk/resources/articles/integrated-web-forms/
 [20]: https://www.superoffice.com/blog/email-marketing-strategy/

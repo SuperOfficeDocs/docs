@@ -3,8 +3,8 @@ uid: release-notes-12
 title: What's new in SuperOffice 12
 description: Release notes. What's new in SuperOffice 12
 keywords: ['SuperOffice CRM 12']
-author: kirstiaa
-date: 11.23.2026
+author: kirstiaa, egidijus-maz
+date: 12.07.2026
 so_version: 12
 content_type: release-note
 audience: person
@@ -25,10 +25,13 @@ language: en
 
 From this version, all feature updates are available to SuperOffice Online customers only. Onsite installations will receive security updates only.
 
-The introduction of CRM Suite changes the access to some features and functions. This means that some features and functions mentioned here might not apply to your CRM Suite plan. Check out our five plans to learn more about [CRM Suite][22] and what's available.
+The introduction of CRM Suite changes the access to some features and functions. This means that some features and functions mentioned here might not apply to your CRM Suite plan. Check out our five plans to learn more about [CRM Suite][22] and what's available. Features from the AI Lab and Custom objects pilot programs that are now part of the CRM Suite plans are listed under version 12.5.
 
 <Accordion title="Features released in Version 12">
 
+* Version 12.8 - 15.12.2026
+  * Requests - See unread and changed requests on the Overview tab
+  * Requests - Overview tab updates by itself with Live UI
 * Version 12.7 - 24.11.2026
   * Mailings - Filtering and grouping in list view
   * Requests - Preview attachments before adding them to a reply
@@ -49,6 +52,8 @@ The introduction of CRM Suite changes the access to some features and functions.
   * Requests - Oldest request becomes the primary request when merging
   * System design - Extra fields - URLs shown as clickable links - Settings and maintenance
   * Licences - See your available apps in App Store - Settings and maintenance
+  * AI - Writing Assist, Summary Assist, Workspace Assist, Company Insight, and Reply Assist (available for CRM Suite)
+  * Custom objects - Available for CRM Suite Growth and higher
 * Version 12.4 - 17.09.2026
   * Requests - Reply to requests directly from the preview
   * Forms - Conditional fields in Forms
@@ -68,6 +73,39 @@ The introduction of CRM Suite changes the access to some features and functions.
 </Accordion>
 
 ## Feature updates
+
+<Update label="12.8" description="15.12.2026" tags={["Service"]}>
+<a id="12.8"></a>
+
+### Requests - See unread and changed requests on the Overview tab <Badge icon="ticket" color="green">Service</Badge>
+
+See at a glance which requests no one has opened yet, and which ones have changed since you last looked. On the **Overview** tab of the [Request screen][56], unread requests have a bold title, and changed requests have a blue dot.
+
+New requests arrive all the time, and requests keep moving after you have read them: a customer replies, a colleague adds an internal message or changes the status. Until now, all requests on the **Overview** tab looked the same, whatever had happened.
+
+Click <i class="ph ph-ticket" aria-label="Request icon"></i> **Requests** in the Navigator, and then **Overview** in the left panel.
+
+* **Bold title:** No one has opened the request yet. When one user opens it, it is read for everyone, the same way a shared mailbox works.
+
+* **Blue dot:** The request has changed since you last opened it, for example because a customer replied. The dot is personal, so a colleague can see a dot where you see none.
+
+![Requests on the Overview tab, one with a bold title and one with a blue dot -screenshot][img40]
+
+Open the request in a tab to clear the bold title and the blue dot. Previewing it in the side panel does not clear them.
+
+Learn more about [spotting unread and changed requests][54].
+
+### Requests - Overview tab updates by itself with Live UI <Badge icon="ticket" color="green">Service</Badge>
+
+Keep the **Overview** tab up to date without reloading it. If your system has Live UI turned on, the columns on the **Overview** tab update by themselves when a request changes.
+
+Until now, the **Overview** tab only showed changes made by other users after you clicked reload (<i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>). Now a column picks up a change as soon as it happens. This works whether you, a colleague, or an automated process changed the request. Requests move into and out of the columns, and the number of requests in each column stays correct.
+
+The columns update quietly, without a loading indicator. Changes that happen while you work on another tab are shown when you return to the **Overview** tab.
+
+Learn more about [the Overview tab][55].
+
+</Update>
 
 <Update label="12.7" description="24.11.2026" tags={["Marketing", "Service", "Settings and maintenance"]}>
 <a id="12.7"></a>
@@ -273,6 +311,76 @@ Type or paste a URL that starts with `www.` or `http(s)://` into the field and s
 See all the apps available for your CRM Suite license in one overview. Select **My Apps** on the **Licences** screen in **Settings and maintenance** to open the SuperOffice App Store, where you can also compare your installed apps with what is available for your SuperOffice installation.
 
 ![In Settings and maintenance Licences screen shows a button for My Apps -screenshot][img23]
+
+### AI - Writing Assist for follow-ups
+
+**Write clear, precise follow-ups in less time.** Follow-ups often hold the details your colleagues rely on later, but choosing the best wording takes time when you are between meetings. In the **Follow-up** dialog, select the [Writing Assist][35] button in the footer of the **Agenda** tab. Ask it to create text, fix the spelling, translate, rewrite, change the style, or make the text longer or shorter. Keep adjusting until the text suits you: nothing is saved until you decide.
+
+![Writing Assist menu in the footer of the Agenda tab -screenshot][img35]
+
+Writing Assist is available from CRM Suite Starter.
+
+### AI - Summary Assist for requests
+
+**Get up to speed on a request in seconds.** Long request threads take time to read, especially when you pick up a request from a colleague or return to one after a break. [Summary Assist][33] summarizes the messages in a request, so you can act on it without reading the full thread. In the **Request properties** panel, select <i class="ph ph-sparkle" aria-label="Sparkle icon"></i> in the icon bar on the right, and then select **Summarise**.
+
+Summary Assist is available from CRM Suite Core.
+
+### AI - Workspace Assist in the side panel
+
+**Get answers about the record you are working on, without leaving it.** Before a call or a meeting, finding what you need often means opening several screens and piecing the information together. Select [Workspace Assist][31] from the list of views in the side panel. The chat (formerly known as SuperOffice Copilot) answers questions about the company, contact, sale, project, or request you are viewing, using only the CRM data you have access to. Start with a ready-made question, such as **Proposal** on a sale, or ask your own. You can then ask for more or less text, copy the result, or ask a follow-up question.
+
+![Workspace Assist in the side panel answering a question about a company -screenshot][img34]
+
+Workspace Assist is available from CRM Suite Core, with additional capability on the Growth and Plus plans. An administrator must [enable AI functions][32] first.
+
+### AI - Company Insight
+
+**Add a company with the correct details from the start.** Registering a company by hand takes time and makes it easy to pick the wrong company or to create a duplicate. When you enter a name in the **Company name** field, [Company Insight][30] shows matching companies from official business registries, such as Brreg (Norway). Select a match to preview its address, phone number, and website, and then save to add the company with those details.
+
+![Company Insight suggesting matching companies from a business registry -screenshot][img33]
+
+Company Insight is available from CRM Suite Growth.
+
+### AI - Reply Assist for requests
+
+**Reply to requests faster, starting from a draft instead of a blank page.** You spend less time writing and more time helping your customer. In the **Request properties** panel, select <i class="ph ph-sparkle" aria-label="Sparkle icon"></i> in the icon bar on the right, and then select **Generate reply**. [Reply Assist][36] drafts a reply from your own CRM content: previous requests, reply templates, FAQ entries, documents, and, optionally, web content. Review and edit the suggestion: nothing is saved or sent until you decide.
+
+![Reply Assist suggesting a reply to a request -screenshot][img36]
+
+Reply Assist is available from CRM Suite Plus.
+
+### Custom objects in CRM Suite
+
+Custom objects started as a pilot program. They are now included in CRM Suite, from the Growth plan.
+
+**See every entry that points to a record directly on that record.** When you [add a relation field][38] to a standard entity or a custom object, select **Show one-to-many relations**. A tab is then added to the related record, listing all the entries that point to it, for example a **Leases** tab on a company. The **Header for list** becomes the tab label.
+
+**Find the companies, contacts, and other records that match your custom data.** You can use a custom object as a criterion when you search for companies, contacts, sales, projects, requests, and follow-ups. For example, find the companies that have rented a specific piece of equipment. Save the result as a dynamic selection to keep the list up to date as your data changes.
+
+**Work with your custom data directly, as a list of its own.** Open **Custom objects** from the main menu, select a custom object, and add criteria on the **Criteria** tab. Click **Find** to see the matching custom data on the **Results** tab, and save the search as a selection. You can also use a custom object as the data source of a dashboard tile.
+
+![Find Company with fields from the Equipment custom object as criteria -screenshot][img39]
+
+**Choose the correct related record the first time.** When you fill in a relation field, such as a company, the list shows a preview of each match before you select it.
+
+**See the details of a custom data row without leaving the list.** Select a row on a section tab, and the [side panel][42] shows a preview of its data. From the preview, you can go straight to a related record, such as a company.
+
+**Show each user group the custom data tabs that matter to them.** In the **Screen designer**, you can add, edit, move, or remove the [archive (section) tabs][43] on the main cards for Company, Contact, Sale, Project, and Request. This includes tabs that show custom objects, and the tabs that **Show one-to-many relations** adds automatically.
+
+**Start every new custom object record with the correct values already filled in.** An administrator adds a CRMScript trigger for the [SalesLoadCustomObject][47] event, which runs just before a custom object screen opens. The script knows whether the record is new and which custom object it belongs to. It also knows which company, contact, sale, project, or request the user came from. For example, when a user creates a rental item from a company card, the **Company** field is already filled in with that company.
+
+**Open your most important custom objects from the Navigator, just like companies and contacts.** In **Settings and maintenance** > **System design** > **Tables**, open the custom object and select **Show in navigator** and **Show table in Find**. The custom object is then listed in the [Navigator][49] below the standard screens, with search, history, and favorites. Users can also create a new record from the **New** button in the top bar. Which users see it depends on the access rights of their role.
+
+**Design the layout of a custom object the same way as for companies and sales.** In the **Screen designer**, select **Custom objects** at the top and then the custom object, and place its fields on a [layout][51]. Assign layouts to user groups, so the sales team sees prices and availability while the service team sees service dates. The Screen designer requires the **Field administrator** functional right.
+
+![Screen designer with the Custom objects menu open -screenshot][img37]
+
+**Decide, role by role, who can see and change each custom object.** In **Settings and maintenance** > **Roles**, choose a role and open the **Custom objects rights** tab. Choose a permission for each custom object. **None** hides it. **Read** lets users see its data, **Create** also lets them add data, **Update** also lets them change it, and **Delete** gives full access. Unlike the [data rights][53] for companies and sales, these rights apply to all the data of a custom object, whoever owns it.
+
+![Custom objects rights tab for a role -screenshot][img38]
+
+Learn more about [custom objects][21].
 
 </Update>
 
@@ -536,6 +644,22 @@ Some features are available to selected customers as part of ongoing pilots. See
 [27]: /en/learn/section-tabs/filter
 [28]: /en/request/admin/status/index#default
 [29]: /en/request/learn/postpone
+[30]: /en/company/learn/create#company-insight
+[31]: /en/ai/learn/workspace-assist
+[32]: /en/ai/admin/index
+[33]: /en/request/learn/index#summary
+[35]: /en/ai/learn/index
+[36]: /en/request/learn/reply#reply-assist
+[38]: /en/custom-objects/admin/create-extra-field#add-relation-foreign-key-fk
+[42]: /en/learn/getting-started/main-screen/side-panel
+[43]: /en/customization/screen-designer/admin/working-with-archives
+[47]: /en/automation/trigger/reference/CRMScript.Event.Trigger#salesloadcustomobject
+[49]: /en/custom-objects/admin/create-extra-table#navigator
+[51]: /en/customization/screen-designer/admin/add-layout#custom-objects
+[53]: /en/admin/user-management/role/set-data-rights-for-role#custom-objects
+[54]: /en/request/learn/work-with-requests#unread-changed
+[55]: /en/request/learn/work-with-requests#overview
+[56]: /en/learn/basics/overview-pages#overview
 
 [img1]: /media/loc/en/dashboard/dashboard-sale-sycle-tiles.png
 [img2]: /media/loc/en/dashboard/dashboard-edit-sale-cycle-tile.png
@@ -569,3 +693,11 @@ Some features are available to selected customers as part of ongoing pilots. See
 [img30]: /media/loc/en/request/requests-status-postponed-options.png
 [img31]: /media/loc/en/admin/admin-requests-request-status-postponed.png
 [img32]: /media/loc/en/marketing/marketing-mailings-list-customise.png
+[img33]: /media/loc/en/company/company-insight.png
+[img34]: /media/loc/en/ai/copilot-about-superoffice.png
+[img35]: /media/loc/en/diary/follow-up-agenda-format-writing-assist.png
+[img36]: /media/loc/en/request/reply-assist.png
+[img37]: /media/loc/en/customization/screen-designer-custom-objects-menu.png
+[img38]: /media/loc/en/custom-objects/role-custom-object-rights.png
+[img39]: /media/loc/en/custom-objects/selection-criteria-custom-objects.png
+[img40]: /media/loc/en/request/request-overview-unread-changed.png

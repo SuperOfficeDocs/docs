@@ -4,9 +4,9 @@ title: Formularübermittlungen überwachen und Statistiken anzeigen
 sidebarTitle: "Formularstatistik"
 description: Formularübermittlungen überwachen und Statistiken anzeigen
 keywords: ['Formular', 'Formularübermittlung', 'Formularstatistik']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -20,7 +20,7 @@ language: de
 
 ## Schritte
 
-Um sich Statistiken zum Formular anzeigen zu lassen, gehen Sie zur Registerkarte **Formulare** und klicken auf das Formular in der Liste. Die Ansicht **Formular anzeigen** wird angezeigt.
+Um Statistiken zu Ihrem Formular anzuzeigen, klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-rows" aria-hidden="true"></i> **Formulare** und wählen Sie das Formular aus.
 
 ## Registerkarten die Formularstatistik zeigt
 
@@ -54,6 +54,6 @@ Mit einem [Dashboard für die Formularübermittlung][3] können Daten auf einfac
 [2]: ../../mailing/learn/view-statistics
 [3]: ../../../dashboard/learn/show-marketing
 
-[img1]: ../../../../media/loc/en/marketing/form-submissions-filter.png
-[img3]: ../../../../media/loc/en/marketing/view-form-screen.png
-[img2]: ../../../../media/loc/en/marketing/form-report-dx.png
+[img1]: /media/loc/en/marketing/form-submissions-filter.png
+[img3]: /media/loc/en/marketing/view-form-screen.png
+[img2]: /media/loc/en/marketing/form-report-dx.png

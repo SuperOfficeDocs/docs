@@ -4,9 +4,9 @@ title: Handleiding - eenvoudige Google Analytics e-mailtracking
 sidebarTitle: "Google Analytics-tracking"
 description: Deze handleiding zal uitleggen hoe je resultaten van een mailing kunt volgen met SuperOffice en deze kunt opzoeken in Google Analytics samen met al je andere gegevens.
 keywords: ['Marketing', 'mailing', 'Google Analytics', 'e-mailtracking', 'gevolgde links', 'tracking-ID', 'UTM', 'campagne', 'nieuwsbrief']
-author: Alex Pelan
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -88,11 +88,11 @@ Begin met het verkennen van de mogelijkheden!
 [1]: http://analytics.google.com
 [2]: https://support.google.com/analytics/answer/1033867
 
-[img2]: ../../../../media/loc/en/marketing/new-account.png
-[img3]: ../../../../media/loc/en/marketing/setting-up-property.png
-[img4]: ../../../../media/loc/en/marketing/tracking-id.png
-[img5]: ../../../../media/loc/en/marketing/overview-right-now.png
-[img6]: ../../../../media/loc/en/marketing/so-trackable-links.png
-[img7]: ../../../../media/loc/en/marketing/generated-link.png
-[img8]: ../../../../media/loc/en/marketing/insert-url.png
-[img9]: ../../../../media/loc/en/marketing/google-analytics.png
+[img2]: /media/loc/en/marketing/new-account.png
+[img3]: /media/loc/en/marketing/setting-up-property.png
+[img4]: /media/loc/en/marketing/tracking-id.png
+[img5]: /media/loc/en/marketing/overview-right-now.png
+[img6]: /media/loc/en/marketing/so-trackable-links.png
+[img7]: /media/loc/en/marketing/generated-link.png
+[img8]: /media/loc/en/marketing/insert-url.png
+[img9]: /media/loc/en/marketing/google-analytics.png

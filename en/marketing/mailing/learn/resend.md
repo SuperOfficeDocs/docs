@@ -3,12 +3,12 @@ uid: help-en-mailings-resend
 title: Resend your mailing
 description: How to resend a mailing in SuperOffice Marketing.
 keywords: ['recipients']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -22,15 +22,15 @@ There are two ways you can resend your mailing.
 
 ## Option 1 - Reload and resend
 
-You can reload and resend your mailing in the **Mailings** tab. Find the mailing you wish to resend by searching for it or by going through the **Recent** or **All** tab.
+On the Marketing screen, click <i class="ph ph-target" aria-hidden="true"></i> **Mailings** in the left panel. Find the mailing you want to resend by searching for it or by [filtering the list][2].
 
-In the bottom-right corner of the mailing you can click on the menu button. Here you can choose **Reload and resend**.
+Open the [menu][9] for the mailing, and select **Reload and resend**.
 
 ![The menu button lets you resend the mailing from your folder -screenshot][img1]
 
  you click **Reload and resend**, SuperOffice Marketing will update the recipients list that was used in the same mailing before. Overwriting all the email addresses that you have changed or added to the selection you have used as your recipients list.
 
-The system will only send the mailing to those recipients who haven't received it yet.
+The system will only send the mailing to those recipients who have not received it yet.
 
 After the mailing is sent, you can go into the mailing and see the new results in the **Summary** and **Recipients** tab.
 
@@ -51,6 +51,8 @@ After the mailing is sent, you can go into the mailing and see the new results i
 SuperOffice Marketing will now send your mailing to all the selected recipients.
 
 [1]: ../../recipients/learn/manage-bounces
+[2]: ../../learn/work-with-marketing#lists
+[9]: ../../learn/work-with-marketing#menu
 
 [img1]: /media/loc/en/marketing/reload-resend.png
 [img2]: /media/loc/en/marketing/filter-recipients.png

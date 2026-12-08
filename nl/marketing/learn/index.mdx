@@ -2,56 +2,38 @@
 uid: help-nl-marketing
 title: SuperOffice Marketing
 description: De functies voor marketing omvatten mailings en webformulieren en helpen gebruikers om informatie te verzamelen en beter te communiceren met prospects en klanten. Gecombineerd kunnen ze u helpen meer leads te genereren, meer te verkopen aan bestaande klanten en klantenbinding op te bouwen.
-keywords: ['Marketing']
-author: SuperOffice Product and Engineering
-date: 06.10.2026
-so_version: 12.0
+keywords: ['Marketingscherm', 'nieuw Marketingscherm', 'linkerpaneel', 'zoeken in marketing en selecties', 'vastgemaakte mailings', 'Activa']
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: concept
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
 redirect_from: /nl/marketing/learn/screen/index
 boost: 1.5
 related:
+  - Werken met overzichtspagina's: /nl/learn/basics/overview-pages
+  - Over mailings: /nl/marketing/mailing/learn/index
   - /nl/marketing/mailing/learn/create/index
   - /nl/marketing/forms/learn/create
   - Mailings en formulieren weergeven in dashboards: /nl/dashboard/learn/show-marketing
   - Bekijk de SuperOffice Marketing producttourvideo: https://www.superoffice.com/crm/marketing/#IDM25
+  - Probeer de interactieve demo van het Marketingscherm: https://superoffice.storylane.io/share/gbbggswwskbn
 language: nl
 ---
 
 SuperOffice Marketing is gericht op uitgaande communicatie en formulieren. Gebruik mailings om klanten bijvoorbeeld te informeren over upgrades en nieuwe producten. Gebruik formulieren voor de registratie van producten/nieuwsbrieven, toestemmingsbeheer, bijwerking van gegevens en eenvoudige "neem contact met mij op"-formulieren.
 
-Als u SuperOffice Marketing wilt openen, klikt u op het pictogram **Marketing** (<i class="ph ph-target" aria-hidden="true"></i>) in de Navigator.
-
 Met SuperOffice Marketing kunt u het volgende maken:
 
 * **Mailings** (e-mails, SMS, documenten en formulierantwoorden). [Aan de slag met uw eerste mailing][5].
 * **Formulieren**. [Aan de slag met uw eerste formulier][1].
-* **Flows** (automatisering).
+* **Flows** (automatisering). [Aan de slag met uw eerste flow][20].
 
-## Info mailings
-
-U kunt de volgende mailings maken:
-
-* E-mails naar uw volledige of gedeeltelijke klantenbestand
-* SMS-berichten naar uw volledige of gedeeltelijke klantenbestand per mobiele telefoon
-* Samengevoegde documenten (PDF-bestanden) om af te drukken en per reguliere post te verzenden naar uw volledige of gedeeltelijke klantenbestand
-* Formulierantwoorden naar klanten of prospects die een formulier verzenden via uw website of klantencentrum
-
-<Note>
-E-mail-mailings en formulierantwoorden zijn de meest veelzijdige van de mailingtypen. Functies zoals [gevolgde koppelingen][11] en [abonnementskoppelingen][10] zijn niet beschikbaar in SMS-mailings en documentmailings. SMS-mailings kunnen alleen gewone tekst bevatten (geen afbeeldingen of tabellen).
-</Note>
-
-De berichten die u verzendt, kunnen met [sjabloonvariabelen][2] aan elke klant worden aangepast. Voeg koppelingen toe aan uw mailings en voeg [acties][3] toe aan deze koppelingen om uw marketingworkflow te automatiseren.
-
-SuperOffice Marketing regelt ook wat er gebeurt nadat de mailing is uitgevoerd. U kunt direct feedback krijgen over het succes van de mailing: u kunt zien hoe veel en welke klanten de mailing hebben ontvangen en geopend, u kunt gegevens over de klikfrequentie bekijken en zien welke mailings tot verkopen hebben geleid.
-
-<Note>
-U kunt ook een samenvoegbewerking starten vanuit het scherm Selectie.
-</Note>
+U werkt met mailings, formulieren en flows in het [Marketingscherm](#marketing-screen).
 
 ## AVG-functies in Marketing
 
@@ -73,62 +55,95 @@ Er zijn drie belangrijke gebieden waarop de AVG van invloed is op het werk van m
 * [E-mailabonnementen beheren][8]
 * [Een privacy e-mail naar personen versturen voor het recht om geïnformeerd te worden][9]
 
-## Eisen
+## Het Marketingscherm {#marketing-screen}
+
+In het Marketingscherm werkt u met uw mailings, formulieren en flows. Het scherm heeft twee gebieden:
+
+* **Linkerpaneel:** Navigatie naar de gebieden van Marketing, een zoekveld voor heel Marketing en verticale tabbladen voor de mailings, formulieren, flows en selecties waarmee u werkt. Maak de tabbladen die u dagelijks gebruikt vast. Zie [Schakelen tussen de gebieden van Marketing][29] en [Werken met overzichtspagina's][21].
+
+* **Hoofdgebied:** Toont het tabblad **Overzicht**, een lijst met mailings, formulieren of flows, een selectie of één item.
 
 <Note>
-Voor functionaliteit als gevolgde koppelingen en rapporteren is een **Marketing Essentials**-licentie of het **Growth**-plan vereist. U hebt ook functionele rechten nodig om mailings te bewerken en te verzenden.
+
+Het Marketingscherm wordt geleidelijk geïntroduceerd. Als u het nog niet ziet, wordt Marketing geopend op **Mailings**, met de Marketing-pagina's als tabbladen bovenaan het scherm.
+
 </Note>
 
-SMS-mailing is niet beschikbaar als u CRM Online gebruikt.
+![Het Marketingscherm met het linkerpaneel en het tabblad Overzicht -screenshot][img1]
+
+### Het Marketingscherm openen {#open}
+
+* Selecteer het pictogram **Marketing** (<i class="ph ph-target" aria-hidden="true"></i>) in de [Navigator][22]. Het Marketingscherm wordt geopend op de pagina die u het laatst hebt gebruikt.
+
+* Open een mailing, formulier of flow vanuit een willekeurige plek in SuperOffice CRM. Het item wordt geopend in het Marketingscherm, in een nieuw tabblad.
+
+### Wat u de eerste keer ziet {#first-time}
+
+De eerste keer dat u het Marketingscherm opent:
+
+* Het tabblad **Overzicht** wordt weergegeven. Als uw plan of licentie het tabblad **Overzicht** niet omvat, wordt in plaats daarvan **Mailings** weergegeven.
+
+* Het linkerpaneel toont de gebieden van Marketing die uw plan of licentie omvat. Zie [Eisen](#requirements).
+
+Zie [Werken met het Marketingscherm][31] voor informatie over hoe u zich door het scherm beweegt, items maakt en de lijsten filtert.
+
+## Eisen {#requirements}
+
+Wat u in Marketing kunt doen en wat u in het Marketingscherm ziet, hangt af van uw CRM Suite-plan of uw Marketing-licenties.
+
+<Tabs>
+<Tab title="CRM Suite">
+
+| Plan | Functies | In het linkerpaneel |
+|---|---|---|
+| Starter, Core | Mailings en afbeeldingen | **Mailings** en **Activa** > **Afbeeldingen** |
+| Growth | Ook formulieren, gevolgde koppelingen en rapporten over mailings | Ook **Overzicht**, **Formulieren** en **Activa** > **Gevolgde koppelingen** |
+| Plus, Super | Ook flows | Ook **Flows** |
+
+Uw plan bevat een budget aan marketing-e-mails. Zie [Schaalmaatstaven][26].
+
+</Tab>
+
+<Tab title="Licenties op basis van gebruikersplannen">
+
+| Licentie | Functies | In het linkerpaneel |
+|---|---|---|
+| Marketing Essentials | Mailings, afbeeldingen, formulieren, gevolgde koppelingen en rapporten over mailings | **Overzicht**, **Mailings**, **Formulieren** en **Activa** > **Afbeeldingen** en **Gevolgde koppelingen** |
+| Marketing Premium | Ook flows | Ook **Flows** |
+
+</Tab>
+</Tabs>
+
+### Plannen en licenties vergelijken {#levels}
+
+| Wat u kunt doen | Starter, Core | Growth of Marketing Essentials | Plus, Super of Marketing Premium |
+|---|:-:|:-:|:-:|
+| Klantcommunicatie | x | x | x |
+| Gesegmenteerde e-mailcampagnes | x | x | x |
+| Marketing/verkoop afstemming | x | x | x |
+| Lead capture (formulieren) | | x | x |
+| Lead generation en lead nurturing | | | x |
+| Onboarding en adoptie | | | x |
+| Automatisering van klantreizen | | | x |
+| Cross-sell en up-sell enablement | | | x |
+
+U hebt ook functionele rechten nodig om mailings te bewerken en te verzenden. Om **Flows** te zien, hebt u het functionele recht **Flow administrator** of **Kan flowinhoud bewerken** nodig. Met alleen **Kan flowinhoud bewerken** ziet u **Flows**, maar kunt u geen flow maken. Zie [Functionele rechten voor flows][32].
 
 ## Noodzakelijke vaardigheden
 
 Om te profiteren van de marketingfuncties van SuperOffice, hebt u een basiskennis nodig van het registreren van elementaire CRM-gegevens, zoals categorieën over bedrijf en personen, interesses en abonnementstypen bij contactpersonen (lees meer over AVG en privacy) en hoe u selecties kunt gebruiken. Deze stappen voor het registreren van gegevens helpen u uw klantenbestand te segmenteren en een effectieve doellijst te maken. Als u wilt weten hoe u marketinggerelateerde functies kunt configureren, raadpleegt u het gedeelte Lijsten beheren in Instellingen en onderhoud.
 
-## Verschillen tussen Marketing Essentials en Marketing Premium
-
-* **Essentials:** De tools die je nodig hebt om beter te targeten en communiceren met prospects en klanten.
-* **Premium:** Ontgrendelt de kracht van CRM-gegevens voor gepersonaliseerde en geautomatiseerde klantreizen.
-
-| Functie | Essentials | Premium |
-|---|:-:|:-:|
-| Lead capture | x | x |
-| Lead generation en lead nurturing | | x|
-| Klantcommunicatie | x | x |
-| Gesegmenteerde e-mailcampagnes | x | x |
-| Onboarding en adoptie | | x |
-| Automatisering van klantreizen | | x |
-| Cross-sell en up-sell enablement | | x |
-| Marketing/verkoop afstemming | x | x |
-
-## Tabbladen SuperOffice Marketing
-
-| Tabblad | Beschrijving | Lees meer |
-|---|---|---|
-| Mailings | Bevat alle mailings en maakt nieuwe aan. | [Nieuwe mailing maken][5] |
-| Berichtsjablonen | Bevat de standaardsjablonen voor SuperOffice Marketing en de sjablonen die u zelf hebt gemaakt, naast een breed scala aan sjablonen uit de online sjabloonbibliotheek. | [Werken met de berichtsjablonen][13] |
-| Gevolgde links | Bevat alle gevolgde koppelingen die zijn gebruikt in uw mailings. Klik op **Toevoegen** om een nieuwe koppeling te maken. | [Gevolgde links maken][14] |
-| Afbeeldingen | Bevat alle beschikbare afbeeldingen in SuperOffice Marketing. Klik op **Toevoegen** om nieuwe afbeeldingen toe te voegen. | [Afbeeldingen toevoegen][15] |
-| Geblokkeerde e-mailadressen | Geretourneerde e-mails en spamklachten behandelen. | [Geblokkeerde e-mailadressen][12], [spam][16] |
-| Formulieren | Bevat alle formulieren en maakt nieuwe aan. | [Een nieuw formulier maken][1] |
-| Formuliersjablonen | Bevat alle formuliersjablonen. | [Werken met de formuliersjablonen][18] |
-| Formulierverzendingen | Bevat ingediende formulieren. | [Formulierverzendingen][19] |
-| Flows | Bevat alle flows en nieuwe maken. | [Maak een flow][20] |
-
 [1]: /nl/marketing/forms/learn/create
-[2]: /nl/marketing/editor/learn/index#variables
-[11]: /nl/marketing/tracked-links/learn/index
-[3]: /nl/marketing/tracked-links/learn/define-link-actions
 [5]: /nl/marketing/mailing/learn/create/index
+[20]: /nl/marketing/flows/learn/create
 [8]: /nl/marketing/recipients/learn/manage-email-subscriptions
-[10]: /nl/marketing/editor/learn/add-unsubscribe-link
 [7]: /nl/security/privacy/learn/index
 [9]: /nl/security/privacy/learn/send-privacy-confirmation-email
-[12]: /nl/marketing/recipients/learn/manage-bounces
-[16]: /nl/marketing/recipients/learn/spam-complaints
-[13]: /nl/marketing/learn/message-templates
-[14]: /nl/marketing/tracked-links/learn/create-links
-[15]: /nl/marketing/learn/add-images
-[18]: /nl/marketing/forms/learn/form-templates
-[19]: /nl/marketing/forms/learn/view-statistics
-[20]: /nl/marketing/flows/learn/create
+[21]: /nl/learn/basics/overview-pages
+[22]: /nl/learn/getting-started/main-screen/navigator
+[26]: /nl/admin/license/crm-suite#scaling
+[29]: /nl/marketing/learn/work-with-marketing#navigate
+[31]: /nl/marketing/learn/work-with-marketing
+[32]: /nl/marketing/flows/learn/index#functional-rights
+
+[img1]: /media/loc/en/marketing/marketing-screen-overview.png
