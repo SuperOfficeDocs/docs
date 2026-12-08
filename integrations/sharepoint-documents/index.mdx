@@ -4,7 +4,7 @@ title: SharePoint documents
 description: SharePoint document integration for SuperOffice
 keywords: ['SharePoint', 'document', 'Microsoft Entra domain', 'ME-ID', 'AAD']
 author: Frode Berntsen, schildea
-date: 10.27.2026
+date: 12.08.2026
 so_version:
 content_type: concept
 category: integration
@@ -92,7 +92,7 @@ As a platform, Microsoft 365 is secure, but your data is not backed up in a way 
 When documents are stored in SuperOffice, they are available only in the front-end client as the SO_ARC folder is unavailable to users. In SharePoint, the document libraries are accessible and therefore this may be considered a disadvantage by some customers.
 
   <Note>
-  You need **Global Admin** rights in Microsoft 365 to be able to authenticate SuperOffice as a trusted app in your Microsoft 365 solution.
+  A user with **Global Administrator** rights in Microsoft 365 must authorize SuperOffice as a trusted app one time. The integration doesn't need these rights to run.
   </Note>
 
 You can also check out our [webinar about the SharePoint integration][1].
@@ -108,18 +108,18 @@ You can also check out our [webinar about the SharePoint integration][1].
     <ReqUsage />
 
 2. Set up Microsoft 365 SharePoint
-    1. (R) [Get or create a Microsoft Entra service account user with Global Administrator][3].
+    1. (R) [Get or create a dedicated site owner account][3].
     2. (R) [Create or use existing Microsoft Entra groups][13].
     3. [Create a SharePoint site][5].
-        (R) Use the *Microsoft Entra service account* user.
+        (R) Use the dedicated site owner account.
     4. [Create a document library for documents][6].
-        (R) Use the *Microsoft Entra service account* user.
+        (R) Use the dedicated site owner account.
     5. [Create a document library for templates][7].
-        (R) Use the *Microsoft Entra service account* user.
+        (R) Use the dedicated site owner account.
 
 3. Set up SuperOffice
     1. [Run Configuration wizard][8].
-    2. [Enable the system user][9] for storing documents in SharePoint, and authorize it with the Microsoft Entra service account. It's required if you migrate documents or use apps, integrations, CRMScript, or automation that work with documents. We recommend it for all setups. See [When you need the system user][15].
+    2. [Enable the system user][9] for storing documents in SharePoint. A Global Administrator who is also owner of the site must authorize it one time, for example the dedicated site owner account with temporary Global Administrator rights. It's required if you migrate documents or use apps, integrations, CRMScript, or automation that work with documents. We recommend it for all setups. See [When you need the system user][15].
 
 ### If using Visible for (Confidential activities)
 
@@ -130,17 +130,17 @@ You can also check out our [webinar about the SharePoint integration][1].
       * *Visible for* is set on one or more documents in SuperOffice.
 
 2. Set up Microsoft 365 SharePoint
-    1. (R) [Get or create a Microsoft Entra service account user with Global Administrator][3].
+    1. (R) [Get or create a dedicated site owner account][3].
     2. [Create Microsoft Entra domain groups][2]. The Group type must be Microsoft 365 and not Security.
         1. Create *TemplateEditors* Microsoft Entra domain group.
         2. Create corresponding Microsoft Entra domain groups to your SuperOffice user groups.
         3. Add Microsoft Entra users to the Microsoft Entra domain group they belong to.
     3. [Create a SharePoint site][5]
-        (R) Use the *Microsoft Entra service account* OR Set *Microsoft Entra service account* user (or the one to be used later to create the library for templates) to be in the owner group of the site.
+        (R) Use the dedicated site owner account, or add it as owner of the site.
     4. [Create a document library for documents][6].
-        (R) Use the *Microsoft Entra service account* user.
+        (R) Use the dedicated site owner account.
     5. [Create a document library for templates][7].
-        (R) Use the *Microsoft Entra service account* user.
+        (R) Use the dedicated site owner account.
     6. [Set up SharePoint document library permissions for *Documents*][11]
 
         <Warning>
@@ -166,12 +166,12 @@ You can also check out our [webinar about the SharePoint integration][1].
 
 3. Set up SuperOffice
     1. [Run Configuration wizard][8].
-    2. [Enable the system user][9] for storing documents in SharePoint, and authorize it with the Microsoft Entra service account. It's required for *Visible for*. See [When you need the system user][15].
+    2. [Enable the system user][9] for storing documents in SharePoint. A Global Administrator who is also owner of the site must authorize it one time, for example the dedicated site owner account with temporary Global Administrator rights. It's required for *Visible for*. See [When you need the system user][15].
     3. [Map your SuperOffice user groups to corresponding Microsoft Entra domain groups][10].
 
 [1]: https://youtu.be/8mIo3Yac2QI?t=589
 [2]: /integrations/sharepoint-documents/permissions-in-sharepoint
-[3]: /integrations/sharepoint-documents/permissions-in-sharepoint#aad-service-account
+[3]: /integrations/sharepoint-documents/permissions-in-sharepoint#dedicated-account
 
 [5]: /integrations/sharepoint-documents/set-up#step-1
 [6]: /integrations/sharepoint-documents/set-up#step-2

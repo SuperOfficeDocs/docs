@@ -4,7 +4,7 @@ title: How to set up Microsoft 365 SharePoint
 description: How to create a site and a document library in Microsoft 365 SharePoint
 keywords: ['SharePoint', 'document']
 author: digitaldiina, Erik Lebiko
-date: 01.12.2024
+date: 12.08.2026
 content_type: howto
 category: integration
 topic: SharePoint documents
@@ -22,9 +22,9 @@ The set-up of the SharePoint site and document libraries is quite flexible, but 
 ## Step 1 - Create a SharePoint site in your Microsoft 365 SharePoint {#step-1}
 
 <Note>
-If you plan to use **Visible for** (confidentiality), we recommend to set up the SharePoint site with a Microsoft 365 "service user", to avoid normal users (personal) / SuperOffice users do not have owner-rights.
+If you plan to use **Visible for** (confidentiality), we recommend that you create the SharePoint site with a dedicated site owner account. Site owners can open all documents on the site, so personal accounts and SuperOffice users shouldn't stay site owners. The person who runs the configuration wizard must be a site owner during setup. Remove personal accounts from the site owners when the setup is complete.
 
-See the [reference of permissions in SharePoint][1] for more information.
+See [SharePoint site owners][1] for more information.
 </Note>
 
 1. Go to SharePoint.
@@ -60,7 +60,7 @@ See the [reference of permissions in SharePoint][1] for more information.
 
 4. Click **Create**.
 
-[1]: ./permissions-in-sharepoint
+[1]: ./permissions-in-sharepoint#site-owners
 [2]: https://docs.microsoft.com/en-US/sharepoint/create-site-collection
 
 [img3]: /media/loc/en/integrations/sharepoint-documents/recent.png
