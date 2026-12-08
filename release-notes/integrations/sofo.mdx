@@ -5,7 +5,7 @@ sidebarTitle: "SuperOffice for Outlook"
 description: Release notes for the SuperOffice for Outlook integration.
 keywords: ['Outlook add-in', 'sofo']
 author: kirstiaa, schildea
-date: 11.04.2026
+date: 12.16.2026
 so_version: 6.4
 content_type: release-note
 category: email
@@ -31,15 +31,26 @@ redirect_from:
 language: en
 ---
 
-<Update label="6.4" description="29.10.2026">
+<Update label="6.4" description="16.12.2026">
 
 ## SuperOffice for Outlook 6.4.16
 
-### Add a contact - SuperOffice AI suggests the details
+### Comment and AI summary - add context when you save an email
 
-When you add a person from an email, SuperOffice AI can now look through the email and suggest details for the **Add new company and contact** form, such as title, mobile number, company, and department. Suggestions come from the signature in the email, for the sender and for the people in To and Cc.
+Add an optional comment when you save an incoming email, so colleagues see the context, such as the outcome of a conversation, next to the email in SuperOffice.
 
-While SuperOffice AI reads the email, **Looking for details to suggest…** shows at the top of the form, and you can keep typing. If it finds details, it fills in the fields and asks you to verify them before you save. If it finds nothing, the fields stay empty.
+Click **Generate** next to **Comment** to get a short AI summary of the email. Colleagues who weren't involved can see the key points without reading the whole thread. The summary starts with the subject and the people on the email (name, email address, and job title when the email shows one), followed by a summary of the whole email.
+
+The AI summary is included in [CRM Suite Core][13] and higher.
+
+[Learn more about the comment and AI summary][15]
+
+### Add a contact - SuperOffice AI suggests details from the email
+
+When you add a person or company from an email as a new contact, SuperOffice AI suggests details from the email signature. **Looking for details to suggest…** appears as soon as the form opens, so you know suggestions are on their way.
+
+* Details you type while the suggestions load are no longer overwritten when the suggestions arrive.
+* Suggestions also work for people in To and Cc who wrote in the conversation, not only for the sender, in incoming email and in Sent Items.
 
 This AI feature is included in [CRM Suite Core][13] and higher.
 
@@ -278,6 +289,7 @@ With the add-in, you can:
 [12]: /integrations/superoffice-for-outlook/pin-add-in
 [13]: /en/admin/license/crm-suite
 [14]: /integrations/superoffice-for-outlook/add-contact-to-superoffice#suggestions
+[15]: /integrations/superoffice-for-outlook/archive-email#comment
 
 [img1]: /media/loc/en/release-notes/integrations/email-sofo-pin-contact-company-field.png
 [img2]: /media/loc/en/release-notes/integrations/sofo-install-online-onsite.png
