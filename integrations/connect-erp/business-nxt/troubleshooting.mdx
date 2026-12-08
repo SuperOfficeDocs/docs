@@ -4,7 +4,7 @@ sidebarTitle: Troubleshooting
 description: Solutions for problems you can run into when you use ConnectERP with Visma Business NXT.
 keywords: ['troubleshooting', 'import', 'Prog ID', 'associate', 'customer', 'Visma Business NXT', 'error message']
 author: marcelspapens
-date: 12.02.2026
+date: 12.08.2026
 content_type: reference
 category: integration
 topic: ConnectERP
@@ -35,14 +35,6 @@ To fix it, check the field definitions, delete the integration, and import it ag
 Business NXT has an associate entity as a generic base entity for other entities, such as customer and supplier. DataBridge offers the generic entity Associate to import any type.
 
 The downside of the Associate entity is that the fields that are specific to a customer or a supplier aren't available.
-
-**Symptom:** a field that is specific to a customer, such as the payment terms, isn't available in the **Data** tab or the **Destination** tab, or the integration doesn't update it.
-
-To fix it:
-
-1. Open the integration in DataBridge.
-1. In the **Source** tab, set **Entity** to **Customer** instead of **Associate**.
-1. Check the field mappings in the **Data** tab, and save the integration.
 
 [1]: ./set-up-company-sync#1-create-user-defined-fields-on-the-company-card
 [2]: ./set-up-contact-sync#1-create-user-defined-fields-on-the-contact-card

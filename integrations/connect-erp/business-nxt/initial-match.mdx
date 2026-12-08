@@ -3,7 +3,7 @@ title: Initial match of companies
 description: How to link existing companies between Visma Business NXT and SuperOffice using the initial match process.
 keywords: ['ConnectERP', 'linking', 'DataBridge', 'Visma Business NXT', 'existing customers']
 author: marcelspapens
-date: 12.02.2026
+date: 12.08.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -44,12 +44,12 @@ DataBridge creates an Excel file for each list and sends it by email to the addr
 
 ## 2. Match the companies
 
-Compare the two lists and create an import file with at least two columns:
+Compare the two lists and create an import file with these two columns, in this order:
 
 | Column | Description |
 |---|---|
-| `SuperOffice_Company_Number` | The SuperOffice company number |
-| `BusinessNXT_Company_Number` | The corresponding Business NXT customer number |
+| `Visma_ID` | The Business NXT customer number |
+| `SuperOffice_ID` | The corresponding SuperOffice company number |
 
 <Danger>
 Review and verify every match before importing. Incorrect links cause data to be written to the wrong company records.

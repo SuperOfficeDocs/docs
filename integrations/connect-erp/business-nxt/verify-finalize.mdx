@@ -3,7 +3,7 @@ title: Verify and finalize
 description: How to verify the ConnectERP integration with Visma Business NXT and finalize the setup.
 keywords: ['ConnectERP', 'test', 'automated sync', 'lock integrations', 'Visma Business NXT', 'go-live', 'testing']
 author: marcelspapens
-date: 12.02.2026
+date: 12.08.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -44,13 +44,11 @@ Run the verification tests before enabling the automated synchronizations. This 
 
 ## 3. Verify product sync (Growth and higher only)
 
-{/* To confirm: the DataBridge name for the menu where you enable an integration (the former "mega menu"). */}
-
 1. Log in to DataBridge.
 1. Open the **Business NXT Product Sync (Daily)** integration.
 1. Open the **Process** page and set **Start on** to today's date.
 1. Click **Save**.
-1. Enable the integration and run it manually.
+1. Enable the integration from the mega menu and run it manually.
 1. Open the **Jobs** tab and verify that a job is scheduled or running.
 1. When the job has run, open the price list in SuperOffice. Confirm that products from Business NXT are imported with the correct VAT rates and price lists.
 

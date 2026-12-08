@@ -3,7 +3,7 @@ title: Set up order sync
 description: How to configure the sales order synchronization between SuperOffice CRM and Visma Business NXT.
 keywords: ['ConnectERP', 'sale', 'quote', 'user-defined fields', 'DataBridge', 'CRMScript', 'Visma Business NXT', 'udef']
 author: marcelspapens
-date: 12.02.2026
+date: 12.08.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -54,7 +54,7 @@ The CRMScript allows users to manually push a sale from SuperOffice to Business 
     |---|---|
     | `erpPlatform` | The ERP name shown to users in dialogs, for example `"Business NXT"` |
     | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript) |
-    | `allowOnlySaleWithStatusSold` | `true` to allow only sales with status **Sold** to be pushed; `false` to allow all statuses |
+    | `allowOnlySaleWithStatusSold` | `true` (default) to allow only sales with status **Sold** to be pushed; `false` to allow all statuses |
 
 1. Save the script.
 
