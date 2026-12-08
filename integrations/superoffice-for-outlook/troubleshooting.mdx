@@ -3,9 +3,9 @@ uid: sofo-troubleshooting
 title: Troubleshooting SuperOffice for Outlook
 sidebarTitle: Troubleshooting
 description: Solutions to common issues in SuperOffice for Outlook.
-keywords: ['SuperOffice for Outlook', 'Outlook', 'troubleshooting', 'add-in missing', 'permissions', 'consent', 'category missing', 'archive status not showing', 'shared mailbox category', 'SOFO']
+keywords: ['SuperOffice for Outlook', 'Outlook', 'troubleshooting', 'add-in missing', 'permissions', 'consent', 'category missing', 'archive status not showing', 'shared mailbox category', 'Generate button', 'AI summary', 'SOFO']
 author: schildea
-date: 11.05.2026
+date: 12.08.2026
 version_sofo: 2026.6.4
 content_type: reference
 category: integration
@@ -44,6 +44,12 @@ If the add-in was installed from AppSource, manifest updates that don't need new
 ### You're asked to approve additional Microsoft permissions in a shared mailbox
 
 The first time you use SuperOffice for Outlook with a shared mailbox, you might be asked to approve additional Microsoft permissions. If you don't have sufficient rights to approve these yourself, contact your Microsoft 365 administrator. See the [authorization guide][3].
+
+## Comment and AI summary {#ai-summary}
+
+### The Generate button doesn't appear
+
+The **Generate** button only appears if your plan includes AI features. The AI summary is included in [CRM Suite Core][12] and higher. Without it, you see the **Comment** field only, and you can still add a comment. Ask your SuperOffice administrator whether your plan includes AI features. See [Availability][11].
 
 ## Archive reminder
 
@@ -108,3 +114,5 @@ To use archive status again, recreate the category with the exact name **Archive
 [8]: ./deploy#install-options
 [9]: ./deploy#approve-updates
 [10]: ./deploy#timeframes
+[11]: ./archive-email#ai-summary-availability
+[12]: /en/admin/license/crm-suite
