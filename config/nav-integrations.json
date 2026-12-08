@@ -50,7 +50,7 @@
     ]
   },
   {
-    "group": "Mail Link",
+    "group": "Mail Link (end of life)",
     "root": "integrations/mail-link/index",
     "pages": [
       "integrations/mail-link/install",
