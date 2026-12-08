@@ -4,7 +4,7 @@ title: What's new in SuperOffice 12
 description: Release notes. What's new in SuperOffice 12
 keywords: ['SuperOffice CRM 12']
 author: kirstiaa, egidijus-maz
-date: 12.07.2026
+date: 12.08.2026
 so_version: 12
 content_type: release-note
 audience: person
@@ -30,8 +30,16 @@ The introduction of CRM Suite changes the access to some features and functions.
 <Accordion title="Features released in Version 12">
 
 * Version 12.8 - 15.12.2026
+  * Sale - Work with your sales on the Sale screen
+  * Marketing - Work with mailings, forms and flows on the Marketing screen
+  * Requests - Request screen
   * Requests - See unread and changed requests on the Overview tab
   * Requests - Overview tab updates by itself with Live UI
+  * Requests - Request in diary
+  * Requests - Find recipients the same way as follow-up participants
+  * Requests - Open attachments you have just added to a reply
+  * Requests - Calmer deadline indicators, set per priority
+  * Requests - Hide label on every field in the screen designer - Settings and maintenance
 * Version 12.7 - 24.11.2026
   * Mailings - Filtering and grouping in list view
   * Requests - Preview attachments before adding them to a reply
@@ -74,14 +82,64 @@ The introduction of CRM Suite changes the access to some features and functions.
 
 ## Feature updates
 
-<Update label="12.8" description="15.12.2026" tags={["Service"]}>
+<Update label="12.8" description="MM.DD.YYYY" tags={["Sales", "Marketing", "Service", "Settings and maintenance"]}>
 <a id="12.8"></a>
 
-### Requests - See unread and changed requests on the Overview tab <Badge icon="ticket" color="green">Service</Badge>
+### Sale - Work with your sales on the Sale screen <Badge icon="dollar" color="yellow">Sales</Badge>
 
-See at a glance which requests no one has opened yet, and which ones have changed since you last looked. On the **Overview** tab of the [Request screen][56], unread requests have a bold title, and changed requests have a blue dot.
+Keep your sales pipeline and the sale you are working on within reach on one screen. When you switch between many sales during the day, you do not need to leave the board to open a sale and then find your way back.
 
-New requests arrive all the time, and requests keep moving after you have read them: a customer replies, a colleague adds an internal message or changes the status. Until now, all requests on the **Overview** tab looked the same, whatever had happened.
+The Sale screen has a left panel, a main area and a side panel. The left panel holds vertical tabs for the selections and sales you work with, and a search field for finding others. The main area shows a selection of sales in board view or list view, or one sale with its Sale card and section tabs. The side panel shows a preview of the company linked to the selected sale.
+
+![The Sale screen with the left panel, the main area and the side panel marked -screenshot][img40]
+
+Select the **Sale** icon in the Navigator. The Sale screen opens with the content you last viewed. Pin the selections you use every day, for example **My open sales** and **My group's open sales**, and switch between them with one click.
+
+For example, pin **My open sales** and view it in board view, where each column is a sale stage and cards marked in red have overdue activities or sale dates. Click the title of a card to open the sale in a tab, and choose the selection in the left panel to go back to the board. You can also double-click a card to edit the sale in a dialog without leaving the board.
+
+Learn more about [the Sale screen][55] and [overview pages][56].
+
+### Marketing - Work with mailings, forms and flows on the Marketing screen <Badge icon="bullseye" color="purple">Marketing</Badge>
+
+Start your marketing day with a clear picture of your recent work, and reach every part of Marketing in one click. The Marketing screen brings your mailings, forms, flows and assets together in one place, so you do not have to visit each list to see where things stand.
+
+Marketing work moves constantly between mailings, forms and flows, and each has its own list, statuses and owners. The Marketing screen gives you one starting point for all of them, with the same navigation pattern as the Sale and Request screens.
+
+Select the **Marketing** icon in the Navigator. The left panel has a search field, navigation to **Overview**, **Mailings**, **Forms**, **Flows** and **Assets**, and vertical tabs for the mailings, forms, flows and selections you work with. Pin the tabs you use every day, and keep up to 50 items open at the same time. **Message templates** and **Blocked e-mail addresses** are below **Mailings**, **Form templates** and **Form submissions** below **Forms**, and **Images** and **Tracked links** below **Assets**. A number on **Forms** shows how many form submissions are waiting to be processed. What you see depends on your CRM Suite plan or your Marketing licences.
+
+![The Marketing screen with the left panel and the Overview tab -screenshot][img43]
+
+The **Overview** tab shows the 20 mailings, forms and flows that were created or updated most recently, in three columns side by side. Each row shows the name, the status as a coloured label, and the owner. Filter a column by status or owner, and sort it by name, owner or creation date. For example, filter **Mailings (recently updated)** on **Under construction** to find the mailing you were about to finish, and click it to open it in the main area, with its own tab in the left panel.
+
+To find anything without opening its page first, use **Search in marketing and selections**. It searches the names and descriptions of mailings, forms, flows and Marketing selections. Before you type, it shows the Marketing items you visited most recently.
+
+The Marketing screen has its own **New** button, where you create a mailing, form, flow, template, tracked link or image. The menu shows only what your plan or licence lets you create. The **Mailings**, **Forms** and **Flows** pages have a filter bar above the list, for example to show only your own mailings with the status **Scheduled**.
+
+Learn more about [working with the Marketing screen][59] and [overview pages][56].
+
+### Requests - Request screen <Badge icon="ticket" color="green">Service</Badge>
+
+See all your request queues at a glance, and work through them without losing your place.
+
+If you handle requests, you probably work from several lists at once and move between requests all day. A single list at a time makes it hard to see what needs attention without clicking around. The **Request** screen gives you one place to see your queues, follow what changes and work on requests. You find it under **Requests** in the navigator.
+
+The **Overview** shows your request lists side by side as tiles. In edit mode, you choose which lists to show, how many tiles you want and the layout. For example, a 2x2 layout can show your own requests, the unassigned queue and two lists for your key customers.
+
+![Choose your request lists and layout in the Overview -screenshot][img44]
+
+You can work without leaving the list. Click a request to open it in a preview on the right, where you can read it, reply with quick reply, pin it or mark it as a favourite. Double-click a request to open the full request. If you want to act on several requests at once, select them in a list and use the task menu to reply, forward, mark as unread, add to favourites, export, print or delete.
+
+The menu on the left holds **Overview**, **Find request**, your request lists, your pinned requests and the requests you have open. Open requests stay as tabs until you close them, and you can drag them to pin or reorder them. You can show a list as a board grouped by status, or sort it by any field. The sort is kept for each list.
+
+![Open a request in the preview and reply with quick reply -screenshot][img45]
+
+Learn more about [the Request screen][58] and [working with requests][57].
+
+#### Requests - See unread and changed requests on the Overview tab
+
+See at a glance which requests no one has opened yet, and which ones have changed since you last looked. On the **Overview** tab of the [Request screen][58], unread requests have a bold title, and changed requests have a blue dot.
+
+New requests arrive all the time, and requests keep moving after you have read them: a customer replies, a colleague adds an internal message or changes the status. Without an indicator, all requests on the **Overview** tab look the same, whatever has happened.
 
 Click <i class="ph ph-ticket" aria-label="Request icon"></i> **Requests** in the Navigator, and then **Overview** in the left panel.
 
@@ -89,21 +147,94 @@ Click <i class="ph ph-ticket" aria-label="Request icon"></i> **Requests** in the
 
 * **Blue dot:** The request has changed since you last opened it, for example because a customer replied. The dot is personal, so a colleague can see a dot where you see none.
 
-![Requests on the Overview tab, one with a bold title and one with a blue dot -screenshot][img40]
+![Requests on the Overview tab, one with a bold title and one with a blue dot -screenshot][img52]
 
 Open the request in a tab to clear the bold title and the blue dot. Previewing it in the side panel does not clear them.
 
 Learn more about [spotting unread and changed requests][54].
 
-### Requests - Overview tab updates by itself with Live UI <Badge icon="ticket" color="green">Service</Badge>
+#### Requests - Overview tab updates by itself with Live UI
 
 Keep the **Overview** tab up to date without reloading it. If your system has Live UI turned on, the columns on the **Overview** tab update by themselves when a request changes.
 
-Until now, the **Overview** tab only showed changes made by other users after you clicked reload (<i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>). Now a column picks up a change as soon as it happens. This works whether you, a colleague, or an automated process changed the request. Requests move into and out of the columns, and the number of requests in each column stays correct.
+Without Live UI, the **Overview** tab shows changes made by other users after you click reload (<i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>). With Live UI, a column picks up a change as soon as it happens. This works whether you, a colleague, or an automated process changed the request. Requests move into and out of the columns, and the number of requests in each column stays correct.
 
 The columns update quietly, without a loading indicator. Changes that happen while you work on another tab are shown when you return to the **Overview** tab.
 
 Learn more about [the Overview tab][55].
+
+### Requests - Request in diary <Badge icon="ticket" color="green">Service</Badge>
+
+Link follow-ups to requests, and see what is planned for a request without leaving it.
+
+Without a link between a request and the diary, the request number ends up typed into the title of a follow-up, and nobody can see from the request what is planned. With **Request in diary**, follow-ups can be linked to a request, and the request shows what is scheduled. You find it on a request, under the **Schedule** icon in the side panel, and in the follow-up dialog, where the **Request** field sits next to **Sale** and **Project**.
+
+The **Schedule** button on a request opens a meeting with the contact, company, sale, project, owner and request already filled in, and the request's contacts invited. The arrow next to the button lets you choose **Meeting**, **Follow-up** or **To-do**. A to-do invites nobody. If your default title is empty, the title becomes "ID: " followed by the request number.
+
+![Schedule a meeting from a request -screenshot][img46]
+
+The **Schedule** panel lists upcoming and completed follow-ups, with a **Join meeting** button when there is a video link. The **Schedule** icon shows how many follow-ups are coming up, and the next one is shown at the top of the request properties. Click a follow-up to preview it, or double-click to open it. The request card also has an **Activities** tab with all linked activities. Administrators can remove the tab in the screen designer.
+
+Any follow-up can be linked to a request through the **Request** field. In the diary, linked follow-ups show a request icon, and the tooltip and preview show the request. For example, a support specialist can book a follow-up call from a request, and a colleague opening the request sees the call in the **Schedule** panel.
+
+![See upcoming follow-ups on the request -screenshot][img47]
+
+You can also find requests by their follow-ups. **Number of follow-ups** can be used as a criterion and as a column in request selections. Request selections can filter on follow-up details, and follow-up selections can filter on request details. Deleting a request keeps its follow-ups. Merging requests moves the follow-ups to the request that is kept.
+
+**For administrators:** the feature is on for everyone. It can be switched off for the whole company in **Settings and maintenance > Preferences > Global preferences > SuperOffice Service system settings**.
+
+Learn more about [Request in diary][60].
+
+### Requests - Find recipients the same way as follow-up participants <Badge icon="ticket" color="green">Service</Badge>
+
+Find the right contact person for a reply, whether you are writing to one person or several.
+
+The **To**, **Cc** and **Bcc** pickers on a request offer the same tool as the participant picker in a follow-up, so you find people the same way in both places. Open a request, start a reply or forward, and click **To**, **Cc** or **Bcc**.
+
+The picker has the same sources as the follow-up participant picker: **History**, **Favourites**, **Associates** (by user group), **Company**, **Sale**, **Project** and **Search**. **Company**, **Sale** and **Project** list the company's people, the sale's stakeholders and the project's members, with their e-mail addresses. People without an e-mail address are not shown. **Search** shows users first, then people from the request contact's company, then everyone else.
+
+![Pick recipients from the company, sale or project -screenshot][img48]
+
+You can tick several recipients at once and untick them to remove them. Recipients already on the message show as ticked. The same picker is used when you forward several requests and in the **Notify by e-mail** step of e-mail flows.
+
+Learn more about [choosing recipients on a request][61].
+
+### Requests - Open attachments you have just added to a reply <Badge icon="ticket" color="green">Service</Badge>
+
+Check that you have attached the right file before you send.
+
+When you write a reply or add a comment, the attachments are listed below the editor. Click an attachment to open it in the same preview used for saved messages. The arrows move to the previous or next attachment. When you close the preview, you return to the editor with the text and attachments unchanged. This works for files added from your computer and for files added with **Insert attachment** in the reply tools.
+
+![Open an attachment from the reply before sending -screenshot][img49]
+
+Learn more about [replying to a request][62].
+
+### Requests - Calmer deadline indicators, set per priority <Badge icon="ticket" color="green">Service</Badge>
+
+Keep attention on the requests that need it, even if you use request deadlines loosely or not at all.
+
+Many customers do not use request deadlines strictly, or have no deadline at all. Calm indicators keep requests past their deadline from drawing more attention than they need. When the deadline has passed, the status tag keeps its normal colour, and the deadline is shown once, on the request icon, with a milder red. If the administrator turns it on, an orange clock shows on requests that are close to their deadline.
+
+**For administrators:** each priority has two settings in **Settings and maintenance > Requests > Priorities**.
+
+* **Display passed deadline as red** - turn it off to hide the red mark for requests of that priority. Priorities with a deadline of 0h 0m never show it.
+* **Display as orange X min before passing deadline** - shows the orange clock when less than X minutes are left, counted in the priority's opening hours.
+
+Existing priorities show the red mark until an administrator changes them. The orange warning is off until it is turned on.
+
+![Set the deadline indicators for a priority -screenshot][img50]
+
+Learn more about [request priorities][63].
+
+### Requests - Hide label on every field in the screen designer <Badge icon="gear" color="orange">Settings and maintenance</Badge>
+
+**Build cleaner screens by hiding the label on any field type.**
+
+Administrators who design screens want the same control over labels on every field. In the screen designer, select an element on the layout to see its options. **Hide label** is available for text area and attachment extra fields, **Address**, **Interests**, **Single interest**, **Sale** and **Project** links, and **Project image**, as well as for text fields and checkboxes. A hidden label keeps its space on the screen. Layouts saved earlier are not changed.
+
+![Select Hide label for an element in the screen designer -screenshot][img51]
+
+Learn more about [the screen designer][64].
 
 </Update>
 
@@ -660,6 +791,14 @@ Some features are available to selected customers as part of ongoing pilots. See
 [54]: /en/request/learn/work-with-requests#unread-changed
 [55]: /en/request/learn/work-with-requests#overview
 [56]: /en/learn/basics/overview-pages#overview
+[57]: /en/request/learn/work-with-requests
+[58]: /en/request/learn/index#request-screen
+[59]: /en/marketing/learn/work-with-marketing
+[60]: <URL to Request in diary docs - pending>
+[61]: <URL to choosing recipients docs - pending>
+[62]: /en/request/learn/reply
+[63]: <URL to request priorities docs - pending>
+[64]: <URL to screen designer docs - pending>
 
 [img1]: /media/loc/en/dashboard/dashboard-sale-sycle-tiles.png
 [img2]: /media/loc/en/dashboard/dashboard-edit-sale-cycle-tile.png
@@ -701,3 +840,13 @@ Some features are available to selected customers as part of ongoing pilots. See
 [img38]: /media/loc/en/custom-objects/role-custom-object-rights.png
 [img39]: /media/loc/en/custom-objects/selection-criteria-custom-objects.png
 [img40]: /media/loc/en/request/request-overview-unread-changed.png
+[img43]: /media/loc/en/marketing/marketing-screen-overview.png
+[img44]: <path pending - Request screen overview, list and layout>
+[img45]: <path pending - Request preview with quick reply>
+[img46]: <path pending - Schedule a meeting from a request>
+[img47]: <path pending - upcoming follow-ups on the request>
+[img48]: <path pending - recipient picker>
+[img49]: <path pending - attachment preview in reply>
+[img50]: <path pending - priority deadline indicators>
+[img51]: <path pending - Hide label in screen designer>
+[img52]: <path pending - Overview tab with bold title and blue dot>
