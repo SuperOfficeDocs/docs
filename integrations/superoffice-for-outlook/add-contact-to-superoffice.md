@@ -4,7 +4,7 @@ title: Select or add a contact
 description: Check which SuperOffice contact an email's sender is matched to, choose the correct one, or add a new contact.
 keywords: ['SuperOffice for Outlook', 'Outlook', 'email', 'add contact', 'select contact', 'SOFO']
 author: Erik Lebiko, digitaldiina, schildea
-date: 12.01.2026
+date: 12.08.2026
 version_sofo: 6.4.16
 content_type: howto
 category: integration
@@ -58,6 +58,8 @@ If you choose an action without matching the contact, **Contact or Company** sta
 
 When you add a person from an email, SuperOffice AI can look through the email and suggest details for the form, such as title, mobile number, company, and department. This AI feature is included in [CRM Suite Core][3] and higher.
 
+Suggestions are based on the signature in the email. They work for the sender and for the people in To and Cc. Their signature must be in the email or its quoted replies. This works in incoming email and in Sent Items. Suggestions are not available while you write an email.
+
 1. Open the form with the steps in [Add a new contact][2].
 
     **Looking for details to suggest…** shows at the top of the form while SuperOffice AI reads the email.
@@ -68,9 +70,7 @@ When you add a person from an email, SuperOffice AI can look through the email a
 
     ![SuperOffice for Outlook, add new company and contact with suggested details and the verify note -screenshot][img4]
 
-If SuperOffice AI cannot find details in the email, the message disappears and the fields stay empty. Enter the details yourself.
-
-Suggestions are based on the signature in the email. They work for the sender and for the people you sent or copied the email to (To and Cc) when their signature is in the email or its quoted replies. This works in incoming email and in Sent Items. Suggestions are not available while you write an email.
+If SuperOffice AI cannot find details in the email, **Looking for details to suggest…** disappears and the fields stay empty. Enter the details yourself.
 
 ## Add a contact from the People tab {#people-tab}
 
