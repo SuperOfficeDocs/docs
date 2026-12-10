@@ -22,7 +22,7 @@ Run the verification tests before enabling the automated synchronizations. This 
 | 3. Verify product sync | No | Yes |
 | 4. Verify order sync | No | Yes |
 
-## 1. Verify company sync
+## Step 1: Verify company sync
 
 1. Create a new test company in SuperOffice and fill in all details on the **Company** tab.
 1. Open the Company card and go to the **ERP (Business NXT)** tab (admin layout).
@@ -34,7 +34,7 @@ Run the verification tests before enabling the automated synchronizations. This 
 
 ![SuperOffice Company card: ERP (Business NXT) tab with Linked to ERP selected, the ERP customer number, and the last sync date after a successful sync -screenshot][img1]
 
-## 2. Verify contact sync
+## Step 2: Verify contact sync
 
 1. Create a new contact on the test company in SuperOffice and fill in all details on the **Contact** tab.
 1. Open the Contact card and go to the **ERP (Business NXT)** tab (admin layout).
@@ -42,7 +42,7 @@ Run the verification tests before enabling the automated synchronizations. This 
 1. Confirm that the **ERP Pers. Number** field is populated on the Contact card in SuperOffice and that **Linked to ERP** is selected.
 1. Log in to Business NXT and verify that the contact was created and linked to the customer.
 
-## 3. Verify product sync (Growth and higher only)
+## Step 3: Verify product sync (Growth and higher only)
 
 1. Log in to DataBridge.
 1. Open the **Business NXT Product Sync (Daily)** integration.
@@ -56,7 +56,7 @@ Run the verification tests before enabling the automated synchronizations. This 
 The product sync only imports products that changed since the last run. After the test, set **Start on** back to a date before the oldest products in Business NXT. The first automated run then does a full initial import.
 </Warning>
 
-## 4. Verify order sync (Growth and higher only)
+## Step 4: Verify order sync (Growth and higher only)
 
 1. Create a new sale in SuperOffice linked to the test company and the test contact.
 1. Create a quote for the sale with at least two products from the imported product list.

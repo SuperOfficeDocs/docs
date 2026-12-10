@@ -26,7 +26,7 @@ Order sync synchronizes sales orders in both directions:
 
 After the order is created in Business NXT, Business NXT is the leading system for it. Changes that you make in SuperOffice afterwards are not sent again.
 
-## 1. Create user-defined fields on the Sale card
+## Step 1: Create user-defined fields on the Sale card {#user-defined-fields}
 
 Go to **Settings and maintenance** > **Fields** > **Sale** > **Add** and create the following fields. Set both to **Read only**.
 
@@ -41,7 +41,7 @@ After adding the fields, click **Publish**.
 Note the SuperOffice **template variables** generated for field #1 (ERP Order Number). You'll need that later.
 </Tip>
 
-## 2. Add the Order CRMScript
+## Step 2: Add the Order CRMScript
 
 The CRMScript allows users to manually push a sale from SuperOffice to Business NXT as a sales order.
 
@@ -70,7 +70,7 @@ The script only sends an order when all of these conditions are met:
 * The sale has a contact, and the contact is linked to Business NXT.
 * The sale isn't sent to Business NXT yet.
 
-## 3. Create the Sale card screen layouts
+## Step 3: Create the Sale card screen layouts
 
 ### Standard layout
 
@@ -97,7 +97,7 @@ The script only sends an order when all of these conditions are met:
 Assign the admin layout only to user groups that should be able to push data to Business NXT. This prevents accidental data creation by other users.
 </Warning>
 
-## 4. Create the product selection
+## Step 4: Create the product selection
 
 DataBridge uses this selection as the field template for the **Business NXT Sales Orders (Button)** integration. DataBridge only uses it to read example data and the available fields.
 
@@ -110,7 +110,7 @@ DataBridge uses this selection as the field template for the **Business NXT Sale
 
 ![Find Product with criteria Code Is not (space) -screenshot][img1]
 
-## 5. Import the order sync integrations
+## Step 5: Import the order sync integrations
 
 ### Integration 6: Business NXT Sales Orders (Button)
 
@@ -138,7 +138,7 @@ This integration runs automatically every hour to pull sales orders from Busines
 1. Click **Save**.
 1. **Disable the integration immediately**. You'll enable it in [Verify and finalize][2].
 
-## 6. Add the Instant Job URL to the CRMScript
+## Step 6: Add the Instant Job URL to the CRMScript {#instant-job-url}
 
 1. Go to **Settings and maintenance** > **CRMScript**.
 1. Open the **Order to Business NXT** script.
@@ -155,7 +155,7 @@ Continue with [Add panels][1].
 [4]: /en/customization/screen-designer/admin/add-layout
 [5]: /en/search-options/selection/learn/create
 [6]: /en/automation/crmscript/overview/envir-and-tools#how-to-add-a-script
-[7]: #6-add-the-instant-job-url-to-the-crmscript
+[7]: #instant-job-url
 
 [img1]: /media/loc/en/integrations/connect-erp/selection-products.png
 [img2]: /media/loc/en/integrations/connect-erp/business-nxt-sale-card-standard-layout.png

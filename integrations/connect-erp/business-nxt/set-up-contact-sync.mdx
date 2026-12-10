@@ -23,7 +23,7 @@ A user creates the contact with a button on the Contact card. Business NXT gener
 Complete [Set up company sync][1] before you start the steps on this page. Contacts in Business NXT are linked to a customer via the ERP customer number, which a company gets only when it is synchronized with Business NXT.
 </Note>
 
-## 1. Create user-defined fields on the Contact card
+## Step 1: Create user-defined fields on the Contact card {#user-defined-fields}
 
 Go to **Settings and maintenance** > **Fields** > **Contact** > **Add** and create the following two fields. Set both to **Read only**.
 
@@ -38,7 +38,7 @@ After adding both fields, click **Publish**.
 Note the SuperOffice **template variables** generated for field #2 (ERP Pers. Number). You'll need that later.
 </Tip>
 
-## 2. Create the contact selection
+## Step 2: Create the contact selection
 
 The **Business NXT Person Sync (Hourly)** integration uses the selection **DB – Linked ERP Contact Persons** as its data source. It identifies which contacts should be synchronized to Business NXT. The **Business NXT Person Sync (Button)** integration uses the selection **DB – Template: Companies** that you created in [Set up company sync][1].
 
@@ -62,7 +62,7 @@ The **Business NXT Person Sync (Hourly)** integration uses the selection **DB �
 Remember to reset the **Linked to ERP** field on the test contact after saving the selection if you don't want it permanently flagged.
 </Tip>
 
-## 3. Add the Contact CRMScript
+## Step 3: Add the Contact CRMScript
 
 The CRMScript allows users to manually create or update a contact from SuperOffice in Business NXT.
 
@@ -82,7 +82,7 @@ The CRMScript allows users to manually create or update a contact from SuperOffi
 The script only works for a contact on a company that is already linked to Business NXT. If the company isn't linked, the script asks the user to create the company in Business NXT first.
 </Note>
 
-## 4. Create the Contact card screen layouts
+## Step 4: Create the Contact card screen layouts
 
 ### Standard layout
 
@@ -109,7 +109,7 @@ The script only works for a contact on a company that is already linked to Busin
 Assign the admin layout only to user groups that should be able to push data to Business NXT. This prevents accidental data creation by other users.
 </Warning>
 
-## 5. Import the contact sync integrations
+## Step 5: Import the contact sync integrations
 
 ### Integration 3: Business NXT Person Sync (Button)
 
@@ -137,7 +137,7 @@ This integration runs automatically every hour to synchronize linked contacts fr
 1. Click **Save**.
 1. **Disable the integration immediately**. You'll enable it in [Verify and finalize][2].
 
-## 6. Add the Instant Job URL to the CRMScript
+## Step 6: Add the Instant Job URL to the CRMScript {#instant-job-url}
 
 1. Go to **Settings and maintenance** > **CRMScript**.
 1. Open the **Contact to Business NXT** script.
@@ -165,7 +165,7 @@ The [setup path][6] splits here, depending on the CRM Suite tier:
 [8]: /en/customization/screen-designer/admin/add-layout
 [9]: /en/search-options/selection/learn/create
 [10]: /en/automation/crmscript/overview/envir-and-tools#how-to-add-a-script
-[11]: #6-add-the-instant-job-url-to-the-crmscript
+[11]: #instant-job-url
 
 [img1]: /media/loc/en/integrations/connect-erp/selection-linked-erp-contacts.png
 [img2]: /media/loc/en/integrations/connect-erp/business-nxt-contact-card-standard-layout.png
