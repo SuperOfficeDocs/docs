@@ -4,7 +4,7 @@ title: Automated tests
 description: Every check that runs against a PR or on a schedule for this repo - markdownlint, Vale, build validation, broken-link checking, the CRMScript reference drift check, and the stale generated-pages check - what each covers, whether it blocks a merge, and where to look when one flags something.
 keywords: ['ci', 'automated tests', 'markdownlint', 'vale', 'broken links', 'mint validate', 'automations', 'crmscript', 'stale pages', 'generated pages', 'landing page', 'template guard', 'release notes', 'openapi', 'swagger', 'recent pages', 'homepage', 'pester', 'mdx escaping', 'downloads', 'office format', 'xlsx', 'docfx', 'see cref', 'xref', 'script injection', 'security', 'restful', 'agent', 'rest', 'mdx', 'components']
 author: digitaldiina
-date: 11.18.2026
+date: 12.10.2026
 content_type: concept
 related:
   - /contribute/deployment
@@ -86,7 +86,7 @@ Triggers on a PR touching `index.mdx` itself, anything under `en/**`/`integratio
 
 Each run: detects brand-new pages this PR added under `en/`/`integrations/` only (not repo-wide - reference trees like `database/`/`automation/crmscript/reference/` regenerate too often to be a useful signal) and adds them. The check then stamps a missing `since` with today's date, and refreshes a *pinned* entry's `since` if this PR touched that entry's own target page; drops any entry whose target is `generated: true`; drops non-pinned entries older than 120 days; caps the combined list at 10, with pinned entries getting guaranteed slots that still count against the cap. If any of that changes either the frontmatter or the body call, both are rewritten and pushed back onto the PR branch as a fix commit, same as the other auto-fix checks on this page. Idempotent (a page already in sync produces no further commit), and skipped entirely for PRs from a fork, since the default token can't push back to a fork's branch.
 
-A PR that adds a whole new folder at any depth under `en/` or `integrations/` (a folder with no file on `main`, such as a section migrated from the knowledge base or a new `integrations/connect-erp/business-nxt/` subfolder) adds only the root page of the highest such new folder to the list: its `index.mdx` or `index.md`, otherwise a page named after the folder, otherwise its shallowest page. Otherwise one large section would push every older entry off the list (#724). Pages added to a folder that already exists are each added as before.
+A PR that adds a whole new folder at any depth under `en/` or `integrations/` (a folder with no file on `main`, such as a section migrated from the knowledge base or a new `integrations/connect-erp/business-nxt/` subfolder) adds only the root page of the highest such new folder to the list: its `index.mdx` or `index.md`, otherwise a page named after the folder, otherwise its shallowest page. Otherwise one large section would push every older entry off the list. Pages added to a folder that already exists are each added as before.
 
 A page renamed from `.md` to `.mdx`, or back, isn't new and isn't added, also when the rename changed so much content that git reports a delete plus an add (#694).
 
