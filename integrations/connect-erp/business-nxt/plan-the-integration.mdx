@@ -16,7 +16,7 @@ userflow_index: true
 
 Prepare the value mappings and, in CRM Suite Growth and higher, agree on the configuration before the setup starts.
 
-## Value mappings {#value-mappings}
+## Value mappings
 
 Before starting the DataBridge configuration, map values used in Business NXT to the corresponding values in SuperOffice. You'll need these when you configure the transformations in the company sync and product sync integrations in DataBridge. In some cases the integration needs only one value, and you use a static value instead of a mapping. Check that each value matches an existing item.
 
@@ -31,9 +31,7 @@ Collect the following mappings in a spreadsheet or document and bring them to th
 | VAT percentages | VAT and accounting group | VAT percentages in the price list | No |
 | Price list | Not mapped: one static value | Price list name | No |
 
-<Note>
 The product sync doesn't import products that have a price of zero in Business NXT.
-</Note>
 
 <Tip>
 Incomplete or incorrect value mappings are the most common cause of products being imported with the wrong VAT rate or into the wrong price list. Take time to prepare these before the configuration session.
@@ -50,9 +48,4 @@ In CRM Suite Growth and higher, the integration is customized to the customer's 
 
 Document the outcomes of this session. The decisions made here directly determine how DataBridge integrations are configured.
 
-## Next step
-
-Continue with [Set up Business NXT][2].
-
 [1]: ../index#terminology
-[2]: ./set-up-business-nxt
