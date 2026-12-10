@@ -15,7 +15,7 @@ language: en
 userflow_index: true
 ---
 
-Contact sync creates and updates contacts (persons) in Business NXT from SuperOffice. SuperOffice is the leading system for contacts. Changes flow in one direction only: from SuperOffice to Business NXT. Changes that you make to a contact in Business NXT are not sent to SuperOffice. It's available in all CRM Suites.
+Contact sync creates and updates contacts (persons) in Business NXT from SuperOffice. SuperOffice is the leading system for contacts. Changes flow in one direction only: from SuperOffice to Business NXT. Changes that you make to a contact in Business NXT are not sent to SuperOffice. Contact sync is available in all CRM Suites.
 
 A user creates the contact with a button on the Contact card. Business NXT generates the contact ID and DataBridge writes it back to the contact in SuperOffice, which links the two records.
 
@@ -25,7 +25,7 @@ Complete [Set up company sync][1] before you start the steps on this page. Conta
 
 ## 1. Create user-defined fields on the Contact card
 
-Go to **Settings and maintenance** > **Fields** > **Contact** > **Add** and create the following 2 fields. Set both to **Read only**.
+Go to **Settings and maintenance** > **Fields** > **Contact** > **Add** and create the following two fields. Set both to **Read only**.
 
 | # | Field name | Type | Prog ID |
 |---|---|---|---|
@@ -74,7 +74,7 @@ The CRMScript allows users to manually create or update a contact from SuperOffi
     | Variable | Value |
     |---|---|
     | `erpPlatform` | The ERP name shown to users in dialogs, for example `"Business NXT"` |
-    | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript) |
+    | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript][11] |
 
 1. Save the script.
 
@@ -120,8 +120,8 @@ This integration is triggered manually when a user clicks **Create/update Person
 1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
 1. In the **Source** tab, choose the **DB – Template: Companies** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields. DataBridge shows a warning that not all fields needed to create a company are mapped. This is expected: only the customer number is mapped, to link the contact to the customer.
-1. Click **Next** twice to go to the **Process** page.
-1. Copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the person URL. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
+1. Click **Next** twice to go to the **Process** tab.
+1. Copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the person URL. You'll need it in [Add the Instant Job URL to the CRMScript][11].
 1. Click **Next** and then **Save**.
 
 ### Integration 4: Business NXT Person Sync (Hourly)
@@ -132,12 +132,12 @@ This integration runs automatically every hour to synchronize linked contacts fr
 1. Click **Connect** on the destination side, log in to Business NXT, and accept the information on screen.
 1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
 1. In the **Source** tab, choose the **DB – Linked ERP Contact Persons** selection as the data source and click **Next**.
-1. In the **Data** tab, verify the fields. The same expected warning about the unmapped company fields shows. Check that the values in the Map List transformations match values in the Business NXT lists.
+1. In the **Data** tab, verify the fields. The same expected warning about the unmapped company fields appears. Check that the values in the Map List transformations match values in the Business NXT lists.
 1. In the **Process** tab, verify the schedule and set **Start on** to a future date, so that the job doesn't start immediately after you save.
 1. Click **Save**.
 1. **Disable the integration immediately**. You'll enable it in [Verify and finalize][2].
 
-## 6. Add the Instant Job URL to the CRMScript
+## 6. Add the Instant Job URL to the CRMScript {#add-instant-job-url}
 
 1. Go to **Settings and maintenance** > **CRMScript**.
 1. Open the **Contact to Business NXT** script.
@@ -165,6 +165,7 @@ The [setup path][6] splits here, depending on the CRM Suite tier:
 [8]: /en/customization/screen-designer/admin/add-layout
 [9]: /en/search-options/selection/learn/create
 [10]: /en/automation/crmscript/overview/envir-and-tools#how-to-add-a-script
+[11]: #add-instant-job-url
 
 [img1]: /media/loc/en/integrations/connect-erp/selection-linked-erp-contacts.png
 [img2]: /media/loc/en/integrations/connect-erp/business-nxt-contact-card-standard-layout.png

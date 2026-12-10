@@ -53,7 +53,7 @@ The CRMScript allows users to manually push a sale from SuperOffice to Business 
     | Variable | Value |
     |---|---|
     | `erpPlatform` | The ERP name shown to users in dialogs, for example `"Business NXT"` |
-    | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript) |
+    | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript][7] |
     | `allowOnlySaleWithStatusSold` | `true` (default) to allow only sales with status **Sold** to be pushed; `false` to allow all statuses |
 
 1. Save the script.
@@ -122,7 +122,7 @@ This integration is triggered manually when a user clicks **Create Order in Busi
 1. In the **Source** tab, choose the **DB – Template: Quote** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields and make sure there are no error messages.
 1. In the **Destination** tab, check the **Default values** section on the **Sales Order** and **Sales Order Line** tabs, and choose a value for each field.
-1. In the **Process** tab, copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the order URL. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
+1. In the **Process** tab, copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the order URL. You'll need it in [Add the Instant Job URL to the CRMScript][7].
 1. Click **Next** and then **Save**.
 
 ### Integration 7: Business NXT Sales Orders (hourly)
@@ -138,7 +138,7 @@ This integration runs automatically every hour to pull sales orders from Busines
 1. Click **Save**.
 1. **Disable the integration immediately**. You'll enable it in [Verify and finalize][2].
 
-## 6. Add the Instant Job URL to the CRMScript
+## 6. Add the Instant Job URL to the CRMScript {#add-instant-job-url}
 
 1. Go to **Settings and maintenance** > **CRMScript**.
 1. Open the **Order to Business NXT** script.
@@ -155,6 +155,7 @@ Continue with [Add panels][1].
 [4]: /en/customization/screen-designer/admin/add-layout
 [5]: /en/search-options/selection/learn/create
 [6]: /en/automation/crmscript/overview/envir-and-tools#how-to-add-a-script
+[7]: #add-instant-job-url
 
 [img1]: /media/loc/en/integrations/connect-erp/selection-products.png
 [img2]: /media/loc/en/integrations/connect-erp/business-nxt-sale-card-standard-layout.png
