@@ -679,6 +679,7 @@
     "root": "release-notes/eol/index",
     "boost": 1.1,
     "pages": [
+      "release-notes/eol/mail-link",
       "release-notes/eol/lotus",
       "release-notes/eol/sharepoint-app",
       "release-notes/eol/pagebuilder",
