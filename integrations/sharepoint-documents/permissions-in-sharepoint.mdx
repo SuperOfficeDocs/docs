@@ -4,7 +4,7 @@ title: About permissions in SharePoint
 description: About permissions in SharePoint
 keywords: ['SharePoint', 'permission', 'security', 'access control', 'domain group', 'Microsoft Entra', 'ME-ID', 'AAD', 'Azure', 'site owner', 'service account']
 author: digitaldiina, schildea
-date: 12.08.2026
+date: 12.10.2026
 so_version:
 content_type: howto
 category: integration
@@ -107,9 +107,9 @@ You can't remove the owners' access to documents, but you can control who the ow
 On a team site, these people have owner access:
 
 * The owners of the site's Microsoft 365 group. The person who creates the site automatically becomes an owner. A Microsoft 365 group must always have at least one owner.
-* People added directly to the SharePoint group "*site name* Owners".
+* People added directly to the SharePoint group &lt;*site name*&gt; Owners (the default name).
 
-The Microsoft 365 group owners are also site admins. They aren't shown as members of the SharePoint group "*site name* Owners", but they still have full control. We recommend that you manage owners in the Microsoft 365 group, and don't add people directly to the SharePoint group.
+The Microsoft 365 group owners are also site admins. They aren't shown as members of the SharePoint group &lt;*site name*&gt; Owners, but they still have full control. We recommend that you manage owners in the Microsoft 365 group, and don't add people directly to the SharePoint group.
 
 If you use *Visible for*:
 
@@ -129,8 +129,15 @@ Microsoft recommends at least two owners for each Microsoft 365 group, so that y
 
 If the account has Global Administrator rights in Microsoft 365, you can also use it to [authorize the SuperOffice Document Library app][5]. This authorization is one time. The integration doesn't need Global Administrator rights to run, so you can turn them on for this step and off again afterwards. The account needs a license to access SharePoint.
 
+<Note>
+**Why not a managed identity or service principal?**
+
+Microsoft Entra ID has three types of [service accounts][1]: managed identities, service principals, and user accounts used as service accounts. For SuperOffice documents, only a normal user account works, because setting up the integration requires an interactive sign-in by a site owner. The automated access is already handled by the SuperOffice Document Library app, which acts as its own identity with access limited to the selected site. See [Permissions for SuperOffice Document Library integration (app)][5].
+</Note>
+
 If you plan to use *Visible for*, also see [SharePoint sharing settings required for Visible for][3].
 
+[1]: https://learn.microsoft.com/en-us/entra/architecture/govern-service-accounts
 [2]: https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/microsoft-365-limit-sharing
 [3]: #visible-for
 [4]: /integrations/sharepoint-documents/troubleshooting#saving-a-document-with-visible-for-selected-fails-or-the-restriction-is-silently-not-applied

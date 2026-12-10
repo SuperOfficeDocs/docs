@@ -4,7 +4,7 @@ title: How to set up SharePoint permissions for templates
 description: How to set up the SharePoint permissions for templates
 keywords: ['SharePoint', 'permission', 'security', 'access control', 'Microsoft Entra', 'domain group', 'ME-ID', 'AAD']
 author: Martin Pavlas
-date: 12.08.2026
+date: 12.10.2026
 so_version:
 content_type: howto
 category: integration
@@ -104,8 +104,8 @@ We recommend that you remove user permissions for the standard SharePoint groups
 
 Site owners have access to all templates and documents on the site. To see who has owner access, check both:
 
-* The owners of the site's Microsoft 365 group. They aren't shown as members of the SharePoint group "*site name* Owners", but they have full control.
-* The members of the SharePoint group "*site name* Owners".
+* The owners of the site's Microsoft 365 group. They aren't shown as members of the SharePoint group &lt;*site name*&gt; Owners, but they have full control.
+* The members of the SharePoint group &lt;*site name*&gt; Owners.
 
 When the setup is complete, make sure that no personal user accounts are owners, only [dedicated site owner accounts](/integrations/sharepoint-documents/permissions-in-sharepoint#dedicated-account). See [SharePoint site owners](/integrations/sharepoint-documents/permissions-in-sharepoint#site-owners).
 
