@@ -152,3 +152,29 @@ def test_new_pages_in_an_existing_subfolder_are_listed_one_by_one(repo):
     add_pages(repo, "en/a/status/one.mdx", "en/a/status/two.mdx")
     commit(repo)
     assert synced_paths(repo) == ["/en/a/status/one", "/en/a/status/two", "/en/a/old"]
+
+
+def test_get_changed_files_reads_non_ascii_paths_unquoted(repo):
+    add_pages(repo, "en/a/bø.mdx")
+    (repo / "en/a/old.md").write_text(page("Old", "Changed.\n" * 20), encoding="utf-8")
+    commit(repo)
+    assert mod.get_changed_files("base") == ({"en/a/bø.mdx"}, {"en/a/old.md"})
+
+
+def test_get_changed_files_skips_a_detected_rename(repo):
+    git(repo, "mv", "en/a/status/index.md", "en/a/status/index.mdx")
+    add_pages(repo, "en/a/new.mdx")
+    commit(repo)
+    assert mod.get_changed_files("base") == ({"en/a/new.mdx"}, set())
+
+
+def test_new_page_with_a_non_ascii_name_is_added(repo):
+    add_pages(repo, "en/a/bø.mdx")
+    commit(repo)
+    assert synced_paths(repo) == ["/en/a/bø", "/en/a/old"]
+
+
+def test_new_non_ascii_subfolder_collapses_to_its_root_page(repo):
+    add_pages(repo, "en/a/blå/index.mdx", "en/a/blå/en.mdx", "en/a/blå/to.mdx")
+    commit(repo)
+    assert synced_paths(repo) == ["/en/a/blå", "/en/a/old"]

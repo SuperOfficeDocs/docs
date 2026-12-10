@@ -251,24 +251,28 @@ def newest_update_label_date(rel_url_path):
 
 
 def get_changed_files(base_ref):
-    """Returns (added, modified) as sets of repo-relative POSIX paths."""
+    """Returns (added, modified) as sets of repo-relative POSIX paths. `-z` keeps a non-ASCII path
+    unquoted, so a page such as `en/a/bø.mdx` is read as itself and not as `"en/a/b\\303\\270.mdx"`.
+    In `-z` output each status is followed by its path, or by two paths for a rename or copy."""
     out = subprocess.run(
-        ["git", "diff", "--name-status", f"{base_ref}...HEAD"],
+        ["git", "diff", "--name-status", "-z", f"{base_ref}...HEAD"],
         cwd=REPO_ROOT,
         capture_output=True,
-        text=True,
+        encoding="utf-8",
         check=True,
     )
     added, modified = set(), set()
-    for line in out.stdout.splitlines():
-        if not line.strip():
-            continue
-        status, _, rel = line.partition("\t")
-        rel = rel.strip()
+    fields = out.stdout.split("\0")
+    i = 0
+    while i < len(fields) and fields[i]:
+        status = fields[i]
+        path_count = 2 if status[0] in "RC" else 1
+        paths = fields[i + 1:i + 1 + path_count]
+        i += 1 + path_count
         if status.startswith("A"):
-            added.add(rel)
+            added.add(paths[0])
         elif status.startswith("M"):
-            modified.add(rel)
+            modified.add(paths[0])
     return added, modified
 
 
@@ -295,16 +299,17 @@ def ancestor_folders(rel_file_path):
 
 def folders_at(base_commit):
     """Every folder under the auto-detect prefixes that holds a tracked file at `base_commit`, the
-    PR's merge base. Git tracks no empty folders, so each listed tree has at least one file."""
+    PR's merge base. Git tracks no empty folders, so each listed tree has at least one file. `-z`
+    keeps a non-ASCII folder name unquoted, so it matches the same folder in a page path."""
     out = subprocess.run(
-        ["git", "ls-tree", "-r", "-d", "--name-only", base_commit, "--",
+        ["git", "ls-tree", "-r", "-d", "-z", "--name-only", base_commit, "--",
          *(prefix.rstrip("/") for prefix in AUTO_DETECT_PREFIXES)],
         cwd=REPO_ROOT,
         capture_output=True,
-        text=True,
+        encoding="utf-8",
         check=True,
     )
-    return set(out.stdout.splitlines())
+    return set(filter(None, out.stdout.split("\0")))
 
 
 def highest_new_folder(rel_file_path, existing_folders):
