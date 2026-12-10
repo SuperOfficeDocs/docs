@@ -3,7 +3,7 @@ title: Set up company sync
 description: How to configure the full company synchronization between SuperOffice and Visma Net Financials.
 keywords: ['ConnectERP', 'Visma Net', 'user-defined fields', 'DataBridge', 'CRMScript', 'screen designer', 'Visma.net', 'udef', 'customer']
 author: marcelspapens
-date: 11.20.2026
+date: 12.10.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -17,7 +17,7 @@ userflow_index: true
 
 Company sync synchronizes companies between SuperOffice and Visma Net. It's available in all CRM Suites.
 
-## 1. Create user-defined fields on the Company card
+## Step 1: Create user-defined fields on the Company card {#user-defined-fields}
 
 Go to **Settings and maintenance** > **Fields** > **Company** > **Add** and create the following fields. Set all fields to **Read only**.
 
@@ -45,7 +45,7 @@ After adding all fields, click **Publish**.
 Note the SuperOffice **template variables** generated for field #2 (ERP Cust. Number). You'll need that later.
 </Tip>
 
-## 2. Create the company selection
+## Step 2: Create the company selection
 
 DataBridge uses this selection as its "field template" for the integrations.
 
@@ -58,7 +58,7 @@ DataBridge uses this selection as its "field template" for the integrations.
 
 ![Find Company with criteria Company name Is not (space) -screenshot][img1]
 
-## 3. Add the Company CRMScript
+## Step 3: Add the Company CRMScript
 
 The CRMScript allows users to manually push a company from SuperOffice to Visma Net.
 
@@ -70,11 +70,11 @@ The CRMScript allows users to manually push a company from SuperOffice to Visma 
     | Variable | Value |
     |---|---|
     | `erpPlatform` | The ERP name shown to users in dialogs, for example `"Visma Net"` |
-    | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript) |
+    | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript](#instant-job-url) |
 
 1. Save the script.
 
-## 4. Create the Company card screen layouts
+## Step 4: Create the Company card screen layouts
 
 Create two screen layouts in SuperOffice: one for standard users (read-only ERP data) and one for admin users (with action button).
 
@@ -103,7 +103,7 @@ Create two screen layouts in SuperOffice: one for standard users (read-only ERP 
 Assign the admin layout only to user groups that should be able to push data to Visma Net. This prevents accidental data creation by other users.
 </Warning>
 
-## 5. Import the company sync integrations
+## Step 5: Import the company sync integrations
 
 Download and unzip *databridge-integrations-visma-net.zip* from the [Downloads][1] section in Requirements.
 
@@ -126,7 +126,7 @@ This integration is triggered manually when a user clicks **Create Company in Vi
 1. In the **Data** tab, update the values in the transformations **Visma - Customer Class** and **Visma - Tax Zones**.
 1. Check that the values in all other transformations match the SuperOffice and Visma Net setup.
 1. If you created the **SuperOffice Number** attribute in [Set up Visma Net][4], check that the field mapping includes **EXTNUMBER**, so that the SuperOffice company number is written to the customer in Visma Net.
-1. After saving, copy the **Instant Job URL**. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
+1. After saving, copy the **Instant Job URL**. You'll need it in [Add the Instant Job URL to the CRMScript](#instant-job-url).
 
 ### Integration 2: Visma Net Customer Sync (Hourly)
 
@@ -138,7 +138,7 @@ This integration runs automatically every hour to pull updated customer data fro
 
 ![DataBridge integration: Disabled toggle -screenshot][img5]
 
-## 6. Add the Instant Job URL to the CRMScript
+## Step 6: Add the Instant Job URL to the CRMScript {#instant-job-url}
 
 1. Go to **Settings and maintenance** > **CRMScript**.
 1. Open the **Company to Visma Net** script.

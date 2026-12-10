@@ -3,7 +3,7 @@ title: Set up order sync
 description: How to configure the sales order synchronization between SuperOffice CRM and Visma Net Financials.
 keywords: ['ConnectERP', 'Visma Net', 'sale', 'user-defined fields', 'DataBridge', 'CRMScript', 'Visma.net', 'udef']
 author: marcelspapens
-date: 11.20.2026
+date: 12.10.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -24,7 +24,7 @@ Order sync synchronizes sales orders in both directions:
 * From SuperOffice to Visma Net on demand, when a user clicks **Create Order in Visma Net** on the Sale card.
 * From Visma Net to SuperOffice every hour, for orders that originate in Visma Net.
 
-## 1. Create user-defined field on the Sale card
+## Step 1: Create user-defined field on the Sale card
 
 Go to **Settings and maintenance** > **Fields** > **Sale** > **Add** and create the following field. Set it to **Read only**.
 
@@ -34,7 +34,7 @@ Go to **Settings and maintenance** > **Fields** > **Sale** > **Add** and create 
 
 After adding the field, click **Publish**.
 
-## 2. Add the Order CRMScript
+## Step 2: Add the Order CRMScript
 
 The CRMScript allows users to manually push a sale from SuperOffice to Visma Net as a sales order.
 
@@ -45,7 +45,7 @@ The CRMScript allows users to manually push a sale from SuperOffice to Visma Net
     | Variable | Value |
     |---|---|
     | `erpPlatform` | The ERP name shown to users in dialogs, for example `"Visma Net"` |
-    | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript) |
+    | `instantJobUrl` | Leave empty for now. You'll complete this in [Add the Instant Job URL to the CRMScript](#instant-job-url) |
     | `allowOnlySaleWithStatusSold` | `true` to allow only sales with status **Sold** to be pushed; `false` to allow all statuses |
 
 1. Save the script.
@@ -54,7 +54,7 @@ The CRMScript allows users to manually push a sale from SuperOffice to Visma Net
 Keep `allowOnlySaleWithStatusSold = true` to prevent accidental order creation in Visma Net from sales that don't have the status **Sold**.
 </Tip>
 
-## 3. Create the Sale card screen layouts
+## Step 3: Create the Sale card screen layouts
 
 ### Standard layout
 
@@ -78,7 +78,7 @@ Keep `allowOnlySaleWithStatusSold = true` to prevent accidental order creation i
 Assign the admin layout only to user groups that should be able to push data to Visma Net. This prevents accidental data creation by other users.
 </Warning>
 
-## 4. Create the product selection
+## Step 4: Create the product selection
 
 DataBridge uses this selection as the field template for the **Visma Net Sales Orders (Button)** integration.
 
@@ -91,7 +91,7 @@ DataBridge uses this selection as the field template for the **Visma Net Sales O
 
 ![Find Product with criteria Code Is not (space) -screenshot][img3]
 
-## 5. Import the order sync integration
+## Step 5: Import the order sync integration
 
 ### Integration 6: Visma Net Sales Orders (Button)
 
@@ -100,7 +100,7 @@ This integration is triggered manually when a user clicks **Create Order in Vism
 1. In DataBridge, import the corresponding *.ndb* file.
 1. Connect to Visma Net.
 1. Select the **DB – Template: Quote** selection as the data source.
-1. After saving, copy the **Instant Job URL**. You'll need it in [Add the Instant Job URL to the CRMScript](#6-add-the-instant-job-url-to-the-crmscript).
+1. After saving, copy the **Instant Job URL**. You'll need it in [Add the Instant Job URL to the CRMScript](#instant-job-url).
 
 ### Integration 7: Visma Net Sales Orders (Hourly)
 
@@ -110,7 +110,7 @@ This integration runs automatically every hour to pull new and updated sales ord
 1. Connect to Visma Net.
 1. After saving, **disable the integration immediately**. You'll enable it in [Verify and finalize][2].
 
-## 6. Add the Instant Job URL to the CRMScript
+## Step 6: Add the Instant Job URL to the CRMScript {#instant-job-url}
 
 1. Go to **Settings and maintenance** > **CRMScript**.
 1. Open the **Order to Visma Net** script.

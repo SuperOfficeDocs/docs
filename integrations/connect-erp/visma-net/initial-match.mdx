@@ -3,7 +3,7 @@ title: Initial match of companies
 description: How to link existing companies between Visma Net and SuperOffice using the initial match process.
 keywords: ['ConnectERP', 'Visma Net', 'linking', 'DataBridge', 'Visma.net', 'existing customers']
 author: marcelspapens
-date: 11.20.2026
+date: 12.10.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -31,14 +31,14 @@ The initial match uses three DataBridge integrations:
 | Visma Net Initial 2/3 (SuperOffice) | Exports a list of all companies from SuperOffice |
 | Visma Net Initial 3/3 (Link) | Imports the matched company pairs |
 
-## 1. Export both lists
+## Step 1: Export both lists
 
 1. In DataBridge, run **Visma Net Initial 1/3 (Visma)** to generate a list of Visma Net customers. Configure the email destination to receive the exported list.
 1. Run **Visma Net Initial 2/3 (SuperOffice)** to generate a list of SuperOffice companies.
 
 ![DataBridge: Visma Net Initial 1/3 (Visma) integration setup -screenshot][img1]
 
-## 2. Match the companies
+## Step 2: Match the companies
 
 Create an import file with two columns:
 
@@ -51,7 +51,7 @@ Create an import file with two columns:
 Review and verify every match before importing. Incorrect links cause data to be written to the wrong company records.
 </Danger>
 
-## 3. Import the matches
+## Step 3: Import the matches
 
 1. In DataBridge, open **Visma Net Initial 3/3 (Link)**.
 1. Use the completed match file as the import source.
