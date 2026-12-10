@@ -119,3 +119,36 @@ def test_new_folder_still_collapses_to_its_root_page(repo):
         p.write_text(page(rel), encoding="utf-8")
     commit(repo)
     assert synced_paths(repo) == ["/en/fresh", "/en/a/old"]
+
+
+def add_pages(repo, *rels):
+    for rel in rels:
+        p = repo / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(page(rel), encoding="utf-8")
+
+
+def test_new_subfolder_collapses_to_its_root_page(repo):
+    # The #724 case: a new subfolder of an existing section.
+    add_pages(repo, "en/a/fresh/index.mdx", "en/a/fresh/one.mdx", "en/a/fresh/two.mdx")
+    commit(repo)
+    assert synced_paths(repo) == ["/en/a/fresh", "/en/a/old"]
+
+
+def test_new_sub_subfolder_collapses_to_its_root_page(repo):
+    # A new folder two levels below an existing one, with no index page: the folder-named page wins.
+    add_pages(repo, "en/a/status/deep/deeper/deeper.mdx", "en/a/status/deep/deeper/one.mdx")
+    commit(repo)
+    assert synced_paths(repo) == ["/en/a/status/deep/deeper/deeper", "/en/a/old"]
+
+
+def test_new_subfolder_is_represented_by_the_highest_new_folder(repo):
+    add_pages(repo, "en/a/fresh/index.mdx", "en/a/fresh/sub/index.mdx", "en/a/fresh/sub/two.mdx")
+    commit(repo)
+    assert synced_paths(repo) == ["/en/a/fresh", "/en/a/old"]
+
+
+def test_new_pages_in_an_existing_subfolder_are_listed_one_by_one(repo):
+    add_pages(repo, "en/a/status/one.mdx", "en/a/status/two.mdx")
+    commit(repo)
+    assert synced_paths(repo) == ["/en/a/status/one", "/en/a/status/two", "/en/a/old"]
