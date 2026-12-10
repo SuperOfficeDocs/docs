@@ -2,9 +2,9 @@
 uid: sharepoint-permissions
 title: About permissions in SharePoint
 description: About permissions in SharePoint
-keywords: ['SharePoint', 'permission', 'security', 'access control', 'domain group', 'Microsoft Entra', 'ME-ID', 'AAD', 'Azure']
+keywords: ['SharePoint', 'permission', 'security', 'access control', 'domain group', 'Microsoft Entra', 'ME-ID', 'AAD', 'Azure', 'site owner', 'service account']
 author: digitaldiina, schildea
-date: 09.03.2026
+date: 12.10.2026
 so_version:
 content_type: howto
 category: integration
@@ -98,21 +98,42 @@ In SharePoint you can create and maintain SharePoint user groups, which gives di
 
 You can't use SharePoint user groups to set permission on document level with SuperOffice SharePoint Documents. The integration needs to use Microsoft Entra domain groups. We will explain this later.
 
-## SharePoint site owner group
+## SharePoint site owners {#site-owners}
 
-When you create a site in SharePoint, you automatically get an **owner-group**. Members of this owner group will have access to all documents within that site.
+Every SharePoint site has owners. Site owners have full control and can open all documents on the site, including documents restricted with *Visible for*.
 
-This access can't be removed (neither programmatically nor manually).
+You can't remove the owners' access to documents, but you can control who the owners are.
 
-For that reason, you need to use a **ServiceAccount** to create your SharePoint site for SuperOffice documents.
+On a team site, these people have owner access:
 
-## Microsoft Entra service account for SuperOffice documents {#aad-service-account}
+* The owners of the site's Microsoft 365 group. The person who creates the site automatically becomes an owner. A Microsoft 365 group must always have at least one owner.
+* People added directly to the SharePoint group &lt;*site name*&gt; Owners (the default name).
 
-In Microsoft Entra ID, there are three types of [service accounts][1]: managed identities, service principals, and user accounts employed as service accounts. When you create service accounts for automated use, they're granted permissions to access resources in Azure and Microsoft Entra ID.
+The Microsoft 365 group owners are also site admins. They aren't shown as members of the SharePoint group &lt;*site name*&gt; Owners, but they still have full control. We recommend that you manage owners in the Microsoft 365 group, and don't add people directly to the SharePoint group.
 
-To use a **Microsoft Entra service account** for your SharePoint site for SuperOffice documents, a normal user account employed as service account is recommended:
-We recommend that you use a "service" account to create sites and libraries in SharePoint to avoid using personal accounts, since these will have unlimited access to all files in the site (Site-owner). If this service account has Global Administrator rights in Microsoft Entra ID, then this can be used to authorize our SuperOffice Document Library App. It will need a license to be able to access SharePoint.
-Global administrator rights can of course be turned off and on for this account as needed.
+If you use *Visible for*:
+
+* Use a [dedicated site owner account](#dedicated-account) as site owner.
+* Add the dedicated site owner account as owner before you remove other owners.
+* During setup, the person who runs the configuration wizard and the Global Administrator who authorizes the app must be site owners.
+* When the setup is complete, remove personal accounts from the site owners.
+
+## Dedicated site owner account {#dedicated-account}
+
+A dedicated site owner account is a normal Microsoft 365 user account that isn't used by a person for daily work.
+Use this account to create the site and document libraries, and keep it as site owner. Then personal accounts don't need to be site owners, which would give them access to all files on the site. See [SharePoint site owners](#site-owners).
+
+This account can open all documents on the site, including documents restricted with *Visible for*. Protect it with multifactor authentication, and keep the sign-in details in a password manager that only a few people can open.
+
+Microsoft recommends at least two owners for each Microsoft 365 group, so that you don't lose control of the site if one account is locked or deleted. If you add a second owner, also use a dedicated account.
+
+If the account has Global Administrator rights in Microsoft 365, you can also use it to [authorize the SuperOffice Document Library app][5]. This authorization is one time. The integration doesn't need Global Administrator rights to run, so you can turn them on for this step and off again afterwards. The account needs a license to access SharePoint.
+
+<Note>
+**Why not a managed identity or service principal?**
+
+Microsoft Entra ID has three types of [service accounts][1]: managed identities, service principals, and user accounts used as service accounts. For SuperOffice documents, only a normal user account works, because setting up the integration requires an interactive sign-in by a site owner. The automated access is already handled by the SuperOffice Document Library app, which acts as its own identity with access limited to the selected site. See [Permissions for SuperOffice Document Library integration (app)][5].
+</Note>
 
 If you plan to use *Visible for*, also see [SharePoint sharing settings required for Visible for][3].
 
@@ -120,3 +141,4 @@ If you plan to use *Visible for*, also see [SharePoint sharing settings required
 [2]: https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/microsoft-365-limit-sharing
 [3]: #visible-for
 [4]: /integrations/sharepoint-documents/troubleshooting#saving-a-document-with-visible-for-selected-fails-or-the-restriction-is-silently-not-applied
+[5]: /integrations/sharepoint-documents/permissions-app
