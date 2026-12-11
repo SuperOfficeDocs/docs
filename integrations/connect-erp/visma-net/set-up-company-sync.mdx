@@ -2,7 +2,7 @@
 title: Set up company sync for Visma Net
 sidebarTitle: Set up company sync
 description: How to configure the full company synchronization between SuperOffice and Visma Net Financials.
-keywords: ['ConnectERP', 'Visma Net', 'user-defined field', 'DataBridge', 'CRMScript', 'screen designer', 'Visma.net', 'udef', 'customer']
+keywords: ['ConnectERP', 'Visma Net', 'user-defined field', 'custom field', 'DataBridge', 'CRMScript', 'screen designer', 'Visma.net', 'udef', 'customer']
 author: marcelspapens
 date: 12.10.2026
 content_type: howto
@@ -20,7 +20,7 @@ Company sync synchronizes companies between SuperOffice and Visma Net. It's avai
 
 ## Step 1: Create user-defined fields on the Company card {#user-defined-fields}
 
-Go to **Settings and maintenance** > **Fields** > **Company** > **Add** and create the following fields. Set all fields to **Read only**.
+Go to **Settings and maintenance** > **Fields** > **Company** > **Add** and create the following [user-defined fields][9]. Set all fields to **Read only**.
 
 <Note>
 Use the exact **Prog IDs** as specified. DataBridge and the CRMScripts rely on these identifiers to read and write the correct fields.
@@ -160,3 +160,4 @@ This integration runs automatically every hour to pull updated customer data fro
 [img4]: /media/loc/en/integrations/connect-erp/databridge-authorize.png
 [img5]: /media/loc/en/integrations/connect-erp/databridge-disabled-toggle.png
 [img6]: /media/loc/en/integrations/connect-erp/databridge-import-warning.png
+[9]: /en/custom-objects/learn/udef
