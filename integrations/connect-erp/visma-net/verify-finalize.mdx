@@ -1,9 +1,10 @@
 ---
-title: Verify and finalize
+title: Verify and finalize ConnectERP for Visma Net
+sidebarTitle: Verify and finalize
 description: How to verify the ConnectERP integration with Visma Net Financials and finalize the setup.
-keywords: ['ConnectERP', 'Visma Net', 'test', 'automated sync', 'lock integrations', 'Visma.net', 'go-live', 'testing']
+keywords: ['ConnectERP', 'Visma Net', 'test', 'automated sync', 'lock integration', 'Visma.net', 'go-live', 'testing']
 author: marcelspapens
-date: 11.20.2026
+date: 12.10.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -22,7 +23,7 @@ Run the verification tests before enabling the automated synchronizations. This 
 | 3. Verify product sync | No | Yes |
 | 4. Verify order sync | No | Yes |
 
-## 1. Verify company sync
+## Step 1: Verify company sync
 
 1. Create a new test company in SuperOffice.
 1. Open the Company card and go to the **ERP (Visma Net)** tab (admin layout).
@@ -34,7 +35,7 @@ Run the verification tests before enabling the automated synchronizations. This 
 
 {/* Screenshot needed: Add a screenshot of the SuperOffice Company card ERP tab showing a populated ERP customer number after a successful sync. */}
 
-## 2. Verify contact sync
+## Step 2: Verify contact sync
 
 1. Create a new contact on the test company in SuperOffice.
 1. Open the Contact card and go to the **ERP (Visma Net)** tab (admin layout).
@@ -42,7 +43,7 @@ Run the verification tests before enabling the automated synchronizations. This 
 1. Confirm that the **ERP Pers. Number** field is populated on the Contact card in SuperOffice.
 1. Log in to Visma Net and verify the contact was created correctly.
 
-## 3. Verify product sync (Growth and higher only)
+## Step 3: Verify product sync (Growth and higher only)
 
 1. Log in to DataBridge.
 1. Open the **Visma Net Product Sync (Daily)** integration.
@@ -56,7 +57,7 @@ Run the verification tests before enabling the automated synchronizations. This 
 After the test, set the start date back to a date before the oldest products in Visma Net to ensure a full initial import when the daily sync runs automatically for the first time.
 </Warning>
 
-## 4. Verify order sync (Growth and higher only)
+## Step 4: Verify order sync (Growth and higher only)
 
 1. Create a new sale in SuperOffice linked to the test company.
 1. Add a quote to the sale with at least two products from the imported product list.
