@@ -87,6 +87,7 @@ Create two screen layouts in SuperOffice: one for standard users (read-only ERP 
 1. [Create a new layout][6] for all users, or edit the default layout.
 1. Add a new tab with the label **ERP (Business NXT)**, with 1 column.
 1. Add a label **Business NXT Key Figures** and add all 10 ERP user-defined fields below it.
+1. Optional: remove the ERP user-defined fields from the **More** tab, so users see them only on the **ERP (Business NXT)** tab.
 1. Save and publish the layout.
 
 ![Company card: standard layout with ERP (Business NXT) tab and Business NXT Key Figures label -screenshot][img2]
@@ -94,29 +95,20 @@ Create two screen layouts in SuperOffice: one for standard users (read-only ERP 
 ### Admin layout
 
 1. Create a second layout for users with edit rights, based on the default layout.
-1. Assign the layout to the user roles that need the extra Business NXT functionality.
+1. Assign the layout only to the user groups that should be able to create companies in Business NXT, so other users can't create them by accident.
 1. In the **ERP (Business NXT)** tab, change the tab layout to 2 columns.
 1. In the second column, add a label **Business NXT Actions**.
 1. Below the label, add a **button** with the name **Create Company in Business NXT**. Set **Action** to **Execute CRMScript**, choose the **Company to Business NXT** script, and set **Mode** to **Always**. Enter **Create Company in Business NXT** as the tooltip.
+1. Optional: remove the ERP user-defined fields from the **More** tab, so users see them only on the **ERP (Business NXT)** tab.
 1. Save and publish the layout.
 
 ![Company card: admin layout with Business NXT Actions label showing the Create Company in Business NXT button -screenshot][img3]
-
-<Warning>
-Assign the admin layout only to user groups that should be able to push data to Business NXT. This prevents accidental data creation by other users.
-</Warning>
-
-<Tip>
-The new user-defined fields also show on the **More** tab. Remove them from the **More** tab to avoid confusion.
-</Tip>
 
 ## Step 5: Import the company sync integrations
 
 Download and unzip *databridge-integrations-business-nxt.zip* from the [Downloads][1] section in Requirements.
 
-<Note>
-DataBridge can show warnings (yellow background) and errors (red background) while you import an integration. Read the message and follow its instructions. An error usually means that a user-defined field doesn't have the Prog ID from this page, or that DataBridge doesn't know the field yet. A new field can take some time to show up in DataBridge. Delete the integration, check the field definitions, and import the integration again. The messages disappear after a few seconds, so take a screenshot when they show.
-</Note>
+If DataBridge shows a warning or an error during the import, see [Troubleshooting][11].
 
 ### Integration 1: Business NXT Customer Sync (Button)
 
@@ -169,3 +161,4 @@ This integration runs automatically every hour to pull new and updated customers
 [img3]: /media/loc/en/integrations/connect-erp/business-nxt-company-card-admin-layout.png
 [img4]: /media/loc/en/integrations/connect-erp/business-nxt-databridge-disabled-toggle.png
 [10]: /en/custom-objects/learn/udef
+[11]: ./troubleshooting
