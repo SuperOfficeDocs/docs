@@ -41,7 +41,7 @@ Note the SuperOffice **template variables** generated for field #2 (ERP Pers. Nu
 
 ## Step 2: Create the contact selection
 
-The **Business NXT Person Sync (Hourly)** integration uses the selection **DB – Linked ERP Contact Persons** as its data source. It identifies which contacts should be synchronized to Business NXT. The **Business NXT Person Sync (Button)** integration uses the selection **DB – Template: Companies** that you created in [Set up company sync][1].
+The **Business NXT Person Sync (Hourly)** integration uses the selection **DB - Linked ERP Contact Persons** as its data source. It identifies which contacts should be synchronized to Business NXT. The **Business NXT Person Sync (Button)** integration uses the selection **DB - Template: Companies** that you created in [Set up company sync][1].
 
 **Before creating this selection:**
 
@@ -55,9 +55,9 @@ The **Business NXT Person Sync (Hourly)** integration uses the selection **DB �
 1. Click **Find Contact**.
 1. [Add a criterion][7] with **Linked to ERP** as the field, **Equals** as the operator, and **Yes/True** as the value.
 1. Run the search and confirm the contact you just updated appears in the results.
-1. Save as a **dynamic selection** with the name **DB – Linked ERP Contact Persons**.
+1. Save as a **dynamic selection** with the name **DB - Linked ERP Contact Persons**.
 
-![DB – Linked ERP Contact Persons selection with criteria Linked to ERP Is Yes -screenshot][img1]
+![DB - Linked ERP Contact Persons selection with criteria Linked to ERP Is Yes -screenshot][img1]
 
 <Tip>
 Remember to reset the **Linked to ERP** field on the test contact after saving the selection if you don't want it permanently flagged.
@@ -119,7 +119,7 @@ This integration is triggered manually when a user clicks **Create/update Person
 1. In DataBridge, import the *Business NXT Person Sync (Button).ndb* file.
 1. Click **Connect** on the destination side, log in to Business NXT, and accept the information on screen.
 1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
-1. In the **Source** tab, choose the **DB – Template: Companies** selection as the data source and click **Next**.
+1. In the **Source** tab, choose the **DB - Template: Companies** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields. DataBridge shows a warning that not all fields needed to create a company are mapped. This is expected: only the customer number is mapped, to link the contact to the customer.
 1. Click **Next** twice to go to the **Process** tab.
 1. Copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the person URL. You'll need it in [Add the Instant Job URL to the CRMScript][11].
@@ -132,7 +132,7 @@ This integration runs automatically every hour to synchronize linked contacts fr
 1. Import the *Business NXT Person Sync (Hourly).ndb* file.
 1. Click **Connect** on the destination side, log in to Business NXT, and accept the information on screen.
 1. Back in DataBridge, choose your Business NXT company (administration) and click **Next**.
-1. In the **Source** tab, choose the **DB – Linked ERP Contact Persons** selection as the data source and click **Next**.
+1. In the **Source** tab, choose the **DB - Linked ERP Contact Persons** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields. The same expected warning about the unmapped company fields appears. Check that the values in the Map List transformations match values in the Business NXT lists.
 1. In the **Process** tab, verify the schedule and set **Start on** to a future date, so that the job doesn't start immediately after you save.
 1. Click **Save**.
