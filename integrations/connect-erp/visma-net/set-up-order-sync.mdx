@@ -62,6 +62,7 @@ Keep `allowOnlySaleWithStatusSold = true` to prevent accidental order creation i
 1. Go to **Settings and maintenance** > **Screen designer** > **Sale**.
 1. [Create a new layout][4] for all users.
 1. Add a new tab **ERP (Visma Net)** with the **ERP Order Number** field.
+1. Optional: remove the **ERP Order Number** field from the **More** tab, so users see it only on the **ERP (Visma Net)** tab.
 1. Save and publish the layout.
 
 ![Sale card: standard layout with ERP (Visma Net) tab showing ERP Order Number -screenshot][img1]
@@ -72,6 +73,7 @@ Keep `allowOnlySaleWithStatusSold = true` to prevent accidental order creation i
 1. Assign the layout only to the user groups that should be able to create orders in Visma Net, so other users can't do it by accident.
 1. Add a button executing the **Order to Visma Net** CRMScript, labeled **Create Order in Visma Net**.
 1. Add a URL link to the corresponding Visma Net sales order screen.
+1. Optional: remove the **ERP Order Number** field from the **More** tab, so users see it only on the **ERP (Visma Net)** tab.
 1. Save and publish the layout.
 
 ![Sale card: admin layout with Create Order in Visma Net button -screenshot][img2]
