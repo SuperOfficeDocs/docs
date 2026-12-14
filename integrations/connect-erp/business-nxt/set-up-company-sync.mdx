@@ -50,14 +50,14 @@ Note the SuperOffice **template variables** generated for field #2 (ERP Cust. Nu
 
 ## Step 2: Create the company selection
 
-DataBridge uses this selection as its field template for the integrations. DataBridge only uses it to read example data and the available fields.
+DataBridge uses this selection as its field template for the integrations. DataBridge uses it only to read example data and the available fields.
 
-1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and click **SuperOffice CRM**.
+1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and select **SuperOffice CRM**.
 1. Click **New** > **Selection** to [create a selection][7].
 1. Click **Find Company**.
 1. [Add a criterion][5] with **Company name** as the field, **Is not** as the operator, and a single space character as the value.
 1. Run the search and confirm that at least one result appears. DataBridge needs at least one result to work. If your company list is very large, use another criterion that still gives at least one result.
-1. Save as a **dynamic selection** with the name **DB - Template: Companies**.
+1. Save the search result as a **dynamic selection** named **DB - Template: Companies**.
 
 ![Find Company with criteria Company name Is not (space) -screenshot][img1]
 
@@ -122,7 +122,7 @@ This integration is triggered manually when a user clicks **Create Company in Bu
 1. In the **Data** tab, verify the fields and make sure there are no error messages.
 1. Check that the values in the Map List transformations match values in the Business NXT lists, as prepared in the [value mappings][2].
 1. Click **Next** twice to go to the **Process** tab.
-1. Copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the company URL. You'll need it in [Add the Instant Job URL to the CRMScript][9].
+1. Copy the **Instant Job URL** by clicking the copy icon. Keep it in a note as the company URL. You'll need it in [Add the Instant Job URL to the CRMScript][9].
 1. Click **Next** and then **Save**.
 
 ### Integration 2: Business NXT Customer Sync (Hourly)

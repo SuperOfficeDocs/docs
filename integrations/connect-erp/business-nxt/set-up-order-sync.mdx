@@ -2,7 +2,7 @@
 title: Set up order sync for Business NXT
 sidebarTitle: Set up order sync
 description: How to configure the sales order synchronization between SuperOffice CRM and Visma Business NXT.
-keywords: ['ConnectERP', 'sale', 'quote', 'user-defined field', 'custom field', 'DataBridge', 'CRMScript', 'Visma Business NXT', 'udef']
+keywords: ['ConnectERP', 'quote', 'user-defined field', 'custom field', 'DataBridge', 'Visma Business NXT']
 author: marcelspapens
 date: 12.10.2026
 content_type: howto
@@ -47,6 +47,7 @@ Note the SuperOffice **template variables** generated for field #1 (ERP Order Nu
 
 The CRMScript allows users to manually push a sale from SuperOffice to Business NXT as a sales order.
 
+1. If you haven't already, download and unzip *crmscripts-business-nxt.zip* from the [Downloads][1] section in Requirements.
 1. Go to **Settings and maintenance** > **CRMScript** > **New script**.
 1. Enter **Order to Business NXT** as the name.
 1. Open the **Order to Business NXT** *.txt* file from *crmscripts-business-nxt.zip* and paste the content into the [script editor][6].
@@ -64,7 +65,7 @@ The CRMScript allows users to manually push a sale from SuperOffice to Business 
 Keep `allowOnlySaleWithStatusSold = true` to prevent accidental order creation in Business NXT from sales that don't have the status **Sold**.
 </Tip>
 
-The script only sends an order when all of these conditions are met:
+The script sends an order only when all of these conditions are met:
 
 * The quote of the sale is marked as sold with the **Place order** feature.
 * The sale has the status **Sold**, if `allowOnlySaleWithStatusSold` is `true`.
@@ -99,18 +100,20 @@ The script only sends an order when all of these conditions are met:
 
 ## Step 4: Create the product selection
 
-DataBridge uses this selection as the field template for the **Business NXT Sales Orders (Button)** integration. DataBridge only uses it to read example data and the available fields.
+DataBridge uses this selection as the field template for the **Business NXT Sales Orders (Button)** integration. DataBridge uses it only to read example data and the available fields.
 
-1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and click **SuperOffice CRM**.
+1. Return to SuperOffice CRM: click the **Main menu** (<i class="ph ph-list" aria-hidden="true"></i>) and select **SuperOffice CRM**.
 1. Click **New** > **Selection** to [create a selection][5].
 1. Click **Find Product**.
 1. [Add a criterion][3] with **Code** as the field, **Is not** as the operator, and a single space character as the value.
 1. Run the search and confirm that at least one result appears. DataBridge needs at least one result to work.
-1. Save as a **dynamic selection** with the name **DB - Template: Quote**.
+1. Save the search result as a **dynamic selection** named **DB - Template: Quote**.
 
 ![Find Product with criteria Code Is not (space) -screenshot][img1]
 
 ## Step 5: Import the order sync integrations
+
+If you haven't already, download and unzip *databridge-integrations-business-nxt.zip* from the [Downloads][1] section in Requirements.
 
 ### Integration 6: Business NXT Sales Orders (Button)
 
@@ -122,7 +125,7 @@ This integration is triggered manually when a user clicks **Create Order in Busi
 1. In the **Source** tab, choose the **DB - Template: Quote** selection as the data source and click **Next**.
 1. In the **Data** tab, verify the fields and make sure there are no error messages.
 1. In the **Destination** tab, check the **Default values** section on the **Sales Order** and **Sales Order Line** tabs, and choose a value for each field.
-1. In the **Process** tab, copy the **Instant Job URL** by clicking the copy icon. Keep it somewhere, for example in a note, as the order URL. You'll need it in [Add the Instant Job URL to the CRMScript][7].
+1. In the **Process** tab, copy the **Instant Job URL** by clicking the copy icon. Keep it in a note as the order URL. You'll need it in [Add the Instant Job URL to the CRMScript][7].
 1. Click **Next** and then **Save**.
 
 ### Integration 7: Business NXT Sales Orders (hourly)
@@ -145,6 +148,7 @@ This integration runs automatically every hour to pull sales orders from Busines
 1. Set the `instantJobUrl` variable to the URL you copied from **Business NXT Sales Orders (Button)**.
 1. Save.
 
+[1]: ./requirements#downloads
 [2]: ./verify-finalize
 [3]: /en/search-options/learn/search-criteria
 [4]: /en/customization/screen-designer/admin/add-layout
