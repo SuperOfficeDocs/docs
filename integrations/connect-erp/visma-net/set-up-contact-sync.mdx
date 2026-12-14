@@ -50,7 +50,7 @@ Both contact sync integrations use the selection **DB - Linked ERP Contact Perso
 1. Select **Find Contact**.
 1. [Add a criterion][7] with **Linked to ERP** as the field, **Equals** as the operator, and **Yes/True** as the value.
 1. Run the search and confirm the contact you just updated appears in the results.
-1. Save as a **dynamic selection** with the name **DB - Linked ERP Contact Persons**.
+1. Save the search result as a **dynamic selection** named **DB - Linked ERP Contact Persons**.
 
 ![DB - Linked ERP Contact Persons selection with criteria Linked to ERP Is Yes -screenshot][img1]
 
@@ -62,6 +62,7 @@ Remember to reset the **Linked to ERP** field on the test contact after saving t
 
 The CRMScript allows users to manually push or update a contact from SuperOffice to Visma Net.
 
+1. If you haven't already, download and unzip *crmscripts-visma-net.zip* from the [Downloads][12] section in Requirements.
 1. Go to **Settings and maintenance** > **CRMScript** > **New script**.
 1. Open the **Contact to Visma Net** *.txt* file from *crmscripts-visma-net.zip* and paste the content into the [script editor][10].
 1. Set the configuration variables at the top of the script:
@@ -97,6 +98,8 @@ The CRMScript allows users to manually push or update a contact from SuperOffice
 ![Contact card: admin layout with Create/update person in Visma Net button -screenshot][img3]
 
 ## Step 5: Import the contact sync integrations
+
+If you haven't already, download and unzip *databridge-integrations-visma-net.zip* from the [Downloads][12] section in Requirements.
 
 ### Integration 3: Visma Net Person Sync (Button)
 
@@ -145,6 +148,7 @@ The [setup path][6] splits here, depending on the CRM Suite tier:
 [9]: /en/search-options/selection/learn/create
 [10]: /en/automation/crmscript/overview/envir-and-tools#how-to-add-a-script
 [11]: /en/custom-objects/learn/udef
+[12]: ./requirements#downloads
 
 [img1]: /media/loc/en/integrations/connect-erp/selection-linked-erp-contacts.png
 [img2]: /media/loc/en/integrations/connect-erp/contact-card-standard-layout.png

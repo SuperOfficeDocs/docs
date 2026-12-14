@@ -2,7 +2,7 @@
 title: Set up order sync for Visma Net
 sidebarTitle: Set up order sync
 description: How to configure the sales order synchronization between SuperOffice CRM and Visma Net Financials.
-keywords: ['ConnectERP', 'Visma Net', 'sale', 'user-defined field', 'custom field', 'DataBridge', 'CRMScript', 'Visma.net', 'udef']
+keywords: ['ConnectERP', 'Visma Net', 'user-defined field', 'custom field', 'DataBridge', 'Visma.net']
 author: marcelspapens
 date: 12.10.2026
 content_type: howto
@@ -40,6 +40,7 @@ After adding the field, click **Publish**.
 
 The CRMScript allows users to manually push a sale from SuperOffice to Visma Net as a sales order.
 
+1. If you haven't already, download and unzip *crmscripts-visma-net.zip* from the [Downloads][1] section in Requirements.
 1. Go to **Settings and maintenance** > **CRMScript** > **New script**.
 1. Open the **Order to Visma Net** *.txt* file from *crmscripts-visma-net.zip* and paste the content into the [script editor][6].
 1. Set the configuration variables at the top of the script:
@@ -88,11 +89,13 @@ DataBridge uses this selection as the field template for the **Visma Net Sales O
 1. Select **Find Product**.
 1. [Add a criterion][3] with **Code** as the field, **Is not** as the operator, and a single space character as the value.
 1. Run the search and confirm that at least one result appears. An empty selection may cause DataBridge to fail when the integration runs.
-1. Save as a **dynamic selection** with the name **DB - Template: Quote**.
+1. Save the search result as a **dynamic selection** named **DB - Template: Quote**.
 
 ![Find Product with criteria Code Is not (space) -screenshot][img3]
 
 ## Step 5: Import the order sync integration
+
+If you haven't already, download and unzip *databridge-integrations-visma-net.zip* from the [Downloads][1] section in Requirements.
 
 ### Integration 6: Visma Net Sales Orders (Button)
 
@@ -118,6 +121,7 @@ This integration runs automatically every hour to pull new and updated sales ord
 1. Set the `instantJobUrl` variable to the URL you copied from **Visma Net Sales Orders (Button)**.
 1. Save.
 
+[1]: ./requirements#downloads
 [2]: ./verify-finalize
 [3]: /en/search-options/learn/search-criteria
 [4]: /en/customization/screen-designer/admin/add-layout
