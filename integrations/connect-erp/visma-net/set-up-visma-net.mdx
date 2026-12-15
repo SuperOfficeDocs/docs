@@ -1,9 +1,10 @@
 ---
-title: Set up Visma Net
+title: Set up Visma Net for ConnectERP
+sidebarTitle: Set up Visma Net
 description: Visma Net configuration required before setting up the ConnectERP integration in SuperOffice.
-keywords: ['ConnectERP', 'integration user', 'user roles', 'company number', 'EXTNUMBER', 'attribute field', 'customer class', 'CS205000', 'AR2010PL', 'Visma.net', 'prerequisites', 'API user']
+keywords: ['ConnectERP', 'integration user', 'user role', 'company number', 'EXTNUMBER', 'attribute field', 'customer class', 'CS205000', 'AR2010PL', 'Visma.net', 'prerequisite', 'API user']
 author: marcelspapens
-date: 11.20.2026
+date: 12.10.2026
 content_type: howto
 category: integration
 topic: ConnectERP
@@ -15,7 +16,7 @@ userflow_index: true
 
 Complete these steps in Visma Net before you configure SuperOffice. They are one-time preparations that apply to all CRM Suites.
 
-## 1. Create the integration user
+## Step 1: Create the integration user
 
 Create a **dedicated Visma Net user account** for the integration.
 
@@ -32,7 +33,7 @@ The integration user needs the following roles in Visma Net:
 
 {/* Screenshot needed: Add a screenshot of the Visma Net user roles screen showing the required roles assigned. */}
 
-## 2. Find the Visma Net company number
+## Step 2: Find the Visma Net company number
 
 Each Visma Net tenant has a unique company number, shown as **Company ID**. You'll need it when you import the DataBridge integrations, so keep it with the other values for the setup, such as the value mappings from [Plan the integration][1].
 
@@ -44,7 +45,7 @@ Each Visma Net tenant has a unique company number, shown as **Company ID**. You'
 
 ![Company details: Company ID highlighted -screenshot][img1]
 
-## 3. Create the attribute field 'SuperOffice Number' (optional)
+## Step 3: Create the attribute field 'SuperOffice Number' (optional)
 
 This step adds a custom attribute to Visma Net customer records so that the corresponding SuperOffice company number is stored and visible in Visma Net.
 
@@ -86,11 +87,7 @@ Customer classes in Visma Net group customers by type (for example, EU and non-E
 
 Repeat this for **every** customer class in Visma Net. If a class is missing the attribute, companies in that class can't be synchronized with SuperOffice.
 
-## Next step
-
-Continue with [Set up company sync][2].
-
-[1]: ./plan-the-integration#value-mappings
+[1]: ./plan-the-integration
 [2]: ./set-up-company-sync
 [3]: https://finance.visma.net/
 
