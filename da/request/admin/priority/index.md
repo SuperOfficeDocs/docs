@@ -2,10 +2,10 @@
 uid: help-da-request-priority
 title: Sagsprioriteter
 description: Sagsprioriteter i SuperOffice bruges til at angive vigtigheden af en sag og styre eventuelle eskaleringer.
-keywords: ['sag', 'prioritet']
+keywords: ['sag', 'prioritet', 'deadline', 'orange ur']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -50,6 +50,27 @@ I SuperOffice Sager kan du definere så mange prioriteter, du vil. For hver prio
 
 For eksempel angiver brugersupport- og SLA-aftaler, at leverandøren skal starte problemløsning inden for 2 timer. Du kan så definere handlinger, som gør, at sagen eskaleres og tildeles til nye sagsbehandlere, hvis den ikke er blevet læst eller behandlet inden for denne tid. Du kan definere så mange handlinger, du vil, og også sende underretning via mobiltelefon.
 
+## Indikatorer for deadline {#deadline}
+
+Når en sag overskrider sin deadline, vises en rød markering på sagsikonet. Du kan også vise et orange ur på sager, der er tæt på deres deadline. Du angiver begge indikatorer for hver prioritet.
+
+Prioriteter med en **Deadline** på 0h 0m viser aldrig den røde markering. Som standard viser eksisterende prioriteter den røde markering, og det orange ur er slået fra.
+
+1. I Indstillinger og vedligeholdelse skal du vælge **Sager** i navigatoren.
+
+1. Vælg fanen **Prioriteter**.
+
+1. Vælg prioriteten.
+
+1. Angiv indikatorerne:
+
+    * **Vis overskredet deadline som rød:** Marker for at vise den røde markering, når deadlinen er overskredet. Fjern markeringen for at skjule den for sager med denne prioritet.
+    * **Vis som orange X min. før deadline overskrides:** Angiv, hvor længe før deadlinen det orange ur vises. Tiden tælles kun inden for de timer, der er angivet under **Tidsramme**.
+
+1. Klik på **Gem**.
+
+![Indstillinger for deadline-indikatorer på fanen Egenskaber for en prioritet -screenshot][img1]
+
 ## Tilgængelighed
 
 Alle prioriteter har egenskaben Tilgængelighed knyttet til sig. Hvis sagens prioritet angives til **Eksterne**, vil prioriteten være tilgængelig via SuperOffice Kundecenter.
@@ -65,3 +86,5 @@ Hvis mere end to prioriteter er tilgængelige eksternt, kan kunden vælge, hvilk
 [1]: /da/request/admin/priority/create
 [2]: /da/request/admin/priority/delete
 [3]: /da/request/admin/priority/escalation-levels
+
+[img1]: /media/loc/en/admin/admin-requests-priorities-deadline.png

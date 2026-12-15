@@ -2,10 +2,10 @@
 uid: help-de-request-reply
 title: Einer Person antworten
 description: In dieser Anleitung lernen Sie, wie Sie alle eingehenden Anfragen in SuperOffice beantworten können.
-keywords: ['Anfrage beantworten', 'Allen antworten', 'Mitteilung hinzufügen', 'Kommentar hinzufügen', 'Kommentar', 'intern', 'extern', 'Antwortstatus', 'Anhang in der Vorschau anzeigen', 'Anhang einfügen', 'Reply Assist', 'Antwortvorschlag']
+keywords: ['Anfrage beantworten', 'Allen antworten', 'Mitteilung hinzufügen', 'Kommentar hinzufügen', 'Kommentar', 'intern', 'extern', 'Antwortstatus', 'Anhang in der Vorschau anzeigen', 'Anhang einfügen', 'Reply Assist', 'Antwortvorschlag', 'Empfänger', 'Cc', 'Bcc', 'Anhang öffnen']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -42,7 +42,7 @@ Legen Sie die *Anzahl der erweiterten Nachrichten*-Einstellung fest (unter <i cl
 1. Klicken Sie auf <i class="ph ph-arrow-bend-up-left" aria-label="Antworten"></i> oder <i class="ph ph-arrow-bend-double-up-left" aria-label="Allen antworten"></i>.
     * Alternativ können Sie auf <i class="ph ph-dots-three-circle-vertical" aria-label="Aufgabenmenü"></i> klicken und **Antworten** oder **Allen antworten** auswählen.
 
-1. Der Empfänger wird automatisch im Feld **An** hinzugefügt. Sie können Empfänger nach Bedarf hinzufügen oder entfernen.
+1. Der Empfänger wird automatisch im Feld **An** hinzugefügt. Sie können nach Bedarf [Empfänger hinzufügen oder entfernen][20].
 
 1. [Verfassen Sie Ihre Mitteilung][2] auf der Registerkarte **Mitteilung**.
     * Nutzen Sie [Antwortvorlagen][8], um Zeit zu sparen. Falls die Vorlage in mehreren Sprachen verfügbar ist, können Sie eine Sprache auswählen (<i class="ph ph-globe" aria-label="Sprachen"></i>).
@@ -52,6 +52,7 @@ Legen Sie die *Anzahl der erweiterten Nachrichten*-Einstellung fest (unter <i cl
 
 1. Klicken Sie auf <i class="ph ph-paperclip" aria-label="Anhänge"></i>, um relevante Dokumente anzufügen.
     * Um Dateien wiederzuverwenden, die bereits zur Anfrage gehören, [zeigen Sie sie in der Vorschau an und fügen Sie sie ein][15].
+    * Um sicherzustellen, dass Sie die richtige Datei angefügt haben, [öffnen Sie sie aus der Antwort][21].
 
 1. Klicken Sie auf **Speichern**, um die Mitteilung zu senden.
     * Wenn die [globale Einstellung][11] **Anonymisierung der Benutzer bei Antworten** aktiviert ist, wird Ihr Name aus ausgehenden Nachrichten entfernt.
@@ -65,6 +66,20 @@ Wenn Sie in der Anfrageansicht zu einer anderen Registerkarte wechseln, bevor Si
 Der Status wird aus dem **Standardstatus für neue Nachrichten** der Kategorie übernommen, sofern der Anfragetyp diesen Status zulässt. Andernfalls wird die gleichnamige Einstellung in Ihren persönlichen Einstellungen verwendet, sofern der Anfragetyp diesen Status zulässt. Wenn keines davon zutrifft, bleibt der Status unverändert. Siehe [Reihenfolge der Standardstatus][13].
 
 Um die Anfrage beim Antworten aufzuschieben, setzen Sie den Status auf **Aufgeschoben** und wählen Sie eine der [Aufschuboptionen][14] aus.
+
+## Empfänger auswählen {#recipients}
+
+Fügen Sie Empfänger in den Feldern **An**, **Cc** und **Bcc** hinzu. Es werden nur Personen mit einer E-Mail-Adresse angezeigt.
+
+1. Geben Sie im Feld **An** einen Namen ein, oder öffnen Sie die Liste. Um Kopieempfänger hinzuzufügen, klicken Sie zuerst auf **Cc/Bcc**.
+
+1. Wählen Sie oben in der Liste aus, wo Sie Empfänger suchen möchten: **Verlauf**, **Favoriten**, **Mitarbeiter**, **Firma**, **Verkauf**, **Projekt** oder **Suchen**.
+
+1. Wählen Sie die Empfänger aus, die Sie hinzufügen möchten. Sie können mehrere gleichzeitig auswählen.
+
+    * Um einen Empfänger zu entfernen, deaktivieren Sie das Kontrollkästchen neben dem Namen.
+
+![Empfängerliste mit den Quellsymbolen und aktivierten Empfängern -screenshot][img11]
 
 ## Antwortentwurf mit Reply Assist erstellen {#reply-assist}
 
@@ -124,6 +139,18 @@ Bilder, PDF- und Word-Dateien werden in der Vorschau angezeigt. Für Dateien, di
 1. Klicken Sie auf **Einfügen**, um die ausgewählten Dateien zur Antwort hinzuzufügen.
 
 ![Anhänge-Panel mit einer aktivierten Datei und der Schaltfläche Einfügen -screenshot][img9]
+
+## Anhänge vor dem Senden öffnen {#open-attachment}
+
+Überprüfen Sie, ob Sie die richtige Datei angefügt haben, bevor Sie eine Antwort senden oder einen Kommentar speichern.
+
+1. Wählen Sie den Anhang unterhalb des Editors aus.
+
+    Die Datei wird in derselben Vorschau geöffnet wie Anhänge in gespeicherten Mitteilungen.
+
+1. Schließen Sie die Vorschau, um zum Editor zurückzukehren. Ihr Text und Ihre Anhänge bleiben unverändert.
+
+Dies gilt sowohl für Dateien, die Sie von Ihrem Computer anfügen, als auch für Dateien, die Sie mit **Anhang einfügen** hinzufügen.
 
 ## Antwortvorlagen einfügen {#reply-templ}
 
@@ -240,6 +267,9 @@ Der erfasste Zeitaufwand wird in jeder Mitteilung angezeigt, und die Bearbeitung
 [17]: ./index#summary
 [18]: /de/ai/admin/index#preferences-tab
 [19]: /de/ai/admin/set-up-reply-assist
+[20]: #recipients
+[21]: #open-attachment
+
 [img1]: ../../../media/loc/en/request/insert-reply-template.png
 [img3]: ../../../media/loc/en/request/message-to-external.png
 [img4]: ../../../media/loc/en/request/reply-to-a-customer.png
@@ -249,3 +279,4 @@ Der erfasste Zeitaufwand wird in jeder Mitteilung angezeigt, und die Bearbeitung
 [img8]: ../../../media/loc/en/request/request-preview-quick-reply.png
 [img9]: /media/loc/en/request/requests-reply-tools-attachment-insert-button.png
 [img10]: ../../../media/loc/en/request/reply-assist.png
+[img11]: ../../../media/loc/en/request/request-add-recipient.png

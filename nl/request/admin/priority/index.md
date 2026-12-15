@@ -2,10 +2,10 @@
 uid: help-nl-request-priority
 title: Verzoekprioriteiten
 description: Verzoekprioriteiten
-keywords: ['verzoek', 'prioriteit', 'escaleren']
+keywords: ['verzoek', 'prioriteit', 'escaleren', 'deadline', 'oranje klok']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: concept
 tier: starter
 audience: settings
@@ -53,8 +53,31 @@ Voor verzoeken kunt u een onbeperkt aantal prioriteiten definiëren. Voor elke p
 
 Bijvoorbeeld: gebruikersondersteuning en SLA-overeenkomsten kunnen vereisen dat een leverancier binnen 2 uur begint met het oplossen van een probleem. U kunt dan instellen dat verzoeken worden geëscaleerd en aan een nieuwe behandelaar worden toegewezen als ze niet binnen de opgegeven tijd zijn verwerkt. U kunt meerdere escalaties instellen en meldingen ontvangen via e-mail of telefoon.
 
+## Deadline-indicatoren {#deadline}
+
+Wanneer een verzoek de deadline overschrijdt, wordt een rode markering op het verzoekpictogram weergegeven. U kunt ook een oranje klok weergeven bij verzoeken waarvan de deadline nadert. U stelt beide indicatoren per prioriteit in.
+
+Prioriteiten met een **Deadline** van 0h 0m tonen nooit de rode markering. Standaard tonen bestaande prioriteiten de rode markering en staat de oranje klok uit.
+
+1. Selecteer in Instellingen en onderhoud **Verzoeken** in de navigator.
+
+1. Selecteer het tabblad **Prioriteiten**.
+
+1. Selecteer de prioriteit.
+
+1. Stel de indicatoren in:
+
+    * **Verstreken deadline rood weergeven:** Schakel deze optie in om de rode markering te tonen wanneer de deadline is verstreken. Schakel de optie uit om de markering te verbergen voor verzoeken met deze prioriteit.
+    * **X min. voor het verstrijken van de deadline oranje weergeven:** Geef op hoe lang voor de deadline de oranje klok wordt weergegeven. De tijd wordt alleen geteld binnen de uren die zijn ingesteld onder **Tijdsperiode**.
+
+1. Klik op **Opslaan**.
+
+![Instellingen voor deadline-indicatoren op het tabblad Eigenschappen van een prioriteit -screenshot][img1]
+
 ## Toegankelijkheid
 
 Elke prioriteit heeft een toegankelijkheidsinstelling. Als de prioriteit op **Extern** is ingesteld, is deze toegankelijk via het SuperOffice Customer Centre.
 
 Als er meer dan twee externe prioriteiten beschikbaar zijn, kan de klant de prioriteit van zijn verzoek zelf kiezen. Dit kan ertoe leiden dat klanten altijd de hoogste prioriteit selecteren om sneller een antwoord te krijgen. Daarom is het verstandig om de hoogste prioriteiten als **Intern** in te stellen en alleen **Gemiddeld** en **Laag** extern beschikbaar te maken.
+
+[img1]: /media/loc/en/admin/admin-requests-priorities-deadline.png

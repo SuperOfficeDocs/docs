@@ -2,10 +2,10 @@
 uid: help-nl-request-reply
 title: Antwoorden aan contact
 description: In deze gids staat hoe u alle binnenkomende verzoeken in SuperOffice kunt beantwoorden.
-keywords: ['verzoek beantwoorden', 'allen beantwoorden', 'bericht toevoegen', 'opmerking toevoegen', 'opmerking', 'intern', 'extern', 'antwoordstatus', 'voorbeeld bijlage', 'bijlage invoegen', 'Reply Assist', 'antwoordsuggestie']
+keywords: ['verzoek beantwoorden', 'allen beantwoorden', 'bericht toevoegen', 'opmerking toevoegen', 'opmerking', 'intern', 'extern', 'antwoordstatus', 'voorbeeld bijlage', 'bijlage invoegen', 'Reply Assist', 'antwoordsuggestie', 'ontvanger', 'Cc', 'Bcc', 'bijlage openen']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -42,7 +42,7 @@ Stel de voorkeur *Aantal uitgebreide berichten* in (onder <i class="ph ph-user-c
 1. Klik op <i class="ph ph-arrow-bend-up-left" aria-label="Beantwoorden"></i> of <i class="ph ph-arrow-bend-double-up-left" aria-label="Allen beantwoorden"></i>.
     * U kunt ook klikken op <i class="ph ph-dots-three-circle-vertical" aria-label="Taakmenu"></i> en **Beantwoorden** of **Allen beantwoorden** selecteren.
 
-1. De persoon wordt automatisch toegevoegd als een ontvanger in het veld **Aan**. U kunt indien nodig ontvangers toevoegen of verwijderen.
+1. De persoon wordt automatisch toegevoegd als een ontvanger in het veld **Aan**. U kunt indien nodig [ontvangers toevoegen of verwijderen][20].
 
 1. [Typ uw bericht][2] in het tabblad **Bericht**.
     * Gebruik [antwoordsjablonen][8] om tijd te besparen. Als de sjabloon in meerdere talen beschikbaar is, kunt u een taal selecteren (<i class="ph ph-globe" aria-label="Talen"></i>).
@@ -52,6 +52,7 @@ Stel de voorkeur *Aantal uitgebreide berichten* in (onder <i class="ph ph-user-c
 
 1. Klik op <i class="ph ph-paperclip" aria-label="Bijlagen"></i> om relevante documenten als bijlagen toe te voegen.
     * Als u bestanden wilt hergebruiken die al bij het verzoek horen, [bekijkt u een voorbeeld en voegt u ze in][15].
+    * Als u wilt controleren of u het juiste bestand hebt bijgevoegd, [opent u het vanuit het antwoord][21].
 
 1. Klik op **Opslaan** om het bericht te verzenden.
     * Als de [globale voorkeur][11] **Anonimiseer gebruikers bij antwoord** is ingeschakeld, wordt uw naam verwijderd uit uitgaande berichten.
@@ -65,6 +66,20 @@ Als u overschakelt naar een ander tabblad op het Verzoekscherm voordat u het ber
 De status wordt ingesteld op basis van de **Standaardstatus voor nieuw bericht** van de categorie, als het verzoektype dit toestaat. Anders wordt dezelfde instelling in uw voorkeuren gebruikt, als het verzoektype dit toestaat. Als geen van beide van toepassing is, blijft de status ongewijzigd. Zie [volgorde van standaardstatussen][13].
 
 Als u het verzoek wilt uitstellen terwijl u antwoordt, stelt u de status in op **Uitgesteld** en selecteert u een van de [opties voor uitstellen][14].
+
+## Ontvangers kiezen {#recipients}
+
+Voeg ontvangers toe in de velden **Aan**, **Cc** en **Bcc**. Alleen personen met een e-mailadres worden weergegeven.
+
+1. Typ een naam in het veld **Aan** of open de lijst. Als u ontvangers in kopie wilt toevoegen, klikt u eerst op **Cc/Bcc**.
+
+1. Selecteer boven aan de lijst waar u ontvangers wilt zoeken: **Geschiedenis**, **Favorieten**, **Medewerkers**, **Bedrijf**, **Verkoop**, **Project** of **Zoeken**.
+
+1. Kies de ontvangers die u wilt toevoegen. U kunt er meerdere tegelijk kiezen.
+
+    * Als u een ontvanger wilt verwijderen, schakelt u het selectievakje bij de naam uit.
+
+![Lijst met ontvangers, de bronpictogrammen en geselecteerde ontvangers -screenshot][img11]
 
 ## Een antwoord opstellen met Reply Assist {#reply-assist}
 
@@ -124,6 +139,18 @@ Afbeeldingen, PDF- en Word-bestanden worden weergegeven in het voorbeeld. Bestan
 1. Klik op **Invoegen** om de geselecteerde bestanden aan het antwoord toe te voegen.
 
 ![Bijlagenpaneel met een geselecteerd bestand en de knop Invoegen -screenshot][img9]
+
+## Bijlagen openen voordat u verzendt {#open-attachment}
+
+Controleer of u het juiste bestand hebt bijgevoegd voordat u een antwoord verzendt of een opmerking opslaat.
+
+1. Selecteer de bijlage onder de editor.
+
+    Het bestand wordt geopend in hetzelfde voorbeeld als bijlagen bij opgeslagen berichten.
+
+1. Sluit het voorbeeld om terug te gaan naar de editor. Uw tekst en bijlagen blijven ongewijzigd.
+
+Dit werkt zowel voor bestanden die u vanaf uw computer bijvoegt als voor bestanden die u toevoegt met **Bijlage invoegen**.
 
 ## Antwoordsjablonen invoegen {#reply-templ}
 
@@ -234,6 +261,9 @@ De gebruikte tijd wordt weergegeven in de koptekst van elk bericht en de antwoor
 [17]: ./index#summary
 [18]: /nl/ai/admin/index#preferences-tab
 [19]: /nl/ai/admin/set-up-reply-assist
+[20]: #recipients
+[21]: #open-attachment
+
 [img1]: ../../../media/loc/en/request/insert-reply-template.png
 [img3]: ../../../media/loc/en/request/message-to-external.png
 [img4]: ../../../media/loc/en/request/reply-to-a-customer.png
@@ -243,3 +273,4 @@ De gebruikte tijd wordt weergegeven in de koptekst van elk bericht en de antwoor
 [img8]: ../../../media/loc/en/request/request-preview-quick-reply.png
 [img9]: ../../../media/loc/en/request/requests-reply-tools-attachment-insert-button.png
 [img10]: ../../../media/loc/en/request/reply-assist.png
+[img11]: ../../../media/loc/en/request/request-add-recipient.png

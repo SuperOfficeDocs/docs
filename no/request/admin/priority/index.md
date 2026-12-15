@@ -2,10 +2,10 @@
 uid: help-no-request-priority
 title: Saksprioriteter
 description: Saksprioriteter
-keywords: ['saksprioritet', 'prioritet', 'eskalering', 'sak']
+keywords: ['saksprioritet', 'prioritet', 'eskalering', 'sak', 'tidsfrist', 'oransje klokke']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: concept
 license: serviceessentials
 tier: starter
@@ -54,6 +54,27 @@ I SuperOffice kan du definere så mange prioriteter du vil. Til hver prioritet k
 
 For eksempel kan brukerstøtte- og SLA-avtaler spesifisere at leverandøren må starte problemløsing innen to timer. Du kan da definere regler som eskalerer saken og omfordeler den til nye saksbehandlere hvis den ikke er lest eller behandlet innen dette tidsrommet. Du kan definere så mange eskaleringsnivåer du vil, og også bli varslet via SMS.
 
+## Tidsfristindikatorer {#deadline}
+
+Når en sak passerer tidsfristen, vises et rødt merke på saksikonet. Du kan også vise en oransje klokke på saker som nærmer seg tidsfristen. Du angir begge indikatorene per prioritet.
+
+Prioriteter med en **Tidsfrist** på 0h 0m viser aldri det røde merket. Som standard viser eksisterende prioriteter det røde merket, og den oransje klokken er slått av.
+
+1. I Innstillinger og vedlikehold velger du **Saker** i navigatoren.
+
+1. Velg fanen **Prioriteter**.
+
+1. Velg prioriteten.
+
+1. Angi indikatorene:
+
+    * **Vis passert tidsfrist som rød:** Merk av for å vise det røde merket når tidsfristen er passert. Fjern avmerkingen for å skjule det for saker med denne prioriteten.
+    * **Vis som oransje X min før passert tidsfrist:** Angi hvor lenge før tidsfristen den oransje klokken vises. Tiden telles bare innenfor timene som er angitt under **Tidsramme**.
+
+1. Klikk på **Lagre**.
+
+![Innstillinger for tidsfristindikatorer i fanen Egenskaper for en prioritet -screenshot][img1]
+
 ## Tilgjengelighet
 
 Hver prioritet har en tilgjengelighetsegenskap knyttet til seg. Hvis sakens prioritet settes til **Ekstern**, vil prioriteten være synlig i SuperOffice Kundesenter.
@@ -61,3 +82,5 @@ Hver prioritet har en tilgjengelighetsegenskap knyttet til seg. Hvis sakens prio
 Hvis mer enn to prioriteter er eksternt tilgjengelige, kan kunden velge hvilken prioritet som skal gjelde for saken. Dette kan føre til at saken får høyere prioritet enn nødvendig, ettersom kunden ofte vil velge den høyeste tilgjengelige prioriteten for å få raskest mulig svar. Derfor bør de høyeste prioritetene settes til **Intern**, mens **Medium** og **Lav** kan være eksternt tilgjengelige.
 
 [3]: /no/request/admin/priority/escalation-levels
+
+[img1]: /media/loc/en/admin/admin-requests-priorities-deadline.png

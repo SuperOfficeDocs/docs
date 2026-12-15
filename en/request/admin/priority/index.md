@@ -54,6 +54,8 @@ For example, user-support and SLA agreements specify that the supplier must begi
 
 When a request passes its deadline, a red mark is shown on the request icon. You can also show an orange clock on requests that are close to their deadline. You set both indicators per priority.
 
+Priorities with a **Deadline** of 0h 0m never show the red mark. By default, existing priorities show the red mark, and the orange clock is off.
+
 1. In Settings and maintenance, select **Requests** in the navigator.
 
 1. Select the **Priorities** tab.
@@ -61,12 +63,11 @@ When a request passes its deadline, a red mark is shown on the request icon. You
 1. Select the priority.
 
 1. Set the indicators:
-    * **Display passed deadline as red:** Check to show the red mark when the deadline has passed. Uncheck to hide it for requests with this priority. Priorities with a **Deadline** of 0h 0m never show the red mark.
+
+    * **Display passed deadline as red:** Check to show the red mark when the deadline has passed. Uncheck to hide it for requests with this priority.
     * **Display as orange X min before passing deadline:** Enter how long before the deadline the orange clock is shown. The time is counted only within the hours set under **Time frame**.
 
 1. Click **Save**.
-
-By default, existing priorities show the red mark, and the orange clock is off.
 
 ![Deadline indicator settings in the Properties tab of a priority -screenshot][img1]
 

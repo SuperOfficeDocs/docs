@@ -2,10 +2,10 @@
 uid: help-de-request-priority
 title: Anfrageprioritäten
 description: Anfrageprioritäten
-keywords: ['Anfragepriorität', 'Priorität', 'Eskalation', 'Anfrage']
+keywords: ['Anfragepriorität', 'Priorität', 'Eskalation', 'Anfrage', 'Frist', 'orange Uhr']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: concept
 license: serviceessentials
 tier: starter
@@ -54,8 +54,31 @@ Sie können beliebig viele Prioritäten für Anfragen definieren. Für jede Prio
 
 Zum Beispiel können **Kundensupport- und Servicelevel-Vereinbarungen (SLA)** festlegen, dass ein Anbieter innerhalb von zwei Stunden mit der Fehlerbehebung beginnen muss. Sie können dann Regeln erstellen, die eine Eskalation der Anfrage auslösen und sie an einen anderen Bearbeiter weiterleiten, wenn sie nicht innerhalb der festgelegten Zeit bearbeitet wurde. Zusätzlich können Benachrichtigungen an Mobiltelefone gesendet werden.
 
+## Fristanzeigen {#deadline}
+
+Wenn eine Anfrage ihre Frist überschreitet, wird auf dem Anfragesymbol eine rote Markierung angezeigt. Sie können außerdem eine orange Uhr für Anfragen anzeigen, deren Frist bald abläuft. Beide Anzeigen legen Sie pro Priorität fest.
+
+Prioritäten mit einer **Frist** von 0h 0m zeigen nie die rote Markierung an. Standardmäßig zeigen vorhandene Prioritäten die rote Markierung an, und die orange Uhr ist deaktiviert.
+
+1. Wählen Sie in Einstellungen und Verwaltung **Anfragen** im Navigator aus.
+
+1. Wählen Sie die Registerkarte **Prioritäten** aus.
+
+1. Wählen Sie die Priorität aus.
+
+1. Legen Sie die Anzeigen fest:
+
+    * **Überschrittene Frist rot anzeigen:** Aktivieren Sie die Option, um die rote Markierung anzuzeigen, wenn die Frist überschritten ist. Deaktivieren Sie sie, um die Markierung für Anfragen mit dieser Priorität auszublenden.
+    * **X Min. vor Ablauf der Frist orange anzeigen:** Geben Sie an, wie lange vor Ablauf der Frist die orange Uhr angezeigt wird. Die Zeit wird nur innerhalb der Stunden gezählt, die unter **Zeitrahmen** festgelegt sind.
+
+1. Klicken Sie auf **Speichern**.
+
+![Einstellungen für Fristanzeigen auf der Registerkarte Eigenschaften einer Priorität -screenshot][img1]
+
 ## Zugänglichkeit
 
 Jeder Priorität ist eine **Zugänglichkeitsoption** zugewiesen. Falls die Priorität einer Anfrage auf **Extern** gesetzt ist, kann sie über das **SuperOffice Kundenzentrum** ausgewählt werden.
 
 Falls mehr als zwei Prioritäten extern verfügbar sind, kann der Kunde die gewünschte Priorität für seine Anfrage auswählen. Dadurch kann es vorkommen, dass Kunden ihren Anfragen eine unnötig hohe Priorität zuweisen, um eine schnellere Antwort zu erhalten. Um dies zu vermeiden, sollten die höchsten Prioritäten auf **Intern** gesetzt werden, während **Mittel** und **Niedrig** extern verfügbar sind.
+
+[img1]: /media/loc/en/admin/admin-requests-priorities-deadline.png

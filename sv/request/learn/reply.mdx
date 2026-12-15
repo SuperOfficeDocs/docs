@@ -2,10 +2,10 @@
 uid: help-sv-request-reply
 title: Svara kontakt
 description: I den här guiden får du lära dig hur du svarar på alla inkommande ärenden i SuperOffice.
-keywords: ['ärende', 'svara på ärende', 'svara', 'svara alla', 'lägga till meddelande', 'lägga till kommentar', 'kommentar', 'internt', 'externt', 'svarsstatus', 'förhandsgranska bilaga', 'infoga bilaga', 'Reply Assist', 'svarsförslag']
+keywords: ['ärende', 'svara på ärende', 'svara', 'svara alla', 'lägga till meddelande', 'lägga till kommentar', 'kommentar', 'internt', 'externt', 'svarsstatus', 'förhandsgranska bilaga', 'infoga bilaga', 'Reply Assist', 'svarsförslag', 'mottagare', 'Cc', 'Bcc', 'öppna bilaga']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -42,7 +42,7 @@ Ställ in *Antal expanderade meddelanden*-inställningen (under <i class="ph ph-
 1. Klicka på <i class="ph ph-arrow-bend-up-left" aria-label="Svara"></i> eller <i class="ph ph-arrow-bend-double-up-left" aria-label="Svara alla"></i>.
     * Alternativt kan du klicka på <i class="ph ph-dots-three-circle-vertical" aria-label="Uppgiftsmeny"></i> och välja **Svara** eller **Svara alla**.
 
-1. Kontakten läggs automatiskt till som mottagare i fältet **Till**. Du kan lägga till eller ta bort mottagare vid behov.
+1. Kontakten läggs automatiskt till som mottagare i fältet **Till**. Du kan [lägga till eller ta bort mottagare][20] vid behov.
 
 1. [Skriv ditt meddelande][2] i fliken **Meddelande**.
     * Använd [svarsmallar][8] för att spara tid. Om mallen finns på flera språk kan du välja språk genom att klicka på <i class="ph ph-globe" aria-label="Språk"></i>.
@@ -52,6 +52,7 @@ Ställ in *Antal expanderade meddelanden*-inställningen (under <i class="ph ph-
 
 1. Klicka på <i class="ph ph-paperclip" aria-label="Bilagor"></i> för att bifoga relevanta dokument.
     * Om du vill återanvända filer som redan finns i ärendet kan du [förhandsgranska och infoga dem][15].
+    * Om du vill försäkra dig om att du har bifogat rätt fil kan du [öppna den från svaret][21].
 
 1. Klicka på **Spara** för att skicka meddelandet.
     * Om den [globala inställningen][11] **Anonymisera anvendare vid svar** är aktiverad kommer ditt namn att tas bort från utgående meddelanden.
@@ -65,6 +66,20 @@ Om du byter till en annan flik på ärendeskärmen innan du skickar meddelandet 
 Statusen anges från kategorins **Standardstatus för nytt meddelande**, om ärendetypen tillåter det. Annars används samma inställning i dina personliga inställningar, om ärendetypen tillåter det. Om inget av detta gäller ändras inte statusen. Se [ordning för standardstatus][13].
 
 Om du vill senarelägga ärendet medan du svarar sätter du statusen till **Uppskjutet** och väljer ett av [alternativen för senareläggning][14].
+
+## Välja mottagare {#recipients}
+
+Lägg till mottagare i fälten **Till**, **Cc** och **Bcc**. Endast personer med en e-postadress visas.
+
+1. Skriv ett namn i fältet **Till** eller öppna listan. Om du vill lägga till kopiemottagare klickar du först på **Cc/Bcc**.
+
+1. Välj högst upp i listan var du vill hitta mottagare: **Historik**, **Favoriter**, **Medarbetare**, **Företag**, **Försäljning**, **Projekt** eller **Sök**.
+
+1. Välj de mottagare du vill lägga till. Du kan välja flera samtidigt.
+
+    * Om du vill ta bort en mottagare avmarkerar du namnet.
+
+![Mottagarlistan med källikonerna och markerade mottagare -screenshot][img11]
 
 ## Skapa ett svarsutkast med Reply Assist {#reply-assist}
 
@@ -124,6 +139,18 @@ Bilder, PDF-filer och Word-filer visas i förhandsgranskningen. Filer som inte k
 1. Klicka på **Infoga** för att lägga till de valda filerna i svaret.
 
 ![Panelen Bilagor med en markerad fil och knappen Infoga -screenshot][img9]
+
+## Öppna bilagor innan du skickar {#open-attachment}
+
+Kontrollera att du har bifogat rätt fil innan du skickar ett svar eller sparar en kommentar.
+
+1. Välj bilagan under redigeraren.
+
+    Filen öppnas i samma förhandsgranskning som bilagor i sparade meddelanden.
+
+1. Stäng förhandsgranskningen för att gå tillbaka till redigeraren. Din text och dina bilagor är oförändrade.
+
+Det fungerar både för filer som du bifogar från datorn och för filer som du lägger till med **Infoga bilaga**.
 
 ## Lägga till svarsmallar i meddelanden {#reply-templ}
 
@@ -234,6 +261,9 @@ Den registrerade tiden visas i varje meddelandehuvud, och svarstiden finns tillg
 [17]: ./index#summary
 [18]: /sv/ai/admin/index#preferences-tab
 [19]: /sv/ai/admin/set-up-reply-assist
+[20]: #recipients
+[21]: #open-attachment
+
 [img1]: ../../../media/loc/en/request/insert-reply-template.png
 [img3]: ../../../media/loc/en/request/message-to-external.png
 [img4]: ../../../media/loc/en/request/reply-to-a-customer.png
@@ -243,3 +273,4 @@ Den registrerade tiden visas i varje meddelandehuvud, och svarstiden finns tillg
 [img8]: ../../../media/loc/en/request/request-preview-quick-reply.png
 [img9]: ../../../media/loc/en/request/requests-reply-tools-attachment-insert-button.png
 [img10]: ../../../media/loc/en/request/reply-assist.png
+[img11]: ../../../media/loc/en/request/request-add-recipient.png
