@@ -4,7 +4,7 @@ title: Request priorities
 description: Request priorities
 keywords: ['request priority', 'priority', 'escalation', 'deadline', 'orange clock']
 author: digitaldiina
-date: 12.18.2026
+date: 12.15.2026
 so_version: 12.8
 content_type: concept
 license: serviceessentials

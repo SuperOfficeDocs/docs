@@ -4,7 +4,7 @@ title: Sagsprioriteter
 description: Sagsprioriteter i SuperOffice bruges til at angive vigtigheden af en sag og styre eventuelle eskaleringer.
 keywords: ['sag', 'prioritet', 'deadline', 'orange ur']
 author: digitaldiina
-date: 12.18.2026
+date: 12.15.2026
 so_version: 12.8
 content_type: howto
 license: serviceessentials

@@ -4,7 +4,7 @@ title: Anfrageprioritäten
 description: Anfrageprioritäten
 keywords: ['Anfragepriorität', 'Priorität', 'Eskalation', 'Anfrage', 'Frist', 'orange Uhr']
 author: digitaldiina
-date: 12.18.2026
+date: 12.15.2026
 so_version: 12.8
 content_type: concept
 license: serviceessentials

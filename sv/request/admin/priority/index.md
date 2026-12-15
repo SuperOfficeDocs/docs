@@ -4,7 +4,7 @@ title: Ärendeprioriteter
 description: Ärendeprioriteter
 keywords: ['ärendeprioritet', 'prioritet', 'eskalering', 'ärende', 'tidsfrist', 'orange klocka']
 author: digitaldiina
-date: 12.18.2026
+date: 12.15.2026
 so_version: 12.8
 content_type: concept
 tier: starter

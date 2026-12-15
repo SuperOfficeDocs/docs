@@ -4,7 +4,7 @@ title: Saksprioriteter
 description: Saksprioriteter
 keywords: ['saksprioritet', 'prioritet', 'eskalering', 'sak', 'tidsfrist', 'oransje klokke']
 author: digitaldiina
-date: 12.18.2026
+date: 12.15.2026
 so_version: 12.8
 content_type: concept
 license: serviceessentials
