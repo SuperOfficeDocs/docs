@@ -18,10 +18,6 @@ redirect_from: /en/diary/video-meetings/index
 userflow_index: true
 ---
 
-import WarnEndOfLife from "./snippets/warn-end-of-life.mdx";
-
-<WarnEndOfLife />
-
 ## Pre-requisites
 
 * Use CRM Online
@@ -35,10 +31,10 @@ import WarnEndOfLife from "./snippets/warn-end-of-life.mdx";
 | Provider | Account user | Account for set-up |
 |---|---|---|
 | Zoom | Zoom Pro | SuperOffice admin |
-| Webex Meetings (end of life May 31, 2027) | Webex account | SuperOffice admin |
+| Webex Meetings ([end of life][8]) | Webex account | SuperOffice admin |
 | Microsoft Teams | MS365 business account | SuperOffice admin, MS365 admin account |
 | Google Meet | Google account (Gmail or Google Workspace) | SuperOffice admin |
-| Jitsi (end of life May 31, 2027) | | SuperOffice admin |
+| Jitsi ([end of life][8]) | | SuperOffice admin |
 
 ## Getting started
 
@@ -73,6 +69,7 @@ With SuperOffice Inbox, you need to update the invitation template.
 [5]: /integrations/video-meetings/howto/connect-provider
 [6]: /integrations/video-meetings/howto/disconnect-user
 [7]: /integrations/video-meetings/troubleshooting
+[8]: /release-notes/eol/index#current-end-of-life-notices
 
 [img1]: /media/loc/en/integrations/video-meetings/image99xdi.png
 [img2]: /media/loc/en/integrations/video-meetings/imageloql6.png
