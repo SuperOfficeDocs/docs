@@ -3,8 +3,9 @@ uid: video-meeting-intro
 title: Video Meetings for SuperOffice
 description: Video Meetings for SuperOffice
 keywords: ['video meeting', 'template variable']
-author: SuperOffice Product and Engineering
-date: 12.10.2024
+author: SuperOffice Product and Engineering, digitaldiina
+date: 12.15.2026
+so_version: 12.8
 content_type: concept
 category: integration
 topic: video meetings
@@ -16,6 +17,10 @@ language: en
 redirect_from: /en/diary/video-meetings/index
 userflow_index: true
 ---
+
+import WarnEndOfLife from "./snippets/warn-end-of-life.mdx";
+
+<WarnEndOfLife />
 
 ## Pre-requisites
 
@@ -30,10 +35,10 @@ userflow_index: true
 | Provider | Account user | Account for set-up |
 |---|---|---|
 | Zoom | Zoom Pro | SuperOffice admin |
-| Webex Meetings | Webex account | SuperOffice admin |
+| Webex Meetings (end of life May 31, 2027) | Webex account | SuperOffice admin |
 | Microsoft Teams | MS365 business account | SuperOffice admin, MS365 admin account |
 | Google Meet | Google account (Gmail or Google Workspace) | SuperOffice admin |
-| Jitsi | | SuperOffice admin |
+| Jitsi (end of life May 31, 2027) | | SuperOffice admin |
 
 ## Getting started
 
