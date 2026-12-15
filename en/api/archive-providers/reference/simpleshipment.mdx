@@ -9,18 +9,16 @@ envir: onsite, online
 
 ## "simpleshipment"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.SimpleShipmentProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.SimpleShipmentProvider">SuperOffice.CRM.ArchiveLists.SimpleShipmentProvider</see> inside NetServer's SODatabase assembly.
 
 Archive provider for the list of mailings
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"all"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -124,7 +122,6 @@ Archive provider for the list of mailings
 |mailingAddr/contact/postAddress/county|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/contact/postAddress/city|string|| x |
@@ -229,7 +226,6 @@ Archive provider for the list of mailings
 |mailingAddr/contact/NumberOfNotCompletedActivities|int||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
@@ -334,7 +330,6 @@ Archive provider for the list of mailings
 |mailingAddr/person/email/emailAddress|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/person/email/emailDescription|string|| x |
@@ -439,7 +434,6 @@ Archive provider for the list of mailings
 |mailingAddr/person/personAssociate/locationAddress|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/person/personAssociate/isLocation|bool|| x |
@@ -544,7 +538,6 @@ Archive provider for the list of mailings
 |emailFlow/registeredDate|date|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |emailFlow/workflowAssociate/firstName|string|| x |
@@ -649,7 +642,6 @@ Archive provider for the list of mailings
 |project/projectAssociate/isActiveText|bool|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |project/projectAssociate/portraitThumbnail| *None* ||  |
@@ -697,11 +689,12 @@ Archive provider for the list of mailings
 ## Sample
 
 ```http!
-GET /api/v1/archive/simpleshipment?$select=mailingSent,sortDefault,mailingAddr/contact/contactExtra/x_contact_request_relation,mailingAddr/person/personId,mailingAddr/person/personAssociate/personId
+GET /api/v1/archive/simpleshipment?$select=mailingSentCount,mailingAddr/contact/contactAssociate/ejDisplayName,mailingAddr/contact/contactAssociate/isActive,mailingAddr/contact/LastDoByTicket,mailingAddr/person/personAssociate/assocName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

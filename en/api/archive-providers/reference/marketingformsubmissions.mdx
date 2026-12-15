@@ -1,0 +1,509 @@
+---
+title: MarketingFormSubmissions
+description: Archive provider for the Form submissions page in Marketing - the submissions of every form the current user may
+keywords: MarketingFormSubmissions archive provider
+generated: true
+content_type: reference
+envir: onsite, online
+---
+
+## "MarketingFormSubmissions"
+
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.MarketingFormSubmissionsProvider">SuperOffice.CRM.ArchiveLists.MarketingFormSubmissionsProvider</see> inside NetServer's SODatabase assembly.
+
+Archive provider for the Form submissions page in Marketing: the submissions of every form the current user may
+see the submissions of (<see cref="T:SuperOffice.CRM.ArchiveLists.FormGroupAccess" />), with the folder of the form.
+<see cref="T:SuperOffice.CRM.ArchiveLists.FormSubmissionProvider" /> lists submissions without that rule, for the company and person archives.
+
+## Supported Entities
+| Name | Description |
+| ---- | ----- |
+|"formSubmission"||
+
+## Supported Columns
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|getAllRows|bool||  |
+|getNoRows|bool||  |
+|formSubmissionId|int|| x |
+|formSubmissionFormId|int|| x |
+|formSubmissionName|string|| x |
+|formSubmissionStatus|listAny|| x |
+|formSubmissionEmail|string|| x |
+|icon| *None* || x |
+|date|date|| x |
+|time| *None* ||  |
+|type|listAny|| x |
+|text|positiveString|| x |
+|associateId|associate|| x |
+|contactId|listAny|| x |
+|personId|listAny|| x |
+|updatedBy|associate|| x |
+|updatedDate|date|| x |
+|registeredBy|associate|| x |
+|registeredDate|date|| x |
+|recordTypeText| *None* || x |
+|formSubmissionFolder| *None* || x |
+|associate/firstName|string|| x |
+|associate/lastName|string|| x |
+|associate/middleName|string|| x |
+|associate/fullName|string|| x |
+|associate/contactId|int||  |
+|associate/personId|int||  |
+|associate/mrMrs|string|| x |
+|associate/title|string|| x |
+|associate/associateDbId|associate|| x |
+|associate/contactName|string|| x |
+|associate/contactDepartment|string|| x |
+|associate/usergroup|userGroup|| x |
+|associate/usergroupId|int|| x |
+|associate/contactFullName|string|| x |
+|associate/contactCategory|listAny|| x |
+|associate/role|listAny|| x |
+|associate/assocName|associate|| x |
+|associate/assocTooltip|string||  |
+|associate/assocType|listAny|| x |
+|associate/ejUserId|int||  |
+|associate/simultaneousEjUser|bool||  |
+|associate/ejDisplayName|string|| x |
+|associate/ejStatus|int||  |
+|associate/credentialType| *None* || x |
+|associate/credentialDisplayValue| *None* || x |
+|associate/isActive|bool|| x |
+|associate/isActiveText|bool|| x |
+|associate/portraitThumbnail| *None* ||  |
+|associate/otherGroups|userGroup||  |
+|associate/userName|string|| x |
+|associate/personEmail|string|| x |
+|associate/locationAddress|string|| x |
+|associate/isLocation|bool|| x |
+|person/personId|int|| x |
+|person/firstName|string|| x |
+|person/lastName|string|| x |
+|person/middleName|string|| x |
+|person/fullName|string|| x |
+|person/contactId|int|| x |
+|person/hasInfoText|bool|| x |
+|person/hasInterests|bool|| x |
+|person/personHasInterests|bool|| x |
+|person/mrMrs|string|| x |
+|person/position|listAny|| x |
+|person/personNumber|string|| x |
+|person/title|string|| x |
+|person/personCountry|listAny|| x |
+|person/personCountryId|int|| x |
+|person/personNoMail|bool|| x |
+|person/rank|int|| x |
+|person/birthdate| *None* ||  |
+|person/associateType| *None* ||  |
+|person/useAsMailingAddress|bool|| x |
+|person/personSource|listAny|| x |
+|person/retired|bool|| x |
+|person/birthYear|int|| x |
+|person/birthMonth|int|| x |
+|person/birthDay|int|| x |
+|person/kanaFirstName|string|| x |
+|person/kanaLastName|string|| x |
+|person/personUpdatedBy|associate|| x |
+|person/personUpdatedByFullName|associate|| x |
+|person/personUpdatedDate|date|| x |
+|person/personRegisteredBy|associate|| x |
+|person/personRegisteredByFullName|associate|| x |
+|person/personRegisteredDate|date|| x |
+|person/portraitThumbnail| *None* ||  |
+|person/personActiveErpLinks|bool|| x |
+|person/personSourcedFrom|string|| x |
+|person/personLinkedinUrl|string|| x |
+|person/ticketPriority|listAny|| x |
+|person/supportLanguage|listAny|| x |
+|person/supportAssociate|associate|| x |
+|person/supportAssociateFullName|associate|| x |
+|person/personAssociateId|associate|| x |
+|person/personAssociateFullName|associate|| x |
+|person/personCategory|listAny|| x |
+|person/personCategoryGroup|listAny|| x |
+
+## Supported Columns (cont.)
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|person/personCategoryRank|int|| x |
+|person/personBusiness|listAny|| x |
+|person/leadStatus|listAny|| x |
+|person/leadstatusRank|int|| x |
+|person/personDeletedDate|datetime||  |
+|person/hasCompany|bool|| x |
+|person/isProjectMember|bool|| x |
+|person/isStakeholder|bool|| x |
+|person/updatedByWorkflow|listAny|| x |
+|person/whenUpdatedByWorkflow|datetime|| x |
+|person/createdByForm|listAny|| x |
+|person/phone/formattedNumber|string||  |
+|person/personDirectPhone/formattedNumber|string||  |
+|person/personDirectPhone/description|string|| x |
+|person/personMobilePhone/formattedNumber|string||  |
+|person/personMobilePhone/description|string|| x |
+|person/personPrivate/formattedNumber|string||  |
+|person/personPrivate/description|string|| x |
+|person/personPager/formattedNumber|string||  |
+|person/personPager/description|string|| x |
+|person/personDirectFax/formattedNumber|string||  |
+|person/personDirectFax/description|string|| x |
+|person/searchPhone/formattedNumber|string||  |
+|person/searchPhone/description|string|| x |
+|person/personInfo/textId|int|| x |
+|person/personInfo/infoText|positiveString|| x |
+|person/email/emailProtocol|string|| x |
+|person/email/emailAddress|string|| x |
+|person/email/emailDescription|string|| x |
+|person/email/emailId|int|| x |
+|person/email/emailLastSent|datetime|| x |
+|person/email/emailBounceCount|int|| x |
+|person/email/emailLastBounce|datetime|| x |
+|person/email/emailHasBounced|bool|| x |
+|person/personUrl/URLAddress|string|| x |
+|person/personUrl/URLDescription|string|| x |
+|person/personAddress/addressId|int|| x |
+|person/personAddress/line1|string|| x |
+|person/personAddress/line2|string|| x |
+|person/personAddress/line3|string|| x |
+|person/personAddress/county|string|| x |
+|person/personAddress/city|string|| x |
+|person/personAddress/zip|string|| x |
+|person/personAddress/state|string|| x |
+|person/personAddress/wgs84latitude|decimal|| x |
+|person/personAddress/wgs84longitude|decimal|| x |
+|person/personAddress/formattedAddress| *None* ||  |
+|person/personAddress/formattedMultiLineAddress| *None* ||  |
+|person/restrictionAddress/addressId|int|| x |
+|person/restrictionAddress/line1|string|| x |
+|person/restrictionAddress/line2|string|| x |
+|person/restrictionAddress/line3|string|| x |
+|person/restrictionAddress/county|string|| x |
+|person/restrictionAddress/city|string|| x |
+|person/restrictionAddress/zip|string|| x |
+|person/restrictionAddress/state|string|| x |
+|person/restrictionAddress/wgs84latitude|decimal|| x |
+|person/restrictionAddress/wgs84longitude|decimal|| x |
+|person/restrictionAddress/formattedAddress| *None* ||  |
+|person/restrictionAddress/formattedMultiLineAddress| *None* ||  |
+|person/personInterestIds|listInterest||  |
+|person/personUdef/SuperOffice:1|string|| x |
+|person/personUdef/SuperOffice:2|string|| x |
+|person/personUdef/SuperOffice:3|int|| x |
+|person/personUdef/SuperOffice:4|date|| x |
+|person/personUdef/SuperOffice:5|unlimitedDate|| x |
+|person/personUdef/SuperOffice:6|bool|| x |
+|person/personUdef/SuperOffice:7|listAny|| x |
+|person/personUdef/SuperOffice:8|decimal|| x |
+|person/personUdef/SuperOffice:9|string|| x |
+|person/personUdef/SuperOffice:10|string|| x |
+|person/personUdef/SuperOffice:11|string|| x |
+|person/personExtra/x\_person\_integer|int|| x |
+|person/personExtra/x\_person\_hidden\_integer|int|| x |
+|person/personExtra/x\_person\_float|decimal|| x |
+|person/personExtra/x\_person\_longtext|string|| x |
+|person/personExtra/x\_person\_date|date|| x |
+|person/personExtra/x\_person\_datetime|datetime|| x |
+|person/personExtra/x\_person\_time| *None* || x |
+|person/personExtra/x\_person\_boolean|bool|| x |
+|person/personExtra/x\_person\_timespan|timeSpan|| x |
+|person/personExtra/x\_person\_shorttext|string|| x |
+|person/personExtra/x\_person\_shorttext\_list|listAny|| x |
+|person/personExtra/x\_person\_user\_relation|associate|| x |
+|person/personExtra/x\_person\_category\_relation|listAny|| x |
+|person/personExtra/x\_person\_priority\_relation|listAny|| x |
+|person/personExtra/x\_person\_request\_relation|stringorPK|| x |
+|person/personExtra/x\_person\_appointment\_relation|stringorPK|| x |
+|person/personExtra/x\_person\_contact\_relation|stringorPK|| x |
+|person/personExtra/y\_rental/id|int|| x |
+|person/personExtra/y\_rental/x\_start|date|| x |
+|person/personExtra/y\_rental/x\_end|date|| x |
+|person/personExtra/y\_rental/x\_amount|int|| x |
+|person/personExtra/y\_rental/x\_contact|stringorPK|| x |
+|person/personExtra/y\_rental/y\_equipment/x\_name|string|| x |
+|person/personExtra/y\_car/id|int|| x |
+|person/personAssociate/firstName|string|| x |
+|person/personAssociate/lastName|string|| x |
+|person/personAssociate/middleName|string|| x |
+|person/personAssociate/fullName|string|| x |
+
+## Supported Columns (cont.)
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|person/personAssociate/contactId|int||  |
+|person/personAssociate/personId|int||  |
+|person/personAssociate/mrMrs|string|| x |
+|person/personAssociate/title|string|| x |
+|person/personAssociate/associateDbId|associate|| x |
+|person/personAssociate/contactName|string|| x |
+|person/personAssociate/contactDepartment|string|| x |
+|person/personAssociate/usergroup|userGroup|| x |
+|person/personAssociate/usergroupId|int|| x |
+|person/personAssociate/contactFullName|string|| x |
+|person/personAssociate/contactCategory|listAny|| x |
+|person/personAssociate/role|listAny|| x |
+|person/personAssociate/assocName|associate|| x |
+|person/personAssociate/assocTooltip|string||  |
+|person/personAssociate/assocType|listAny|| x |
+|person/personAssociate/ejUserId|int||  |
+|person/personAssociate/simultaneousEjUser|bool||  |
+|person/personAssociate/ejDisplayName|string|| x |
+|person/personAssociate/ejStatus|int||  |
+|person/personAssociate/credentialType| *None* || x |
+|person/personAssociate/credentialDisplayValue| *None* || x |
+|person/personAssociate/isActive|bool|| x |
+|person/personAssociate/isActiveText|bool|| x |
+|person/personAssociate/portraitThumbnail| *None* ||  |
+|person/personAssociate/otherGroups|userGroup||  |
+|person/personAssociate/userName|string|| x |
+|person/personAssociate/personEmail|string|| x |
+|person/personAssociate/locationAddress|string|| x |
+|person/personAssociate/isLocation|bool|| x |
+|person/correspondingAssociate/firstName|string|| x |
+|person/correspondingAssociate/lastName|string|| x |
+|person/correspondingAssociate/middleName|string|| x |
+|person/correspondingAssociate/fullName|string|| x |
+|person/correspondingAssociate/contactId|int||  |
+|person/correspondingAssociate/personId|int||  |
+|person/correspondingAssociate/mrMrs|string|| x |
+|person/correspondingAssociate/title|string|| x |
+|person/correspondingAssociate/associateDbId|associate|| x |
+|person/correspondingAssociate/contactName|string|| x |
+|person/correspondingAssociate/contactDepartment|string|| x |
+|person/correspondingAssociate/usergroup|userGroup|| x |
+|person/correspondingAssociate/usergroupId|int|| x |
+|person/correspondingAssociate/contactFullName|string|| x |
+|person/correspondingAssociate/contactCategory|listAny|| x |
+|person/correspondingAssociate/role|listAny|| x |
+|person/correspondingAssociate/assocName|associate|| x |
+|person/correspondingAssociate/assocTooltip|string||  |
+|person/correspondingAssociate/assocType|listAny|| x |
+|person/correspondingAssociate/ejUserId|int||  |
+|person/correspondingAssociate/simultaneousEjUser|bool||  |
+|person/correspondingAssociate/ejDisplayName|string|| x |
+|person/correspondingAssociate/ejStatus|int||  |
+|person/correspondingAssociate/credentialType| *None* || x |
+|person/correspondingAssociate/credentialDisplayValue| *None* || x |
+|person/correspondingAssociate/isActive|bool|| x |
+|person/correspondingAssociate/isActiveText|bool|| x |
+|person/correspondingAssociate/portraitThumbnail| *None* ||  |
+|person/correspondingAssociate/otherGroups|userGroup||  |
+|person/correspondingAssociate/userName|string|| x |
+|person/correspondingAssociate/personEmail|string|| x |
+|person/correspondingAssociate/locationAddress|string|| x |
+|person/correspondingAssociate/isLocation|bool|| x |
+|person/isMailingRecipient|bool|| x |
+|person/hasStoreConsent|bool||  |
+|person/withdrawnStoreConsent|bool||  |
+|person/hasEmarketingConsent|bool||  |
+|person/withdrawnEmarketingConsent|bool||  |
+|person/subscription|listAny|| x |
+|person/legalBaseStore|listAny|| x |
+|person/legalBaseEmarketing|listAny|| x |
+|person/consentSourceStore|listAny|| x |
+|person/consentSourceEmarketing|listAny|| x |
+|contact/contactId|int|| x |
+|contact/name|stringorPK|| x |
+|contact/department|string|| x |
+|contact/nameDepartment|string|| x |
+|contact/hasInfoText|bool|| x |
+|contact/hasInterests|bool|| x |
+|contact/associateId|associate|| x |
+|contact/category|listAny|| x |
+|contact/categoryGroup|listAny|| x |
+|contact/companyCategoryRank|int|| x |
+|contact/business|listAny|| x |
+|contact/country|listAny|| x |
+|contact/countryId|int|| x |
+|contact/number|string|| x |
+|contact/code|string|| x |
+|contact/orgnr|string|| x |
+|contact/stop|bool|| x |
+|contact/contactNoMail|bool|| x |
+|contact/updatedBy|associate|| x |
+|contact/updatedByFullName|associate|| x |
+|contact/updatedDate|date|| x |
+|contact/registeredBy|associate|| x |
+|contact/registeredByFullName|associate|| x |
+|contact/registeredDate|date|| x |
+|contact/contactSource|listAny|| x |
+|contact/contactDeleted|bool|| x |
+|contact/phone/formattedNumber|string||  |
+|contact/activeErpLinks|bool|| x |
+
+## Supported Columns (cont.)
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|contact/numEmployees|int|| x |
+|contact/yearFounded|int|| x |
+|contact/revenueYear|int|| x |
+|contact/revenueBasecurrency|decimal|| x |
+|contact/sharecapitalBasecurrency|decimal|| x |
+|contact/sourcedFrom|string|| x |
+|contact/linkedinUrl|string|| x |
+|contact/deletedDate|datetime||  |
+|contact/mainContact| *None* || x |
+|contact/forceCompany|bool||  |
+|contact/contactPhone/formattedNumber|string||  |
+|contact/contactPhone/description|string|| x |
+|contact/contactFax/formattedNumber|string||  |
+|contact/contactFax/description|string|| x |
+|contact/searchPhone/formattedNumber|string||  |
+|contact/searchPhone/description|string|| x |
+|contact/email/emailProtocol|string|| x |
+|contact/email/emailAddress|string|| x |
+|contact/email/emailDescription|string|| x |
+|contact/email/emailId|int|| x |
+|contact/email/emailLastSent|datetime|| x |
+|contact/email/emailBounceCount|int|| x |
+|contact/email/emailLastBounce|datetime|| x |
+|contact/email/emailHasBounced|bool|| x |
+|contact/postAddress/addressId|int|| x |
+|contact/postAddress/line1|string|| x |
+|contact/postAddress/line2|string|| x |
+|contact/postAddress/line3|string|| x |
+|contact/postAddress/county|string|| x |
+|contact/postAddress/city|string|| x |
+|contact/postAddress/zip|string|| x |
+|contact/postAddress/state|string|| x |
+|contact/postAddress/wgs84latitude|decimal|| x |
+|contact/postAddress/wgs84longitude|decimal|| x |
+|contact/postAddress/formattedAddress| *None* ||  |
+|contact/postAddress/formattedMultiLineAddress| *None* ||  |
+|contact/streetAddress/addressId|int|| x |
+|contact/streetAddress/line1|string|| x |
+|contact/streetAddress/line2|string|| x |
+|contact/streetAddress/line3|string|| x |
+|contact/streetAddress/county|string|| x |
+|contact/streetAddress/city|string|| x |
+|contact/streetAddress/zip|string|| x |
+|contact/streetAddress/state|string|| x |
+|contact/streetAddress/wgs84latitude|decimal|| x |
+|contact/streetAddress/wgs84longitude|decimal|| x |
+|contact/streetAddress/formattedAddress| *None* ||  |
+|contact/streetAddress/formattedMultiLineAddress| *None* ||  |
+|contact/restrictionAddress/addressId|int|| x |
+|contact/restrictionAddress/line1|string|| x |
+|contact/restrictionAddress/line2|string|| x |
+|contact/restrictionAddress/line3|string|| x |
+|contact/restrictionAddress/county|string|| x |
+|contact/restrictionAddress/city|string|| x |
+|contact/restrictionAddress/zip|string|| x |
+|contact/restrictionAddress/state|string|| x |
+|contact/restrictionAddress/wgs84latitude|decimal|| x |
+|contact/restrictionAddress/wgs84longitude|decimal|| x |
+|contact/restrictionAddress/formattedAddress| *None* ||  |
+|contact/restrictionAddress/formattedMultiLineAddress| *None* ||  |
+|contact/url/URLAddress|string|| x |
+|contact/url/URLDescription|string|| x |
+|contact/contactAssociate/firstName|string|| x |
+|contact/contactAssociate/lastName|string|| x |
+|contact/contactAssociate/middleName|string|| x |
+|contact/contactAssociate/fullName|string|| x |
+|contact/contactAssociate/contactId|int||  |
+|contact/contactAssociate/personId|int||  |
+|contact/contactAssociate/mrMrs|string|| x |
+|contact/contactAssociate/title|string|| x |
+|contact/contactAssociate/associateDbId|associate|| x |
+|contact/contactAssociate/contactName|string|| x |
+|contact/contactAssociate/contactDepartment|string|| x |
+|contact/contactAssociate/usergroup|userGroup|| x |
+|contact/contactAssociate/usergroupId|int|| x |
+|contact/contactAssociate/contactFullName|string|| x |
+|contact/contactAssociate/contactCategory|listAny|| x |
+|contact/contactAssociate/role|listAny|| x |
+|contact/contactAssociate/assocName|associate|| x |
+|contact/contactAssociate/assocTooltip|string||  |
+|contact/contactAssociate/assocType|listAny|| x |
+|contact/contactAssociate/ejUserId|int||  |
+|contact/contactAssociate/simultaneousEjUser|bool||  |
+|contact/contactAssociate/ejDisplayName|string|| x |
+|contact/contactAssociate/ejStatus|int||  |
+|contact/contactAssociate/credentialType| *None* || x |
+|contact/contactAssociate/credentialDisplayValue| *None* || x |
+|contact/contactAssociate/isActive|bool|| x |
+|contact/contactAssociate/isActiveText|bool|| x |
+|contact/contactAssociate/portraitThumbnail| *None* ||  |
+|contact/contactAssociate/otherGroups|userGroup||  |
+|contact/contactAssociate/userName|string|| x |
+|contact/contactAssociate/personEmail|string|| x |
+|contact/contactAssociate/locationAddress|string|| x |
+|contact/contactAssociate/isLocation|bool|| x |
+|contact/contactInterestIds|listInterest||  |
+|contact/contactUdef/SuperOffice:1|string|| x |
+|contact/contactUdef/SuperOffice:2|string|| x |
+|contact/contactUdef/SuperOffice:3|int|| x |
+|contact/contactUdef/SuperOffice:4|date|| x |
+
+## Supported Columns (cont.)
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|contact/contactUdef/SuperOffice:5|unlimitedDate|| x |
+|contact/contactUdef/SuperOffice:6|bool|| x |
+|contact/contactUdef/SuperOffice:7|listAny|| x |
+|contact/contactUdef/SuperOffice:8|decimal|| x |
+|contact/contactUdef/SuperOffice:9|string|| x |
+|contact/contactUdef/SuperOffice:10|string|| x |
+|contact/contactUdef/SuperOffice:11|string|| x |
+|contact/contactUdef/SuperOffice:12|listAny|| x |
+|contact/contactUdef/SuperOffice:13|listAny|| x |
+|contact/contactExtra/x\_contact\_integer|int|| x |
+|contact/contactExtra/x\_contact\_hidden\_integer|int|| x |
+|contact/contactExtra/x\_contact\_default\_integer|int|| x |
+|contact/contactExtra/x\_contact\_float|decimal|| x |
+|contact/contactExtra/x\_contact\_longtext|string|| x |
+|contact/contactExtra/x\_contact\_dropdown|listAny|| x |
+|contact/contactExtra/x\_contact\_date|date|| x |
+|contact/contactExtra/x\_contact\_datetime|datetime|| x |
+|contact/contactExtra/x\_contact\_time| *None* || x |
+|contact/contactExtra/x\_contact\_boolean|bool|| x |
+|contact/contactExtra/x\_contact\_timespan|timeSpan|| x |
+|contact/contactExtra/x\_contact\_shorttext|string|| x |
+|contact/contactExtra/x\_contact\_short\_dropdown|listAny|| x |
+|contact/contactExtra/x\_contact\_contact\_relation|stringorPK|| x |
+|contact/contactExtra/x\_contact\_request\_relation|stringorPK|| x |
+|contact/contactExtra/x\_contact\_contact|stringorPK|| x |
+|contact/contactExtra/y\_organization/x\_name|string|| x |
+|contact/NumberOfActivities|int||  |
+|contact/NumberOfActivitiesInPeriod|int||  |
+|contact/NumberOfNotCompletedActivities|int||  |
+|contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
+|contact/LastActivity|date||  |
+|contact/LastCompletedActivity|date||  |
+|contact/LastDoByActivity|date||  |
+|contact/NumberOfSales|int||  |
+|contact/NumberOfSalesInPeriod|int||  |
+|contact/NumberOfNotCompletedSales|int||  |
+|contact/NumberOfNotCompletedSalesInPeriod|int||  |
+|contact/LastSale|date||  |
+|contact/LastCompletedSale|date||  |
+|contact/LastDoBySale|date||  |
+|contact/NumberOfTickets|int||  |
+|contact/NumberOfTicketsInPeriod|int||  |
+|contact/NumberOfNotCompletedTickets|int||  |
+|contact/NumberOfNotCompletedTicketsInPeriod|int||  |
+|contact/LastTicket|date||  |
+|contact/LastCompletedTicket|date||  |
+|contact/LastDoByTicket|date||  |
+|contact/SaintStatus1|saintStatus||  |
+|contact/SaintStatus2|saintStatus||  |
+|contact/saintSaleStatus|listAny||  |
+|contact/saintAmountClass|listAny||  |
+|contact/saintActivityType|listAny||  |
+|contact/saintDirection|listAny||  |
+|contact/saintIntention|listAny||  |
+|contact/saintTicketStatus|listAny||  |
+|contact/saintTicketCategory|listAny||  |
+
+## Sample
+
+```http!
+GET /api/v1/archive/MarketingFormSubmissions?$select=associate/ejStatus,person/personId,person/personExtra/y_rental/x_start,contact/updatedByFullName,contact/registeredByFullName
+Authorization: Basic dGplMDpUamUw
+Accept: application/json; charset=utf-8
+Accept-Language: sv
+
+```
+
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

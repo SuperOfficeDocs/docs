@@ -1,0 +1,46 @@
+---
+title: MessageTemplates
+description: Archive of message templates - the s_message rows that no mailing uses. Sub-provider of
+keywords: MessageTemplates archive provider
+generated: true
+content_type: reference
+envir: onsite, online
+---
+
+## "MessageTemplates"
+
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.MessageTemplatesProvider">SuperOffice.CRM.ArchiveLists.MessageTemplatesProvider</see> inside NetServer's SODatabase assembly.
+
+Archive of message templates: the s_message rows that no mailing uses. Sub-provider of
+<see cref="T:SuperOffice.CRM.ArchiveLists.MessageTemplatesAndFoldersProvider" />.
+
+## Supported Entities
+| Name | Description |
+| ---- | ----- |
+|"messagetemplate"||
+
+## Supported Columns
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|getAllRows|bool||  |
+|getNoRows|bool||  |
+|messageTemplateName|string|| x |
+|messageTemplateThumbnail| *None* ||  |
+|messageFolderId|int|| x |
+|registeredByFullName|associate|| x |
+|updatedDate|date|| x |
+|type| *None* ||  |
+|sortName| *None* || x |
+
+## Sample
+
+```http!
+GET /api/v1/archive/MessageTemplates?$select=messageTemplateThumbnail,messageFolderId
+Authorization: Basic dGplMDpUamUw
+Accept: application/json; charset=utf-8
+Accept-Language: sv
+
+```
+
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

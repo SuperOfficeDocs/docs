@@ -9,18 +9,16 @@ envir: onsite, online
 
 ## "TicketDynamicSelection"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Archive.TicketSelectionDynamicProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.Archive.TicketSelectionDynamicProvider">SuperOffice.CRM.ArchiveLists.Archive.TicketSelectionDynamicProvider</see> inside NetServer's SODatabase assembly.
 
 Ticket selection archive using the selectionId as criterionmapping.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"ticket"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -48,6 +46,7 @@ Ticket selection archive using the selectionId as criterionmapping.
 |readByOwner|datetime|| x |
 |firstReadByOwner|datetime|| x |
 |firstReadByUser|datetime|| x |
+|updatedSinceRead| *None* ||  |
 |readByCustomer|datetime|| x |
 |status|listAny|| x |
 |origin|listAny|| x |
@@ -121,12 +120,11 @@ Ticket selection archive using the selectionId as criterionmapping.
 |ownedBy/personId|int||  |
 |ownedBy/mrMrs|string|| x |
 |ownedBy/title|string|| x |
-|ownedBy/associateDbId|associate|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ownedBy/associateDbId|associate|| x |
 |ownedBy/contactName|string|| x |
 |ownedBy/contactDepartment|string|| x |
 |ownedBy/usergroup|userGroup|| x |
@@ -226,12 +224,11 @@ Ticket selection archive using the selectionId as criterionmapping.
 |person/personDirectFax/description|string|| x |
 |person/searchPhone/formattedNumber|string||  |
 |person/searchPhone/description|string|| x |
-|person/personInfo/textId|int|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personInfo/textId|int|| x |
 |person/personInfo/infoText|positiveString|| x |
 |person/email/emailProtocol|string|| x |
 |person/email/emailAddress|string|| x |
@@ -331,12 +328,11 @@ Ticket selection archive using the selectionId as criterionmapping.
 |person/personAssociate/isActive|bool|| x |
 |person/personAssociate/isActiveText|bool|| x |
 |person/personAssociate/portraitThumbnail| *None* ||  |
-|person/personAssociate/otherGroups|userGroup||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personAssociate/otherGroups|userGroup||  |
 |person/personAssociate/userName|string|| x |
 |person/personAssociate/personEmail|string|| x |
 |person/personAssociate/locationAddress|string|| x |
@@ -436,12 +432,11 @@ Ticket selection archive using the selectionId as criterionmapping.
 |contact/email/emailBounceCount|int|| x |
 |contact/email/emailLastBounce|datetime|| x |
 |contact/email/emailHasBounced|bool|| x |
-|contact/postAddress/addressId|int|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/postAddress/addressId|int|| x |
 |contact/postAddress/line1|string|| x |
 |contact/postAddress/line2|string|| x |
 |contact/postAddress/line3|string|| x |
@@ -541,12 +536,11 @@ Ticket selection archive using the selectionId as criterionmapping.
 |contact/contactExtra/x\_contact\_short\_dropdown|listAny|| x |
 |contact/contactExtra/x\_contact\_contact\_relation|stringorPK|| x |
 |contact/contactExtra/x\_contact\_request\_relation|stringorPK|| x |
-|contact/contactExtra/x\_contact\_contact|stringorPK|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/contactExtra/x\_contact\_contact|stringorPK|| x |
 |contact/contactExtra/y\_organization/x\_name|string|| x |
 |contact/NumberOfActivities|int||  |
 |contact/NumberOfActivitiesInPeriod|int||  |
@@ -646,12 +640,11 @@ Ticket selection archive using the selectionId as criterionmapping.
 |sale/hasGuide|bool|| x |
 |sale/description|string||  |
 |sale/activeErpLinks|bool|| x |
-|sale/createdByWorkflow|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/createdByWorkflow|listAny|| x |
 |sale/amountInBaseCurrency| *None* || x |
 |sale/amountWeightedInBaseCurrency| *None* || x |
 |sale/daysInStage|int|| x |
@@ -751,12 +744,11 @@ Ticket selection archive using the selectionId as criterionmapping.
 |project/projectAssociate/contactName|string|| x |
 |project/projectAssociate/contactDepartment|string|| x |
 |project/projectAssociate/usergroup|userGroup|| x |
-|project/projectAssociate/usergroupId|int|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|project/projectAssociate/usergroupId|int|| x |
 |project/projectAssociate/contactFullName|string|| x |
 |project/projectAssociate/contactCategory|listAny|| x |
 |project/projectAssociate/role|listAny|| x |
@@ -815,11 +807,12 @@ Ticket selection archive using the selectionId as criterionmapping.
 ## Sample
 
 ```http!
-GET /api/v1/archive/TicketDynamicSelection?$select=createdBy/portraitThumbnail,person/personExtra/x_person_shorttext,person/personAssociate/personEmail,person/consentSourceEmarketing,contact/postAddress/county
+GET /api/v1/archive/TicketDynamicSelection?$select=getNoRows,createdBy,person/personUrl/URLDescription,contact/category,contact/number
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

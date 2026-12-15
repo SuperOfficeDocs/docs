@@ -1,6 +1,6 @@
 ---
 title: MailingsDynamicSelectionV2
-description: Mailings selection archive with OR-able selection groups. Each group is represented with the MailingsSelectionDynamicProviderSingleCriteriaGroup.
+description: Mailings selection archive with OR-able selection groups. Each group is represented with the <see cref="T -SuperOffice.CRM.ArchiveLists.Archive.MailingsSelectionDynamicProviderSingleCriteriaGroup" />.
 keywords: MailingsDynamicSelectionV2 archive provider
 generated: true
 content_type: reference
@@ -9,18 +9,16 @@ envir: onsite, online
 
 ## "MailingsDynamicSelectionV2"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Archive.MailingsSelectionDynamicProviderV2 inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.Archive.MailingsSelectionDynamicProviderV2">SuperOffice.CRM.ArchiveLists.Archive.MailingsSelectionDynamicProviderV2</see> inside NetServer's SODatabase assembly.
 
-Mailings selection archive with OR-able selection groups. Each group is represented with the [MailingsSelectionDynamicProviderSingleCriteriaGroup](./mailingsdynamicselectionsinglecriteriagroup).
+Mailings selection archive with OR-able selection groups. Each group is represented with the <see cref="T:SuperOffice.CRM.ArchiveLists.Archive.MailingsSelectionDynamicProviderSingleCriteriaGroup" />.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"mailings"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |selectionId|int||  |
@@ -124,7 +122,6 @@ Mailings selection archive with OR-able selection groups. Each group is represen
 |mailingAddr/contact/postAddress/line2|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/contact/postAddress/line3|string|| x |
@@ -229,7 +226,6 @@ Mailings selection archive with OR-able selection groups. Each group is represen
 |mailingAddr/contact/NumberOfActivities|int||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/contact/NumberOfActivitiesInPeriod|int||  |
@@ -334,7 +330,6 @@ Mailings selection archive with OR-able selection groups. Each group is represen
 |mailingAddr/person/personInfo/infoText|positiveString|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/person/email/emailProtocol|string|| x |
@@ -439,7 +434,6 @@ Mailings selection archive with OR-able selection groups. Each group is represen
 |mailingAddr/person/personAssociate/userName|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/person/personAssociate/personEmail|string|| x |
@@ -544,7 +538,6 @@ Mailings selection archive with OR-able selection groups. Each group is represen
 |emailFlow/updatedDate|date|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |emailFlow/registeredBy|associate|| x |
@@ -649,7 +642,6 @@ Mailings selection archive with OR-able selection groups. Each group is represen
 |project/projectAssociate/credentialDisplayValue| *None* || x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |project/projectAssociate/isActive|bool|| x |
@@ -699,11 +691,12 @@ Mailings selection archive with OR-able selection groups. Each group is represen
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailingsDynamicSelectionV2?$select=registeredDate,mailingAddr/person/restrictionAddress/state,associate/isLocation,emailFlow/workflowAssociate/middleName,project/NumberOfActivitiesInPeriod
+GET /api/v1/archive/MailingsDynamicSelectionV2?$select=mailingSentTo,date,mailingAddr/contact/NumberOfTicketsInPeriod,mailingAddr/person/personUdef/SuperOffice:3,mailingAddr/person/personUdef/SuperOffice:7
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

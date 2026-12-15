@@ -1,6 +1,6 @@
 ---
 title: ticketfavourites
-description:
+description: 
 keywords: ticketfavourites archive provider
 generated: true
 content_type: reference
@@ -9,16 +9,14 @@ envir: onsite, online
 
 ## "ticketfavourites"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.TicketFavouritesProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.TicketFavouritesProvider">SuperOffice.CRM.ArchiveLists.TicketFavouritesProvider</see> inside NetServer's SODatabase assembly.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"ticket"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -44,6 +42,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Tick
 |readByOwner|datetime|| x |
 |firstReadByOwner|datetime|| x |
 |firstReadByUser|datetime|| x |
+|updatedSinceRead| *None* ||  |
 |readByCustomer|datetime|| x |
 |status|listAny|| x |
 |origin|listAny|| x |
@@ -119,12 +118,11 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Tick
 |ownedBy/fullName|string|| x |
 |ownedBy/contactId|int||  |
 |ownedBy/personId|int||  |
-|ownedBy/mrMrs|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ownedBy/mrMrs|string|| x |
 |ownedBy/title|string|| x |
 |ownedBy/associateDbId|associate|| x |
 |ownedBy/contactName|string|| x |
@@ -177,11 +175,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Tick
 ## Sample
 
 ```http!
-GET /api/v1/archive/ticketfavourites?$select=createdBy/contactName,content,createdBy/contactCategory
+GET /api/v1/archive/ticketfavourites?$select=timeSpentExternally,createdBy,createdBy
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

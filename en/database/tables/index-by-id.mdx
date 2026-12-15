@@ -6,10 +6,9 @@ index: false
 hidden: true
 content_type: reference
 envir: online
-mode: "wide"
 ---
 
-## Database tables by [name](./index) | **number**
+## Database tables by [name](./index) | **number** 
 
 <Note>
   Table numbers could be different between databases - depends on whether there are custom 3rd party tables. You must reference the sequence table column `TableNumber` to be certain.
@@ -552,10 +551,13 @@ mode: "wide"
 |552| [AutomatedCategoryUpdate](./automatedcategoryupdate) |Info on how to autoupdate category when changing sale or leadstatus on person|
 |553| [available\_fonts](./available-fonts) |This table contains all fonts selected to be available for external usage|
 |554| [authentication\_session](./authentication-session) |One row per authenticated user session: owner, random session id, last activity, the encrypted OIDC tokens received during login, and the expiry of the time-bound NetServer secret (login.ns_secret). Rows are touched at most every five minutes and removed when older than one hour|
-|555| [ticket\_type](./ticket-type) |A ticket (request) type|
-|556| [ticket\_type\_priority](./ticket-type-priority) |Link table defining what Priorities are relevant to a particular Ticket type|
-|557| [ticket\_type\_status](./ticket-type-status) |Link table defining what Statuses are relevant to a particular Ticket type|
-|558| [ticket\_relation\_def](./ticket-relation-def) |Ticket relation definition|
-|559| [ticket\_rel\_def\_ticket\_type](./ticket-rel-def-ticket-type) |Link table defining what Ticket types are involved in this relation. Will have M:N rows for a single relation definition|
-|560| [ticket\_relation](./ticket-relation) |A relation between 2 tickets|
-|561| [ticket\_status\_postpone](./ticket-status-postpone) |Postpone options agents can choose when setting a ticket to this Postponed status. A status without rows offers the standard options|
+|555| [temporary\_tables](./temporary-tables) |Registry of temp tables created by mass operations; a row exists from before the physical table is created until after it is dropped|
+|556| [ticket\_type](./ticket-type) |A ticket (request) type|
+|557| [ticket\_type\_priority](./ticket-type-priority) |Link table defining what Priorities are relevant to a particular Ticket type|
+|558| [ticket\_type\_status](./ticket-type-status) |Link table defining what Statuses are relevant to a particular Ticket type|
+|559| [ticket\_relation\_def](./ticket-relation-def) |Ticket relation definition|
+|560| [ticket\_rel\_def\_ticket\_type](./ticket-rel-def-ticket-type) |Link table defining what Ticket types are involved in this relation. Will have M:N rows for a single relation definition|
+|561| [ticket\_relation](./ticket-relation) |A relation between 2 tickets|
+|562| [ticket\_status\_postpone](./ticket-status-postpone) |Postpone options agents can choose when setting a ticket to this Postponed status. A status without rows offers the standard options|
+|563| [ticket\_user\_activity](./ticket-user-activity) |A user&apos;s last activity of each type on a ticket; one row per user per ticket per activity type|
+

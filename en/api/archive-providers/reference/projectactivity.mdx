@@ -9,12 +9,11 @@ envir: onsite, online
 
 ## "ProjectActivity"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.ProjectActivityArchiveProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.ProjectActivityArchiveProvider">SuperOffice.CRM.ArchiveLists.ProjectActivityArchiveProvider</see> inside NetServer's SODatabase assembly.
 
 Activity archive provider for the Project card
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"mailing"||
@@ -22,7 +21,6 @@ Activity archive provider for the Project card
 |"appointment"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -126,7 +124,6 @@ Activity archive provider for the Project card
 |contact/postAddress/county|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |contact/postAddress/city|string|| x |
@@ -231,7 +228,6 @@ Activity archive provider for the Project card
 |contact/NumberOfNotCompletedActivities|int||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
@@ -336,7 +332,6 @@ Activity archive provider for the Project card
 |person/email/emailAddress|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |person/email/emailDescription|string|| x |
@@ -441,7 +436,6 @@ Activity archive provider for the Project card
 |person/personAssociate/locationAddress|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |person/personAssociate/isLocation|bool|| x |
@@ -546,7 +540,6 @@ Activity archive provider for the Project card
 |emailFlow/registeredDate|date|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |emailFlow/workflowAssociate/firstName|string|| x |
@@ -651,7 +644,6 @@ Activity archive provider for the Project card
 |project/projectAssociate/isActiveText|bool|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |project/projectAssociate/portraitThumbnail| *None* ||  |
@@ -756,7 +748,6 @@ Activity archive provider for the Project card
 |sale/competitor|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |sale/heading|stringorPK|| x |
@@ -861,7 +852,6 @@ Activity archive provider for the Project card
 |suggestedAppointmentId|int|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |completedDate|date|| x |
@@ -897,11 +887,12 @@ Activity archive provider for the Project card
 ## Sample
 
 ```http!
-GET /api/v1/archive/ProjectActivity?$select=mailingId,personId,person/personInterestIds,associate/fullName,associate/portraitThumbnail
+GET /api/v1/archive/ProjectActivity?$select=person/rank,person/personAssociateId,person/restrictionAddress/formattedAddress,person/personUdef/SuperOffice:8,person/correspondingAssociate/personEmail
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

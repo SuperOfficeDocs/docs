@@ -9,18 +9,16 @@ envir: onsite, online
 
 ## "SubPersonContactDynamicSelectionSingleCriteriaGroup"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Archive.SubPersonContactSelectionDynamicProviderSingleCriteriaGroup inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.Archive.SubPersonContactSelectionDynamicProviderSingleCriteriaGroup">SuperOffice.CRM.ArchiveLists.Archive.SubPersonContactSelectionDynamicProviderSingleCriteriaGroup</see> inside NetServer's SODatabase assembly.
 
 Person + Contact selection archive using the selectionId as criterionmapping.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"person"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -124,7 +122,6 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |updatedDate|date|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |registeredBy|associate|| x |
@@ -229,7 +226,6 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |personSourceRelation/kanaFirstName|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personSourceRelation/kanaLastName|string|| x |
@@ -334,7 +330,6 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |personAssociate/fullName|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personAssociate/contactId|int||  |
@@ -439,7 +434,6 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |restrictionAddress/formattedMultiLineAddress| *None* ||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |url/URLAddress|string|| x |
@@ -544,7 +538,6 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |workflowInstance/updatedBy|associate|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |workflowInstance/updatedDate|date|| x |
@@ -630,6 +623,7 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |request/readByOwner|datetime|| x |
 |request/firstReadByOwner|datetime|| x |
 |request/firstReadByUser|datetime|| x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer|datetime|| x |
 |request/status|listAny|| x |
 |request/origin|listAny|| x |
@@ -646,12 +640,11 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |request/timeSpentInternally|timeSpan|| x |
 |request/timeSpent|timeSpan|| x |
 |request/timeToReply|timeSpan|| x |
-|request/timeToClose|timeSpan|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/timeToClose|timeSpan|| x |
 |request/realTimeToReply|timeSpan|| x |
 |request/realTimeToClose|timeSpan|| x |
 |request/repliedAt|datetime|| x |
@@ -751,12 +744,11 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |request/extra/x\_ticket\_shorttext\_list|listAny|| x |
 |request/extra/x\_ticket\_timestamp|datetime|| x |
 |request/extra/x\_ticket\_project\_relation|stringorPK|| x |
-|request/extra/x\_ticket\_faq|stringorPK|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/extra/x\_ticket\_faq|stringorPK|| x |
 |request/extra/x\_ticket\_category\_relation|listAny|| x |
 |request/extra/y\_equipment/x\_name|string|| x |
 |request/extra/y\_car/id|int|| x |
@@ -856,12 +848,11 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |projectMembers/LastDoBySale|date||  |
 |projectMembers/SaintStatus3|saintStatus||  |
 |projectMembers/saintSaleStatus|listAny||  |
-|projectMembers/saintAmountClass|listAny||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/saintAmountClass|listAny||  |
 |projectMembers/saintActivityType|listAny||  |
 |projectMembers/saintDirection|listAny||  |
 |projectMembers/saintIntention|listAny||  |
@@ -961,12 +952,11 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |personAppointment/associate/personEmail|string|| x |
 |personAppointment/associate/locationAddress|string|| x |
 |personAppointment/associate/isLocation|bool|| x |
-|personAppointment/appointment/text|positiveString|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/appointment/text|positiveString|| x |
 |personAppointment/appointment/description|positiveString|| x |
 |personAppointment/appointment/title|positiveString|| x |
 |personAppointment/appointment/titleHtml| *None* || x |
@@ -1066,12 +1056,11 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |sale/associate/credentialType| *None* || x |
 |sale/associate/credentialDisplayValue| *None* || x |
 |sale/associate/isActive|bool|| x |
-|sale/associate/isActiveText|bool|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/associate/isActiveText|bool|| x |
 |sale/associate/portraitThumbnail| *None* ||  |
 |sale/associate/otherGroups|userGroup||  |
 |sale/associate/userName|string|| x |
@@ -1171,12 +1160,11 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |sale/quote/version/alternative/quoteline/registeredBy|associate|| x |
 |sale/quote/version/alternative/quoteline/registeredByFullName|associate|| x |
 |sale/quote/version/alternative/quoteline/registeredDate|date|| x |
-|sale/quote/version/alternative/quoteline/productCategoryKey|listExternal|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/quote/version/alternative/quoteline/productCategoryKey|listExternal|| x |
 |sale/quote/version/alternative/quoteline/productFamilyKey|listExternal|| x |
 |sale/quote/version/alternative/quoteline/productTypeKey|listExternal|| x |
 |sale/quote/version/alternative/quoteline/status|listAny|| x |
@@ -1184,15 +1172,125 @@ Person + Contact selection archive using the selectionId as criterionmapping.
 |sale/quote/version/alternative/quoteline/vatAmount|decimal|| x |
 |sale/quote/version/alternative/quoteline/totalPriceIncVAT|decimal|| x |
 |sale/quote/version/alternative/quoteline/totalPriceWithAlternativeDiscount|decimal|| x |
+|personSale/completed|bool|| x |
+|personSale/icon|listAny|| x |
+|personSale/date|date|| x |
+|personSale/time| *None* ||  |
+|personSale/type|listAny|| x |
+|personSale/recordType|string|| x |
+|personSale/text|positiveString|| x |
+|personSale/associateId|associate|| x |
+|personSale/contactId|listAny|| x |
+|personSale/personId|listAny|| x |
+|personSale/projectId|listAny|| x |
+|personSale/saleId|int|| x |
+|personSale/userGroup|userGroup|| x |
+|personSale/who| *None* ||  |
+|personSale/updatedBy|associate|| x |
+|personSale/updatedByFullName|associate|| x |
+|personSale/updatedDate|date|| x |
+|personSale/registeredBy|associate|| x |
+|personSale/registeredByFullName|associate|| x |
+|personSale/registeredDate|date|| x |
+|personSale/currencyId|int|| x |
+|personSale/currency|listAny|| x |
+|personSale/credited|listAny|| x |
+|personSale/lossReason|listAny|| x |
+|personSale/source|listAny|| x |
+|personSale/competitor|listAny|| x |
+|personSale/heading|stringorPK|| x |
+|personSale/amount|decimal|| x |
+|personSale/amountWeighted|decimal|| x |
+|personSale/earning|decimal|| x |
+|personSale/earningPercent|decimal|| x |
+|personSale/probPercent|int|| x |
+|personSale/originalStage|listAny|| x |
+|personSale/stage|listAny|| x |
+|personSale/stageName| *None* || x |
+|personSale/saleStatus|listAny|| x |
+|personSale/stageRank| *None* || x |
+|personSale/saleType|listAny|| x |
+|personSale/saleTypeId| *None* || x |
+|personSale/stageId| *None* || x |
+|personSale/nextDueDate|date|| x |
+|personSale/reopenDate|date|| x |
+|personSale/stalledComment|listAny|| x |
+|personSale/saleTypeCategory|listAny|| x |
+|personSale/soldReason|listAny|| x |
+|personSale/saleNumber|string|| x |
+|personSale/hasStakeholders|bool|| x |
+|personSale/stakeholdersEnabled|bool|| x |
+|personSale/hasQuote|bool|| x |
+|personSale/hasGuide|bool|| x |
+|personSale/description|string||  |
+|personSale/activeErpLinks|bool|| x |
+|personSale/createdByWorkflow|listAny|| x |
+|personSale/amountInBaseCurrency| *None* || x |
+|personSale/amountWeightedInBaseCurrency| *None* || x |
+|personSale/daysInStage|int|| x |
+|personSale/saleCycle|int|| x |
+|personSale/visibleFor|listAny||  |
+|personSale/sale/textId|int|| x |
+|personSale/sale/description|positiveString|| x |
+|personSale/salePublish/isPublished|bool|| x |
+|personSale/salePublish/publishedFrom|date|| x |
+|personSale/salePublish/publishedTo|date|| x |
+|personSale/salePublish/publishedBy| *None* ||  |
+|personSale/associate/firstName|string|| x |
+|personSale/associate/lastName|string|| x |
+|personSale/associate/middleName|string|| x |
+|personSale/associate/fullName|string|| x |
+|personSale/associate/contactId|int||  |
+|personSale/associate/personId|int||  |
+|personSale/associate/mrMrs|string|| x |
+|personSale/associate/title|string|| x |
+|personSale/associate/associateDbId|associate|| x |
+|personSale/associate/contactName|string|| x |
+|personSale/associate/contactDepartment|string|| x |
+|personSale/associate/usergroup|userGroup|| x |
+|personSale/associate/usergroupId|int|| x |
+|personSale/associate/contactFullName|string|| x |
+|personSale/associate/contactCategory|listAny|| x |
+|personSale/associate/role|listAny|| x |
+|personSale/associate/assocName|associate|| x |
+|personSale/associate/assocTooltip|string||  |
+|personSale/associate/assocType|listAny|| x |
+|personSale/associate/ejUserId|int||  |
+|personSale/associate/simultaneousEjUser|bool||  |
+|personSale/associate/ejDisplayName|string|| x |
+|personSale/associate/ejStatus|int||  |
+|personSale/associate/credentialType| *None* || x |
+|personSale/associate/credentialDisplayValue| *None* || x |
+|personSale/associate/isActive|bool|| x |
+|personSale/associate/isActiveText|bool|| x |
+|personSale/associate/portraitThumbnail| *None* ||  |
+
+## Supported Columns (cont.)
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|personSale/associate/otherGroups|userGroup||  |
+|personSale/associate/userName|string|| x |
+|personSale/associate/personEmail|string|| x |
+|personSale/associate/locationAddress|string|| x |
+|personSale/associate/isLocation|bool|| x |
+|personSale/saleUdef/SuperOffice:1|string|| x |
+|personSale/saleUdef/SuperOffice:2|string|| x |
+|personSale/saleUdef/SuperOffice:3|int|| x |
+|personSale/saleUdef/SuperOffice:4|date|| x |
+|personSale/saleUdef/SuperOffice:5|unlimitedDate|| x |
+|personSale/saleUdef/SuperOffice:6|bool|| x |
+|personSale/saleUdef/SuperOffice:7|listAny|| x |
+|personSale/saleUdef/SuperOffice:8|decimal|| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/SubPersonContactDynamicSelectionSingleCriteriaGroup?$select=personTargetRelation/leadstatusRank,personTargetRelation/who,workflowInstance/emailFlow/workflowName,consentSourceEmarketing,request/ownedBy/portraitThumbnail
+GET /api/v1/archive/SubPersonContactDynamicSelectionSingleCriteriaGroup?$select=leadStatus,personSourceRelation/mrMrs,personSourceRelation/supportAssociate,chatSession/queueLength,projectMembers/projectAssociate/portraitThumbnail
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

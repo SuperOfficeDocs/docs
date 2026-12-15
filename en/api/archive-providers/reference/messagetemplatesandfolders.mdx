@@ -1,0 +1,53 @@
+---
+title: MessageTemplatesAndFolders
+description: Combined archive of message templates and their folders, behind the Message templates page.
+keywords: MessageTemplatesAndFolders archive provider
+generated: true
+content_type: reference
+envir: onsite, online
+---
+
+## "MessageTemplatesAndFolders"
+
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.MessageTemplatesAndFoldersProvider">SuperOffice.CRM.ArchiveLists.MessageTemplatesAndFoldersProvider</see> inside NetServer's SODatabase assembly.
+
+Combined archive of message templates and their folders, behind the Message templates page.
+
+Unified row schema: see <see cref="T:SuperOffice.CRM.ArchiveLists.ItemsAndFoldersProviderBase" />, with
+- messageFolderId          — the folder the row is in (s_message.folder_id, or the folder's parent_id)
+- name                     — the template's description, or the folder's name
+- messageTemplateThumbnail — preview image, or the folder icon hint
+
+## Supported Entities
+| Name | Description |
+| ---- | ----- |
+|"messagetemplatefolder"||
+|"messagetemplate"||
+
+## Supported Columns
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|getAllRows|bool||  |
+|getNoRows|bool||  |
+|folderId| *None* ||  |
+|messageFolderId|int|| x |
+|name|string|| x |
+|registeredByFullName| *None* || x |
+|updatedDate| *None* || x |
+|messageTemplateThumbnail| *None* ||  |
+|sortGroup| *None* ||  |
+|sortName| *None* || x |
+|type| *None* ||  |
+
+## Sample
+
+```http!
+GET /api/v1/archive/MessageTemplatesAndFolders?$select=messageFolderId,registeredByFullName
+Authorization: Basic dGplMDpUamUw
+Accept: application/json; charset=utf-8
+Accept-Language: sv
+
+```
+
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

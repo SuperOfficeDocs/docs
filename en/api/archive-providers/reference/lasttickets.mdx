@@ -1,6 +1,6 @@
 ---
 title: LastTickets
-description:
+description: 
 keywords: LastTickets archive provider
 generated: true
 content_type: reference
@@ -9,17 +9,15 @@ envir: onsite, online
 
 ## "LastTickets"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.LastTicketsProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.LastTicketsProvider">SuperOffice.CRM.ArchiveLists.LastTicketsProvider</see> inside NetServer's SODatabase assembly.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"ticket"||
 |"ticketdisplayclosed"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -45,6 +43,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 |readByOwner|datetime|| x |
 |firstReadByOwner|datetime|| x |
 |firstReadByUser|datetime|| x |
+|updatedSinceRead| *None* ||  |
 |readByCustomer|datetime|| x |
 |status|listAny|| x |
 |origin|listAny|| x |
@@ -120,12 +119,11 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 |ownedBy/title|string|| x |
 |ownedBy/associateDbId|associate|| x |
 |ownedBy/contactName|string|| x |
-|ownedBy/contactDepartment|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ownedBy/contactDepartment|string|| x |
 |ownedBy/usergroup|userGroup|| x |
 |ownedBy/usergroupId|int|| x |
 |ownedBy/contactFullName|string|| x |
@@ -225,12 +223,11 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 |person/searchPhone/description|string|| x |
 |person/personInfo/textId|int|| x |
 |person/personInfo/infoText|positiveString|| x |
-|person/email/emailProtocol|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/email/emailProtocol|string|| x |
 |person/email/emailAddress|string|| x |
 |person/email/emailDescription|string|| x |
 |person/email/emailId|int|| x |
@@ -330,12 +327,11 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 |person/personAssociate/portraitThumbnail| *None* ||  |
 |person/personAssociate/otherGroups|userGroup||  |
 |person/personAssociate/userName|string|| x |
-|person/personAssociate/personEmail|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personAssociate/personEmail|string|| x |
 |person/personAssociate/locationAddress|string|| x |
 |person/personAssociate/isLocation|bool|| x |
 |person/correspondingAssociate/firstName|string|| x |
@@ -435,12 +431,11 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 |contact/email/emailHasBounced|bool|| x |
 |contact/postAddress/addressId|int|| x |
 |contact/postAddress/line1|string|| x |
-|contact/postAddress/line2|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/postAddress/line2|string|| x |
 |contact/postAddress/line3|string|| x |
 |contact/postAddress/county|string|| x |
 |contact/postAddress/city|string|| x |
@@ -540,12 +535,11 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 |contact/contactExtra/x\_contact\_request\_relation|stringorPK|| x |
 |contact/contactExtra/x\_contact\_contact|stringorPK|| x |
 |contact/contactExtra/y\_organization/x\_name|string|| x |
-|contact/NumberOfActivities|int||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/NumberOfActivities|int||  |
 |contact/NumberOfActivitiesInPeriod|int||  |
 |contact/NumberOfNotCompletedActivities|int||  |
 |contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
@@ -645,12 +639,11 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 |sale/activeErpLinks|bool|| x |
 |sale/createdByWorkflow|listAny|| x |
 |sale/amountInBaseCurrency| *None* || x |
-|sale/amountWeightedInBaseCurrency| *None* || x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/amountWeightedInBaseCurrency| *None* || x |
 |sale/daysInStage|int|| x |
 |sale/saleCycle|int|| x |
 |sale/visibleFor|listAny||  |
@@ -750,12 +743,11 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 |project/projectAssociate/usergroup|userGroup|| x |
 |project/projectAssociate/usergroupId|int|| x |
 |project/projectAssociate/contactFullName|string|| x |
-|project/projectAssociate/contactCategory|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|project/projectAssociate/contactCategory|listAny|| x |
 |project/projectAssociate/role|listAny|| x |
 |project/projectAssociate/assocName|associate|| x |
 |project/projectAssociate/assocTooltip|string||  |
@@ -812,11 +804,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Last
 ## Sample
 
 ```http!
-GET /api/v1/archive/LastTickets?$select=ownedBy/credentialType,ownedBy/portraitThumbnail,person/retired,person/personAddress/line3,contact/postAddress/state
+GET /api/v1/archive/LastTickets?$select=updatedSinceRead,ownedBy/personId,person/leadStatus,person/restrictionAddress/wgs84latitude,sale/salePublish/publishedBy
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

@@ -9,22 +9,22 @@ envir: onsite, online
 
 ## "NewsFeedItem"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.NewsFeedItemProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.NewsFeedItemProvider">SuperOffice.CRM.ArchiveLists.NewsFeedItemProvider</see> inside NetServer's SODatabase assembly.
 
 Archive provider for the user's list of newsfeed items. Handled and expired items are filtered out of the list.
 
+
 Name: "NewsFeedItem"
+
 
 Entity name: "newsfeeditem"
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"newsfeeditem"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -48,6 +48,7 @@ Entity name: "newsfeeditem"
 |location|string|| x |
 |ratingPercent|int|| x |
 |ratingOf5| *None* || x |
+|agentOwner|associate|| x |
 |updatedBy|associate|| x |
 |updatedDate|date|| x |
 |registeredBy|associate|| x |
@@ -125,12 +126,11 @@ Entity name: "newsfeeditem"
 |contact/url/URLDescription|string|| x |
 |person/personId|int|| x |
 |person/firstName|string|| x |
-|person/lastName|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/lastName|string|| x |
 |person/middleName|string|| x |
 |person/fullName|string|| x |
 |person/contactId|int|| x |
@@ -230,12 +230,11 @@ Entity name: "newsfeeditem"
 |project/text|string|| x |
 |project/description|string|| x |
 |project/updatedBy|associate|| x |
-|project/updatedByFullName|associate|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|project/updatedByFullName|associate|| x |
 |project/updatedDate|date|| x |
 |project/registeredBy|associate|| x |
 |project/registeredByFullName|associate|| x |
@@ -317,11 +316,12 @@ Entity name: "newsfeeditem"
 ## Sample
 
 ```http!
-GET /api/v1/archive/NewsFeedItem?$select=person/personUpdatedBy,sale/visibleFor,contact/streetAddress/formattedAddress
+GET /api/v1/archive/NewsFeedItem?$select=location,contact/streetAddress/line2,person/leadstatusRank,project/completed
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

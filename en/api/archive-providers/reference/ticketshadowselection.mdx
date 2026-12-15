@@ -9,18 +9,16 @@ envir: onsite, online
 
 ## "TicketShadowSelection"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Archive.TicketShadowSelectionProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.Archive.TicketShadowSelectionProvider">SuperOffice.CRM.ArchiveLists.Archive.TicketShadowSelectionProvider</see> inside NetServer's SODatabase assembly.
 
 Shadow contact provider for the ticket provider.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"ticket"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -46,6 +44,7 @@ Shadow contact provider for the ticket provider.
 |readByOwner|datetime|| x |
 |firstReadByOwner|datetime|| x |
 |firstReadByUser|datetime|| x |
+|updatedSinceRead| *None* ||  |
 |readByCustomer|datetime|| x |
 |status|listAny|| x |
 |origin|listAny|| x |
@@ -121,12 +120,11 @@ Shadow contact provider for the ticket provider.
 |ownedBy/title|string|| x |
 |ownedBy/associateDbId|associate|| x |
 |ownedBy/contactName|string|| x |
-|ownedBy/contactDepartment|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ownedBy/contactDepartment|string|| x |
 |ownedBy/usergroup|userGroup|| x |
 |ownedBy/usergroupId|int|| x |
 |ownedBy/contactFullName|string|| x |
@@ -226,12 +224,11 @@ Shadow contact provider for the ticket provider.
 |person/searchPhone/description|string|| x |
 |person/personInfo/textId|int|| x |
 |person/personInfo/infoText|positiveString|| x |
-|person/email/emailProtocol|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/email/emailProtocol|string|| x |
 |person/email/emailAddress|string|| x |
 |person/email/emailDescription|string|| x |
 |person/email/emailId|int|| x |
@@ -331,12 +328,11 @@ Shadow contact provider for the ticket provider.
 |person/personAssociate/portraitThumbnail| *None* ||  |
 |person/personAssociate/otherGroups|userGroup||  |
 |person/personAssociate/userName|string|| x |
-|person/personAssociate/personEmail|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personAssociate/personEmail|string|| x |
 |person/personAssociate/locationAddress|string|| x |
 |person/personAssociate/isLocation|bool|| x |
 |person/correspondingAssociate/firstName|string|| x |
@@ -436,12 +432,11 @@ Shadow contact provider for the ticket provider.
 |contact/email/emailHasBounced|bool|| x |
 |contact/postAddress/addressId|int|| x |
 |contact/postAddress/line1|string|| x |
-|contact/postAddress/line2|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/postAddress/line2|string|| x |
 |contact/postAddress/line3|string|| x |
 |contact/postAddress/county|string|| x |
 |contact/postAddress/city|string|| x |
@@ -541,12 +536,11 @@ Shadow contact provider for the ticket provider.
 |contact/contactExtra/x\_contact\_request\_relation|stringorPK|| x |
 |contact/contactExtra/x\_contact\_contact|stringorPK|| x |
 |contact/contactExtra/y\_organization/x\_name|string|| x |
-|contact/NumberOfActivities|int||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/NumberOfActivities|int||  |
 |contact/NumberOfActivitiesInPeriod|int||  |
 |contact/NumberOfNotCompletedActivities|int||  |
 |contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
@@ -646,12 +640,11 @@ Shadow contact provider for the ticket provider.
 |sale/activeErpLinks|bool|| x |
 |sale/createdByWorkflow|listAny|| x |
 |sale/amountInBaseCurrency| *None* || x |
-|sale/amountWeightedInBaseCurrency| *None* || x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/amountWeightedInBaseCurrency| *None* || x |
 |sale/daysInStage|int|| x |
 |sale/saleCycle|int|| x |
 |sale/visibleFor|listAny||  |
@@ -751,12 +744,11 @@ Shadow contact provider for the ticket provider.
 |project/projectAssociate/usergroup|userGroup|| x |
 |project/projectAssociate/usergroupId|int|| x |
 |project/projectAssociate/contactFullName|string|| x |
-|project/projectAssociate/contactCategory|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|project/projectAssociate/contactCategory|listAny|| x |
 |project/projectAssociate/role|listAny|| x |
 |project/projectAssociate/assocName|associate|| x |
 |project/projectAssociate/assocTooltip|string||  |
@@ -818,11 +810,12 @@ Shadow contact provider for the ticket provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/TicketShadowSelection?$select=person/personPrivate/description,contact/contactFax/formattedNumber,contact/contactUdef/SuperOffice:3,contact/contactExtra/x_contact_date,selectionMemberId
+GET /api/v1/archive/TicketShadowSelection?$select=repliedAt,createdBy/role,ownedBy/fullName,person/personLinkedinUrl,person/email/emailId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

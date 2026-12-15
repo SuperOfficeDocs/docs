@@ -9,18 +9,16 @@ envir: onsite, online
 
 ## "MailingsDynamicSelectionSingleCriteriaGroup"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Archive.MailingsSelectionDynamicProviderSingleCriteriaGroup inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.Archive.MailingsSelectionDynamicProviderSingleCriteriaGroup">SuperOffice.CRM.ArchiveLists.Archive.MailingsSelectionDynamicProviderSingleCriteriaGroup</see> inside NetServer's SODatabase assembly.
 
 Mailings selection archive using the selectionId as criterionmapping.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"mailings"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -124,7 +122,6 @@ Mailings selection archive using the selectionId as criterionmapping.
 |mailingAddr/contact/postAddress/county|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/contact/postAddress/city|string|| x |
@@ -229,7 +226,6 @@ Mailings selection archive using the selectionId as criterionmapping.
 |mailingAddr/contact/NumberOfNotCompletedActivities|int||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
@@ -334,7 +330,6 @@ Mailings selection archive using the selectionId as criterionmapping.
 |mailingAddr/person/email/emailAddress|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/person/email/emailDescription|string|| x |
@@ -439,7 +434,6 @@ Mailings selection archive using the selectionId as criterionmapping.
 |mailingAddr/person/personAssociate/locationAddress|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |mailingAddr/person/personAssociate/isLocation|bool|| x |
@@ -544,7 +538,6 @@ Mailings selection archive using the selectionId as criterionmapping.
 |emailFlow/registeredDate|date|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |emailFlow/workflowAssociate/firstName|string|| x |
@@ -649,7 +642,6 @@ Mailings selection archive using the selectionId as criterionmapping.
 |project/projectAssociate/isActiveText|bool|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |project/projectAssociate/portraitThumbnail| *None* ||  |
@@ -697,11 +689,12 @@ Mailings selection archive using the selectionId as criterionmapping.
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailingsDynamicSelectionSingleCriteriaGroup?$select=mailingAddr/contact/mainContact,project/projectAssociate/assocName,project/LastCompletedActivity,project/LastSale
+GET /api/v1/archive/MailingsDynamicSelectionSingleCriteriaGroup?$select=getNoRows,mailingAddr/contact/restrictionAddress/line3,mailingAddr/person/personBusiness,associate/contactDepartment,emailFlow/workflowAssociate/contactId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

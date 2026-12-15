@@ -9,31 +9,43 @@ envir: onsite, online
 
 ## "SelectionStaticContactAddMembers"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.SelectionAddMembersProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.SelectionAddMembersProvider">SuperOffice.CRM.ArchiveLists.SelectionAddMembersProvider</see> inside NetServer's SODatabase assembly.
 
 This is the provider used when searching for potential new members of a static selection. It is actually
-just a facade for the [FindContactProvider](./findcontact), but a different name is required to avoid stepping
+just a facade for the <see cref="T:SuperOffice.CRM.ArchiveLists.FindContactProvider" />, but a different name is required to avoid stepping
 on stored findcontact queries for the same user. Before using this provider, please read the Remarks section and
 make sure you understand its special functionality.
 
 There are several 'special' restrictions that are used by this provider in order to implement the various
 irregular query modifiers used by the Add Members dialog.
+<list type="bullet"><item><term>includeContactWithStopRestriction</term><description>If this boolean restriction is included and set to 0,
+then contacts that have the <see cref="P:SuperOffice.CRM.Rows.ContactRow.Xstop" /> property set to a nonzero
+value will not NOT be included. If it is set to 1 or not set at all, such contacts WILL be included.</description></item><item><term>includeContactWithNoDMRestriction</term><description>If this boolean restriction is included and set to 0,
+then contacts that have the <see cref="P:SuperOffice.CRM.Rows.ContactRow.Nomailing" /> property set to a nonzero
+value will not NOT be included. If it is set to 1 or not set at all, such contacts WILL be included.</description></item><item><term>includePersonWithNoDMRestriction</term><description>If this boolean restriction is included and set to 0,
+then persons that have the <see cref="P:SuperOffice.CRM.Rows.PersonRow.Nomailing" /> property set to a nonzero
+value will not NOT be included. If it is set to 1 or not set at all, such persons WILL be included.
 
-* **includeContactWithStopRestriction**: If this boolean restriction is included and set to 0, then contacts that have the Xstop property set to a nonzero value will not NOT be included. If it is set to 1 or not set at all, such contacts WILL be included.
-* **includeContactWithNoDMRestriction**: If this boolean restriction is included and set to 0, then contacts that have the Nomailing property set to a nonzero value will not NOT be included. If it is set to 1 or not set at all, such contacts WILL be included.
-* **includePersonWithNoDMRestriction**: If this boolean restriction is included and set to 0, then persons that have the Nomailing property set to a nonzero value will not NOT be included. If it is set to 1 or not set at all, such persons WILL be included. Note that this restriction will by itself NOT trigger a person search; a genuine person-type restriction has to be present to do that.
-* **includePersonRestriction**: This restriction, if included, can have one of three distinct string values. The strings correspond to the values of the IncludePersonType enumeration (parsing is not case sensitive). The value 'none' means that person records should not be included unless an explicit person criterion has been specified. 'first' means that the lowest-ranked person of each found contact should be included, but the result set still uses the contact_id as the primary key and is not a person search (again, unless other person criteria have been used). The value 'all' indicates that the query is promoted from contact to person type, the primary key becomes the person id, and ALL non-retired persons are included in the result for each contact.
-* **retired**: This is an ordinary display column and restriction. However, in this context it defaults to having a zero restriction value, i.e., unless you explicitly specify this restriction, it will be internally set to 0, thereby eliminating retired persons from the result. If you set it, your value wins, whatever it is.
-* **selectionIdRequest**: If you include the 'selectionIdRequest' restriction, use the '=' operator and give the id of the static selection to attempt to join with. If this is done, then the 'selectionMemberId' will contain a non-null value for those contacts or persons that exist in the given static selection.
+Note that this restriction will by itself NOT trigger a person search; a genuine person-type restriction
+has to be present to do that.</description></item><item><term>includePersonRestriction</term><description>This restriction, if included, can have one of three distinct
+string values. The strings correspond to the values of the
+<see cref="T:SuperOffice.CRM.ArchiveLists.SelectionContactPersonExtender.IncludePersonType" /> enumeration (parsing
+is not case sensitive). The value 'none' means that person records should not be included unless an explicit person criterion
+has been specified. 'first' means that the lowest-ranked person of each found contact should be included, but the
+result set still uses the contact_id as the primary key and is not a person search (again, unless other person
+criteria have been used). The value 'all' indicates that the query is promoted from contact to person type, the primary
+key becomes the person id, and ALL non-retired persons are included in the result for each contact.</description></item><item><term>retired</term><description>This is an ordinary display column and restriction. However, in this context
+it defaults to having a zero restriction value, i.e., unless you explicitly specify this restriction, it will be
+internally set to 0, thereby eliminating retired persons from the result. If you set it, your value wins, whatever it is.</description></item><item><term>selectionIdRequest</term><description>If you include the 'selectionIdRequest' restriction, use the '=' operator and give the id
+of the static selection to attempt to join with. If this is done, then the 'selectionMemberId' will contain
+a non-null value for those contacts or persons that exist in the given static selection.</description></item></list>
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"contact"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -137,7 +149,6 @@ irregular query modifiers used by the Add Members dialog.
 |contactAssociate/fullName|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |contactAssociate/contactId|int||  |
@@ -242,7 +253,6 @@ irregular query modifiers used by the Add Members dialog.
 |sourceRelation/category|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |sourceRelation/categoryGroup|listAny|| x |
@@ -347,7 +357,6 @@ irregular query modifiers used by the Add Members dialog.
 |sale/competitor|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |sale/heading|stringorPK|| x |
@@ -452,7 +461,6 @@ irregular query modifiers used by the Add Members dialog.
 |appointment/appointmentId|int|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |appointment/endDate|date|| x |
@@ -557,7 +565,6 @@ irregular query modifiers used by the Add Members dialog.
 |document/registeredByFullName|associate|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |document/registeredDate|date|| x |
@@ -662,7 +669,6 @@ irregular query modifiers used by the Add Members dialog.
 |supportAssociateFullName|associate|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personAssociateId|associate|| x |
@@ -767,7 +773,6 @@ irregular query modifiers used by the Add Members dialog.
 |personSourceRelation/title|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personSourceRelation/personCountry|listAny|| x |
@@ -872,7 +877,6 @@ irregular query modifiers used by the Add Members dialog.
 |personTargetRelation/isStakeholder|bool|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personTargetRelation/updatedByWorkflow|listAny|| x |
@@ -977,7 +981,6 @@ irregular query modifiers used by the Add Members dialog.
 |workflowInstance/workflowInstanceCurrentStepDescription| *None* ||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |workflowInstance/workflowInstanceCurrentStepId| *None* ||  |
@@ -1070,6 +1073,7 @@ irregular query modifiers used by the Add Members dialog.
 |request/readByOwner|datetime|| x |
 |request/firstReadByOwner|datetime|| x |
 |request/firstReadByUser|datetime|| x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer|datetime|| x |
 |request/status|listAny|| x |
 |request/origin|listAny|| x |
@@ -1079,12 +1083,11 @@ irregular query modifiers used by the Add Members dialog.
 |request/connectId|int|| x |
 |request/readStatus|listAny|| x |
 |request/realTimeSpentQueue|timeSpan|| x |
-|request/realTimeSpentExternally|timeSpan|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/realTimeSpentExternally|timeSpan|| x |
 |request/realTimeSpentInternally|timeSpan|| x |
 |request/timeSpentQueue|timeSpan|| x |
 |request/timeSpentExternally|timeSpan|| x |
@@ -1184,12 +1187,11 @@ irregular query modifiers used by the Add Members dialog.
 |request/extra/x\_ticket\_longtext|string|| x |
 |request/extra/x\_ticket\_date|date|| x |
 |request/extra/x\_ticket\_datetime|datetime|| x |
-|request/extra/x\_ticket\_time| *None* || x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/extra/x\_ticket\_time| *None* || x |
 |request/extra/x\_ticket\_boolean|bool|| x |
 |request/extra/x\_ticket\_timespan|timeSpan|| x |
 |request/extra/x\_ticket\_short\_text|string|| x |
@@ -1289,12 +1291,11 @@ irregular query modifiers used by the Add Members dialog.
 |projectMembers/LastDoByActivity|date||  |
 |projectMembers/NumberOfSales|int||  |
 |projectMembers/NumberOfSalesInPeriod|int||  |
-|projectMembers/NumberOfNotCompletedSales|int||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/NumberOfNotCompletedSales|int||  |
 |projectMembers/NumberOfNotCompletedSalesInPeriod|int||  |
 |projectMembers/LastSale|date||  |
 |projectMembers/LastCompletedSale|date||  |
@@ -1394,12 +1395,11 @@ irregular query modifiers used by the Add Members dialog.
 |personAppointment/associate/credentialType| *None* || x |
 |personAppointment/associate/credentialDisplayValue| *None* || x |
 |personAppointment/associate/isActive|bool|| x |
-|personAppointment/associate/isActiveText|bool|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/associate/isActiveText|bool|| x |
 |personAppointment/associate/portraitThumbnail| *None* ||  |
 |personAppointment/associate/otherGroups|userGroup||  |
 |personAppointment/associate/userName|string|| x |
@@ -1416,15 +1416,125 @@ irregular query modifiers used by the Add Members dialog.
 |personAppointment/appointment/textId|int|| x |
 |personAppointment/appointment/internalNotes|positiveString|| x |
 |personAppointment/appointment/internalNotesHtml|positiveString|| x |
+|personSale/completed|bool|| x |
+|personSale/icon|listAny|| x |
+|personSale/date|date|| x |
+|personSale/time| *None* ||  |
+|personSale/type|listAny|| x |
+|personSale/recordType|string|| x |
+|personSale/text|positiveString|| x |
+|personSale/associateId|associate|| x |
+|personSale/contactId|listAny|| x |
+|personSale/personId|listAny|| x |
+|personSale/projectId|listAny|| x |
+|personSale/saleId|int|| x |
+|personSale/userGroup|userGroup|| x |
+|personSale/who| *None* ||  |
+|personSale/updatedBy|associate|| x |
+|personSale/updatedByFullName|associate|| x |
+|personSale/updatedDate|date|| x |
+|personSale/registeredBy|associate|| x |
+|personSale/registeredByFullName|associate|| x |
+|personSale/registeredDate|date|| x |
+|personSale/currencyId|int|| x |
+|personSale/currency|listAny|| x |
+|personSale/credited|listAny|| x |
+|personSale/lossReason|listAny|| x |
+|personSale/source|listAny|| x |
+|personSale/competitor|listAny|| x |
+|personSale/heading|stringorPK|| x |
+|personSale/amount|decimal|| x |
+|personSale/amountWeighted|decimal|| x |
+|personSale/earning|decimal|| x |
+|personSale/earningPercent|decimal|| x |
+|personSale/probPercent|int|| x |
+|personSale/originalStage|listAny|| x |
+|personSale/stage|listAny|| x |
+|personSale/stageName| *None* || x |
+|personSale/saleStatus|listAny|| x |
+|personSale/stageRank| *None* || x |
+|personSale/saleType|listAny|| x |
+|personSale/saleTypeId| *None* || x |
+|personSale/stageId| *None* || x |
+|personSale/nextDueDate|date|| x |
+|personSale/reopenDate|date|| x |
+|personSale/stalledComment|listAny|| x |
+|personSale/saleTypeCategory|listAny|| x |
+|personSale/soldReason|listAny|| x |
+|personSale/saleNumber|string|| x |
+|personSale/hasStakeholders|bool|| x |
+|personSale/stakeholdersEnabled|bool|| x |
+|personSale/hasQuote|bool|| x |
+|personSale/hasGuide|bool|| x |
+|personSale/description|string||  |
+|personSale/activeErpLinks|bool|| x |
+|personSale/createdByWorkflow|listAny|| x |
+|personSale/amountInBaseCurrency| *None* || x |
+|personSale/amountWeightedInBaseCurrency| *None* || x |
+|personSale/daysInStage|int|| x |
+|personSale/saleCycle|int|| x |
+|personSale/visibleFor|listAny||  |
+|personSale/sale/textId|int|| x |
+|personSale/sale/description|positiveString|| x |
+|personSale/salePublish/isPublished|bool|| x |
+|personSale/salePublish/publishedFrom|date|| x |
+|personSale/salePublish/publishedTo|date|| x |
+|personSale/salePublish/publishedBy| *None* ||  |
+|personSale/associate/firstName|string|| x |
+|personSale/associate/lastName|string|| x |
+|personSale/associate/middleName|string|| x |
+|personSale/associate/fullName|string|| x |
+|personSale/associate/contactId|int||  |
+|personSale/associate/personId|int||  |
+|personSale/associate/mrMrs|string|| x |
+|personSale/associate/title|string|| x |
+|personSale/associate/associateDbId|associate|| x |
+|personSale/associate/contactName|string|| x |
+|personSale/associate/contactDepartment|string|| x |
+|personSale/associate/usergroup|userGroup|| x |
+|personSale/associate/usergroupId|int|| x |
+|personSale/associate/contactFullName|string|| x |
+|personSale/associate/contactCategory|listAny|| x |
+|personSale/associate/role|listAny|| x |
+|personSale/associate/assocName|associate|| x |
+|personSale/associate/assocTooltip|string||  |
+|personSale/associate/assocType|listAny|| x |
+
+## Supported Columns (cont.)
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|personSale/associate/ejUserId|int||  |
+|personSale/associate/simultaneousEjUser|bool||  |
+|personSale/associate/ejDisplayName|string|| x |
+|personSale/associate/ejStatus|int||  |
+|personSale/associate/credentialType| *None* || x |
+|personSale/associate/credentialDisplayValue| *None* || x |
+|personSale/associate/isActive|bool|| x |
+|personSale/associate/isActiveText|bool|| x |
+|personSale/associate/portraitThumbnail| *None* ||  |
+|personSale/associate/otherGroups|userGroup||  |
+|personSale/associate/userName|string|| x |
+|personSale/associate/personEmail|string|| x |
+|personSale/associate/locationAddress|string|| x |
+|personSale/associate/isLocation|bool|| x |
+|personSale/saleUdef/SuperOffice:1|string|| x |
+|personSale/saleUdef/SuperOffice:2|string|| x |
+|personSale/saleUdef/SuperOffice:3|int|| x |
+|personSale/saleUdef/SuperOffice:4|date|| x |
+|personSale/saleUdef/SuperOffice:5|unlimitedDate|| x |
+|personSale/saleUdef/SuperOffice:6|bool|| x |
+|personSale/saleUdef/SuperOffice:7|listAny|| x |
+|personSale/saleUdef/SuperOffice:8|decimal|| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/SelectionStaticContactAddMembers?$select=sourceRelation/hasInterests,targetRelation/sharecapitalBasecurrency,appointment/associate/ejDisplayName,document/date,document/associate/simultaneousEjUser
+GET /api/v1/archive/SelectionStaticContactAddMembers?$select=category,sourceRelation/deletedDate,document/associate/simultaneousEjUser,document/associate/isActiveText,personSource
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

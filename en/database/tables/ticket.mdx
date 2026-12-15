@@ -82,6 +82,7 @@ This table contains the tickets (requests) of the system. Its purpose should be 
 |ticket\_type|Tickettype of the ticket|FK [ticket_type](./ticket-type.mdx)|No|
 |num\_appointments|The number of appointments linked to this request through appointment.ticket_id. A meeting with participants counts once; each occurrence of a recurring appointment counts. Read-only for external use.|Int|No|
 
+
 ![ticket table relationship diagram](/media/loc/en/database/tables/ticket.png)
 
 <Ticket />
@@ -144,7 +145,9 @@ This table contains the tickets (requests) of the system. Its purpose should be 
 |[ticket\_status](./ticket-status)  |This table user defined ticket status values. |
 |[ticket\_status\_history](./ticket-status-history)  |This table contains the history of a tickets statuses. Each time a ticket changes status a copy of the previous status of the record will be saved  |
 |[ticket\_type](./ticket-type)  |A ticket (request) type |
+|[ticket\_user\_activity](./ticket-user-activity)  |A user&apos;s last activity of each type on a ticket; one row per user per ticket per activity type |
 |[workflow](./workflow)  |SuperOffice specific info about a workflow |
+
 
 ## Replication Flags
 
@@ -153,3 +156,4 @@ This table contains the tickets (requests) of the system. Its purpose should be 
 ## Security Flags
 
 * Sentry controls access to items in this table using user's Role and data rights matrix.
+

@@ -8,7 +8,7 @@ envir: online
 
 import TicketType from "./includes/ticket-type.mdx";
 
-## ticket\_type Table (555)
+## ticket\_type Table (556)
 
 A ticket (request) type
 
@@ -39,6 +39,7 @@ A ticket (request) type
 |reply\_forward\_no\_signature|Do not insert user signature when replying or forwarding the message|Bool|No|
 |reply\_external\_as\_default|Set external access level when replying the message|Bool|No|
 |postpone\_option\_id|The postpone option used when default_status is a Postponed status. 0 = not set|FK [ticket_status_postpone](./ticket-status-postpone.mdx)|No|
+
 
 ![ticket_type table relationship diagram](/media/loc/en/database/tables/ticket_type.png)
 
@@ -71,6 +72,7 @@ A ticket (request) type
 |[ticket\_type\_status](./ticket-type-status)  |Link table defining what Statuses are relevant to a particular Ticket type |
 |[UserGroup](./usergroup)  |Secondary user groups |
 
+
 ## Replication Flags
 
 * None
@@ -78,3 +80,4 @@ A ticket (request) type
 ## Security Flags
 
 * No access control via user's Role.
+

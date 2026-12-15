@@ -475,6 +475,7 @@ envir: online
 | [TaskMenuGroupLink](./taskmenugrouplink) |User group link table for TaskMenu, for MDO item hiding| 466 |
 | [TaskMenuHeadingLink](./taskmenuheadinglink) |Heading link table for TaskMenu, for MDO headers| 467 |
 | [temp\_db\_lock](./temp-db-lock) |Represents a temporary lock on a resource identified by table_id and key| 537 |
+| [temporary\_tables](./temporary-tables) |Registry of temp tables created by mass operations; a row exists from before the physical table is created until after it is dropped| 555 |
 | [temporary\_words](./temporary-words) |This table is used as a temporary table, containing the words we want                  to search for in the FAQs| 356 |
 | [TemporaryKey](./temporarykey) |Temporary keys for lightweight authentications such as changing ones subscriptions| 516 |
 | [text](./text) |Long text fields from all over the system| 18 |
@@ -486,15 +487,16 @@ envir: online
 | [ticket\_log\_action](./ticket-log-action) |This table contains actions for the tickets.| 269 |
 | [ticket\_log\_change](./ticket-log-change) |This table contains log entries for the tickets.| 268 |
 | [ticket\_priority](./ticket-priority) |This table contains the ticket priorities.| 275 |
-| [ticket\_rel\_def\_ticket\_type](./ticket-rel-def-ticket-type) |Link table defining what Ticket types are involved in this relation. Will have M:N rows for a single relation definition| 559 |
-| [ticket\_relation](./ticket-relation) |A relation between 2 tickets| 560 |
-| [ticket\_relation\_def](./ticket-relation-def) |Ticket relation definition| 558 |
+| [ticket\_rel\_def\_ticket\_type](./ticket-rel-def-ticket-type) |Link table defining what Ticket types are involved in this relation. Will have M:N rows for a single relation definition| 560 |
+| [ticket\_relation](./ticket-relation) |A relation between 2 tickets| 561 |
+| [ticket\_relation\_def](./ticket-relation-def) |Ticket relation definition| 559 |
 | [ticket\_status](./ticket-status) |This table user defined ticket status values.| 263 |
 | [ticket\_status\_history](./ticket-status-history) |This table contains the history of a tickets statuses. Each time a ticket changes status a copy of the previous status of the record will be saved | 261 |
-| [ticket\_status\_postpone](./ticket-status-postpone) |Postpone options agents can choose when setting a ticket to this Postponed status. A status without rows offers the standard options| 561 |
-| [ticket\_type](./ticket-type) |A ticket (request) type| 555 |
-| [ticket\_type\_priority](./ticket-type-priority) |Link table defining what Priorities are relevant to a particular Ticket type| 556 |
-| [ticket\_type\_status](./ticket-type-status) |Link table defining what Statuses are relevant to a particular Ticket type| 557 |
+| [ticket\_status\_postpone](./ticket-status-postpone) |Postpone options agents can choose when setting a ticket to this Postponed status. A status without rows offers the standard options| 562 |
+| [ticket\_type](./ticket-type) |A ticket (request) type| 556 |
+| [ticket\_type\_priority](./ticket-type-priority) |Link table defining what Priorities are relevant to a particular Ticket type| 557 |
+| [ticket\_type\_status](./ticket-type-status) |Link table defining what Statuses are relevant to a particular Ticket type| 558 |
+| [ticket\_user\_activity](./ticket-user-activity) |A user&apos;s last activity of each type on a ticket; one row per user per ticket per activity type| 563 |
 | [time\_keeping](./time-keeping) |Time keeping for how much time a sale or project or other entity has spent in a given stage or other state| 506 |
 | [timestamps](./timestamps) |Timestamp information| 300 |
 | [travelcurrent](./travelcurrent) |Information about this database and its place in the hierarchy| 32 |
@@ -556,3 +558,4 @@ envir: online
 | [workflow\_wait\_for\_action](./workflow-wait-for-action) |Some steps wait for actions, this is info about those actions| 538 |
 | [wsdl\_description](./wsdl-description) |Soap wsdl files| 357 |
 | [ziptocity](./ziptocity) |Zip codes and city names. Zip codes used during address entry. You will find more information about addressformat on http://techdoc.superoffice.com | 16 |
+

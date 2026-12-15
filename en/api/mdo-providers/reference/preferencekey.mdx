@@ -14,19 +14,19 @@ Preferences are described in the prefdesc table. This provider will retrieve des
 grouped under a given section, passed in as the additionalInfo to the constructor.
 
 
-Use the [UserPreferenceStrings](/en/api/reference/webapi/SuperOffice.WebApi.Data.UserPreferenceStrings) class to avoid (mis)coding preference section and key names as strings.
+Use the <see cref="T:SuperOffice.CRM.UserPreferenceStrings" /> class to avoid (mis)coding preference section and key names as strings.
 
 
 Each item contains the programmatic key name in the extraInfo field.
 
-Implemented by the PreferenceKeyProvider class.
+Implemented by the <see cref="T:SuperOffice.CRM.Lists.PreferenceKeyProvider">PreferenceKeyProvider</see> class.
 The name of the MDO list is 'preferencekey'.
 
 ## Additional Attributes
 
 | Description | Name | Example Value |
 |-----|-----|------|
-|Preference section name, optionally followed by ';'-separated options: excludesystemwide to exclude preferences that belong in the System Settings gui; crmgui and/or admingui to restrict to preferences that have any of the named GUI access flags (default: both)| |Functions|
+|Preference section name, optionally followed by ';'-separated options: excludesystemwide to exclude preferences that belong in the System Settings gui; crmgui and/or admingui to restrict to preferences that have any of the named GUI access flags (default: both); includecustom to also accept non-built-in preferences with either GUI flag| |Functions|
 
 
 

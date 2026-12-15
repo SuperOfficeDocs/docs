@@ -9,19 +9,17 @@ envir: onsite, online
 
 ## "FindTicket"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.FindTicketProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.FindTicketProvider">SuperOffice.CRM.ArchiveLists.FindTicketProvider</see> inside NetServer's SODatabase assembly.
 
 Ticket provider for Find
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"ticket"||
 |"ticketdisplayclosed"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -47,6 +45,7 @@ Ticket provider for Find
 |readByOwner|datetime|| x |
 |firstReadByOwner|datetime|| x |
 |firstReadByUser|datetime|| x |
+|updatedSinceRead| *None* ||  |
 |readByCustomer|datetime|| x |
 |status|listAny|| x |
 |origin|listAny|| x |
@@ -122,12 +121,11 @@ Ticket provider for Find
 |ownedBy/title|string|| x |
 |ownedBy/associateDbId|associate|| x |
 |ownedBy/contactName|string|| x |
-|ownedBy/contactDepartment|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ownedBy/contactDepartment|string|| x |
 |ownedBy/usergroup|userGroup|| x |
 |ownedBy/usergroupId|int|| x |
 |ownedBy/contactFullName|string|| x |
@@ -227,12 +225,11 @@ Ticket provider for Find
 |person/searchPhone/description|string|| x |
 |person/personInfo/textId|int|| x |
 |person/personInfo/infoText|positiveString|| x |
-|person/email/emailProtocol|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/email/emailProtocol|string|| x |
 |person/email/emailAddress|string|| x |
 |person/email/emailDescription|string|| x |
 |person/email/emailId|int|| x |
@@ -332,12 +329,11 @@ Ticket provider for Find
 |person/personAssociate/portraitThumbnail| *None* ||  |
 |person/personAssociate/otherGroups|userGroup||  |
 |person/personAssociate/userName|string|| x |
-|person/personAssociate/personEmail|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personAssociate/personEmail|string|| x |
 |person/personAssociate/locationAddress|string|| x |
 |person/personAssociate/isLocation|bool|| x |
 |person/correspondingAssociate/firstName|string|| x |
@@ -437,12 +433,11 @@ Ticket provider for Find
 |contact/email/emailHasBounced|bool|| x |
 |contact/postAddress/addressId|int|| x |
 |contact/postAddress/line1|string|| x |
-|contact/postAddress/line2|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/postAddress/line2|string|| x |
 |contact/postAddress/line3|string|| x |
 |contact/postAddress/county|string|| x |
 |contact/postAddress/city|string|| x |
@@ -542,12 +537,11 @@ Ticket provider for Find
 |contact/contactExtra/x\_contact\_request\_relation|stringorPK|| x |
 |contact/contactExtra/x\_contact\_contact|stringorPK|| x |
 |contact/contactExtra/y\_organization/x\_name|string|| x |
-|contact/NumberOfActivities|int||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/NumberOfActivities|int||  |
 |contact/NumberOfActivitiesInPeriod|int||  |
 |contact/NumberOfNotCompletedActivities|int||  |
 |contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
@@ -647,12 +641,11 @@ Ticket provider for Find
 |sale/activeErpLinks|bool|| x |
 |sale/createdByWorkflow|listAny|| x |
 |sale/amountInBaseCurrency| *None* || x |
-|sale/amountWeightedInBaseCurrency| *None* || x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/amountWeightedInBaseCurrency| *None* || x |
 |sale/daysInStage|int|| x |
 |sale/saleCycle|int|| x |
 |sale/visibleFor|listAny||  |
@@ -752,12 +745,11 @@ Ticket provider for Find
 |project/projectAssociate/usergroup|userGroup|| x |
 |project/projectAssociate/usergroupId|int|| x |
 |project/projectAssociate/contactFullName|string|| x |
-|project/projectAssociate/contactCategory|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|project/projectAssociate/contactCategory|listAny|| x |
 |project/projectAssociate/role|listAny|| x |
 |project/projectAssociate/assocName|associate|| x |
 |project/projectAssociate/assocTooltip|string||  |
@@ -814,11 +806,12 @@ Ticket provider for Find
 ## Sample
 
 ```http!
-GET /api/v1/archive/FindTicket?$select=closedAt,messageLanguage,person/personAddress/state,person/personAssociate/personEmail,person/correspondingAssociate/personId
+GET /api/v1/archive/FindTicket?$select=origin,person/personAssociateId,person/personDirectPhone/formattedNumber,person/personAddress/addressId,contact/mainContact
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

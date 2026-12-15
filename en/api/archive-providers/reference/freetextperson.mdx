@@ -9,28 +9,29 @@ envir: onsite, online
 
 ## "FreetextPerson"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.FreetextPersonResultProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.FreetextPersonResultProvider">SuperOffice.CRM.ArchiveLists.FreetextPersonResultProvider</see> inside NetServer's SODatabase assembly.
 
 Archive provider for freetext search on the Person entity.
 
+
 Use the 'searchwords' restriction with one or more words to specify what to search for. The operator is ignored,
 the freetext search will apply the 'begins' operator to each word and 'AND' between them.
+
 
 It is possible to combine freetext search words with other restrictions and criteria native to the entity and
 its standard subproviders. Note however that this is not the same search as provided by the 'Find' providers, since
 they apply various special rules not present here.
 
+
 Freetext search will limit the number of hits to the first 1000. This clipping is applied before any other criteria,
 as well as before any ORDER BY, are applied.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"person"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -134,7 +135,6 @@ as well as before any ORDER BY, are applied.
 |restrictionAddress/line1|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |restrictionAddress/line2|string|| x |
@@ -239,7 +239,6 @@ as well as before any ORDER BY, are applied.
 |personSourceRelation/updatedByWorkflow|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personSourceRelation/whenUpdatedByWorkflow|datetime|| x |
@@ -344,7 +343,6 @@ as well as before any ORDER BY, are applied.
 |personAssociate/locationAddress|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personAssociate/isLocation|bool|| x |
@@ -449,7 +447,6 @@ as well as before any ORDER BY, are applied.
 |personContact/restrictionPostalAddress/line1|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personContact/restrictionPostalAddress/line2|string|| x |
@@ -554,7 +551,6 @@ as well as before any ORDER BY, are applied.
 |personContact/contactSupportAssociate/personEmail|string|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personContact/contactSupportAssociate/locationAddress|string|| x |
@@ -659,7 +655,6 @@ as well as before any ORDER BY, are applied.
 |personContact/contactSupportPerson/hasEmarketingConsent|bool||  |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |personContact/contactSupportPerson/withdrawnEmarketingConsent|bool||  |
@@ -764,11 +759,11 @@ as well as before any ORDER BY, are applied.
 |request/readByOwner|datetime|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |request/firstReadByOwner|datetime|| x |
 |request/firstReadByUser|datetime|| x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer|datetime|| x |
 |request/status|listAny|| x |
 |request/origin|listAny|| x |
@@ -866,12 +861,11 @@ as well as before any ORDER BY, are applied.
 |request/ownedBy/userName|string|| x |
 |request/ownedBy/personEmail|string|| x |
 |request/ownedBy/locationAddress|string|| x |
-|request/ownedBy/isLocation|bool|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/ownedBy/isLocation|bool|| x |
 |request/ticketStatus/ticketStatusId|int|| x |
 |request/ticketStatus/name|string|| x |
 |request/ticketStatus/rank|int|| x |
@@ -971,12 +965,11 @@ as well as before any ORDER BY, are applied.
 |projectMembers/projectUdef/SuperOffice:5|unlimitedDate|| x |
 |projectMembers/projectUdef/SuperOffice:6|bool|| x |
 |projectMembers/projectUdef/SuperOffice:7|listAny|| x |
-|projectMembers/projectUdef/SuperOffice:8|decimal|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/projectUdef/SuperOffice:8|decimal|| x |
 |projectMembers/projectUdef/SuperOffice:9|int|| x |
 |projectMembers/projectUdef/SuperOffice:10|int|| x |
 |projectMembers/NumberOfActivities|int||  |
@@ -1076,12 +1069,11 @@ as well as before any ORDER BY, are applied.
 |personAppointment/associate/usergroup|userGroup|| x |
 |personAppointment/associate/usergroupId|int|| x |
 |personAppointment/associate/contactFullName|string|| x |
-|personAppointment/associate/contactCategory|listAny|| x |
 
 ## Supported Columns (cont.)
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/associate/contactCategory|listAny|| x |
 |personAppointment/associate/role|listAny|| x |
 |personAppointment/associate/assocName|associate|| x |
 |personAppointment/associate/assocTooltip|string||  |
@@ -1114,11 +1106,12 @@ as well as before any ORDER BY, are applied.
 ## Sample
 
 ```http!
-GET /api/v1/archive/FreetextPerson?$select=personAssociate/credentialType,personContact/restrictionPostalAddress/formattedAddress,personContact/contactSupportPerson/personUdef/SuperOffice:9,personContact/contactSupportPerson/personExtra/x_person_date,personContact/contactSupportPerson/personExtra/x_person_priority_relation
+GET /api/v1/archive/FreetextPerson?$select=personExtra/x_person_appointment_relation,personSourceRelation/personCountryId,personTargetRelation/personCategoryGroup,personContact/contactId,personContact/registeredByFullName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

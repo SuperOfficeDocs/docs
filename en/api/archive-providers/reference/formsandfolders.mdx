@@ -9,127 +9,121 @@ envir: onsite, online
 
 ## "FormsAndFolders"
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider">SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider</see> inside NetServer's SODatabase assembly.
 
 Combined archive of forms (the form table) and form folders
 (s_picture_folder, folder_type = formFolder) — analogous to
-[MailingsAndFoldersProvider](./mailingsandfolders).
+<see cref="T:SuperOffice.CRM.ArchiveLists.MailingsAndFoldersProvider" />.
 
-Unified row schema (after the column-name overrides set up below):
-- PrimaryKey    — row's own id
-- formFolderId  — row's container folder id (for filtering)
-- name          — display label (form name on forms, folder name on
-folders), via overrides
+Unified row schema: see <see cref="T:SuperOffice.CRM.ArchiveLists.ItemsAndFoldersProviderBase" />, with
+- formFolderId  — row's container folder id (form.folder_id, or the folder's parent_id)
+- name          — form name on forms, folder name on folders
 - formThumbnail — preview image / folder icon hint (native on both)
 
-Client filter `formFolderId = N` returns forms whose form.folder_id = N AND
-folders whose s_picture_folder.parent_id = N — i.e. everything contained in
-folder N.
-
-The name override is applied here (not by renaming the underlying extender
-column) so FormExtenderBase keeps its native `formName` column for every
-OTHER archive that uses it — including the Forms pane's own flat tabs, which
-query the plain Forms provider. Same approach as
-MailingsAndFoldersProvider (mailingDescription / folderName both → name).
+The forms keep their native `formName` column for every other archive that uses
+FormExtenderBase, including the Forms pane's own flat tabs, which query the plain
+Forms provider.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
 |"formfolder"||
 |"form"||
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
 |getNoRows|bool||  |
-|folderId| *None* ||  |
+|folderId| *None* || x |
 |formFolderId|int|| x |
 |name|string|| x |
+|registeredByFullName| *None* || x |
+|updatedDate| *None* || x |
 |formThumbnail| *None* ||  |
-|sortGroup| *None* ||  |
+|sortGroup| *None* || x |
 |sortName| *None* || x |
 |type| *None* ||  |
-|formId| *None* ||  |
-|formDescription| *None* ||  |
-|formActive| *None* ||  |
-|formType| *None* ||  |
-|formSubmissionCount| *None* ||  |
+|nameOrDescription|string||  |
+|formId| *None* || x |
+|formDescription| *None* || x |
+|formActive| *None* || x |
+|formStatus| *None* ||  |
+|formStatusText| *None* || x |
+|formType| *None* || x |
+|formSubmissionCount| *None* || x |
 |formTotalSubmissionCount| *None* ||  |
 |formLastSubmissionDate| *None* ||  |
-|updatedBy| *None* ||  |
-|updatedDate| *None* ||  |
-|registeredBy| *None* ||  |
-|registeredDate| *None* ||  |
-|registeredByFullName| *None* ||  |
-|emailFlow/emailFlowId| *None* ||  |
-|emailFlow/emailFlowHierarchyId| *None* ||  |
-|emailFlow/shipmentType| *None* ||  |
-|emailFlow/overrideConsentSubscription| *None* ||  |
+|updatedBy| *None* || x |
+|registeredBy| *None* || x |
+|registeredDate| *None* || x |
+|emailFlow/emailFlowId| *None* || x |
+|emailFlow/emailFlowHierarchyId| *None* || x |
+|emailFlow/shipmentType| *None* || x |
+|emailFlow/overrideConsentSubscription| *None* || x |
 |emailFlow/thumbnail| *None* ||  |
 |emailFlow/mediumThumbnail| *None* ||  |
-|emailFlow/workflowId| *None* ||  |
-|emailFlow/workflowName| *None* ||  |
-|emailFlow/workflowDescription| *None* ||  |
-|emailFlow/workflowDefinitionStatus| *None* ||  |
-|emailFlow/workflowDefinitionStatusId| *None* ||  |
-|emailFlow/jumpToFinish| *None* ||  |
-|emailFlow/startOnlyOnce| *None* ||  |
-|emailFlow/workflowEnrolledCount| *None* ||  |
-|emailFlow/workflowInProgressCount| *None* ||  |
-|emailFlow/workflowCompletedCount| *None* ||  |
-|emailFlow/workflowSucceededCount| *None* ||  |
-|emailFlow/workflowSuccessRate| *None* ||  |
+|emailFlow/workflowId| *None* || x |
+|emailFlow/workflowName| *None* || x |
+|emailFlow/workflowDescription| *None* || x |
+|emailFlow/workflowDefinitionStatus| *None* || x |
+|emailFlow/workflowDefinitionStatusId| *None* || x |
+|emailFlow/jumpToFinish| *None* || x |
+|emailFlow/startOnlyOnce| *None* || x |
+|emailFlow/workflowEnrolledCount| *None* || x |
+|emailFlow/workflowInProgressCount| *None* || x |
+|emailFlow/workflowCompletedCount| *None* || x |
+|emailFlow/workflowSucceededCount| *None* || x |
+|emailFlow/workflowSuccessRate| *None* || x |
 |emailFlow/workflowLastTriggeredDate| *None* ||  |
-|emailFlow/updatedBy| *None* ||  |
-|emailFlow/updatedDate| *None* ||  |
-|emailFlow/registeredBy| *None* ||  |
-|emailFlow/registeredDate| *None* ||  |
-|associate/firstName| *None* ||  |
-|associate/lastName| *None* ||  |
-|associate/middleName| *None* ||  |
-|associate/fullName| *None* ||  |
+|emailFlow/updatedBy| *None* || x |
+|emailFlow/updatedDate| *None* || x |
+|emailFlow/registeredBy| *None* || x |
+|emailFlow/registeredDate| *None* || x |
+|associate/firstName| *None* || x |
+|associate/lastName| *None* || x |
+|associate/middleName| *None* || x |
+|associate/fullName| *None* || x |
 |associate/contactId| *None* ||  |
 |associate/personId| *None* ||  |
-|associate/mrMrs| *None* ||  |
-|associate/title| *None* ||  |
-|associate/associateDbId| *None* ||  |
-|associate/contactName| *None* ||  |
-|associate/contactDepartment| *None* ||  |
-|associate/usergroup| *None* ||  |
-|associate/usergroupId| *None* ||  |
-|associate/contactFullName| *None* ||  |
-|associate/contactCategory| *None* ||  |
-|associate/role| *None* ||  |
-|associate/assocName| *None* ||  |
+|associate/mrMrs| *None* || x |
+|associate/title| *None* || x |
+|associate/associateDbId| *None* || x |
+|associate/contactName| *None* || x |
+|associate/contactDepartment| *None* || x |
+|associate/usergroup| *None* || x |
+|associate/usergroupId| *None* || x |
+|associate/contactFullName| *None* || x |
+|associate/contactCategory| *None* || x |
+|associate/role| *None* || x |
+|associate/assocName| *None* || x |
 |associate/assocTooltip| *None* ||  |
-|associate/assocType| *None* ||  |
+|associate/assocType| *None* || x |
 |associate/ejUserId| *None* ||  |
 |associate/simultaneousEjUser| *None* ||  |
-|associate/ejDisplayName| *None* ||  |
+|associate/ejDisplayName| *None* || x |
 |associate/ejStatus| *None* ||  |
-|associate/credentialType| *None* ||  |
-|associate/credentialDisplayValue| *None* ||  |
-|associate/isActive| *None* ||  |
-|associate/isActiveText| *None* ||  |
+|associate/credentialType| *None* || x |
+|associate/credentialDisplayValue| *None* || x |
+|associate/isActive| *None* || x |
+|associate/isActiveText| *None* || x |
 |associate/portraitThumbnail| *None* ||  |
 |associate/otherGroups| *None* ||  |
-|associate/userName| *None* ||  |
-|associate/personEmail| *None* ||  |
-|associate/locationAddress| *None* ||  |
-|associate/isLocation| *None* ||  |
-|historyRank| *None* ||  |
+|associate/userName| *None* || x |
+|associate/personEmail| *None* || x |
+|associate/locationAddress| *None* || x |
+|associate/isLocation| *None* || x |
+|historyRank| *None* || x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/FormsAndFolders?$select=associate/assocName,emailFlow/mediumThumbnail,emailFlow/workflowLastTriggeredDate
+GET /api/v1/archive/FormsAndFolders?$select=getNoRows,associate/assocName,emailFlow/overrideConsentSubscription
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+

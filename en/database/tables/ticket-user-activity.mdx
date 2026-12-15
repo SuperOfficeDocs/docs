@@ -1,0 +1,52 @@
+---
+title: ticket_user_activity table
+description: A user&apos;s last activity of each type on a ticket; one row per user per ticket per activity type
+generated: true
+content_type: reference
+envir: online
+---
+
+import TicketUserActivity from "./includes/ticket-user-activity.mdx";
+
+## ticket\_user\_activity Table (563)
+
+A user&apos;s last activity of each type on a ticket; one row per user per ticket per activity type
+
+## Fields
+
+| Name | Description | Type | Nullable |
+|------|-------------|------|:----:|
+|ticket\_user\_activity\_id|Primary key|PK|No|
+|ticket\_id|The ticket the activity was on|FK [ticket](./ticket.mdx)|No|
+|associate\_id|The user who had the activity|FK [associate](./associate.mdx)|No|
+|activity\_type|Kind of activity, such as reading (opening) the ticket|Enum [TicketUserActivityType](./enums/ticketuseractivitytype.mdx)|No|
+|activity\_at|When the user last had this activity. Same time base as ticket.last_changed|DateTime|No|
+
+
+![ticket_user_activity table relationship diagram](/media/loc/en/database/tables/ticket_user_activity.png)
+
+<TicketUserActivity />
+
+## Indexes
+
+| Fields | Types | Description |
+|--------|-------|-------------|
+|ticket\_id, associate\_id, activity\_type |FK, FK, Enum |Unique |
+|activity\_at |DateTime |Index |
+
+## Relationships
+
+| Table|  Description |
+|------|-------------|
+|[associate](./associate)  |Employees, resources and other users - except for External persons |
+|[ticket](./ticket)  |This table contains the tickets (requests) of the system. Its purpose should be evident. |
+
+
+## Replication Flags
+
+* None
+
+## Security Flags
+
+* No access control via user's Role.
+
