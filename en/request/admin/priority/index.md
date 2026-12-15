@@ -2,7 +2,7 @@
 uid: help-en-request-priority
 title: Request priorities
 description: Request priorities
-keywords: ['request priority', 'priority', 'escalation', 'deadline', 'passed deadline', 'orange clock']
+keywords: ['request priority', 'priority', 'escalation', 'deadline', 'orange clock']
 author: digitaldiina
 date: 12.18.2026
 so_version: 12.8
@@ -50,11 +50,13 @@ For requests, you can define as many priorities as you want. For each priority y
 
 For example, user-support and SLA agreements specify that the supplier must begin troubleshooting within, say, 2 hours. You can then define operations that cause the request to be escalated and assigned to new request handlers if it has not been read or processed within this time. You can define as many operations as you want, and also be notified by mobile phone.
 
-## Deadline indicators {#deadline-indicators}
+## Deadline indicators {#deadline}
 
 When a request passes its deadline, a red mark is shown on the request icon. You can also show an orange clock on requests that are close to their deadline. You set both indicators per priority.
 
-1. In Settings and maintenance, go to the **Requests** button in the navigator and select the **Priorities** tab.
+1. In Settings and maintenance, select **Requests** in the navigator.
+
+1. Select the **Priorities** tab.
 
 1. Select the priority.
 
@@ -62,7 +64,7 @@ When a request passes its deadline, a red mark is shown on the request icon. You
     * **Display passed deadline as red:** Check to show the red mark when the deadline has passed. Uncheck to hide it for requests with this priority. Priorities with a **Deadline** of 0h 0m never show the red mark.
     * **Display as orange X min before passing deadline:** Enter how long before the deadline the orange clock is shown. The time is counted only within the hours set under **Time frame**.
 
-1. Select **Save**.
+1. Click **Save**.
 
 By default, existing priorities show the red mark, and the orange clock is off.
 
