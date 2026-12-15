@@ -1,6 +1,6 @@
 ---
 title: RelatedTickets
-description: 
+description:
 keywords: RelatedTickets archive provider
 generated: true
 content_type: reference
@@ -12,12 +12,14 @@ envir: onsite, online
 This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.RelatedTicketsProvider inside NetServer's SODatabase assembly.
 
 ## Supported Entities
+
 | Name | Description |
 | ---- | ----- |
 |"ticket"||
 |"ticketdisplayclosed"||
 
 ## Supported Columns
+
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
@@ -121,6 +123,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Rela
 |ownedBy/contactName|string|| x |
 
 ## Supported Columns (cont.)
+
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |ownedBy/contactDepartment|string|| x |
@@ -225,6 +228,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Rela
 |person/personInfo/infoText|positiveString|| x |
 
 ## Supported Columns (cont.)
+
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |person/email/emailProtocol|string|| x |
@@ -329,6 +333,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Rela
 |person/personAssociate/userName|string|| x |
 
 ## Supported Columns (cont.)
+
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |person/personAssociate/personEmail|string|| x |
@@ -433,6 +438,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Rela
 |contact/postAddress/line1|string|| x |
 
 ## Supported Columns (cont.)
+
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |contact/postAddress/line2|string|| x |
@@ -537,6 +543,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Rela
 |contact/contactExtra/y\_organization/x\_name|string|| x |
 
 ## Supported Columns (cont.)
+
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |contact/NumberOfActivities|int||  |
@@ -641,6 +648,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Rela
 |sale/amountInBaseCurrency| *None* || x |
 
 ## Supported Columns (cont.)
+
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |sale/amountWeightedInBaseCurrency| *None* || x |
@@ -745,6 +753,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Rela
 |project/projectAssociate/contactFullName|string|| x |
 
 ## Supported Columns (cont.)
+
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |project/projectAssociate/contactCategory|listAny|| x |
@@ -815,4 +824,3 @@ Accept-Language: sv
 ```
 
 See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
-

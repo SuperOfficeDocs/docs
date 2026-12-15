@@ -79,23 +79,16 @@ The following represent changes to the SuperOffice.WebApi assembly.
 * New items
   * Field `.AssociatesOnboardingWizardCompleted`
 
-
 ##### SuperOffice.WebApi.Data.UserPreferenceStrings.Mail is Modified
 
 * New items
   * Field `.MailUseLocalEmailAppForArchivedEmails`
-
 
 ##### SuperOffice.WebApi.Data.UserPreferenceStrings.StandardStartupScreenOptions is Modified
 
 * New items
   * Field `.StandardStartupScreenOptionsStartPage`
 
-
-
 ## Web API Authorization
 
 The following represent changes to the SuperOffice.WebApi.Authorization assembly.
-
-
-

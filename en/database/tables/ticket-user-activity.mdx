@@ -22,7 +22,6 @@ A user&apos;s last activity of each type on a ticket; one row per user per ticke
 |activity\_type|Kind of activity, such as reading (opening) the ticket|Enum [TicketUserActivityType](./enums/ticketuseractivitytype.mdx)|No|
 |activity\_at|When the user last had this activity. Same time base as ticket.last_changed|DateTime|No|
 
-
 ![ticket_user_activity table relationship diagram](/media/loc/en/database/tables/ticket_user_activity.png)
 
 <TicketUserActivity />
@@ -41,7 +40,6 @@ A user&apos;s last activity of each type on a ticket; one row per user per ticke
 |[associate](./associate)  |Employees, resources and other users - except for External persons |
 |[ticket](./ticket)  |This table contains the tickets (requests) of the system. Its purpose should be evident. |
 
-
 ## Replication Flags
 
 * None
@@ -49,4 +47,3 @@ A user&apos;s last activity of each type on a ticket; one row per user per ticke
 ## Security Flags
 
 * No access control via user's Role.
-

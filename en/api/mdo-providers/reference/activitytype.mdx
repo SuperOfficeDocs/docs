@@ -8,6 +8,7 @@ envir: online
 ---
 
 ## "activitytype" MDO List
+
 Activity types for a list that mixes appointments and documents: the follow-up types (task list) followed by the
 document templates (doctmpl list), both flattened.
 
@@ -17,9 +18,6 @@ The <c>type</c> restriction of the DiaryActivity archive provider interprets the
 
 Implemented by the ActivityTypeListProvider class.
 The name of the MDO list is 'activitytype'.
-
-
-
 
 ## Sample Request
 
@@ -32,6 +30,7 @@ Accept-Language: *
 ```
 
 ## Sample Code
+
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("activitytype", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -65,7 +64,6 @@ foreach (var item in listProvider.RootItems) {
 |-7|E-post SV:|||
 |-8|E-post VS:|||
 |-3|Faks|||
-
 
 ## Related MDO Lists
 

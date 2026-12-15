@@ -8,15 +8,14 @@ envir: online
 ---
 
 ## "preferencesection" MDO List
+
 MDO Provider that retrieves a list of preference sections
 
 Preferences are described in the prefdesc table. This provider will retrieve descriptions for all sections.
 
-
 If addidionalInfo contains crmgui and/or admingui, only sections with any of the named access flags are
 returned (default, when neither is given: crmgui OR admingui).
 With includecustom, non-built-in sections are also returned when they have either GUI flag.
-
 
 Each item contains the programmatic section name in the extraInfo field.
 
@@ -29,10 +28,6 @@ The name of the MDO list is 'preferencesection'.
 |-----|-----|------|
 |Optional ';'-separated tokens: crmgui and/or admingui to restrict to sections that have any of the named GUI access flags (default: both); includecustom to also accept non-built-in sections with either GUI flag| |admingui;includecustom|
 
-
-
-
-
 ## Sample Request
 
 ```http!
@@ -44,6 +39,7 @@ Accept-Language: *
 ```
 
 ## Sample Code
+
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("preferencesection", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -77,7 +73,6 @@ foreach (var item in listProvider.RootItems) {
 |1000327|||notificationEmail|
 |1000335|||notificationSms|
 |1000351|||Person|
-
 
 ## Related MDO Lists
 
