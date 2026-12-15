@@ -62,7 +62,7 @@ Priorities with a **Deadline** of 0h 0m never show the red mark. By default, exi
 
 1. Select the priority.
 
-1. Set the indicators:
+1. In the **Properties** tab, set the indicators:
 
     * **Display passed deadline as red:** Check to show the red mark when the deadline has passed. Uncheck to hide it for requests with this priority.
     * **Display as orange X min before passing deadline:** Enter how long before the deadline the orange clock is shown. The time is counted only within the hours set under **Time frame**.

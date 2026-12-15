@@ -65,7 +65,7 @@ Prioriteiten met een **Deadline** van 0h 0m tonen nooit de rode markering. Stand
 
 1. Selecteer de prioriteit.
 
-1. Stel de indicatoren in:
+1. Stel op het tabblad **Eigenschappen** de indicatoren in:
 
     * **Verstreken deadline rood weergeven:** Schakel deze optie in om de rode markering te tonen wanneer de deadline is verstreken. Schakel de optie uit om de markering te verbergen voor verzoeken met deze prioriteit.
     * **X min. voor het verstrijken van de deadline oranje weergeven:** Geef op hoe lang voor de deadline de oranje klok wordt weergegeven. De tijd wordt alleen geteld binnen de uren die zijn ingesteld onder **Tijdsperiode**.

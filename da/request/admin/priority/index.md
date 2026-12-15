@@ -62,7 +62,7 @@ Prioriteter med en **Deadline** på 0h 0m viser aldrig den røde markering. Som 
 
 1. Vælg prioriteten.
 
-1. Angiv indikatorerne:
+1. På fanen **Egenskaber** skal du angive indikatorerne:
 
     * **Vis overskredet deadline som rød:** Marker for at vise den røde markering, når deadlinen er overskredet. Fjern markeringen for at skjule den for sager med denne prioritet.
     * **Vis som orange X min. før deadline overskrides:** Angiv, hvor længe før deadlinen det orange ur vises. Tiden tælles kun inden for de timer, der er angivet under **Tidsramme**.

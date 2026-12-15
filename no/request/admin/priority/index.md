@@ -66,7 +66,7 @@ Prioriteter med en **Tidsfrist** på 0h 0m viser aldri det røde merket. Som sta
 
 1. Velg prioriteten.
 
-1. Angi indikatorene:
+1. I fanen **Egenskaper** angir du indikatorene:
 
     * **Vis passert tidsfrist som rød:** Merk av for å vise det røde merket når tidsfristen er passert. Fjern avmerkingen for å skjule det for saker med denne prioriteten.
     * **Vis som oransje X min før passert tidsfrist:** Angi hvor lenge før tidsfristen den oransje klokken vises. Tiden telles bare innenfor timene som er angitt under **Tidsramme**.

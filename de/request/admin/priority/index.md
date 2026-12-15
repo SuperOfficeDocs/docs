@@ -66,7 +66,7 @@ Prioritäten mit einer **Frist** von 0h 0m zeigen nie die rote Markierung an. St
 
 1. Wählen Sie die Priorität aus.
 
-1. Legen Sie die Anzeigen fest:
+1. Legen Sie auf der Registerkarte **Eigenschaften** die Anzeigen fest:
 
     * **Überschrittene Frist rot anzeigen:** Aktivieren Sie die Option, um die rote Markierung anzuzeigen, wenn die Frist überschritten ist. Deaktivieren Sie sie, um die Markierung für Anfragen mit dieser Priorität auszublenden.
     * **X Min. vor Ablauf der Frist orange anzeigen:** Geben Sie an, wie lange vor Ablauf der Frist die orange Uhr angezeigt wird. Die Zeit wird nur innerhalb der Stunden gezählt, die unter **Zeitrahmen** festgelegt sind.
