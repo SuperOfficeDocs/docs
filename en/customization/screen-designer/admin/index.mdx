@@ -2,10 +2,10 @@
 uid: help-en-screen-designer
 title: Screen designer
 description: Learn how to configure your screens and dialogs in this how-to guide.
-keywords: ['layout', 'UI', 'customization', 'configurable screen']
+keywords: ['layout', 'UI', 'customization', 'configurable screen', 'hide label']
 author: digitaldiina
-date: 11.09.2026
-so_version: 12.6
+date: 12.18.2026
+so_version: 12.8
 content_type: concept
 license: development-tools
 tier: core
@@ -122,6 +122,26 @@ To start customizing screens:
 After publishing a layout, users in the assigned groups must sign out and back in to see the changes.
 </Note>
 
+### Hide a field label
+
+Hide the label of a field to make the screen cleaner. The value is still shown.
+
+1. In the editor, select the field on the layout. Its options are shown under **Settings**.
+1. Select **Hide label**.
+1. Select **Save draft** or **Save + Publish**.
+
+![Select Hide label for an element in the screen designer -screenshot][img6]
+
+**Hide label** is available for most fields and elements, including:
+
+* Text fields and checkboxes
+* Text area and attachment extra fields
+* **Address**, **Interests**, and **Single interest**
+* **Sale** and **Project** links
+* **Project image**
+
+A hidden label keeps its space on the screen, so the field does not move. Existing layouts do not change. Labels stay visible until you select **Hide label**.
+
 ## What if I do not use the Screen Designer?
 
 If you do not have the Development Tools license or the Core plan, the **More** tab will automatically organize all custom fields into two columns. This default setup still provides a functional interface but without the advanced customization options available through the Screen Designer.
@@ -134,3 +154,4 @@ By customizing the screen layouts with the Screen Designer, you can eliminate un
 [img3]: /media/loc/en/customization/status-draft.png
 [img4]: /media/loc/en/customization/status-published.png
 [img5]: /media/loc/en/customization/edit-card-layout-fields.png
+[img6]: /media/loc/en/admin/admin-screen-designer-hide-label.png
