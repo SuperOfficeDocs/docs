@@ -1,6 +1,6 @@
 # <a id="SuperOffice_WebApi_Data_UserPreferenceStrings_Mail"></a> Class UserPreferenceStrings.Mail
 
-Namespace: [SuperOffice.WebApi.Data](/en/api/reference/webapi/SuperOffice.WebApi.Data)  
+Namespace: [SuperOffice.WebApi.Data](SuperOffice.WebApi.Data.md)  
 Assembly: SuperOffice.WebApi.dll  
 
 E-mail synchronisation
@@ -12,7 +12,7 @@ public static class UserPreferenceStrings.Mail
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[UserPreferenceStrings.Mail](/en/api/reference/webapi/SuperOffice.WebApi.Data.UserPreferenceStrings.Mail)
+[UserPreferenceStrings.Mail](SuperOffice.WebApi.Data.UserPreferenceStrings.Mail.md)
 
 #### Inherited Members
 
@@ -1016,6 +1016,19 @@ The locally installed e-mail application will be opened when creating new e-mail
 
 ```csharp
 public const string UseLocalEmailApp = "UseLocalEmailApp"
+```
+
+#### Field Value
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+### <a id="SuperOffice_WebApi_Data_UserPreferenceStrings_Mail_UseLocalEmailAppForArchivedEmails"></a> UseLocalEmailAppForArchivedEmails
+
+Archived e-mails will be opened in the locally installed e-mail application when opened from within SuperOffice.
+<p></p>Control type: Bool, access: Admin, Crm, Admin users, Wizard
+
+```csharp
+public const string UseLocalEmailAppForArchivedEmails = "UseLocalEmailAppForArchivedEmails"
 ```
 
 #### Field Value

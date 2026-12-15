@@ -1,6 +1,6 @@
 # <a id="SuperOffice_WebApi_Data_TicketPriorityFlags"></a> Enum TicketPriorityFlags
 
-Namespace: [SuperOffice.WebApi.Data](/en/api/reference/webapi/SuperOffice.WebApi.Data)  
+Namespace: [SuperOffice.WebApi.Data](SuperOffice.WebApi.Data.md)  
 Assembly: SuperOffice.WebApi.dll  
 
 Flags for the ticket priority
@@ -28,13 +28,25 @@ public enum TicketPriorityFlags
 
 `External = 1` 
 
-1: The ticket priority will be avilable in the Customer Centre
+1: The ticket priority will be available in the Customer Centre
+
+
+
+`HideDeadlinePassed = 8` 
+
+8: Hide the deadline-passed indicator on active requests
 
 
 
 `Unknown = 0` 
 
 0: No flags set
+
+
+
+`WarnBeforeDeadline = 16` 
+
+16: Show active requests as approaching in the last deadline_warning minutes before the deadline
 
 
 

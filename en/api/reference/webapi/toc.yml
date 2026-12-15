@@ -3744,6 +3744,8 @@
     href: SuperOffice.WebApi.Data.SelectionEntity.md
   - name: SelectionForFind
     href: SuperOffice.WebApi.Data.SelectionForFind.md
+  - name: SelectionForPreview
+    href: SuperOffice.WebApi.Data.SelectionForPreview.md
   - name: SelectionMemberEditValues
     href: SuperOffice.WebApi.Data.SelectionMemberEditValues.md
   - name: SelectionSummaryItem
@@ -3800,6 +3802,8 @@
     href: SuperOffice.WebApi.Data.Selection_ExportSelectionMembersWithOrderByRequest.md
   - name: Selection_GenerateFollowUpsRequest
     href: SuperOffice.WebApi.Data.Selection_GenerateFollowUpsRequest.md
+  - name: Selection_GetBoardViewSettingsForSelectionAndGuiNameRequest
+    href: SuperOffice.WebApi.Data.Selection_GetBoardViewSettingsForSelectionAndGuiNameRequest.md
   - name: Selection_GetBoardViewSettingsForSelectionRequest
     href: SuperOffice.WebApi.Data.Selection_GetBoardViewSettingsForSelectionRequest.md
   - name: Selection_GetBoardViewSettingsRequest
@@ -3822,6 +3826,8 @@
     href: SuperOffice.WebApi.Data.Selection_GetRecipientStatisticsRequest.md
   - name: Selection_GetSelectionForFindRequest
     href: SuperOffice.WebApi.Data.Selection_GetSelectionForFindRequest.md
+  - name: Selection_GetSelectionForPreviewRequest
+    href: SuperOffice.WebApi.Data.Selection_GetSelectionForPreviewRequest.md
   - name: Selection_GetSelectionMembersArchiveRowsRequest
     href: SuperOffice.WebApi.Data.Selection_GetSelectionMembersArchiveRowsRequest.md
   - name: Selection_GetSelectionShadowMembersArchiveRowsRequest

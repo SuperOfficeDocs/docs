@@ -1,7 +1,7 @@
 # <a id="SuperOffice_WebApi_Data_UserPreferenceStrings_AI"></a> Class UserPreferenceStrings.AI
 
-Namespace: [SuperOffice.WebApi.Data](/en/api/reference/webapi/SuperOffice.WebApi.Data)
-Assembly: SuperOffice.WebApi.dll
+Namespace: [SuperOffice.WebApi.Data](SuperOffice.WebApi.Data.md)  
+Assembly: SuperOffice.WebApi.dll  
 
 AI - Artificial Intelligence
 
@@ -11,17 +11,17 @@ public static class UserPreferenceStrings.AI
 
 #### Inheritance
 
-[object](https://learn.microsoft.com/dotnet/api/system.object) ←
-[UserPreferenceStrings.AI](/en/api/reference/webapi/SuperOffice.WebApi.Data.UserPreferenceStrings.AI)
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[UserPreferenceStrings.AI](SuperOffice.WebApi.Data.UserPreferenceStrings.AI.md)
 
 #### Inherited Members
 
-[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring),
-[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)),
-[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)),
-[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals),
-[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode),
-[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype),
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
 [object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
 
 ## Fields
@@ -198,7 +198,7 @@ public const string EnableAgentSalesAssistant = "EnableAgentSalesAssistant"
 
 ### <a id="SuperOffice_WebApi_Data_UserPreferenceStrings_AI_EnableAgents"></a> EnableAgents
 
-Allow Agents? Hide Agent nav-button/panel if false.  Can be set per-user during testing (when Feature toggle Agents99x is on) Defaults to true.
+Allow Agents? Hide Agent nav-button/panel if false.  Can be set per-user. Defaults to true.
 
 ```csharp
 public const string EnableAgents = "EnableAgents"
@@ -244,3 +244,4 @@ public const string ShowAiReplyTool = "showAiReplyTool"
 #### Field Value
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)
+

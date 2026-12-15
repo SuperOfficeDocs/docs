@@ -1,6 +1,6 @@
 # <a id="SuperOffice_WebApi_Data_TicketPriorityEscalateEvent"></a> Enum TicketPriorityEscalateEvent
 
-Namespace: [SuperOffice.WebApi.Data](/en/api/reference/webapi/SuperOffice.WebApi.Data)  
+Namespace: [SuperOffice.WebApi.Data](SuperOffice.WebApi.Data.md)  
 Assembly: SuperOffice.WebApi.dll  
 
 The different types of escalate events that can be set
@@ -20,7 +20,7 @@ public enum TicketPriorityEscalateEvent
 
 `None = -1` 
 
--1: No esclate event set
+-1: No escalate event set
 
 
 
