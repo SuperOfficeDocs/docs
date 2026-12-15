@@ -2,10 +2,10 @@
 uid: help-nl-request-reply
 title: Antwoorden aan contact
 description: In deze gids staat hoe u alle binnenkomende verzoeken in SuperOffice kunt beantwoorden.
-keywords: ['verzoek beantwoorden', 'allen beantwoorden', 'bericht toevoegen', 'opmerking toevoegen', 'opmerking', 'intern', 'extern', 'antwoordstatus', 'voorbeeld bijlage', 'bijlage invoegen', 'Reply Assist', 'antwoordsuggestie']
+keywords: ['verzoek beantwoorden', 'allen beantwoorden', 'bericht toevoegen', 'opmerking toevoegen', 'opmerking', 'intern', 'extern', 'antwoordstatus', 'voorbeeld bijlage', 'bijlage invoegen', 'Reply Assist', 'antwoordsuggestie', 'ontvanger', 'Cc', 'Bcc', 'bijlage openen']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.15.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -42,7 +42,7 @@ Stel de voorkeur *Aantal uitgebreide berichten* in (onder <i class="ph ph-user-c
 1. Klik op <i class="ph ph-arrow-bend-up-left" aria-label="Beantwoorden"></i> of <i class="ph ph-arrow-bend-double-up-left" aria-label="Allen beantwoorden"></i>.
     * U kunt ook klikken op <i class="ph ph-dots-three-circle-vertical" aria-label="Taakmenu"></i> en **Beantwoorden** of **Allen beantwoorden** selecteren.
 
-1. De persoon wordt automatisch toegevoegd als een ontvanger in het veld **Aan**. U kunt indien nodig ontvangers toevoegen of verwijderen.
+1. De persoon wordt automatisch toegevoegd als een ontvanger in het veld **Aan**. U kunt indien nodig [ontvangers toevoegen of verwijderen][20].
 
 1. [Typ uw bericht][2] in het tabblad **Bericht**.
     * Gebruik [antwoordsjablonen][8] om tijd te besparen. Als de sjabloon in meerdere talen beschikbaar is, kunt u een taal selecteren (<i class="ph ph-globe" aria-label="Talen"></i>).
@@ -65,6 +65,20 @@ Als u overschakelt naar een ander tabblad op het Verzoekscherm voordat u het ber
 De status wordt ingesteld op basis van de **Standaardstatus voor nieuw bericht** van de categorie, als het verzoektype dit toestaat. Anders wordt dezelfde instelling in uw voorkeuren gebruikt, als het verzoektype dit toestaat. Als geen van beide van toepassing is, blijft de status ongewijzigd. Zie [volgorde van standaardstatussen][13].
 
 Als u het verzoek wilt uitstellen terwijl u antwoordt, stelt u de status in op **Uitgesteld** en selecteert u een van de [opties voor uitstellen][14].
+
+## Ontvangers kiezen {#recipients}
+
+Alleen personen met een e-mailadres worden weergegeven.
+
+1. Typ een naam in het veld **Aan**, **Cc** of **Bcc**, of open de lijst.
+
+    Als de velden **Cc** en **Bcc** niet worden weergegeven, klikt u op **Cc/Bcc**.
+
+1. Selecteer boven de lijst waar u ontvangers wilt zoeken: **Geschiedenis**, **Favorieten**, **Medewerkers**, **Bedrijf**, **Verkoop**, **Project** of **Zoeken**.
+
+1. Kies de ontvangers die u wilt toevoegen. Als u een ontvanger wilt verwijderen, schakelt u het selectievakje bij de naam uit.
+
+![Lijst met ontvangers, de bronpictogrammen en geselecteerde ontvangers -screenshot][img11]
 
 ## Een antwoord opstellen met Reply Assist {#reply-assist}
 
@@ -124,6 +138,10 @@ Afbeeldingen, PDF- en Word-bestanden worden weergegeven in het voorbeeld. Bestan
 1. Klik op **Invoegen** om de geselecteerde bestanden aan het antwoord toe te voegen.
 
 ![Bijlagenpaneel met een geselecteerd bestand en de knop Invoegen -screenshot][img9]
+
+<Tip>
+Als u een bijlage wilt controleren voordat u een antwoord verzendt of een opmerking opslaat, selecteert u de bijlage onder de editor.
+</Tip>
 
 ## Antwoordsjablonen invoegen {#reply-templ}
 
@@ -234,6 +252,8 @@ De gebruikte tijd wordt weergegeven in de koptekst van elk bericht en de antwoor
 [17]: ./index#summary
 [18]: /nl/ai/admin/index#preferences-tab
 [19]: /nl/ai/admin/set-up-reply-assist
+[20]: #recipients
+
 [img1]: ../../../media/loc/en/request/insert-reply-template.png
 [img3]: ../../../media/loc/en/request/message-to-external.png
 [img4]: ../../../media/loc/en/request/reply-to-a-customer.png
@@ -243,3 +263,4 @@ De gebruikte tijd wordt weergegeven in de koptekst van elk bericht en de antwoor
 [img8]: ../../../media/loc/en/request/request-preview-quick-reply.png
 [img9]: ../../../media/loc/en/request/requests-reply-tools-attachment-insert-button.png
 [img10]: ../../../media/loc/en/request/reply-assist.png
+[img11]: ../../../media/loc/en/request/request-add-recipient.png

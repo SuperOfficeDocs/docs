@@ -2,10 +2,10 @@
 uid: help-en-request-priority
 title: Request priorities
 description: Request priorities
-keywords: ['request priority', 'priority', 'escalation']
+keywords: ['request priority', 'priority', 'escalation', 'deadline', 'orange clock']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.15.2026
+so_version: 12.8
 content_type: concept
 license: serviceessentials
 tier: starter
@@ -50,6 +50,27 @@ For requests, you can define as many priorities as you want. For each priority y
 
 For example, user-support and SLA agreements specify that the supplier must begin troubleshooting within, say, 2 hours. You can then define operations that cause the request to be escalated and assigned to new request handlers if it has not been read or processed within this time. You can define as many operations as you want, and also be notified by mobile phone.
 
+## Deadline indicators {#deadline}
+
+When a request passes its deadline, a red mark is shown on the request icon. You can also show an orange clock on requests that are close to their deadline. You set both indicators per priority.
+
+Priorities with a **Deadline** of 0h 0m never show the red mark. By default, existing priorities show the red mark, and the orange clock is off.
+
+1. In Settings and maintenance, select **Requests** in the navigator.
+
+1. Select the **Priorities** tab.
+
+1. Select the priority.
+
+1. In the **Properties** tab, set the indicators:
+
+    * **Display passed deadline as red:** Check to show the red mark when the deadline has passed. Uncheck to hide it for requests with this priority.
+    * **Display as orange X min before passing deadline:** Enter how long before the deadline the orange clock is shown. The time is counted only within the hours set under **Time frame**.
+
+1. Click **Save**.
+
+![Deadline indicator settings in the Properties tab of a priority -screenshot][img1]
+
 ## Accessibility
 
 Each priority has an accessibility property associated with it. If the request's priority is set to **External**, the priority will be accessible via the SuperOffice Customer Centre.
@@ -65,3 +86,5 @@ If more than two priorities are accessible externally, the customer can select w
 [1]: /en/request/admin/priority/create
 [2]: /en/request/admin/priority/delete
 [3]: /en/request/admin/priority/escalation-levels
+
+[img1]: /media/loc/en/admin/admin-requests-priorities-deadline.png

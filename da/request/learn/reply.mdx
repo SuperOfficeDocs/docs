@@ -2,10 +2,10 @@
 uid: help-da-request-reply
 title: Svar til person
 description: I denne guide lærer du, hvordan du besvarer alle indgående sager i SuperOffice.
-keywords: ['svar på sag', 'svar', 'svar til alle', 'tilføj meddelelse', 'tilføj kommentar', 'kommentar', 'intern', 'ekstern', 'sag', 'svarstatus', 'forhåndsvis vedhæftet fil', 'indsæt vedhæftet fil', 'Reply Assist', 'svarforslag']
+keywords: ['svar på sag', 'svar', 'svar til alle', 'tilføj meddelelse', 'tilføj kommentar', 'kommentar', 'intern', 'ekstern', 'sag', 'svarstatus', 'forhåndsvis vedhæftet fil', 'indsæt vedhæftet fil', 'Reply Assist', 'svarforslag', 'modtager', 'Cc', 'Bcc', 'åbn vedhæftet fil']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.15.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -42,7 +42,7 @@ Indstil *Antal ekspanderede meddelelser* præferencen (under <i class="ph ph-use
 1. Klik på <i class="ph ph-arrow-bend-up-left" aria-label="Svar"></i> eller <i class="ph ph-arrow-bend-double-up-left" aria-label="Svar til alle"></i>.
     * Alternativt kan du klikke på <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i> og vælge **Svar** eller **Svar til alle**.
 
-1. Personen tilføjes automatisk som modtager i feltet **Til**. Du kan tilføje eller fjerne modtagere efter behov.
+1. Personen tilføjes automatisk som modtager i feltet **Til**. Du kan [tilføje eller fjerne modtagere][20] efter behov.
 
 1. [Indtast din meddelelse][2] i fanen **Meddelelse**.
     * Brug [svarskabeloner][8] for at spare tid. Hvis skabelonen findes på flere sprog, kan du vælge et sprog (<i class="ph ph-globe" aria-label="Languages"></i>).
@@ -65,6 +65,20 @@ Hvis du skifter til en anden fane på Sagsskærmen, før du sender meddelelsen, 
 Statussen sættes ud fra kategoriens **Standardstatus for ny meddelelse**, hvis sagstypen tillader det. Ellers bruges den samme indstilling i dine præferencer, hvis sagstypen tillader det. Hvis ingen af dem gælder, forbliver statussen uændret. Se [rækkefølge for standardstatus][13].
 
 Hvis du vil udsætte sagen, mens du svarer, skal du sætte statussen til **Udsat** og vælge en af [udsættelsesindstillingerne][14].
+
+## Vælg modtagere {#recipients}
+
+Kun personer med en e-mailadresse vises.
+
+1. Skriv et navn i feltet **Til**, **Cc** eller **Bcc**, eller åbn listen.
+
+    Hvis felterne **Cc** og **Bcc** ikke vises, skal du klikke på **Cc/Bcc**.
+
+1. Vælg over listen, hvor du vil finde modtagere: **Historik**, **Favoritter**, **Medarbejdere**, **Firma**, **Salg**, **Projekt** eller **Søg**.
+
+1. Vælg de modtagere, du vil tilføje. Hvis du vil fjerne en modtager, skal du fjerne markeringen af navnet.
+
+![Modtagerlisten med kildeikonerne og markerede modtagere -screenshot][img11]
 
 ## Lav et udkast til svar med Reply Assist {#reply-assist}
 
@@ -124,6 +138,10 @@ Billeder, PDF- og Word-filer vises i forhåndsvisningen. Filer, der ikke kan for
 1. Klik på **Indsæt** for at tilføje de valgte filer til svaret.
 
 ![Panelet Vedhæftede filer med en markeret fil og knappen Indsæt -screenshot][img9]
+
+<Tip>
+Hvis du vil dobbelttjekke en vedhæftet fil, før du sender et svar eller gemmer en kommentar, skal du vælge filen under editoren.
+</Tip>
 
 ## Indsæt svarskabeloner {#reply-templ}
 
@@ -234,6 +252,8 @@ Den registrerede tid vises i hver meddelelsesoverskrift, og svartiden kan findes
 [17]: ./index#summary
 [18]: /da/ai/admin/index#preferences-tab
 [19]: /da/ai/admin/set-up-reply-assist
+[20]: #recipients
+
 [img1]: ../../../media/loc/en/request/insert-reply-template.png
 [img3]: ../../../media/loc/en/request/message-to-external.png
 [img4]: ../../../media/loc/en/request/reply-to-a-customer.png
@@ -243,3 +263,4 @@ Den registrerede tid vises i hver meddelelsesoverskrift, og svartiden kan findes
 [img8]: ../../../media/loc/en/request/request-preview-quick-reply.png
 [img9]: ../../../media/loc/en/request/requests-reply-tools-attachment-insert-button.png
 [img10]: ../../../media/loc/en/request/reply-assist.png
+[img11]: ../../../media/loc/en/request/request-add-recipient.png
