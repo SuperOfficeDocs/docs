@@ -12,9 +12,9 @@ envir: online
 Activity types for a list that mixes appointments and documents: the follow-up types (task list) followed by the
 document templates (doctmpl list), both flattened.
 
-Both kinds store their type in <c>appointment.task_idx</c>, and the two id ranges overlap, so each kind keeps
+Both kinds store their type in `appointment.task_idx`, and the two id ranges overlap, so each kind keeps
 its own id space here: follow-up type items have the task id, document template items have the negative doctmpl id.
-The <c>type</c> restriction of the DiaryActivity archive provider interprets the ids the same way.
+The `type` restriction of the DiaryActivity archive provider interprets the ids the same way.
 
 Implemented by the ActivityTypeListProvider class.
 The name of the MDO list is 'activitytype'.
