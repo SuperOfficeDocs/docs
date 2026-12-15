@@ -5,7 +5,7 @@ sidebarTitle: "Release overview"
 description: Release notes. What's new in SuperOffice Integrations
 keywords: ['integration', 'app', 'App Store', 'product release']
 author: kirstiaa, schildea
-date: 12.10.2026
+date: 12.15.2026
 content_type: release-note
 audience: person
 audience_tooltip: SuperOffice CRM
@@ -18,6 +18,8 @@ language: en
 * [SuperOffice for Outlook][3] - 6.4.16 (10.12.2026)
   * Comment and AI summary - Add context when you save an email, or generate an AI summary of it. Included in CRM Suite Core and higher.
   * AI-suggested details when adding a contact - SuperOffice AI suggests details from the email signature, for the sender and for people in To and Cc.
+* [SuperOffice for Outlook][3] - 6.4.12 (05.11.2026)
+  * Contact and company details on hover - See key details in a small card to pick the right contact or company.
 * [SuperOffice for Outlook][3] - 6.4.11 (29.10.2026)
   * Contact's sales and projects first - If **Show contextual projects and sales** is turned on in your SuperOffice for Outlook settings, the **Sale** and **Project** lists show the selected contact's sales and projects first, followed by the company's other sales and projects.
   * Former employees in the contact list - The contact list when archiving follows your SuperOffice CRM preference **Skip former employees**.
@@ -64,7 +66,7 @@ Current version: For the latest version numbers and release details for all prod
 | SuperOffice Copilot | 2.0 | 02.09.2026 |
 | SuperOffice for Gmail | 3.0 | 24.02.2026 |
 | SuperOffice for Mailchimp | 14.0 | 01.10.2026 |
-| SuperOffice for Outlook | 6.4.12 | 05.11.2026 |
+| SuperOffice for Outlook | 6.4.16 | 10.12.2026 |
 | SuperOffice for Teams | 1.0.3 | 19.11.2026 |
 | SuperOffice for Trello | 15.0 | 01.10.2026 |
 | SuperOffice for Wordpress | 14.0 | 01.10.2026 |
