@@ -1,6 +1,6 @@
 # <a id="SuperOffice_WebApi_Data_Selection_GetBoardViewSettingsForSelectionAndGuiNameRequest"></a> Class Selection\_GetBoardViewSettingsForSelectionAndGuiNameRequest
 
-Namespace: [SuperOffice.WebApi.Data](SuperOffice.WebApi.Data.md)  
+Namespace: [SuperOffice.WebApi.Data](/en/api/reference/webapi/SuperOffice.WebApi.Data)  
 Assembly: SuperOffice.WebApi.dll  
 
 ```csharp
@@ -10,7 +10,7 @@ public class Selection_GetBoardViewSettingsForSelectionAndGuiNameRequest
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[Selection\_GetBoardViewSettingsForSelectionAndGuiNameRequest](SuperOffice.WebApi.Data.Selection\_GetBoardViewSettingsForSelectionAndGuiNameRequest.md)
+[Selection\_GetBoardViewSettingsForSelectionAndGuiNameRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetBoardViewSettingsForSelectionAndGuiNameRequest)
 
 #### Inherited Members
 

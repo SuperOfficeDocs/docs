@@ -1,6 +1,6 @@
 # <a id="SuperOffice_WebApi_Data_Selection_GetSelectionForPreviewRequest"></a> Class Selection\_GetSelectionForPreviewRequest
 
-Namespace: [SuperOffice.WebApi.Data](SuperOffice.WebApi.Data.md)  
+Namespace: [SuperOffice.WebApi.Data](/en/api/reference/webapi/SuperOffice.WebApi.Data)  
 Assembly: SuperOffice.WebApi.dll  
 
 ```csharp
@@ -10,7 +10,7 @@ public class Selection_GetSelectionForPreviewRequest
 #### Inheritance
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
-[Selection\_GetSelectionForPreviewRequest](SuperOffice.WebApi.Data.Selection\_GetSelectionForPreviewRequest.md)
+[Selection\_GetSelectionForPreviewRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetSelectionForPreviewRequest)
 
 #### Inherited Members
 

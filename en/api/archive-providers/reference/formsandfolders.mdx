@@ -9,13 +9,13 @@ envir: onsite, online
 
 ## "FormsAndFolders"
 
-This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider">SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider</see> inside NetServer's SODatabase assembly.
+This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider inside NetServer's SODatabase assembly.
 
 Combined archive of forms (the form table) and form folders
 (s_picture_folder, folder_type = formFolder) — analogous to
-<see cref="T:SuperOffice.CRM.ArchiveLists.MailingsAndFoldersProvider" />.
+[MailingsAndFoldersProvider](./mailingsandfolders).
 
-Unified row schema: see <see cref="T:SuperOffice.CRM.ArchiveLists.ItemsAndFoldersProviderBase" />, with
+Unified row schema: see ItemsAndFoldersProviderBase, with
 - formFolderId  — row's container folder id (form.folder_id, or the folder's parent_id)
 - name          — form name on forms, folder name on folders
 - formThumbnail — preview image / folder icon hint (native on both)
@@ -125,5 +125,5 @@ Accept-Language: sv
 
 ```
 
-See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
 

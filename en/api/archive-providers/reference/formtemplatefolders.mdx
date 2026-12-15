@@ -9,14 +9,14 @@ envir: onsite, online
 
 ## "FormTemplateFolders"
 
-This provider name is implemented by the class <see cref="T:SuperOffice.CRM.ArchiveLists.FormTemplateFoldersProvider">SuperOffice.CRM.ArchiveLists.FormTemplateFoldersProvider</see> inside NetServer's SODatabase assembly.
+This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.FormTemplateFoldersProvider inside NetServer's SODatabase assembly.
 
 Archive of form template folders. Lists all rows of s_picture_folder where
-folder_type = formTemplateFolder; the counterpart of <see cref="T:SuperOffice.CRM.ArchiveLists.FormFoldersProvider" />
+folder_type = formTemplateFolder; the counterpart of [FormFoldersProvider](./formfolders)
 for the Form templates page.
 
-Rows share <see cref="F:SuperOffice.CRM.ArchiveLists.FormFoldersProvider.RowTypeName" />, so the client recipes and
-<see cref="T:SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider" /> treat a template folder exactly like a form folder.
+Rows share RowTypeName, so the client recipes and
+[FormsAndFoldersProvider](./formsandfolders) treat a template folder exactly like a form folder.
 
 ## Supported Entities
 | Name | Description |
@@ -49,5 +49,5 @@ Accept-Language: sv
 
 ```
 
-See also: <see cref="T:SuperOffice.CRM.Services.IArchiveAgent">IArchiveAgent</see>.
+See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
 
