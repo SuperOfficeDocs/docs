@@ -2,10 +2,10 @@
 uid: help-en-request-reply
 title: Reply to contact
 description: In this guide you will learn how to reply to all incoming requests in SuperOffice.
-keywords: ['reply to request', 'reply all', 'add message', 'add comment', 'comment', 'internal', 'external', 'reply status', 'preview attachment', 'insert attachment', 'Reply Assist', 'reply suggestion']
+keywords: ['reply to request', 'reply all', 'add message', 'add comment', 'comment', 'internal', 'external', 'reply status', 'preview attachment', 'insert attachment', 'Reply Assist', 'reply suggestion', 'recipient', 'Cc', 'Bcc', 'open attachment']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -42,7 +42,7 @@ Set the *No. of expanded messages* preference (under <i class="ph ph-user-circle
 1. Click <i class="ph ph-arrow-bend-up-left" aria-label="Reply"></i> or <i class="ph ph-arrow-bend-double-up-left" aria-label="Reply all"></i>.
     * Alternatively, click <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i> and select **Reply** or **Reply all**.
 
-1. The contact is automatically added as a recipient in the **To** field. You can add or remove recipients as needed.
+1. The contact is automatically added as a recipient in the **To** field. You can [add or remove recipients][20] as needed.
 
 1. [Type your message][2] in the **Message** tab.
     * Use [reply templates][8] to save time. If the template is available in multiple languages, you can select a language (<i class="ph ph-globe" aria-label="Languages"></i>).
@@ -52,6 +52,7 @@ Set the *No. of expanded messages* preference (under <i class="ph ph-user-circle
 
 1. Click <i class="ph ph-paperclip" aria-label="Attachments"></i> to attach relevant documents.
     * To reuse files that are already on the request, [preview and insert them][15].
+    * To check a file before you send, [open it from the reply][21].
 
 1. Click **Save** to send the message.
     * If the **Anonymise users on reply** [global preference][11] is enabled, your name will be removed from outbound messages.
@@ -65,6 +66,21 @@ If you switch to another tab on the Request screen before you send the message, 
 The status is set from the category's **Default status for new message**, if the request type allows it. Otherwise, the same setting in your preferences is used, if the request type allows it. If neither applies, the status is unchanged. See [default status order][13].
 
 To postpone the request while you reply, set the status to **Postponed** and select one of the [postpone options][14].
+
+## Choose recipients {#recipients}
+
+The **To**, **Cc**, and **Bcc** fields use the same picker as participants in a follow-up. Only people with an email address are listed.
+
+1. In the **To** field, type a name or open the list. To add copy recipients, select **Cc/Bcc** first.
+
+1. At the top of the list, select where to find recipients: **History**, **Favourites**, **Associates**, **Company**, **Sale**, **Project**, or **Search**.
+
+1. Check the recipients you want to add. You can check several at once.
+    * To remove a recipient, uncheck the name.
+
+![Recipient list with the source icons and checked recipients -screenshot][img11]
+
+The same picker is used when you [forward several requests][10], and in the **Notify by e-mail** step of email flows.
 
 ## Draft a reply with Reply Assist {#reply-assist}
 
@@ -124,6 +140,17 @@ Images, PDF, and Word files are shown in the preview. Files that cannot be previ
 1. Click **Insert** to add the selected files to the reply.
 
 ![Attachments panel with a checked file and the Insert button -screenshot][img9]
+
+## Open attachments before you send {#open-attachment}
+
+Check that you attached the right file before you send a reply or save a comment.
+
+1. Below the editor, select the attachment.
+    * The file opens in the same preview as attachments on saved messages.
+
+1. Close the preview to return to the editor. Your text and attachments are unchanged.
+
+This works both for files you attach from your computer and for files you add with **Insert attachment**.
 
 ## Insert reply templates {#reply-templ}
 
@@ -234,6 +261,9 @@ Time spent is displayed in each message header, and the time to reply is availab
 [17]: ./index#summary
 [18]: /en/ai/admin/index#preferences-tab
 [19]: /en/ai/admin/set-up-reply-assist
+[20]: #recipients
+[21]: #open-attachment
+
 [img1]: /media/loc/en/request/insert-reply-template.png
 [img3]: /media/loc/en/request/message-to-external.png
 [img4]: /media/loc/en/request/reply-to-a-customer.png
@@ -243,3 +273,4 @@ Time spent is displayed in each message header, and the time to reply is availab
 [img8]: /media/loc/en/request/request-preview-quick-reply.png
 [img9]: /media/loc/en/request/requests-reply-tools-attachment-insert-button.png
 [img10]: /media/loc/en/request/reply-assist.png
+[img11]: /media/loc/en/request/request-add-recipient.png
