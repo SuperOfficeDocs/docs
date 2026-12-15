@@ -3,7 +3,7 @@ uid: video-meeting-intro
 title: Video Meetings for SuperOffice
 description: Video Meetings for SuperOffice
 keywords: ['video meeting', 'template variable']
-author: SuperOffice Product and Engineering, digitaldiina
+author: digitaldiina
 date: 12.15.2026
 so_version: 12.8
 content_type: concept
