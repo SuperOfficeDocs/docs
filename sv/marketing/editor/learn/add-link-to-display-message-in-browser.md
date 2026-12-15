@@ -4,12 +4,12 @@ title: Lägga in en länk för att visa meddelandet i en webbläsare
 sidebarTitle: "Visa i webbläsare"
 description: Lägga in en länk för att visa meddelandet i en webbläsare
 keywords: ['Marknadsföring', 'länk', 'utskick']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
@@ -22,10 +22,10 @@ Om mottagaren har problem med att visa meddelandet i e-postprogrammet (t.ex. pro
 
 1. Gå till meddelandets innehåll och klicka på avsnittet där du vill infoga länken.
 
-2. Skriv och markera den text som mottagaren måste klicka på, t.ex. "Klicka här för att visa meddelandet i en webbläsare".
+1. Skriv och markera den text som mottagaren måste klicka på, t.ex. "Klicka här för att visa meddelandet i en webbläsare".
 
-3. Klicka på knappen **infoga/redigera länk** (<i class="ph ph-link" aria-hidden="true"></i>) i verktygsfältet.
+1. Klicka på knappen **infoga/redigera länk** (<i class="ph ph-link" aria-hidden="true"></i>) i verktygsfältet.
 
-4. Klicka på **Speciallänkar** och välj **Länk för att visa meddelande online**.
+1. Klicka på **Speciallänkar** och välj **Länk för att visa meddelande online**.
 
-5. Klicka på **Spara**. Länken läggs in i meddelandet.
+1. Klicka på **Spara**. Länken läggs in i meddelandet.

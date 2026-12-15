@@ -3,9 +3,9 @@ uid: help-sv-flow-participants
 title: Flödesdeltagare
 description: Flödesdeltagare
 keywords: ['flöde', 'flödesdeltagare', 'deltagar', 'deltagarlistan', 'deltagarstatus', 'slutförd', 'bortfall', 'framgångsgrad', 'framgångskriterier']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -21,9 +21,9 @@ language: sv
 För att visa listan över deltagare för ett specifikt flöde:
 
 1. Gå till **Marknadsföring** > **Flöden**.
-2. Klicka för att välja ett flöde.
-3. Välj fliken **Deltagare**.
-4. Välj valfritt vad du vill gruppera listan efter.
+1. Klicka för att välja ett flöde.
+1. Välj fliken **Deltagare**.
+1. Välj valfritt vad du vill gruppera listan efter.
 
 ![Deltagarlistan för flödet -screenshot][img1]
 
@@ -48,17 +48,17 @@ Före varje steg omvärderar SuperOffice CRM om deltagaren kan fortsätta.
 För alla stegtyper:
 
 1. Är deltagarens status *Pågåande*?
-2. Uppfyller deltagaren det definierade framgångskriteriet?
-3. Är kontakten markerad som en tidigare anställd?
-4. Är kontakten tillagd i exkluderingslistan?
+1. Uppfyller deltagaren det definierade framgångskriteriet?
+1. Är kontakten markerad som en tidigare anställd?
+1. Är kontakten tillagd i exkluderingslistan?
 
 Ytterligare för e-poststeg:
 
 1. Är deras samtycke giltigt?
-2. Är kontakten prenumererad på flödets prenumerationstyp?
-3. Har kontakten registrerad e-postadress?
-4. Är e-postadressen redan aktiv inom flödet?
-5. Är e-postadressen inte blockerad?
+1. Är kontakten prenumererad på flödets prenumerationstyp?
+1. Har kontakten registrerad e-postadress?
+1. Är e-postadressen redan aktiv inom flödet?
+1. Är e-postadressen inte blockerad?
 
 Ytterligare för SMS-steg:
 
@@ -80,5 +80,5 @@ I en delning följer deltagare den första (vänstermost) grenen där de uppfyll
 * Lägg till i flöde: Indikerar att denna kontakt föreslås för registrering i ett annat flöde.
 * Ta bort från flöde: Tar bort all information om kontaktens deltagande i det aktuella flödet.
 
-[img1]: ../../../../media/loc/en/marketing/flow-participants.png
-[img2]: ../../../../media/loc/en/marketing/flow-participant-columns.png
+[img1]: /media/loc/en/marketing/flow-participants.png
+[img2]: /media/loc/en/marketing/flow-participant-columns.png

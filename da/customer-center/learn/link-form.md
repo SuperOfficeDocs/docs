@@ -3,8 +3,9 @@ uid: help-da-customer-centre-form
 title: Brug webformularer i dit kundecenter
 description: I denne vejledning lærer du, hvordan du bruger en webformular.
 keywords: ['formular', 'Kundecenter']
-author: Bergfrid Dias
-date: 03.20.2023
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 tier: growth
 audience: settings
@@ -35,7 +36,7 @@ Du skal [oprette en webformular][3], før du føjer den til dit kundecenter. Hus
 
     ![På kundecentersiden går du til indstillinger, og markerer afkrydsningsfeltet Brug brugerdefineret "Kontakt os"-formular -screenshot][img2]
 
-1. Vælg den webformular, du vil bruge, ved at klikke på rullemenuen på Formular. Du kan se den mappestruktur, du oprettede i sektionen Formularer i Marketing, der indeholder alle webformularerne.
+1. Vælg den webformular, du vil bruge, ved at klikke på rullemenuen på Formular. Du kan se den mappestruktur, du oprettede i SuperOffice.
 
     ![Vælg den webformular, du vil bruge, i formularmappen -screenshot][img3]
 

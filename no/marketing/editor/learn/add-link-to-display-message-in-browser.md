@@ -4,12 +4,12 @@ title: Legge til en kobling for å vise meldingen i en nettleser
 sidebarTitle: "Vise i nettleser"
 description: Legge til en kobling for å vise meldingen i en nettleser
 keywords: ['Markedsføring', 'kobling', 'utsendelse']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
@@ -22,10 +22,10 @@ Hvis mottakeren har problemer med å vise meldingen i e-postprogrammet sitt (for
 
 1. Gå til innholdet i meldingen, og klikk på seksjonen der du vil sette inn koblingen.
 
-2. Skriv inn og velg teksten som mottakeren skal klikke på, for eksempel "Klikk her for å se denne meldingen i en nettleser".
+1. Skriv inn og velg teksten som mottakeren skal klikke på, for eksempel "Klikk her for å se denne meldingen i en nettleser".
 
-3. Klikk på knappen **Sett inn/rediger kobling** (<i class="ph ph-link" aria-hidden="true"></i>) på verktøylinjen.
+1. Klikk på knappen **Sett inn/rediger kobling** (<i class="ph ph-link" aria-hidden="true"></i>) på verktøylinjen.
 
-4. Klikk på **Spesielle koblinger** og velg **Kobling for å se meldingen på nett**.
+1. Klikk på **Spesielle koblinger** og velg **Kobling for å se meldingen på nett**.
 
-5. Klikk på **Lagre**. Koblingen settes inn i meldingen.
+1. Klikk på **Lagre**. Koblingen settes inn i meldingen.

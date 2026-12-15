@@ -1,0 +1,55 @@
+---
+title: Set up Business NXT for ConnectERP
+sidebarTitle: Set up Business NXT
+description: Business NXT preparations required before setting up the ConnectERP integration in SuperOffice, including the integration user, the authentication, and the company.
+keywords: ['ConnectERP', 'integration user', 'access group', 'Visma Connect', 'Visma Business NXT', 'prerequisite', 'authentication', 'Application access', 'client credentials', 'named user']
+author: marcelspapens
+date: 12.10.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Business NXT
+related: false
+language: en
+userflow_index: true
+---
+
+Complete these steps in Business NXT before you configure SuperOffice. They are one-time preparations that apply to all CRM Suites.
+
+## Step 1: Choose how DataBridge connects
+
+To connect DataBridge to Business NXT, you need a named user to set up the integration. After the integration is set up, it can keep using that same named user. This comes with a risk: if the named user leaves the company, or if the password or the access changes, the integration can stop working.
+
+To avoid this, use **Application access**, also known as client credentials. Application access is the best practice. It works like a user, with an access token of the *client credentials* type. It handles the background processing through GraphQL instead of the named user. You only need the named user to set up or edit the integration.
+
+![DataBridge: Business NXT authorization with the Application access toggle and the Connect button -screenshot][img1]
+
+You can connect in two ways:
+
+* **Connect with a named user only.** DataBridge uses this named user for both the configuration and the background processing.
+* **Connect with Application access and a named user.** DataBridge uses the named user for the configuration, and the Application access for the background processing.
+
+<Tip>
+Use Application access for integrations that run in production. The integration then doesn't depend on one person's account.
+</Tip>
+
+Before you connect to Business NXT in DataBridge, set up the Application access. Follow the [guide from Visma][3].
+
+## Step 2: Create the named user
+
+Create a named user for the integration, and give it the access groups **Standard** and **System**.
+
+<Warning>
+Don't use an employee's personal account as the named user. If that employee leaves, the integration breaks.
+</Warning>
+
+You use this named user to log in to Business NXT from DataBridge and from Panels for SuperOffice. The login goes through Visma Connect. Panels for SuperOffice always uses the named user. Application access applies to DataBridge only.
+
+## Step 3: Choose the Business NXT company
+
+Business NXT organizes the data per company (administration). When you import the DataBridge integrations and when you add the panels, you log in to Business NXT and then choose the company that the integration connects to. Decide which company this is before you start, and keep the name with the other values for the setup, such as the value mappings from [Plan the integration][1].
+
+[1]: ./plan-the-integration
+[3]: https://docs.vismasoftware.no/businessnxtapi/authentication/service/user_setup/
+
+[img1]: /media/loc/en/integrations/connect-erp/business-nxt-databridge-authorization.png

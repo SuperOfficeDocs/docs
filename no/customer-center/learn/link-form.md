@@ -3,8 +3,9 @@ uid: help-no-customer-centre-form
 title: Bruke webskjemaer i kundesenteret
 description: I denne guiden lærer du hvordan du bruker et webskjema.
 keywords: ['skjema', 'Kundesenter']
-author: Bergfrid Dias
-date: 03.20.2023
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 tier: growth
 audience: settings
@@ -33,7 +34,7 @@ Du må [opprette et webskjema][3] før du kan legge det til i kundesenteret. Nå
 
     ![Gå til alternativer på kundesentersiden, og merk deretter av for Bruk egendefinert "kontakt oss"-skjema -screenshot][img2]
 
-1. Klikk på nedtrekksmenyen Skjema for å velge webskjemaet du vil bruke. Du ser mappestrukturen du opprettet i Skjemaer-delen i Markedsføring, som inneholder alle webskjemaene.
+1. Klikk på nedtrekksmenyen Skjema for å velge webskjemaet du vil bruke. Du ser mappestrukturen du opprettet i SuperOffice.
 
     ![Velg webskjemaet du vil bruke, fra skjemamappen -screenshot][img3]
 

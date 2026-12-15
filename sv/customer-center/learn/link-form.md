@@ -3,8 +3,9 @@ uid: help-sv-customer-centre-form
 title: Använd webbformulär i ditt Kundcenter
 description: I den här guiden förklarar vi hur du använder ett webbformulär.
 keywords: ['formulär', 'Kundcenter']
-author: Bergfrid Dias
-date: 03.20.2023
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 tier: growth
 audience: settings
@@ -35,7 +36,7 @@ Du måste [skapa ett webbformulär][3] innan du lägger till det i ditt Kundcent
 
     ![Gå till alternativ på kundcentersidan och markera rutan Använd det anpassade formuläret "Kontakta oss" -screenshot][img2]
 
-1. Välj det webbformulär du vill använda genom att klicka på listrutan för Formulär. Mappstrukturen som du skapade visas i sektionen Formulär under Marknadsföring med alla webbformulär.
+1. Välj det webbformulär du vill använda genom att klicka på listrutan för Formulär. Mappstrukturen som du skapade i SuperOffice visas.
 
     ![Välj det webbformulär du vill använda i formulärmappen -screenshot][img3]
 

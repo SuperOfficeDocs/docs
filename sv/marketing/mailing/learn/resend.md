@@ -3,12 +3,12 @@ uid: help-sv-mailings-resend
 title: Skicka ditt utskick på nytt
 description: När du har hanterat de returnerade e-postmeddelandena är det en bra idé att skicka ditt utskick på nytt.
 keywords: ['resend mailing', 'recipients']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -22,9 +22,9 @@ Det finns två sätt att skicka ditt utskick på nytt.
 
 ## Alternativ 1 - Ladda om och skicka på nytt
 
-Du kan ladda om och skicka om utskick på nytt under fliken **Utskick**. Hitta det utskick du vill skicka på nytt genom att söka efter det eller genom att gå via fliken **Senaste** eller **Alla** .
+Klicka på <i class="ph ph-target" aria-hidden="true"></i> **Utskick** i vänsterpanelen på marknadsföringsskärmen. Hitta det utskick du vill skicka på nytt genom att söka efter det eller genom att [filtrera listan][2].
 
-I nedre högra hörnet av utskicket kan du klicka på menyknappen. Här kan du välja **Ladda igen och skicka på nytt**.
+Öppna [menyn][9] för utskicket och välj **Ladda igen och skicka på nytt**.
 
 ![Med menyknappen kan du skicka om utskicket från din mapp -screenshot][img1]
 
@@ -51,7 +51,9 @@ Efter att utskicket är skickat kan du gå in i utskicket och se de nya resultat
 SuperOffice Marknadsföring skickar nu ditt utskick till alla valda mottagare.
 
 [1]: ../../recipients/learn/manage-bounces
+[2]: /sv/marketing/learn/work-with-marketing#lists
+[9]: /sv/marketing/learn/work-with-marketing#menu
 
-[img1]: ../../../../media/loc/en/marketing/reload-resend.png
-[img2]: ../../../../media/loc/en/marketing/filter-recipients.png
-[img3]: ../../../../media/loc/en/marketing/resend-to-selected.png
+[img1]: /media/loc/en/marketing/reload-resend.png
+[img2]: /media/loc/en/marketing/filter-recipients.png
+[img3]: /media/loc/en/marketing/resend-to-selected.png

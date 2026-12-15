@@ -4,9 +4,9 @@ title: Gevolgde koppelingen toevoegen aan een bericht
 sidebarTitle: "Gevolgde koppelingen"
 description: Leer hoe u een gevolgde link aan een mailing toevoegt. Gebruik een vooraf ingestelde gevolgde link om klikken in meerdere mailings te volgen, of stel een nieuwe link in die alleen in deze mailing beschikbaar is.
 keywords: ['Marketing', 'mailing', 'gevolgde link', 'speciale link']
-author: digitaldiina, jeanettess
-date: 11.04.2026
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -50,4 +50,4 @@ U kunt gewone (niet-gevolgde) links toevoegen. Voor tekstkoppelingen klikt u op 
 Als u later besluit deze koppelingen ook te volgen, selecteert u de optie **Alle koppelingen traceren** onder **Traceren** in Stap 1: Instellingen. Deze koppelingen worden echter alleen gevolgd voor de betreffende mailing en zijn niet beschikbaar voor andere mailings of in flows.
 
 [5]: ../../tracked-links/learn/create-links
-[img2]: ../../../../media/loc/en/marketing/tracked-links-in-editor.png
+[img2]: /media/loc/en/marketing/tracked-links-in-editor.png

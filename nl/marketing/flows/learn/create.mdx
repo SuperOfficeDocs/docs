@@ -3,9 +3,9 @@ uid: help-nl-flow-create
 title: Een nieuwe flow maken
 description: Hoe een nieuwe flow te maken en de flowinstellingen te definiëren in SuperOffice Marketing
 keywords: ['Marketing', 'flow', 'flow-controle', 'flow maken', 'flow-instelling']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 09.26.2025
-so_version: 11.3
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -18,15 +18,18 @@ related:
   - Flowacties definieeren: /nl/marketing/flows/learn/define-flow-actions
   - Flow opsplitsen: /nl/marketing/flows/learn/split
   - Flow starten: /nl/marketing/flows/learn/run-pause-end
+  - Een map voor de flow maken: /nl/marketing/learn/create-folder
 language: nl
 ---
 
 ## Stappen
 
-1. Selecteer **Marketing** in de Navigator.
-1. Ga naar het tabblad **Flows**.
-1. Klik indien nodig op **Map toevoegen** om [een map voor de flow te maken][8].
-1. Klik op de knop **Flow** onder **Nieuwe maken** aan de rechterkant van het scherm.
+1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-path" aria-hidden="true"></i> **Flows**.
+
+    U kunt ook beginnen met de knop **Nieuw** op het tabblad **Overzicht** of op een andere pagina van het Marketingscherm.
+
+1. Klik op de pijl op de knop **Nieuw** in de rechterbovenhoek.
+1. Selecteer **Flow**.
 1. Voer in het dialoogvenster **Flow-editor** een korte, beschrijvende **Naam** in.
 1. [Vul de velden in](#fields) zoals hieronder beschreven. Vergeet niet regelmatig op **Opslaan** te klikken om uw werk op te slaan. De flow wordt niet automatisch opgeslagen.
 1. [Definieer startpunkt triggers en filters.](#trigger)
@@ -199,13 +202,13 @@ Gebruik een op actie gebaseerde wachtstap om te wachten tot de deelnemer iets do
 
 1. Sleep het vak **Wachten op actie** uit het stappenmenu en laat het vallen in een beschikbare plaats in het diagram.
 
-2. Klik op **Actie toevoegen** en selecteer welke actie wordt afgewacht.
+1. Klik op **Actie toevoegen** en selecteer welke actie wordt afgewacht.
 
-3. Selecteer uit de lijst de naam van de link of het formulier waarop wordt gewacht.
+1. Selecteer uit de lijst de naam van de link of het formulier waarop wordt gewacht.
 
-4. Specificeer hoe lang u bereid bent te wachten op een actie (een timeout). De standaard maximale wachttijd is 7 dagen. Als u deze instelling uitschakelt, worden deelnemers die niet reageren, onbeperkt op deze stap vastgehouden.
+1. Specificeer hoe lang u bereid bent te wachten op een actie (een timeout). De standaard maximale wachttijd is 7 dagen. Als u deze instelling uitschakelt, worden deelnemers die niet reageren, onbeperkt op deze stap vastgehouden.
 
-5. Selecteer optioneel **Flow verlaaten als er geen acties binnen de maximale wachttijd zijn**. Deelnemers die niet reageren, verlaten de flow met de status *Dropout*. U kunt ervoor kiezen om ze naar een andere flow te verplaatsen en/of toe te voegen aan een statische selectie.
+1. Selecteer optioneel **Flow verlaaten als er geen acties binnen de maximale wachttijd zijn**. Deelnemers die niet reageren, verlaten de flow met de status *Dropout*. U kunt ervoor kiezen om ze naar een andere flow te verplaatsen en/of toe te voegen aan een statische selectie.
 
 ![Flowstap wachten op actie -screenshot][img8]
 
@@ -224,15 +227,14 @@ Na het ontwerpen van een flow en het opslaan ervan, sluit de **Flow-editor** en 
 [10]: ./define-flow-actions#internal
 [7]: ./index#success
 [9]: ./step-settings
-[8]: ../../learn/create-folder
 [12]: ../../mailing/admin/add-domain
 [13]: ../../../search-options/learn/search-criteria
 [14]: ../../../search-options/selection/learn/index
-[img1]: ../../../../media/loc/en/marketing/flow-settings.png
-[img2]: ../../../../media/loc/en/marketing/flow-email-settings.png
-[img3]: ../../../../media/loc/en/marketing/flow-success-form-submission.png
-[img4]: ../../../../media/loc/en/marketing/flow-steps-initial.png
-[img5]: ../../../../media/loc/en/marketing/trigger-form-submitted.png
-[img6]: ../../../../media/loc/en/marketing/flow-trigger-filter-contact.png
-[img7]: ../../../../media/loc/en/marketing/flow-wait-time.png
-[img8]: ../../../../media/loc/en/marketing/flow-wait-action.png
+[img1]: /media/loc/en/marketing/flow-settings.png
+[img2]: /media/loc/en/marketing/flow-email-settings.png
+[img3]: /media/loc/en/marketing/flow-success-form-submission.png
+[img4]: /media/loc/en/marketing/flow-steps-initial.png
+[img5]: /media/loc/en/marketing/trigger-form-submitted.png
+[img6]: /media/loc/en/marketing/flow-trigger-filter-contact.png
+[img7]: /media/loc/en/marketing/flow-wait-time.png
+[img8]: /media/loc/en/marketing/flow-wait-action.png

@@ -2,10 +2,10 @@
 uid: help-sv-request-reply
 title: Svara kontakt
 description: I den här guiden får du lära dig hur du svarar på alla inkommande ärenden i SuperOffice.
-keywords: ['ärende', 'svara på ärende', 'svara', 'svara alla', 'lägga till meddelande', 'lägga till kommentar', 'kommentar', 'internt', 'externt']
+keywords: ['ärende', 'svara på ärende', 'svara', 'svara alla', 'lägga till meddelande', 'lägga till kommentar', 'kommentar', 'internt', 'externt', 'svarsstatus', 'förhandsgranska bilaga', 'infoga bilaga', 'Reply Assist', 'svarsförslag']
 author: digitaldiina
-date: 11.05.2026
-so_version: 12.5
+date: 11.26.2026
+so_version: 12.7
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -32,7 +32,7 @@ När du öppnar ett ärende och väljer **Svara**, visas automatiskt den [e-post
 ![Svara på ett ärende -screenshot][img4]
 
 <Tip>
-Ställ in *Antal expanderade meddelanden*-inställningen (under <i class="ph ph-user-circle" aria-hidden="true"></i> **Personliga inställningar** > **Preferenser** > **Ärende**) för att bestämma hur många meddelanden som visas när du visar ett ärende.
+Ställ in *Antal expanderade meddelanden*-inställningen (under <i class="ph ph-user-circle" aria-hidden="true"></i> **Personliga inställningar** > **Inställningar** > **Ärende**) för att bestämma hur många meddelanden som visas när du visar ett ärende.
 </Tip>
 
 ## Svara på ett ärende
@@ -51,6 +51,7 @@ Ställ in *Antal expanderade meddelanden*-inställningen (under <i class="ph ph-
     ![Svara på ett ärende -screenshot][img3]
 
 1. Klicka på <i class="ph ph-paperclip" aria-label="Bilagor"></i> för att bifoga relevanta dokument.
+    * Om du vill återanvända filer som redan finns i ärendet kan du [förhandsgranska och infoga dem][15].
 
 1. Klicka på **Spara** för att skicka meddelandet.
     * Om den [globala inställningen][11] **Anonymisera anvendare vid svar** är aktiverad kommer ditt namn att tas bort från utgående meddelanden.
@@ -58,6 +59,33 @@ Ställ in *Antal expanderade meddelanden*-inställningen (under <i class="ph ph-
     ![Första bilden: Meddelandeförhandsgranskning som visar avsändarens namn. Andra bilden: Samma meddelandeförhandsgranskning med avsändarens namn borttaget, vilket indikerar anonymisering. -screenshot][img7]
 
 Om du byter till en annan flik på ärendeskärmen innan du skickar meddelandet behålls ditt osända svar. Fliken visar en penna (<i class="ph ph-pencil-simple" aria-label="Pencil icon"></i>) tills du skickar eller förkastar det.
+
+### Status när du svarar {#status}
+
+Statusen anges från kategorins **Standardstatus för nytt meddelande**, om ärendetypen tillåter det. Annars används samma inställning i dina personliga inställningar, om ärendetypen tillåter det. Om inget av detta gäller ändras inte statusen. Se [ordning för standardstatus][13].
+
+Om du vill senarelägga ärendet medan du svarar sätter du statusen till **Uppskjutet** och väljer ett av [alternativen för senareläggning][14].
+
+## Skapa ett svarsutkast med Reply Assist {#reply-assist}
+
+I stället för en tom sida föreslår Reply Assist ett skräddarsytt svar på ett inkommande ärende. Utkastet byggs utifrån ditt eget CRM-innehåll: tidigare ärenden, svarsmallar, vanliga frågor (FAQ), dokument och, valfritt, webbinnehåll.
+
+<Note>
+Reply Assist kräver [CRM Suite Plus][16] eller högre.
+</Note>
+
+1. [Öppna ärendet][1].
+1. Klicka på <i class="ph ph-sparkle" aria-label="Reply Assist"></i> i ikonfältet till höger i panelen **Egenskaper för ärende** för att växla till **Reply Assist**.
+1. Klicka på **Generera svar**.
+1. Granska förslaget. Precis som med alla SuperOffice AI-funktioner sparas eller skickas inget automatiskt.
+
+![Reply Assists föreslagna svar på ett ärende -screenshot][img10]
+
+I samma panel ger **Sammanfatta** dig en sammanfattning av ärendets meddelanden. Se [Summary Assist][17].
+
+<Tip>
+En administratör kan ställa in Reply Assist så att det föreslår ett svar automatiskt när du klickar på **Svara** eller **Svara alla**, eller dölja förslaget. Se [AI-preferenser per användare][18]. En administratör väljer också vilka källor Reply Assist använder. Se [Konfigurera Reply Assist][19].
+</Tip>
 
 ## Snabbsvar från en förhandsgranskning {#quick-reply}
 
@@ -77,6 +105,25 @@ Om du avbryter eller väljer ett annat ärende medan ditt svar har oskickad text
 </Tip>
 
 Detta alternativ erbjuds inte för ärenden som är markerade som skräppost, borttagna eller hopslagna.
+
+## Förhandsgranska och infoga bilagor {#attachment-preview}
+
+Återanvänd filer som redan finns i ärendet. Välj bilagorna i panelen **Egenskaper** och infoga dem i ditt svar. Om du vill kontrollera vad en fil innehåller innan du väljer den kan du förhandsgranska den.
+
+<Note>
+Knappen <i class="ph ph-paperclip" aria-label="Bilagor"></i> i panelen **Egenskaper** visas bara när ärendet har bilagor. Den är inte samma som gemet under meddelandet, som bifogar nya filer.
+
+Bilder, PDF-filer och Word-filer visas i förhandsgranskningen. Filer som inte kan förhandsgranskas, till exempel Excel- och PowerPoint-filer, visar i stället knappen **Ladda ned**.
+</Note>
+
+1. I panelen **Egenskaper** klickar du på <i class="ph ph-paperclip" aria-label="Bilagor"></i>.
+
+1. Markera de bilagor du vill återanvända, eller markera **Alla bilagor**.
+    * Om du vill förhandsgranska en fil klickar du på <i class="ph ph-eye" aria-label="Förhandsgranska"></i>. I förhandsgranskningen kan du markera rutan för att välja filen, använda pilarna för att växla mellan bilagor eller klicka på **Gå till meddelande** för att se meddelandet som filen kom från. Klicka på **Klar** för att gå tillbaka till listan.
+
+1. Klicka på **Infoga** för att lägga till de valda filerna i svaret.
+
+![Panelen Bilagor med en markerad fil och knappen Infoga -screenshot][img9]
 
 ## Lägga till svarsmallar i meddelanden {#reply-templ}
 
@@ -165,8 +212,8 @@ Använd kommentarer för att ge kontext när du [överför ärenden][10] till ko
 När du svarar på ett ärende kan du registrera den tid du lägger på att besvara det.
 
 1. I verktygsfältet längst ner på fliken **Meddelande**, kontrollera timern:
-   * Klicka på <i class="ph ph-play" aria-label="Play"></i> för att starta tidsregistreringen.
-   * Klicka på <i class="ph ph-pause" aria-label="Pause"></i> för att stoppa timern.
+    * Klicka på <i class="ph ph-play" aria-label="Play"></i> för att starta tidsregistreringen.
+    * Klicka på <i class="ph ph-pause" aria-label="Pause"></i> för att stoppa timern.
 1. Justera tiden manuellt om det behövs.
 1. Spara ärendet för att logga tidsåtgången.
 
@@ -180,6 +227,13 @@ Den registrerade tiden visas i varje meddelandehuvud, och svarstiden finns tillg
 [10]: ./forward
 [11]: ../../admin/preferences/service-settings
 [12]: ./mentions
+[13]: ../admin/status/index#default
+[14]: ./postpone
+[15]: #attachment-preview
+[16]: ../../admin/license/crm-suite#plans
+[17]: ./index#summary
+[18]: /sv/ai/admin/index#preferences-tab
+[19]: /sv/ai/admin/set-up-reply-assist
 [img1]: ../../../media/loc/en/request/insert-reply-template.png
 [img3]: ../../../media/loc/en/request/message-to-external.png
 [img4]: ../../../media/loc/en/request/reply-to-a-customer.png
@@ -187,3 +241,5 @@ Den registrerade tiden visas i varje meddelandehuvud, och svarstiden finns tillg
 [img6]: ../../../media/loc/en/request/insert-message-with-attachments.png
 [img7]: ../../../media/loc/en/request/request-reply-anonymise-user.png
 [img8]: ../../../media/loc/en/request/request-preview-quick-reply.png
+[img9]: ../../../media/loc/en/request/requests-reply-tools-attachment-insert-button.png
+[img10]: ../../../media/loc/en/request/reply-assist.png

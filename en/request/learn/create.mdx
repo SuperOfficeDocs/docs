@@ -4,8 +4,8 @@ title: Create a request
 description: Create a request
 keywords: ['add request', 'new request', 'request properties', 'request details', 'message', 'ticket']
 author: digitaldiina
-date: 10.13.2026
-so_version: 12.5
+date: 11.24.2026
+so_version: 12.7
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -18,6 +18,7 @@ related:
   - Reply template variables: /en/knowledge-base/learn/reply-templates/template-variables
   - Create reply template: /en/knowledge-base/learn/reply-templates/index
   - /en/request/learn/request-relations
+  - Default status order: /en/request/admin/status/index#default
 language: en
 ---
 
@@ -60,7 +61,7 @@ A request can arrive in the system via an email from the customer, or you can re
 
 ## Behavior of the New request tab {#new-tab}
 
-On the Request screen, a new request opens in a **New request** tab at the top of the **Active** group.
+On the Request screen, a new request opens in a **New request** tab at the top of the **Tabs** group.
 
 * You can have only one **New request** tab at a time. If you click **New** > **Request** again, the open tab is shown.
 
@@ -68,11 +69,13 @@ On the Request screen, a new request opens in a **New request** tab at the top o
 
 * If you reload the page, the tab is restored with the message you were writing. The values you entered in the request fields are not restored.
 
+* The status is set when the tab opens. Changing the category or request type does not change the status. If the default status is postponed, its postpone option, such as **1 week**, is shown before you save.
+
 * To drop the request, click **Cancel**. You are asked to confirm, and then the tab closes.
 
 * When you save, the tab becomes the saved request in the same place.
 
-![The New request tab at the top of the Active group, with the request and its properties -screenshot][img2]
+![The New request tab at the top of the Tabs group, with the request and its properties -screenshot][img2]
 
 ## Key fields explained {#fields}
 
@@ -141,7 +144,7 @@ The **Details** tab contains additional information on the request. Here you wil
 The **Properties panel** allows you to categorize and assign the request.
 
 * **Request type:** Determines default values and status options.
-* **Status:** Set to **Open** (in progress), **Closed** (completed), or **Postponed** with a specified follow-up time (at which the request is set back to Open).
+* **Status:** Set to **Open** (in progress), **Closed** (completed), or **Postponed** with a [postpone option][21].
 * **Owner:** Assign the request to yourself, another user, or leave it unassigned.
   * **(Automatically assigned):** The system assigns the request based on assignment rules.
   * **(Unassigned):** The category members share responsibility for the request.
@@ -179,5 +182,6 @@ The autosave feature is activated by default when you view and edit requests and
 [11]: ../../learn/getting-started/edit-email-signature
 [16]: ../../custom-objects/admin/create-extra-field
 [20]: ../admin/relation-rules
+[21]: ./postpone
 [img1]: /media/loc/en/request/create-request.png
 [img2]: /media/loc/en/request/request-screen-new-request.png

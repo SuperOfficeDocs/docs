@@ -4,9 +4,9 @@ title: Überwachte Links zu einer Mitteilung hinzufügen
 sidebarTitle: "Überwachte Links"
 description: Erfahren Sie, wie Sie einer Kampagne einen überwachten Link hinzufügen. Verwenden Sie entweder einen voreingestellten überwachten Link, um Klicks über mehrere Kampagnen hinweg zu verfolgen, oder richten Sie einen neuen Link ein, der nur in dieser Kampagne verfügbar ist.
 keywords: ['Marketing', 'Kampagne', 'überwachter Link', 'besonderer Link']
-author: digitaldiina, jeanettess
-date: 11.04.2026
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -50,4 +50,4 @@ Sie können reguläre (nicht überwachte) Links hinzufügen. Für Textlinks klic
 Wenn Sie später entscheiden, diese Links ebenfalls zu überwachen, wählen Sie unter **Tracking** im Schritt 1: Einstellungen die Option **Alle Links überwachen**. Diese Links werden jedoch nur für die entsprechende Kampagne überwacht und sind nicht für andere Kampagnen verfügbar oder in Flows.
 
 [5]: ../../tracked-links/learn/create-links
-[img2]: ../../../../media/loc/en/marketing/tracked-links-in-editor.png
+[img2]: /media/loc/en/marketing/tracked-links-in-editor.png

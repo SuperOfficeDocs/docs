@@ -3,9 +3,9 @@ uid: help-no-flow-create
 title: Opprette en ny flyt
 description: Hvordan opprette ny flyt og definere flytinnstillinger i SuperOffice Marketing
 keywords: ['flyt', 'markedsføringsautomatisering', 'ny flyt', 'flytinnstilling']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 11.3
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -18,15 +18,18 @@ related:
   - /no/marketing/flows/learn/define-flow-actions
   - Del flyt: /no/marketing/flows/learn/split
   - Start flyt: /no/marketing/flows/learn/run-pause-end
+  - Opprette en mappe for flyten: /no/marketing/learn/create-folder
 language: no
 ---
 
 ## Trinn
 
-1. Velg **Markedsføring** i navigatoren.
-1. Gå til **Flyter**-fanen.
-1. Hvis nødvendig, klikk på **Legg til mappe** for å [opprette en mappe for flyten][8].
-1. Klikk på **Flyt**-knappen under **Opprett ny** på høyre side av skjermen.
+1. Klikk på <i class="ph ph-path" aria-hidden="true"></i> **Flyter** i venstrepanelet på Markedsføringsskjermen.
+
+    Du kan også starte fra **Ny**-knappen på **Oversikt**-fanen eller på en hvilken som helst annen side på Markedsføringsskjermen.
+
+1. Klikk på pilen på **Ny**-knappen øverst til høyre.
+1. Velg **Flyt**.
 1. I dialogboksen angir du et kort, beskrivende **Navn**.
 1. [Fyll inn feltene](#fields) som beskrevet nedenfor. Husk å klikke **Lagre** regelmessig for å lagre arbeidet ditt. Flyten lagres ikke automatisk.
 1. [Definer trigger og filter for flyten.](#trigger)
@@ -199,13 +202,13 @@ Bruk et handlingbasert ventetrinn for å vente på at deltakeren skal gjøre noe
 
 1. Dra **Vent på hendelse**-boksen fra trinnmenyen og slipp den i en tilgjengelig plass i flytskjemaet.
 
-2. Klikk **Legg til handling** og velg hvilken hendelse du vil vente på.
+1. Klikk **Legg til handling** og velg hvilken hendelse du vil vente på.
 
-3. Fra listen, velg navnet på lenken eller skjemaet du vil vente på.
+1. Fra listen, velg navnet på lenken eller skjemaet du vil vente på.
 
-4. Angi hvor lenge du er villig til å vente (et tidsavbrudd). Standard maksimal ventetid er 7 dager. Hvis du fjerner avmerkingen for denne innstillingen, vil deltakere som ikke svarer bli stående ved dette trinnet på ubestemt tid.
+1. Angi hvor lenge du er villig til å vente (et tidsavbrudd). Standard maksimal ventetid er 7 dager. Hvis du fjerner avmerkingen for denne innstillingen, vil deltakere som ikke svarer bli stående ved dette trinnet på ubestemt tid.
 
-5. Velg eventuelt **Avslutt flyten dersom ingen handlinger utføres innen tidsavbrudd**. Deltakere som ikke svarer vil forlate flyten med statusen *Drop out*. Du kan velge å flytte dem til en annen flyt og/eller legge dem til i et statisk utvalg.
+1. Velg eventuelt **Avslutt flyten dersom ingen handlinger utføres innen tidsavbrudd**. Deltakere som ikke svarer vil forlate flyten med statusen *Drop out*. Du kan velge å flytte dem til en annen flyt og/eller legge dem til i et statisk utvalg.
 
 ![Flyttrinn vent på hendelse -screenshot][img8]
 
@@ -224,15 +227,14 @@ Etter å ha designet en flyt og lagret den, lukkes **Dialogvindu for å redigere
 [10]: ./define-flow-actions#internal
 [7]: ./index#success
 [9]: ./step-settings
-[8]: ../../learn/create-folder
 [12]: ../../mailing/admin/add-domain
 [13]: ../../../search-options/learn/search-criteria
 [14]: ../../../search-options/selection/learn/index
-[img1]: ../../../../media/loc/en/marketing/flow-settings.png
-[img2]: ../../../../media/loc/en/marketing/flow-email-settings.png
-[img3]: ../../../../media/loc/en/marketing/flow-success-form-submission.png
-[img4]: ../../../../media/loc/en/marketing/flow-steps-initial.png
-[img5]: ../../../../media/loc/en/marketing/trigger-form-submitted.png
-[img6]: ../../../../media/loc/en/marketing/flow-trigger-filter-contact.png
-[img7]: ../../../../media/loc/en/marketing/flow-wait-time.png
-[img8]: ../../../../media/loc/en/marketing/flow-wait-action.png
+[img1]: /media/loc/en/marketing/flow-settings.png
+[img2]: /media/loc/en/marketing/flow-email-settings.png
+[img3]: /media/loc/en/marketing/flow-success-form-submission.png
+[img4]: /media/loc/en/marketing/flow-steps-initial.png
+[img5]: /media/loc/en/marketing/trigger-form-submitted.png
+[img6]: /media/loc/en/marketing/flow-trigger-filter-contact.png
+[img7]: /media/loc/en/marketing/flow-wait-time.png
+[img8]: /media/loc/en/marketing/flow-wait-action.png

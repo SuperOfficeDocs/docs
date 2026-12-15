@@ -4,9 +4,9 @@ title: Så här lägger du till din Google Analytics-tagg i ett utskick
 sidebarTitle: "Google Analytics-tagg"
 description: I den här guiden förklarar vi hur du spårar dina besökare.
 keywords: ['Marknadsföring']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -29,14 +29,14 @@ Om du vill använda [Google Analytics-funktionen][2] behöver du ett Google Anal
 
     ![Välj Google Analytics och spåra alla länkar -screenshot][img1]
 
-2. **Google Analytics-spårning:** "E-post" är fördefinierat som mediet, så spårade e-poster från SuperOffice CRM visas under E-post i Google Channel-rapporter.
+1. **Google Analytics-spårning:** "E-post" är fördefinierat som mediet, så spårade e-poster från SuperOffice CRM visas under E-post i Google Channel-rapporter.
 
-3. **Källa och kampanj:** Identifiera ett specifikt utskick genom att fylla i fälten **Källa** och **Kampanj**.
+1. **Källa och kampanj:** Identifiera ett specifikt utskick genom att fylla i fälten **Källa** och **Kampanj**.
 
     * **Källa**-fältet kan inkludera olika e-marknadsföringsprenumerationer som Månadsnyhetsbrev eller Kampanjutskick.
     * **Kampanj**-fältet kan innehålla kampanjnamn som julförsäljningskampanj eller höstreaskampanj.
 
-4. **Följ utskicks-guiden:** Efter att ha ställt in spårningsdetaljerna fortsätter du med guiden. Välj din mall, lägg till innehåll, lägg till mottagare och skicka utskicket.
+1. **Följ utskicks-guiden:** Efter att ha ställt in spårningsdetaljerna fortsätter du med guiden. Välj din mall, lägg till innehåll, lägg till mottagare och skicka utskicket.
 
     Alla länkar som läggs till i det tredje steget (Innehåll) spåras automatiskt.
 
@@ -45,4 +45,4 @@ När dina mottagare klickar på länkarna till din webbplats kan du spåra deras
 [1]: ../../mailing/learn/create/tutorial-email-mailing
 [2]: ./index#google
 
-[img1]: ../../../../media/loc/en/marketing/google-analytics-tag.png
+[img1]: /media/loc/en/marketing/google-analytics-tag.png

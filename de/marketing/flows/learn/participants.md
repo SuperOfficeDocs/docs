@@ -3,9 +3,9 @@ uid: help-de-flow-participants
 title: Flowteilnehmer
 description: Flowteilnehmer
 keywords: ['Marketing', 'Flow', 'Teilnehmer', 'Teilnehmerstatus', 'Mit Erfolg abgeschlossen', 'Abbruch', 'Einschreibung']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -80,5 +80,5 @@ In einer Aufteilung folgen Teilnehmer dem ersten (linken) Zweig, in dem sie die 
 * Zum Flow hinzufügen: Gibt an, dass dieser Person zur Einschreibung in einen anderen Flow vorgeschlagen wird.
 * Aus dem Flow entfernen: Entfernt alle Aufzeichnungen über die Teilnahme des Persons am aktuellen Flow.
 
-[img1]: ../../../../media/loc/en/marketing/flow-participants.png
-[img2]: ../../../../media/loc/en/marketing/flow-participant-columns.png
+[img1]: /media/loc/en/marketing/flow-participants.png
+[img2]: /media/loc/en/marketing/flow-participant-columns.png

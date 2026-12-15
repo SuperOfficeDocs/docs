@@ -3,9 +3,9 @@ uid: help-da-flow-participants
 title: Flowdeltagere
 description: Et komplet overblik over alle deltagere inden for flowet.
 keywords: ['Marketing', 'flow', 'flowdeltager', 'deltager']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -21,9 +21,9 @@ language: da
 For at se listen over deltagere for et specifikt flow:
 
 1. Gå til **Marketing** > **Flows**.
-2. Klik for at vælge et flow.
-3. Vælg fanen **Deltagere**.
-4. Vælg eventuelt, hvad listen skal grupperes efter.
+1. Klik for at vælge et flow.
+1. Vælg fanen **Deltagere**.
+1. Vælg eventuelt, hvad listen skal grupperes efter.
 
 ![Flow-deltagerliste -screenshot][img1]
 
@@ -48,17 +48,17 @@ Før hvert trin revurderer SuperOffice CRM, om deltageren kan fortsætte.
 For alle trin-typer:
 
 1. Er deltagerens status *I gang*?
-2. Opfylder deltageren det definerede succeskriterium?
-3. Er personen markeret som fratrådt?
-4. Er personen tilføjet til udelukkelseslisten?
+1. Opfylder deltageren det definerede succeskriterium?
+1. Er personen markeret som fratrådt?
+1. Er personen tilføjet til udelukkelseslisten?
 
 Yderligere for e-mail trin:
 
 1. Er deres samtykke gyldigt?
-2. Er personen abonneret på flow-abonnementstypen?
-3. Har personen en registreret e-mailadresse?
-4. Er e-mailadressen allerede aktiv i flowet?
-5. Er e-mailadressen ikke blokeret?
+1. Er personen abonneret på flow-abonnementstypen?
+1. Har personen en registreret e-mailadresse?
+1. Er e-mailadressen allerede aktiv i flowet?
+1. Er e-mailadressen ikke blokeret?
 
 Yderligere for SMS trin:
 
@@ -80,5 +80,5 @@ I en opdeling følger deltagerne den første (venstre) gren, hvor de opfylder de
 * Tilføj til flow: Angiver, at denne person foreslås til tilmelding i et andet flow.
 * Fjern fra flow: Fjerner alle registreringer af personens deltagelse i det nuværende flow.
 
-[img1]: ../../../../media/loc/en/marketing/flow-participants.png
-[img2]: ../../../../media/loc/en/marketing/flow-participant-columns.png
+[img1]: /media/loc/en/marketing/flow-participants.png
+[img2]: /media/loc/en/marketing/flow-participant-columns.png

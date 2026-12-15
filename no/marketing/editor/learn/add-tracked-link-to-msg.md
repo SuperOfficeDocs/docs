@@ -3,9 +3,9 @@ uid: help-no-mailing-add-tracked-link
 title: Legge til sporede koblinger i meldinger
 description: Finn ut hvordan du legger til en sporet kobling i en utsendelse. Bruk enten en forhåndsinnstilt sporet kobling til å spore klikk på tvers av flere utsendelser, eller sett opp en ny kobling som bare er tilgjengelig i denne utsendelsen.
 keywords: ['Markedsføring', 'utsendelse', 'sporet kobling', 'spesiell kobling']
-author: digitaldiina, jeanettess
-date: 11.04.2026
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -49,4 +49,4 @@ Du kan legge til vanlige (ikke-sporbare) koblinger. For tekstkoblinger, klikk p�
 Hvis du senere bestemmer deg for å spore disse lenkene også, velg alternativet **Spor alle koblinger** under **Sporing** i Trinn 1: Oppsett. Disse lenkene spores imidlertid bare for den aktuelle utsendelsen og vil ikke være tilgjengelige for andre utsendelser eller i flyter.
 
 [5]: ../../tracked-links/learn/create-links
-[img2]: ../../../../media/loc/en/marketing/tracked-links-in-editor.png
+[img2]: /media/loc/en/marketing/tracked-links-in-editor.png

@@ -4,8 +4,8 @@ title: Opret en sag
 description: Lær, hvordan du opretter en ny sag i SuperOffice.
 keywords: ['opret sag', 'ny sag', 'sagsdetaljer', 'sagsegenskaber', 'meddelelse', 'sagsbehandling']
 author: digitaldiina
-date: 10.13.2026
-so_version: 12.5
+date: 11.24.2026
+so_version: 12.7
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -18,6 +18,7 @@ related:
   - Svarskabelon-variabler: /da/knowledge-base/learn/reply-templates/template-variables
   - Opret svarskabelon: /da/knowledge-base/learn/reply-templates/index
   - /da/request/learn/request-relations
+  - Rækkefølge for standardstatus: /da/request/admin/status/index#default
 language: da
 ---
 
@@ -60,7 +61,7 @@ En sag kan komme ind i systemet via en e-mail fra kunden, eller du kan registrer
 
 ## Sådan fungerer fanen Ny sag {#new-tab}
 
-På Sagsskærmen åbnes en ny sag i fanen **Ny sag** øverst i gruppen **Aktive**.
+På Sagsskærmen åbnes en ny sag i fanen **Ny sag** øverst i gruppen **Faner**.
 
 * Du kan kun have én fane **Ny sag** ad gangen. Hvis du klikker på **Ny** > **Sag** igen, vises den åbne fane.
 
@@ -68,11 +69,13 @@ På Sagsskærmen åbnes en ny sag i fanen **Ny sag** øverst i gruppen **Aktive*
 
 * Hvis du genindlæser siden, gendannes fanen med den meddelelse, du skrev. De værdier, du har indtastet i sagsfelterne, gendannes ikke.
 
+* Statussen sættes, når fanen åbnes. Hvis du ændrer kategorien eller sagstypen, ændres statussen ikke. Hvis standardstatussen er udsat, vises dens udsættelsesvalg, for eksempel **Udsæt en uge**, før du gemmer.
+
 * Klik på **Afbryd** for at annullere sagen. Du bliver bedt om at bekræfte, og derefter lukkes fanen.
 
 * Når du gemmer, bliver fanen til den gemte sag på samme sted.
 
-![Fanen Ny sag øverst i gruppen Aktive, med sagen og dens egenskaber -screenshot][img2]
+![Fanen Ny sag øverst i gruppen Faner, med sagen og dens egenskaber -screenshot][img2]
 
 ## Vigtige felter forklaret {#fields}
 
@@ -141,7 +144,7 @@ Fanen **Detaljer** indeholder yderligere informationer om sagen. Her finder du i
 Panelet **Egenskaber** giver dig mulighed for at kategorisere og tildele sagen.
 
 * **Sagstype:** Bestemmer standardværdier og tilgængelige statusser.
-* **Status:** Indstil til **Aktiv** (under behandling), **Afsluttet** (fuldført) eller **Udsat** (med angivet dato for genåbning).
+* **Status:** Indstil til **Aktiv** (under behandling), **Afsluttet** (fuldført) eller **Udsat** med en [udsættelsesindstilling][21].
 * **Ejer:** Tildel sagen til dig selv, en anden bruger, eller lad den være ufordelt.
   * **(Automatisk tildelt):** Systemet tildeler sagen efter gældende regler.
   * **(Ufordelt):** Ansvar deles mellem kategoriens medlemmer.
@@ -179,5 +182,6 @@ Funktionen er som standard aktiveret ved visning og redigering af sager samt ved
 [11]: ../../learn/getting-started/edit-email-signature
 [16]: ../../custom-objects/admin/create-extra-field
 [20]: ../admin/relation-rules
+[21]: ./postpone
 [img1]: ../../../media/loc/en/request/create-request.png
 [img2]: ../../../media/loc/en/request/request-screen-new-request.png

@@ -14,6 +14,7 @@
         "group": "API",
         "root": "release-notes/12/api/index",
         "pages": [
+          "release-notes/12/api/changes-webapi-12.7.1513",
           "release-notes/12/api/changes-webapi-12.6.1407",
           "release-notes/12/api/changes-webapi-12.5.2909",
           "release-notes/12/api/changes-webapi-12.4.1514",
@@ -679,6 +680,7 @@
     "root": "release-notes/eol/index",
     "boost": 1.1,
     "pages": [
+      "release-notes/eol/mail-link",
       "release-notes/eol/lotus",
       "release-notes/eol/sharepoint-app",
       "release-notes/eol/pagebuilder",

@@ -2,10 +2,10 @@
 title: Work with overview pages
 sidebarTitle: "Overview pages"
 description: Overview pages combine a left panel of vertical tabs, selections in list or board view, and the record you are working on.
-keywords: ['overview page', 'sales overview', 'landing page', 'Sale screen', 'sales screen', 'new Sale screen', 'request screen', 'Overview', 'left panel', 'vertical tabs', 'search in tabs', 'sidebar', 'pinned', 'pin', 'unpin', 'selection', 'board view', 'list view', 'filter', 'current', 'recent', 'last-viewed tab', 'active', 'active tab']
+keywords: ['overview page', 'sales overview', 'landing page', 'Sale screen', 'sales screen', 'new Sale screen', 'request screen', 'Marketing screen', 'Overview', 'left panel', 'vertical tabs', 'search in tabs', 'sidebar', 'pinned', 'pin', 'unpin', 'selection', 'board view', 'list view', 'filter', 'current', 'recent', 'tabs', 'open tabs', 'active tab', 'search in requests and selections', 'search in sales and selections']
 author: digitaldiina
-date: 11.05.2026
-so_version: 12.5
+date: 12.08.2026
+so_version: 12.8
 content_type: concept
 license: salesessentials, serviceessentials, marketingessentials
 tier: starter
@@ -16,6 +16,7 @@ related:
   - Use board view in selections: /en/search-options/selection/learn/board-view
   - The Navigator: /en/learn/getting-started/main-screen/navigator
   - Request screen: /en/request/learn/index#request-screen
+  - Marketing screen: /en/marketing/learn/index#marketing-screen
   - /en/learn/basics/history
 language: en
 ---
@@ -24,28 +25,29 @@ An overview page is a screen where you can see your selections, pick a record, a
 
 <Note>
 
-Overview pages are being introduced gradually, starting with the [Sale screen][2] and the [Request screen][9]. If you do not see the Sale screen yet, sales open on their own card, without a left panel. You can find a board view of your sales under **Selections**. If you do not see the Request screen yet, you work with several requests in horizontal tabs, without a left panel.
+Overview pages are being introduced gradually. If you do not see an overview page yet, the screen works as before, without a left panel.
 
 </Note>
 
 ## Available overview pages
 
-| Screen | Guide |
-|---|---|
-| Sale | [Sale (User guide)][2] |
-| Request | [Requests and SuperOffice Service][9] |
+* [Sale][2]
+* [Request][9]
+* [Marketing][13]
 
 ## Open an overview page {#open}
 
-* **Select the icon in the Navigator.** The overview page opens with the content you last viewed. The record or selection you last worked with is shown, and its tab is highlighted. On the Request screen, if you have nothing open yet, the [**Overview** tab](#overview) opens.
+* **Select the icon in the Navigator.** The overview page opens with the content you last viewed. The record or selection you last worked with is shown, and its tab is highlighted. If you have nothing open yet, the [**Overview** tab](#overview) opens on screens that have one.
 
-* **Select the name in the Navigator.** The history, favorites, and search options open, as before. Choose a record or a selection, and it opens in the overview page.
+* **Select the name in the Navigator.** The history, favorites, and search options open, as before. Choose a record or a selection, and it opens in the overview page. For Marketing, the name opens the Marketing screen, as the icon does.
 
 * **Click a link to a record anywhere in SuperOffice CRM.** For example, in the board view, a section tab, or the side panel. The record opens in the overview page and becomes your current record.
 
-* **Click the New button to create a record of the type the screen is for.** The new record opens in the overview page. When you save it, it opens in the last-viewed tab and becomes your current record.
+* **Click New in the top bar to create a record.** The new record opens in a new tab at the top of the **Tabs** group.
 
-    On the Request screen, a new request opens in a **New request** tab at the top of the **Active** group. You can have only one **New request** tab open at a time, and it cannot be pinned. When you save, the tab becomes the saved request.
+    The tab is named after the record type, for example **New sale** or **New request**. You can have only one such tab open at a time, and it cannot be pinned. When you save, the tab gets the name of the record, and the record becomes your current record.
+
+    The Marketing screen has its own **New** button in the page header, separate from **New** in the top bar. Use it to create a mailing, a form, a flow, a template, a link, or an image.
 
 ## Overview page layout {#areas}
 
@@ -53,23 +55,37 @@ Overview pages are being introduced gradually, starting with the [Sale screen][2
 
 | Number | Area | Description |
 |:-:|---|---|
-| 1 | **Left panel** | A search field, plus vertical tabs for the selections and records you have open or pinned. The panel is named after the screen, for example **Sales** or **Requests**. |
+| 1 | **Left panel** | A search field, plus vertical tabs for the selections and records you have open or pinned. Some screens also have a navigation section above the tabs. The panel is named after the screen, for example **Sales**, **Requests**, or **Marketing**. |
 | 2 | **Main area** | Shows a selection in [board view][4] or list view when a selection is open. Shows the record with its section tabs when a record is open. |
 | 3 | **Side panel** | The [side panel][1] on the right, with a preview of the selected record or the view you have chosen. |
 
 ### The left panel {#left-panel}
 
-The left panel shows your selections and records as vertical tabs. The tabs are organized in groups. On the Sale screen, the groups are **Selections** and **Sales**. On the Request screen, **Selections** and **Requests** are sections, and each section has an **Active** and a **Pinned** group.
+The left panel shows your selections and records as vertical tabs, in two groups:
 
-![The left panel with the Selections and Sales groups -screenshot][img2]
+* **Pinned:** The selections and records you have pinned. The group appears above **Tabs** when you pin your first tab.
 
-Each group can have one last-viewed tab and as many pinned tabs as you want. The last-viewed tab is directly below the group heading and has no label. It holds the selection or record you opened last that is not pinned, and it is replaced when you open another one that is not pinned. Opening a pinned tab does not replace it.
+* **Tabs:** The selections and records you have open. You can have several open at the same time. When you have no open tabs, the group shows **Search for one**. Click the link to place the cursor in the search field at the top of the left panel.
 
-Pinned tabs are listed under the **Pinned** heading, which shows how many there are. Select the heading to collapse or expand the list. Pinned tabs stay until you close them and are not sorted automatically, so use **Search in tabs** to find the one you want. Drag and drop tabs to rearrange them manually, or to move a tab between the last-viewed tab and the pinned list.
+![The left panel with the Pinned and Tabs groups -screenshot][img2]
 
 Click a tab name to open it in the main area. The tab for the selection or record shown in the main area is highlighted.
 
-On the Request screen, an **Active** group can hold several tabs instead of a single last-viewed tab. See [Work with the tabs in the left panel][11].
+Pinned tabs stay until you close them. Click a group heading to hide or show its tabs. Drag and drop tabs to rearrange them, or drag a tab to the other group to pin or unpin it.
+
+You can have up to 50 tabs open, counting the tabs in both groups. When you open one more, the oldest tab closes automatically.
+
+On the Sale and Request screens, the tabs hold selections and records of the screen's type. On the Marketing screen, the tabs hold mailings, forms, flows, and selections. An icon on each tab shows what type of record or selection it is.
+
+#### Navigation above the tabs {#navigation}
+
+Some screens have a navigation section above **Pinned** and **Tabs**. Select an entry to open it in the main area.
+
+| Screen | Navigation entries |
+|---|---|
+| Sale | None |
+| Request | **Overview**, **Find request**, and **Mentions**. See [The left panel of the Request screen][11]. |
+| Marketing | **Overview**, **Mailings**, **Forms**, **Flows**, and **Assets**. Some entries have pages below them. See [The left panel of the Marketing screen][14]. |
 
 ### Show or hide the left panel {#collapse}
 
@@ -77,21 +93,25 @@ On the Request screen, an **Active** group can hold several tabs instead of a si
 
 1. Click the toggle button (<i class="ph ph-sidebar-simple" aria-label="Sidebar icon"></i>) again to show the panel. The panel does not open when you point to it.
 
-When the panel is hidden, click the icon for a group to open its **More options** menu, with a search field and your last-viewed and pinned tabs. On the Request screen, the menu lists your active and pinned tabs. The hidden panel also has buttons for the search field, the **Overview** tab, Find request, and [Mentions][12].
+When the panel is hidden, it shows a column of buttons instead, starting with the search field. On screens with a [navigation section](#navigation), it also has a button for each navigation entry, for example **Overview**, Find request, and [Mentions][12] on the Request screen.
 
-![The hidden left panel with an icon for the search field and one icon for each group -screenshot][img7]
+![The hidden left panel with buttons for the search field and the tabs -screenshot][img7]
 
 The side panel also has a button for showing and hiding it, in the upper-right corner of the screen. The same icon is used for the Navigator, the left panel, and the side panel.
 
 ## Start from the Overview tab {#overview}
 
-Screens that have an **Overview** tab in the left panel, such as the Request screen, start there. The Sale screen has no **Overview** tab. The **Overview** tab shows your work at a glance, and you open the item you want to work on from there.
+The Request and Marketing screens have an **Overview** tab in the left panel. The Sale screen has none. The **Overview** tab shows your work at a glance, and you open the item you want to work on from there.
 
 1. Click **Overview** in the left panel. The **Overview** tab opens in the main area.
 
-1. Click an item on the **Overview** tab to view it, or double-click it to open it in a tab.
+1. Open the item you want to work on:
 
-The **Overview** tab also opens when you have nothing open yet, and when you close the last open tab. What the **Overview** tab shows depends on the screen. For requests, see [Get an overview of your requests][10].
+    * On the Request screen, click an item to view it, or double-click it to open it in a tab.
+
+    * On the Marketing screen, click an item to open it. It opens in the main area and gets a tab in the left panel.
+
+The **Overview** tab also opens when you have nothing open yet, and when you close the last open tab. What the **Overview** tab shows depends on the screen. See [Get an overview of your requests][10] and [Get an overview of your marketing work][15].
 
 ## Find a selection or record {#search}
 
@@ -103,8 +123,8 @@ Use the icons at the top of the dialog to switch between three views:
 
 | Icon | View | Description |
 |:-:|---|---|
-| <i class="ph ph-clock" aria-label="Clock icon"></i> | **[History][6]** | Shows your standard selections first, and then the sales and selections you have opened recently. The dialog opens in this view. |
-| <i class="ph ph-star" aria-label="Star icon"></i> | **[Favorites][3]** | Shows the selections and sales you have set as favorites. |
+| <i class="ph ph-clock" aria-label="Clock icon"></i> | **[History][6]** | Shows the records and selections you have opened recently, each type under its own heading. On the Request screen, the standard lists come first. The dialog opens in this view. |
+| <i class="ph ph-star" aria-label="Star icon"></i> | **[Favorites][3]** | Shows the records and selections you have set as favorites. |
 | <i class="ph ph-magnifying-glass" aria-label="Magnifying glass icon"></i> | **Search** | Shows the results of the last search. |
 
 To find and open a selection or a record:
@@ -115,17 +135,7 @@ To find and open a selection or a record:
 
 1. Choose the selection or record you want to open in the main area.
 
-### Find a tab you already have open
-
-To search only the tabs in one group, for example the tabs in **Selections** or **Sales**:
-
-1. Click <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (More options) next to the group heading.
-
-1. Enter text in **Search in tabs** to narrow the list.
-
-1. Select a tab to open it.
-
-![The Sales group menu with the Search in tabs field and the tabs in the group -screenshot][img5]
+The search field also finds the tabs you already have open or pinned.
 
 ## Pin and unpin tabs {#pin-unpin}
 
@@ -139,29 +149,43 @@ Pinned tabs are separate from your [favorites][3].
 
 ### Pin a tab {#pin}
 
-1. Point to the last-viewed tab or an active tab.
+1. Point to a tab in the **Tabs** group and click <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (More options).
 
-1. Select the pin icon (<i class="ph ph-push-pin" aria-label="Pin icon"></i>), or click <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (More options) and then **Pin**.
+1. Click **Pin**.
 
-The tab moves to the top of the pinned list.
+The tab moves to the end of the **Pinned** group. You can also drag the tab to the **Pinned** group.
+
+On the Request screen, you can also click the pin icon (<i class="ph ph-push-pin" aria-label="Pin icon"></i>) in the header of the request.
+
+![The menu of a tab in the Tabs group with the options Pin, Close, Close all, and Close all tabs but this -screenshot][img8]
 
 ### Close a tab {#close}
 
-1. Point to the tab. <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (More options) appears, and a pinned tab also shows <i class="ph ph-x" aria-label="Close icon"></i>.
+1. Point to the tab. <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (More options) and <i class="ph ph-x" aria-label="Close icon"></i> appear.
 
-1. Select <i class="ph ph-x" aria-label="Close icon"></i>, or click <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (More options) and choose an option.
+1. Click <i class="ph ph-x" aria-label="Close icon"></i> to close the tab, or click <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (More options) and choose an option.
 
-    * **Close:** Closes the last-viewed tab. On the Request screen, closes the active tab.
+    For a tab in the **Tabs** group:
+
+    * **Close:** Closes the tab.
+
+    * **Close all:** Closes all tabs in the **Tabs** group.
+
+    * **Close all tabs but this:** Closes all tabs in the **Tabs** group except this one.
+
+    For a tab in the **Pinned** group:
 
     * **Unpin and close:** Closes the pinned tab.
 
-    * **Unpin and close all:** Closes all pinned tabs in the group.
+    * **Unpin and close all:** Closes all pinned tabs.
 
-    * **Unpin and close all but this:** Closes all pinned tabs in the group except this one.
+    * **Unpin and close all but this:** Closes all pinned tabs except this one.
+
+    These options unpin the tabs and close them. To unpin a tab and keep it open, drag it to the **Tabs** group.
 
 ![The menu for a pinned tab with the options Unpin and close, Unpin and close all, and Unpin and close all but this -screenshot][img3]
 
-When you close the tab that is open, the next tab opens: the one below it in the pinned list, or the one above if there is none below. When you close the last-viewed tab, the first pinned tab opens.
+When you close the tab you are on, the tab you viewed before it opens.
 
 ## Selections {#selections}
 
@@ -173,7 +197,7 @@ Use the controls in the header to change the view.
 
 * **Switch between list view and board view:** Select the list (<i class="ph ph-list" aria-label="List view"></i>) or board (<i class="ph ph-kanban" aria-label="Board view"></i>) button.
 
-* **Choose which filters to show:** Select **Filter**, and then select the filters you want in the filter toolbar, for example **Owner** or **Stage**. Use the **Toggle toolbar** switch to show or hide the toolbar, and select **Done** to close the menu.
+* **Choose which filters to show:** Select **Filter**, and then select the filters you want in the filter toolbar, for example **Owner** or **Stage**. Use the **Toggle toolbar** switch to show or hide the toolbar, and select **Done** to close the menu. When you apply filters, the button shows how many, for example **Filters (1)**, and the names of the applied filters are bold.
 
 * **Reload the selection:** Select the refresh icon (<i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>).
 
@@ -189,7 +213,7 @@ The **Edit** and **Task** buttons are not available on the overview page. To edi
 
 ### Show the dataset of a selection
 
-1. Point to the selection tab, last-viewed or pinned.
+1. Point to the selection tab.
 
 1. Click <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (More options), and then **Show dataset**. The dataset of the selection is shown.
 
@@ -197,11 +221,11 @@ The **Edit** and **Task** buttons are not available on the overview page. To edi
 
 ### Open a record from a selection
 
-1. In board view, double-click a card or select its title. The record opens in the main area. If the record is not pinned, it appears in the last-viewed tab in the left panel. If it is pinned, its pinned tab is highlighted.
+1. In board view, click the title of a card. The record opens in the main area, and its tab is highlighted. If the record was not already open or pinned, its tab is new, at the top of the **Tabs** group.
 
 1. To go back to the selection, choose it in the left panel. You can also use the Back and Forward buttons (<i class="ph ph-caret-circle-left" aria-label="Back"></i>, <i class="ph ph-caret-circle-right" aria-label="Forward"></i>) or the [Recent navigation][8] button (<i class="ph ph-clock" aria-label="Recent navigation"></i>) in the top bar, which is faster than remembering which selection you were looking at.
 
-Selecting a card to preview it in the side panel does not change the last-viewed tab.
+Selecting a card to preview it in the side panel does not open a tab. Double-clicking a card opens a dialog where you can edit the record without leaving the board.
 
 [1]: /en/learn/getting-started/main-screen/side-panel
 [2]: /en/sale/learn/index
@@ -211,14 +235,17 @@ Selecting a card to preview it in the side panel does not change the last-viewed
 [7]: /en/learn/getting-started/main-screen/navigator
 [8]: /en/learn/basics/recent-navigation
 [9]: /en/request/learn/index#request-screen
-[10]: /en/request/learn/index#overview
-[11]: /en/request/learn/index#tabs
+[10]: /en/request/learn/work-with-requests#overview
+[11]: /en/request/learn/work-with-requests#tabs
 [12]: /en/request/learn/mentions
+[13]: /en/marketing/learn/index#marketing-screen
+[14]: /en/marketing/learn/work-with-marketing#navigate
+[15]: /en/marketing/learn/work-with-marketing#overview
 
 [img1]: /media/loc/en/learn/overview-page-areas.png
 [img2]: /media/loc/en/learn/left-panel.png
 [img3]: /media/loc/en/learn/unpin-sale.png
 [img4]: /media/loc/en/learn/selection-menu.png
-[img5]: /media/loc/en/learn/sale-search-in-tabs.png
 [img6]: /media/loc/en/learn/search-in-sales.png
 [img7]: /media/loc/en/learn/left-panel-hidden.png
+[img8]: /media/loc/en/learn/tab-menu.png

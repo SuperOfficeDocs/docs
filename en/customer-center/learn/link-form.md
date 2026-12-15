@@ -3,8 +3,9 @@ uid: help-en-customer-centre-form
 title: Use web forms in your Customer centre
 description: In this how-to guide, you will learn how to use a web form.
 keywords: ['form', 'Customer Center']
-author: Bergfrid Dias
-date: 03.20.2023
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 tier: growth
 audience: settings
@@ -32,7 +33,7 @@ You need to [create a web form][3] before you add it to your Customer centre. Re
 
     ![In the customer centre page, go to options and check the Use custom "contact us" form box -screenshot][img2]
 
-1. Choose the web form you wish to use by clicking on the drop-down on Form. You will see the folder structure that you created in the Forms section in Marketing containing all the web forms.
+1. Choose the web form you wish to use by clicking on the drop-down on Form. You will see the folder structure that you created in SuperOffice.
 
     ![Choose the web form you want to use from the form folder -screenshot][img3]
 

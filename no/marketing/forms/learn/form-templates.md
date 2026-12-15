@@ -3,9 +3,9 @@ uid: help-no-form-templates
 title: Arbeide med skjemamaler
 description: Arbeide med skjemamaler
 keywords: ['skjema', 'mal', 'skjemamal']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -13,6 +13,8 @@ category: marketing
 topic: forms
 audience: person
 audience_tooltip: SuperOffice Marketing
+related:
+  - Opprette en mappe for malen: /no/marketing/learn/create-folder
 language: no
 ---
 
@@ -22,33 +24,35 @@ language: no
 
 ## Bruke skjemamaler
 
-1. Velg fanen **Skjemamaler**.
-2. Klikk på **Alle maler**.
-3. Klikk på <i class="ph ph-list" aria-label="Task menu"></i> ved siden av malen du vil bruke.
-4. Velg **Kopier til nytt skjema**. Malen åpnes i dialogboksen **Rediger skjema**. Se [Opprette et nytt skjema][1].
+1. Klikk på <i class="ph ph-rows" aria-hidden="true"></i> **Skjemaer** i venstrepanelet på Markedsføringsskjermen.
+1. Velg **Skjemamaler**.
+1. Velg **Alle maler**.
+1. Klikk på <i class="ph ph-list" aria-label="Task menu"></i> ved siden av malen du vil bruke, og velg deretter **Kopier til nytt skjema**. Malen åpnes som et nytt skjema. Se [Opprette et nytt skjema][1].
 
 ## Opprette en ny skjemamal fra bunnen av
 
-1. Gå til fanen **Skjemamaler**.
-2. Klikk eventuelt på **Legg til mappe** for å opprette en mappe for malen.
-3. Klikk **Legg til skjema**. Bildet **Rediger skjema** vises.
-4. Angi et beskrivende navn på malen i feltet **Skjemanavn**.
-5. Fullfør dialogboksen **Rediger skjema**, slik det er beskrevet i [Opprette et nytt skjema][1].
-6. Klikk på **Lagre** når du er ferdig. Den nye skjemamalen vises i mallisten.
+1. Klikk på <i class="ph ph-rows" aria-hidden="true"></i> **Skjemaer** i venstrepanelet på Markedsføringsskjermen.
+1. Velg **Skjemamaler**.
+1. Klikk på **Legg til skjema**.
+1. Angi et beskrivende navn på malen i feltet **Skjemanavn**.
+1. Fyll ut skjemaet som beskrevet i [Opprette et nytt skjema][1].
+1. Klikk på **Lagre** når du er ferdig. Den nye skjemamalen vises i mallisten.
 
 ## Opprett en mal basert på en eksisterende skjema
 
-1. Gå til fanen **Skjemaer**.
-2. Klikk på <i class="ph ph-list" aria-label="Task menu"></i> ved siden av skjemaet du vil bruke som grunnlag for malen.
-3. Velg **Kopier til mal**.
-4. I skjermbildet **Rediger skjema** skriver du inn et beskrivende navn på malen i **Skjemanavn**-feltet.
-5. Klikk eventuelt på **Mappe** for å velge en mappe for malen.
-6. [Gjør eventuelle nødvendige endringer][1].
-7. Klikk på **Lagre**.
+1. Klikk på <i class="ph ph-rows" aria-hidden="true"></i> **Skjemaer** i venstrepanelet på Markedsføringsskjermen.
+1. Åpne menyen for skjemaet du vil bruke som grunnlag for malen:
+    * **Flisvisning:** Klikk på <i class="ph ph-dots-three-circle-vertical" aria-label="Three dots in a circle"></i> på skjemaet.
+    * **Listevisning:** Høyreklikk på skjemaet.
+1. Velg **Kopier til mal**.
+1. Angi et beskrivende navn på malen i feltet **Skjemanavn**.
+1. Klikk eventuelt på **Mappe** for å velge en mappe for malen.
+1. [Gjør eventuelle nødvendige endringer][1].
+1. Klikk på **Lagre**.
 
 ![Opprett en mal basert på et eksisterende skjema -screenshot][img3]
 
 [1]: ./create
 [19]: ../../learn/create-folder
 
-[img3]: ../../../../media/loc/en/marketing/form-template-edit-overview.png
+[img3]: /media/loc/en/marketing/form-template-edit-overview.png

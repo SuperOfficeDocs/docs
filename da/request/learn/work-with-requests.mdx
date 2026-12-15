@@ -1,0 +1,191 @@
+---
+title: Arbejd med sager
+description: Få overblik over dine sager, arbejd med flere sager i faner, og se, hvordan en sag forløber, fra den kommer ind, til den lukkes.
+keywords: ['arbejd med sager', 'fanen Oversigt', 'sagsoversigt', 'forhåndsvis sag', 'panel til forhåndsvisning', 'faner', 'fastgjorte sager', 'ikke-gemte ændringer', 'Live UI', 'ulæst sag', 'ændret sag', 'blå prik', 'fed titel', 'luk fane automatisk', 'sagshåndtering', 'scenarier']
+author: digitaldiina
+date: 12.07.2026
+so_version: 12.8
+content_type: howto
+license: serviceessentials
+tier: starter
+audience: person
+audience_tooltip: SuperOffice Service
+related:
+  - /da/request/learn/index
+  - /da/request/learn/personalize
+  - /da/learn/basics/overview-pages
+  - /da/request/learn/find
+  - /da/request/learn/split-request
+  - /da/learn/basics/fav
+  - /da/request/learn/spam
+language: da
+---
+
+Få overblik over dine sager, hold flere sager åbne på samme tid, og følg en sag, fra den kommer ind, til du lukker den.
+
+## Få overblik over dine sager {#overview}
+
+Fanen **Oversigt** viser dit arbejde i op til fire kolonner med sagskort. Som standard er kolonnerne **Ufordelte sager**, **Egne aktive sager**, **Mine foretrukne** og **Seneste sager**. Hvert kort viser sagstypen, sags-ID'et, titlen, firmaet og statussen.
+
+![Fanen Oversigt med kolonnerne Ufordelte sager, Egne aktive sager og Seneste sager -screenshot][img1]
+
+1. Klik på <i class="ph ph-ticket" aria-label="Request icon"></i> **Sager** i Navigator.
+
+1. Klik på **Oversigt** i venstrepanelet.
+
+1. Brug kortene til at finde de sager, der kræver din opmærksomhed. Et farvet badge på sagstypeikonet viser status. Rød betyder, at tidsfristen er overskredet, grøn betyder afsluttet, og grå betyder udsat.
+
+    En fed titel betyder, at en sag er ulæst, og en blå prik betyder, at den er ændret. Se [Genkend ulæste og ændrede sager](#unread-changed).
+
+1. Klik på et kort for at [se og opdatere sagen](#slide-in), eller dobbeltklik på det for at åbne det i en fane.
+
+<Note>
+
+Hvis dit system har Live UI slået til, opdateres fanen **Oversigt** af sig selv, når en sag ændres. Det gælder, uanset om du, en anden bruger eller en automatisk proces har ændret den. Sager flytter ind i og ud af kolonnerne, og antallet af sager i hver kolonne opdateres, uden en indlæsningsindikator. Ændringer, der sker, mens du er på en anden fane, vises, når du vender tilbage til fanen **Oversigt**. Uden Live UI skal du genindlæse fanen **Oversigt** for at se ændringer foretaget af andre brugere. Live UI viser også, [hvem der ellers arbejder på en sag](#row-status).
+
+</Note>
+
+Sådan arbejder du med fanen **Oversigt**:
+
+* **Se flere sager:** En kolonne viser op til 20 sager. Klik på **Se alle sager** for at åbne den fulde liste eller det fulde udvalg i en fane.
+
+* **Sortér en kolonne:** Brug sorteringsknappen til at sortere efter sags-ID, oprettelsesdato, ejer, seneste ændring eller prioritet.
+
+* **Åbn en person eller et firma:** Klik på navnet på et kort.
+
+* **Genindlæs fanen Oversigt:** Klik på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i>. En kolonne genindlæses også, når du ændrer en af dens sager i samme browser.
+
+Se [Tilpas sagsbehandlingen][1] for at ændre kolonnerne eller det, kortene viser.
+
+### Genkend ulæste og ændrede sager {#unread-changed}
+
+På fanen **Oversigt** kan du med et blik se, hvilke sager ingen har åbnet endnu, og hvilke der er ændret, siden du sidst åbnede dem.
+
+![Sager på fanen Oversigt, en med fed titel og en med blå prik -screenshot][img5]
+
+* **Fed titel:** Ingen har åbnet sagen endnu (ulæst). Når én bruger åbner den, er den læst for alle, på samme måde som i en delt postkasse.
+
+* **Blå prik:** Sagen er ændret, siden du sidst åbnede den, for eksempel fordi en kunde har svaret, eller en kollega har ændret statussen. Prikken står ved siden af statussen.
+
+Du fjerner begge dele ved at dobbeltklikke på sagen og åbne den i en fane. Hvis du ser sagen i sidepanelet, fjernes de ikke.
+
+Den blå prik er personlig. Den viser ændringer, siden du sidst åbnede sagen, så en kollega kan se en prik, hvor du ikke ser nogen. Prikken vises ikke for dine egne ændringer, for sager, du aldrig har åbnet, eller for sager, du sidst åbnede for mere end to måneder siden.
+
+Fede titler og blå prikker forsvinder, så snart du åbner en sag, men nye prikker vises først, når en kolonne genindlæses. Klik på <i class="ph ph-arrow-clockwise" aria-label="Refresh icon"></i> for at genindlæse. Med Live UI sker det af sig selv.
+
+Fede titler og blå prikker vises kun på fanen **Oversigt**. Faner i venstrepanelet og andre sagslister har deres egen markering. I [Find sager][16] bygger markeringen for eksempel på, om ejeren har læst sagen.
+
+### Se og opdater en sag fra fanen Oversigt {#slide-in}
+
+1. Klik på et kort. Sagen åbnes i sidepanelet med de seneste meddelelser, sagsdetaljerne og svarknapperne.
+
+1. Skift ejer, status, kategori, prioritet eller tags direkte i panelet.
+
+1. Hvis du vil fortsætte arbejdet med sagen, skal du klikke på <i class="ph ph-dots-three-vertical" aria-label="More options"></i> (Flere valgmuligheder) og derefter **Åbn i fuld visning**. Vælg **Fastgør sag** for at føje den til gruppen **Fastgjort**.
+
+Du kan gøre panelet bredere eller smallere ved at pege på dets venstre kant og trække i de prikker, der vises. Panelet lukkes, når du klikker på <i class="ph ph-x" aria-label="Close icon"></i>. Det lukkes også, når du forlader fanen **Oversigt** eller åbner en editor.
+
+## Arbejd med fanerne i venstrepanelet {#tabs}
+
+Venstrepanelet har to grupper. **Fastgjort** indeholder de sager og udvalg, du har fastgjort, og **Faner** indeholder dem, du har åbne. Du kan have mange sager og udvalg åbne på samme tid. En fane er enten i **Faner** eller i **Fastgjort**, aldrig begge dele. Dine faner gemmes, så de er der, når du logger ind fra en anden browser. Se [Arbejd med oversigtssider][18] for at lære, hvordan venstrepanelet fungerer.
+
+Klik på nålesymbolet (<i class="ph ph-push-pin" aria-label="Pin icon"></i>) i sagens overskrift for at fastgøre en sag. Du kan også fastgøre en fane fra dens menu. Se [Fastgør og frigør faner][2].
+
+![Venstrepanelet på Sagsskærmen med grupperne Fastgjort og Faner -screenshot][img2]
+
+![Menuen for en fane i gruppen Faner med valgmulighederne Fastgør, Luk, Luk alle og Luk alle faner undtagen denne -screenshot][img3]
+
+### Åbn endnu en fane {#open-tab}
+
+Åbn en sag eller et udvalg fra venstrepanelet, fra søgedialogen eller fra et link i SuperOffice CRM. Den åbnes i en ny fane lige efter den fane, du er på. De andre faner forbliver åbne, og hver fane beholder sit eget usendte svar, sin redigeringstilstand og sin rulleposition.
+
+<Note>
+
+Du kan have op til 50 faner åbne, når fanerne i begge grupper tælles med. Når du åbner en fane mere, lukkes den ældste fane automatisk.
+
+</Note>
+
+### Hold styr på ikke-gemte ændringer {#unsaved}
+
+En blyant (<i class="ph ph-pencil-simple" aria-label="Pencil icon"></i>) for enden af en fane betyder, at sagen har ikke-gemte ændringer. For eksempel har du et usendt svar, eller du redigerer sagen.
+
+Når du lukker en fane med ikke-gemte ændringer, bliver du bedt om at bekræfte. Hvis du bekræfter, kasseres ændringerne.
+
+### Se sager, som andre arbejder på eller har ændret {#row-status}
+
+Hver sagsfane viser ID og titel samt personen og firmaet nedenunder.
+
+Hvis dit system har Live UI slået til, kan du se, hvem der ellers arbejder på en sag. Et tilstedeværelsesikon erstatter sagstypeikonet, mens en anden bruger ser eller redigerer den. Når en anden bruger har ændret sagen, siden du åbnede den, vises i stedet et ikon for ændret. Peg på ikonet for at se navnene. Hvis fanen for et udvalg eller en liste viser ikonet for ændret med **Arkivet er muligvis ikke synkroniseret**, skal du genindlæse den. Markeringen forsvinder, når du genindlæser sagen eller listen.
+
+### Luk sagsfaner automatisk {#auto-close}
+
+En sagsfane lukkes af sig selv i disse situationer:
+
+* Sagen slettes, markeres som spam eller flettes ind i en anden sag. Fanen lukkes, også selvom den er fastgjort. Hvis du fletter fra [sagskortet][3], åbnes den bevarede sag i stedet.
+
+* Du tilføjer en meddelelse til sagen eller sætter dens status til **Afsluttet**, og du har slået den tilsvarende præference til. Fastgjorte faner forbliver åbne.
+
+Sådan lukker du faner automatisk:
+
+1. Klik på <i class="ph ph-user-circle" aria-hidden="true"></i> **Personlige indstillinger** > **Præferencer**.
+
+1. Klik på gruppen **Sag**.
+
+1. Sæt **Luk automatisk fanen, når du føjer en meddelelse til sagen** eller **Luk automatisk fanen, når status for sagen ændres til Afsluttet** til **Ja**.
+
+1. Klik på **Gem**.
+
+Faner, der lukkes automatisk, beder aldrig om bekræftelse.
+
+## Typiske scenarier {#request-mgt}
+
+Indgående sager kan komme fra forskellige kanaler, og der er flere måder at registrere og besvare dem på. Processen varierer fra sag til sag.
+
+SuperOffice Service hjælper dig med at give personer de svar, de har brug for, samtidig med at deres kontaktoplysninger gemmes. Når du svarer på en sag, sendes en e-mail til personen. Derfor er det vigtigt at [oprette din e-mail-signatur][4].
+
+Forskellige firmaer har forskellige rutiner for sagsbehandling og kan bruge SuperOffice Service på forskellige måder. Nedenfor har vi sat to scenarier fra den virkelige verden op, der viser nogle af de muligheder, der findes. Disse scenarier viser dig, hvordan du kan svare effektivt, når en person har sendt en sag via e-mail, og når en person ringer ind med et problem eller et spørgsmål.
+
+![Dashboard til sager med lister over egne åbne sager og en kø til ufordelte sager. Her kan du vælge en sag, der skal håndteres -screenshot][img4]
+
+### Scenarie 1: Personen sender sagen via e-mail
+
+1. Personen skriver en mail til support@company.com eller udfylder en formular på en brugersupportportal.
+1. Personen modtager et [automatisk svar][14] om, at henvendelsen er modtaget.
+1. Henvendelsen fra personen registreres automatisk som en sag i SuperOffice CRM.
+1. Sagen ender hos en sagsbehandler i SuperOffice CRM. Se [Tildel sager][15] og [Find sager][16].
+1. Sagsbehandleren gennemlæser sagen.
+1. Sagsbehandleren kan ikke afslutte sagen alene og gør et af følgende:
+    * [Spørger en kollega][6].
+    * [Indhenter hjælp udefra][10].
+1. Sagsbehandleren [sender svar til personen][7].
+1. Sagsbehandleren [lukker sagen][12] og fortsætter til næste sag.
+
+### Scenarie 2: Personen ringer til sagsbehandleren
+
+1. Personen har et problem med et produkt og ringer til brugersupport.
+1. Sagsbehandleren, der besvarer opkaldet, [registrerer sagen][17].
+1. Sagsbehandleren kan ikke afslutte sagen alene og gør et af følgende:
+    * [Spørger en kollega][6].
+    * [Indhenter hjælp udefra][10].
+1. Sagsbehandleren [sender svar til personen][7].
+1. Sagsbehandleren [lukker sagen][12] og fortsætter til næste sag.
+
+[1]: /da/request/learn/personalize
+[2]: /da/learn/basics/overview-pages#pin-unpin
+[3]: /da/request/learn/merge
+[4]: /da/learn/getting-started/edit-email-signature
+[6]: /da/request/learn/transfer
+[7]: /da/request/learn/reply
+[10]: /da/request/learn/forward
+[12]: /da/request/learn/close
+[14]: /da/knowledge-base/learn/reply-templates/index
+[15]: /da/request/learn/assign
+[16]: /da/request/learn/find
+[17]: /da/request/learn/create
+[18]: /da/learn/basics/overview-pages
+
+[img1]: /media/loc/en/request/request-screen-overview.png
+[img2]: /media/loc/en/request/request-screen-left-panel.png
+[img3]: /media/loc/en/request/request-screen-tab-menu.png
+[img4]: /media/loc/en/request/service-dashboard.png
+[img5]: /media/loc/en/request/request-overview-unread-changed.png

@@ -4,11 +4,12 @@ title: Een test-e-mail verzenden voor e-mailmailings en formulierreacties
 sidebarTitle: "Test-e-mail verzenden"
 description: In deze handleiding leert u hoe u een testmailing verstuurt.
 keywords: ['test-e-mail']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -25,9 +26,9 @@ Maak een kleine selectie die bestaat uit u en een aantal van uw collega's. U kun
 ## Stappen
 
 1. Ga naar de stap **Inhoud**.
-2. Klik op de button **Test verzenden** in de linkerbenedenhoek.
-3. voer een e-mailadres in. U kunt meer e-mailadressen toevoegen door een scheidingsteken (;) te gebruiken.
-4. Klik op **OK**. De e-mail wordt verzonden naar de opgegeven adressen.
+1. Klik op de button **Test verzenden** in de linkerbenedenhoek.
+1. voer een e-mailadres in. U kunt meer e-mailadressen toevoegen door een scheidingsteken (;) te gebruiken.
+1. Klik op **OK**. De e-mail wordt verzonden naar de opgegeven adressen.
 
 ## Wat moet ik testen?
 
@@ -46,9 +47,10 @@ Wanneer u een mailing test, moet u de volgende zaken controleren:
 
 Wanneer u een testmailing hebt verzonden, moet u de tellers voor de koppeling(en) in het bericht opnieuw instellen. Als u dat niet doet, bevat de lijst zowel uw eigen klikken op koppelingen als die van anderen die tijdens het testen zijn uitgevoerd.
 
-1. ga naar het koppelingentabblad **Gevolgde koppelingen**.
-2. klik op de menuknop naast de desbetreffende koppeling en selecteer **Opnieuw instellen**. De kolom **Klikken** is op **0** gezet. Informatie over klanten die op de koppeling hebben geklikt, wordt ook verwijderd.
+1. Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-image" aria-hidden="true"></i> **Activa**.
+1. Klik op **Gevolgde koppelingen**.
+1. Klik op de menuknop naast de desbetreffende koppeling en selecteer **Opnieuw instellen**. De kolom **Klikken** is op **0** gezet. Informatie over klanten die op de koppeling hebben geklikt, wordt ook verwijderd.
 
 [1]: ../../../learn/best-practices#mobile
 
-[img2]: ../../../../../media/loc/en/marketing/test-mailing.png
+[img2]: /media/loc/en/marketing/test-mailing.png

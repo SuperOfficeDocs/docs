@@ -4,9 +4,9 @@ title: Slik legger du til emneknaggen Google Analytics i en utsendelse
 sidebarTitle: "Google Analytics-emneknagg"
 description: I denne veiledningen lærer du hvordan du sporer de besøkende.
 keywords: ['Markedsføring', 'Google Analytics', 'utsendelse']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -29,14 +29,14 @@ For å kunne bruke [Google Analytics-funksjonen][2], trenger du en Google Analyt
 
     ![Velg Google Analytics og spor alle koblinger -screenshot][img1]
 
-2. **Sporingsfeltene i Google Analytics:** "E-post" er forhåndsdefinert som mediet, så sporede e-poster fra SuperOffice CRM vises under E-post i Google Channel-rapporter.
+1. **Sporingsfeltene i Google Analytics:** "E-post" er forhåndsdefinert som mediet, så sporede e-poster fra SuperOffice CRM vises under E-post i Google Channel-rapporter.
 
-3. **Kilde og kampanje:** Identifiser en bestemt utsendelse ved å fullføre **Kilde** og **Kampanje** feltene.
+1. **Kilde og kampanje:** Identifiser en bestemt utsendelse ved å fullføre **Kilde** og **Kampanje** feltene.
 
     * **Kilde**-feltet kan inkludere forskjellige E-markedsføringsabonnementer, som Månedlig nyhetsbrev eller Kampanjeutsendelse.
     * **Kampanje**-feltet kan inneholde kampanjenavn, som Julesalgskampanje eller Høstsalgskampanje.
 
-4. **Følg veiviseren for utsendelser:** Etter at du har satt opp sporingsdetaljer, fortsett med veiviseren. Velg malen din, legg til innhold, legg til mottakere, og send utsendelsen.
+1. **Følg veiviseren for utsendelser:** Etter at du har satt opp sporingsdetaljer, fortsett med veiviseren. Velg malen din, legg til innhold, legg til mottakere, og send utsendelsen.
 
     * Alle lenker lagt til i Innholdstrinnet vil automatisk bli sporet.
 
@@ -45,4 +45,4 @@ Så snart mottakerne klikker på koblingene til websiden din, kan du spore besø
 [1]: ../../mailing/learn/create/tutorial-email-mailing
 [2]: ./index#google
 
-[img1]: ../../../../media/loc/en/marketing/google-analytics-tag.png
+[img1]: /media/loc/en/marketing/google-analytics-tag.png

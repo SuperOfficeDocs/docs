@@ -4,11 +4,12 @@ title: Sende en test-e-post for e-postutsendelser og skjemasvar
 sidebarTitle: "Sende test-e-post"
 description: I denne veiledningen lærer du hvordan du sender en testutsendelse.
 keywords: ['Markedsføring']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 language: no
@@ -23,9 +24,9 @@ Opprett et lite utvalg som består av deg og noen av kollegene dine. Du kan send
 ## Trinn
 
 1. Gå til trinnet **Innhold**.
-2. Klikk på **Send test**-knappen i nedre venstre hjørne.
-3. Skriv inn en e-postadresse. Du kan legge til flere e-postadresser ved å bruke ; som skilletegn.
-4. Klikk på **OK**. E-posten sendes til de angitte adressene.
+1. Klikk på **Send test**-knappen i nedre venstre hjørne.
+1. Skriv inn en e-postadresse. Du kan legge til flere e-postadresser ved å bruke ; som skilletegn.
+1. Klikk på **OK**. E-posten sendes til de angitte adressene.
 
 ## Hva bør jeg teste?
 
@@ -44,9 +45,10 @@ Når du tester en utsendelse, er det viktig å kontrollere følgende:
 
 Når du har sendt en testutsendelse, må du nullstille tellerne for koblingen(e) i meldingen. Ellers viser oversikten dine egne og andres klikk på koblinger under testingen.
 
-1. Gå til koblingene i fanen **Sporede koblinger**
-2. Klikk på menyknappen ved siden av den aktuelle koblingen, og velg **Nullstill**. Kolonnen **Klikk** angis til **0**. Informasjonen om hvilke kunder som har klikket på koblingen, fjernes også.
+1. Klikk på <i class="ph ph-image" aria-hidden="true"></i> **Eiendeler** i venstrepanelet på Markedsføringsskjermen.
+1. Klikk på **Sporede lenker**.
+1. Klikk på menyknappen ved siden av den aktuelle koblingen, og velg **Nullstill**. Kolonnen **Klikk** angis til **0**. Informasjonen om hvilke kunder som har klikket på koblingen, fjernes også.
 
 [1]: ../../../learn/best-practices#mobile
 
-[img2]: ../../../../../media/loc/en/marketing/test-mailing.png
+[img2]: /media/loc/en/marketing/test-mailing.png

@@ -3,12 +3,12 @@ uid: help-en-marketing-create-folder
 title: How to create a folder
 description: How to create a folder in Marketing
 keywords: ['Marketing']
-author: SuperOffice Product and Engineering
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 audience: person
 audience_tooltip: SuperOffice Marketing
@@ -19,13 +19,13 @@ It is always a good idea to define a well-organized folder structure to get a be
 
 ## Steps
 
-1. Select one of the main tabs in SuperOffice Marketing.
+1. On the Marketing screen, open the page where you want the folder, for example **Mailings**, or **Images** below **Assets**.
 
-2. Click the **Add folder** button.
+1. Click **Add folder**.
 
-3. Enter a descriptive name for the folder in the **Name** field.
+1. Enter a descriptive name for the folder in the **Name** field.
 
-4. Click **OK**. If the new folder does not appear in the list, select the **My ...** or **All ...** tab.
+1. Click **OK**.
 
 ## Sub-folders
 
@@ -33,6 +33,6 @@ You can create sub-folders in all folders, and you can place the appropriate mar
 
 Do one of the following:
 
-* Open an existing folder before you click **Add folder**. You may have to select the **All ...** tab first.
+* Open an existing folder before you click **Add folder**.
 
 * First, click **Add folder** and then select a parent folder from the **Create as subfolder of** list.

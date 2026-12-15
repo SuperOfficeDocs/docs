@@ -3,9 +3,9 @@ uid: help-sv-mailing-add-tracked-link
 title: Lägga till spårade länkar i meddelandet
 description: Lär dig hur du lägger till en spårad länk i ett utskick. Använd antingen en förinställd spårad länk för att spåra klick i flera utskick, eller skapa en ny länk som bara är tillgänglig i detta utskick.
 keywords: ['Marknadsföring', 'utskick', 'spårad länk', 'speciallänk']
-author: digitaldiina, jeanettess
-date: 11.04.2026
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -49,4 +49,4 @@ Du kan lägga till vanliga (ospårade) länkar. För textlänkar, klicka på <i 
 Om du senare beslutar dig för att också spåra dessa länkar, välj alternativet **Spåra alla länkar** under **Spårning** i Steg 1: Konfiguration. Dessa länkar spåras dock endast för det aktuella utskicket och kommer inte att vara tillgängliga för andra utskick eller i flöden.
 
 [5]: ../../tracked-links/learn/create-links
-[img2]: ../../../../media/loc/en/marketing/tracked-links-in-editor.png
+[img2]: /media/loc/en/marketing/tracked-links-in-editor.png

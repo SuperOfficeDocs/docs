@@ -4,9 +4,9 @@ title: Track form submissions and view statistics
 sidebarTitle: "Track form statistics"
 description: Track form submissions and view statistics
 keywords: ['submission', 'response']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
 tier: growth
@@ -20,7 +20,7 @@ language: en
 
 ## Steps
 
-To view statistics about your form, go to the **Forms** tab and click the form in the list. The **View form** screen opens.
+To view statistics about your form, click <i class="ph ph-rows" aria-hidden="true"></i> **Forms** in the left panel of the Marketing screen, and select the form.
 
 ## Tabs with form statistics
 

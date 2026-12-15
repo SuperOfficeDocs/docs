@@ -4,8 +4,9 @@ title: Web-Formulare in Ihrem Kundenzentrum verwenden
 sidebarTitle: "Web-Formulare"
 description: "In dieser Anleitung lernen Sie, wie Sie ein Web-Formular verwenden."
 keywords: ['Formular', 'Kundenzentrum']
-author: Bergfrid Dias
-date: 03.20.2023
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 tier: growth
 audience: settings
@@ -36,7 +37,7 @@ Sie müssen ein [Web-Formular erstellen][3], bevor Sie es zu Ihrem Kundenzentrum
 
     ![Gehen Sie in der Seite Kundenzentrum zu Optionen und aktivieren Sie das Feld Benutzerdefiniertes Formular "Kontakt" verwenden -screenshot][img2]
 
-1. Klicken Sie im Dropdown-Menü auf Formular, um das gewünschte Web-Formular auszuwählen. Sie sehen die im Bereich "Formulare" in Marketing erstellte Ordnerstruktur, die alle Webformulare enthält.
+1. Klicken Sie im Dropdown-Menü auf Formular, um das gewünschte Web-Formular auszuwählen. Sie sehen die in SuperOffice erstellte Ordnerstruktur.
 
     ![Wählen Sie das gewünschte Web-Formular vom Formularordner aus -screenshot][img3]
 

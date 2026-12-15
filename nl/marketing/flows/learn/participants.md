@@ -3,9 +3,9 @@ uid: help-nl-flow-participants
 title: Deelnemers
 description: Een volledig overzicht van alle deelnemers binnen de flow.
 keywords: ['Marketing', 'flow', 'deelnemer', 'inschrijvin', 'actief']
-author: Bergfrid Dias, Trude Lien Smedbråten
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingpremium
 tier: plus
@@ -80,5 +80,5 @@ In een splitsing volgen deelnemers de eerste (meest linkse) tak waar ze aan de g
 * Toevoegen aan flow: Geeft aan dat dit persoon wordt voorgesteld voor inschrijving in een andere flow.
 * Verwijderen uit flow: Verwijdert alle registraties van de deelname van het persoon aan de huidige flow.
 
-[img1]: ../../../../media/loc/en/marketing/flow-participants.png
-[img2]: ../../../../media/loc/en/marketing/flow-participant-columns.png
+[img1]: /media/loc/en/marketing/flow-participants.png
+[img2]: /media/loc/en/marketing/flow-participant-columns.png

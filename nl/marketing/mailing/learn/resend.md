@@ -3,12 +3,12 @@ uid: help-nl-mailings-resend
 title: Uw mailing opnieuw verzenden
 description: Nadat u de geretourneerde e-mails hebt afgehandeld, is het een goed idee om uw mailing opnieuw te verzenden.
 keywords: ['resend mailing', 'recipients']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -22,9 +22,9 @@ Er zijn twee manieren waarop u uw mailing opnieuw kunt verzenden.
 
 ## Optie 1 - Opnieuw laden en verzenden
 
-U kunt uw mailing opnieuw laden en verzenden op het tabblad **Mailings**. Zoek de mailing die u opnieuw wilt verzenden door ernaar te zoeken of door het tabblad **Recent** of **Alles** te doorlopen.
+Klik op het Marketingscherm in het linkerpaneel op <i class="ph ph-target" aria-hidden="true"></i> **Mailings**. Zoek de mailing die u opnieuw wilt verzenden door ernaar te zoeken of door [de lijst te filteren][2].
 
-In de rechterbenedenhoek van de mailing kunt u op de menuknop klikken. Hier kunt u kiezen voor **Opnieuw laden en opnieuw verzenden**.
+Open het [menu][9] van de mailing en selecteer **Opnieuw laden en opnieuw verzenden**.
 
 ![Met de menuknop kunt u de mailing opnieuw verzenden vanuit uw map -screenshot][img1]
 
@@ -51,7 +51,9 @@ Nadat de mailing is verzonden, kunt u naar de mailing gaan en de nieuwe resultat
 SuperOffice Marketing stuurt nu uw mailing naar alle geselecteerde ontvangers.
 
 [1]: ../../recipients/learn/manage-bounces
+[2]: /nl/marketing/learn/work-with-marketing#lists
+[9]: /nl/marketing/learn/work-with-marketing#menu
 
-[img1]: ../../../../media/loc/en/marketing/reload-resend.png
-[img2]: ../../../../media/loc/en/marketing/filter-recipients.png
-[img3]: ../../../../media/loc/en/marketing/resend-to-selected.png
+[img1]: /media/loc/en/marketing/reload-resend.png
+[img2]: /media/loc/en/marketing/filter-recipients.png
+[img3]: /media/loc/en/marketing/resend-to-selected.png

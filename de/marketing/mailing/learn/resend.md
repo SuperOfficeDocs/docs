@@ -3,12 +3,12 @@ uid: help-de-mailings-resend
 title: Kampagne erneut senden
 description: Nachdem Sie die unzustellbaren E-Mails bearbeitet haben, sollten Sie versuchen, die Kampagne erneut zu versenden.
 keywords: ['resend mailing', 'recipients']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 license: marketingessentials
-tier: growth
+tier: starter
 category: marketing
 topic: mailing
 audience: person
@@ -22,9 +22,9 @@ Es gibt zwei Möglichkeiten, wie Sie Ihre Kampagne erneut versenden können.
 
 ## Option 1 - Erneut laden und senden
 
-Sie können Ihre Kampagne in der Registerkarte **Kampagnen** erneut laden und versenden. Suchen Sie die Kampagne, die Sie erneut senden möchten, mit der Suchfunktion oder gehen Sie in die Registerkarte **Kürzlich** **Alle** durch.
+Klicken Sie in der Marketing-Ansicht im linken Panel auf <i class="ph ph-target" aria-hidden="true"></i> **Kampagnen**. Suchen Sie die Kampagne, die Sie erneut senden möchten, mit der Suchfunktion oder [filtern Sie die Liste][2].
 
-In der rechten unteren Ecke der Kampagne können Sie auf die Menüschaltfläche klicken. Hier können Sie **Neu laden und Erneut senden** auswählen.
+Öffnen Sie das [Menü][9] der Kampagne und wählen Sie **Neu laden und erneut senden** aus.
 
 ![Über die Menüschaltfläche können Sie die Kampagne von Ihrem Ordner erneut versenden -screenshot][img1]
 
@@ -51,7 +51,9 @@ Nachdem die Kampagne versendet wurde, können Sie in die Kampagne gehen und die 
 SuperOffice Marketing versendet Ihre Kampagne nun an alle ausgewählten Empfänger.
 
 [1]: ../../recipients/learn/manage-bounces
+[2]: /de/marketing/learn/work-with-marketing#lists
+[9]: /de/marketing/learn/work-with-marketing#menu
 
-[img1]: ../../../../media/loc/en/marketing/reload-resend.png
-[img2]: ../../../../media/loc/en/marketing/filter-recipients.png
-[img3]: ../../../../media/loc/en/marketing/resend-to-selected.png
+[img1]: /media/loc/en/marketing/reload-resend.png
+[img2]: /media/loc/en/marketing/filter-recipients.png
+[img3]: /media/loc/en/marketing/resend-to-selected.png

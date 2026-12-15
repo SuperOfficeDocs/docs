@@ -3,9 +3,9 @@ uid: help-no-flow-participants
 title: Flytdeltakere
 description: En fullstendig oversikt over alle flytdeltakere.
 keywords: ['flyt', 'markedsføring', 'deltaker', 'flytdeltaker', 'melde på', 'deltakerstatus']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: concept
 license: marketingpremium
 tier: plus
@@ -80,5 +80,5 @@ I et grensesnitt følger deltakerne den første (venstre) grenen der de oppfylle
 * Legg til i flyt: Indikerer at denne personen er foreslått for påmelding i en annen flyt.
 * Fjern fra flyt: Fjerner all registrering av deltakelsen til personen i gjeldende flyt.
 
-[img1]: ../../../../media/loc/en/marketing/flow-participants.png
-[img2]: ../../../../media/loc/en/marketing/flow-participant-columns.png
+[img1]: /media/loc/en/marketing/flow-participants.png
+[img2]: /media/loc/en/marketing/flow-participant-columns.png

@@ -4,9 +4,9 @@ title: Sådan tilføjer du tags fra Google Analytics til en mailudsendelse
 sidebarTitle: "Google Analytics-tags"
 description: I denne vejledning lærer du, hvordan du sporer dine besøgende.
 keywords: ['Marketing']
-author: Bergfrid Dias
-date: 09.26.2025
-so_version: 10.5
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: concept
 license: marketingessentials
 tier: growth
@@ -29,14 +29,14 @@ For at bruge [Google Analytics-funktionen][2], skal du have en Google Analytics-
 
     ![Vælg Google Analytics og spor alle links -screenshot][img1]
 
-2. **Sporingsfelterne for Google Analytics:** "E-mail" er foruddefineret som mediet, så sporede e-mails fra SuperOffice CRM vises under E-mail i Google Channel-rapporterne.
+1. **Sporingsfelterne for Google Analytics:** "E-mail" er foruddefineret som mediet, så sporede e-mails fra SuperOffice CRM vises under E-mail i Google Channel-rapporterne.
 
-3. **Kilde og kampagne:** Identificer en bestemt udsendelse ved at udfylde felterne **Kilde** og **Kampagne**.
+1. **Kilde og kampagne:** Identificer en bestemt udsendelse ved at udfylde felterne **Kilde** og **Kampagne**.
 
     * **Kilde**-feltet kan omfatte forskellige e-marketingabonnementer som månedligt nyhedsbrev eller kampagneudsendelse.
     * **Kampagne**-feltet kan indeholde kampagnenavne som julesalgskampagne eller efterårskampagne.
 
-4. **Følg udsendelsesguiden:** Efter at have konfigureret sporingsdetaljer, fortsæt med guiden. Vælg din skabelon, tilføj indhold, tilføj modtagere og send udsendelsen.
+1. **Følg udsendelsesguiden:** Efter at have konfigureret sporingsdetaljer, fortsæt med guiden. Vælg din skabelon, tilføj indhold, tilføj modtagere og send udsendelsen.
 
     * Alle links tilføjet i tredje trin (Indhold) vil automatisk blive sporet.
 
@@ -45,4 +45,4 @@ For at bruge [Google Analytics-funktionen][2], skal du have en Google Analytics-
 [1]: ../../mailing/learn/create/tutorial-email-mailing
 [2]: ./index#google
 
-[img1]: ../../../../media/loc/en/marketing/google-analytics-tag.png
+[img1]: /media/loc/en/marketing/google-analytics-tag.png

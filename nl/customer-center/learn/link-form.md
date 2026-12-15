@@ -4,8 +4,9 @@ title: Webformulieren gebruiken in uw Klantportaal
 sidebarTitle: "Webformulieren"
 description: In deze handleiding leert u hoe u een webformulier gebruikt.
 keywords: ['formulier', 'Klantportaal']
-author: Bergfrid Dias
-date: 03.20.2023
+author: digitaldiina
+date: 12.08.2026
+so_version: 12.8
 content_type: howto
 tier: growth
 audience: settings
@@ -36,7 +37,7 @@ U moet [een webformulier maken][3] voordat u het toevoegt aan uw Klantportaal. H
 
     ![Ga op de pagina van het klantportaal naar opties en vink het selectievakje Aangepast formulier 'contact met ons opnemen' aan -screenshot][img2]
 
-1. Kies het webformulier dat u wilt gebruiken door in de vervolgkeuze op Formulier te klikken. U ziet de mappenstructuur die u hebt gemaakt in de sectie Formulieren in Marketing met alle webformulieren.
+1. Kies het webformulier dat u wilt gebruiken door in de vervolgkeuze op Formulier te klikken. U ziet de mappenstructuur die u in SuperOffice hebt gemaakt.
 
     ![Kies het webformulier dat u wilt gebruiken in de formuliermap -screenshot][img3]
 
