@@ -31,10 +31,10 @@ userflow_index: true
 | Provider | Account user | Account for set-up |
 |---|---|---|
 | Zoom | Zoom Pro | SuperOffice admin |
-| Webex Meetings ([end of life][8]) | Webex account | SuperOffice admin |
+| Webex Meetings ([end of life May 2027][8]) | Webex account | SuperOffice admin |
 | Microsoft Teams | MS365 business account | SuperOffice admin, MS365 admin account |
 | Google Meet | Google account (Gmail or Google Workspace) | SuperOffice admin |
-| Jitsi ([end of life][8]) | | SuperOffice admin |
+| Jitsi ([end of life May 2027][8]) | | SuperOffice admin |
 
 ## Getting started
 
