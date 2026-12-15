@@ -501,7 +501,7 @@ Archive provider for listing form submissions
 ## Sample
 
 ```http!
-GET /api/v1/archive/FormSubmission?$select=person/personAddress/formattedAddress,contact/postAddress/city,person/restrictionAddress/city
+GET /api/v1/archive/FormSubmission?$select=associate/role,person/birthYear,person/personInfo/infoText,person/correspondingAssociate/usergroupId,person/correspondingAssociate/portraitThumbnail
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

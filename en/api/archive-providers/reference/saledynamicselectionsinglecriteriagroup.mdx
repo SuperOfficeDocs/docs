@@ -1379,7 +1379,7 @@ Sale selection archive using the selectionId as criterionmapping.
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleDynamicSelectionSingleCriteriaGroup?$select=person/email/emailLastBounce,person/personAssociate/credentialType,contact/contactUdef/SuperOffice:9,appointment/joinVideomeetUrl,appointment/associate/role
+GET /api/v1/archive/SaleDynamicSelectionSingleCriteriaGroup?$select=person/personAssociate/role,person/correspondingAssociate/contactFullName,contact/restrictionAddress/county,contact/contactAssociate/simultaneousEjUser,appointment/ownedExternally
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

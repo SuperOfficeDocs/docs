@@ -3344,10 +3344,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:58622"
+      "url": "http://localhost:57416"
     },
     {
-      "url": "https://localhost:58622"
+      "url": "https://localhost:57416"
     }
   ],
   "components": {
@@ -3938,6 +3938,10 @@
           "DatabaseLanguage": {
             "description": "Default language of the current database as ISO code. This is the language used for document templates and default language for new users.",
             "type": "string"
+          },
+          "IsTestEnvironment": {
+            "description": "Is the tenant a test environment, where some functions are turned off by default.",
+            "type": "boolean"
           },
           "TableRight": {
             "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"

@@ -697,7 +697,7 @@ Shadow contact provider for the dynamic Mailings provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailingsShadowDynamicSelectionSingleCriteriaGroup?$select=mailingAddr/contact/saintDirection,mailingAddr/person/correspondingAssociate/isActiveText,mailingAddr/person/withdrawnEmarketingConsent,project/name
+GET /api/v1/archive/MailingsShadowDynamicSelectionSingleCriteriaGroup?$select=mailingSentCount,recordTypeText,mailingAddr/contact/orgnr,mailingAddr/person/leadstatusRank,mailingAddr/person/personExtra/y_rental/x_amount
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

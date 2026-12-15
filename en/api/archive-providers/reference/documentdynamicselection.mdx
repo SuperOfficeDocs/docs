@@ -750,7 +750,7 @@ Document selection archive using the selectionId as criterionmapping.
 ## Sample
 
 ```http!
-GET /api/v1/archive/DocumentDynamicSelection?$select=person/correspondingAssociate/usergroup,contact/revenueYear,contact/contactAssociate/contactId,contact/contactAssociate/contactFullName,contact/contactAssociate/ejStatus
+GET /api/v1/archive/DocumentDynamicSelection?$select=person/personMobilePhone/formattedNumber,person/personExtra/y_rental/id,person/personAssociate/isActive,contact/restrictionAddress/formattedMultiLineAddress,contact/saintAmountClass
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

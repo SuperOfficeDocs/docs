@@ -600,7 +600,7 @@ the up to eight basic sub-providers (CC, PC, PP and CP plus their reversed cousi
 ## Sample
 
 ```http!
-GET /api/v1/archive/Relation?$select=source/companyCategoryRank,target/LastTicket,firstName,contactDepartment,target/personNoMail
+GET /api/v1/archive/Relation?$select=source/NumberOfActivitiesInPeriod,target/postAddress/formattedAddress,target/contactExtra/y_organization/x_name
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

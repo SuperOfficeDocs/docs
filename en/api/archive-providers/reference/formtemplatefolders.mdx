@@ -1,0 +1,54 @@
+---
+title: FormTemplateFolders
+description: Archive of form template folders. Lists all rows of s_picture_folder where
+keywords: FormTemplateFolders archive provider
+generated: true
+content_type: reference
+envir: onsite, online
+---
+
+## "FormTemplateFolders"
+
+This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.FormTemplateFoldersProvider inside NetServer's SODatabase assembly.
+
+Archive of form template folders. Lists all rows of s_picture_folder where
+folder_type = formTemplateFolder; the counterpart of [FormFoldersProvider](./formfolders)
+for the Form templates page.
+
+Rows share RowTypeName, so the client recipes and
+[FormsAndFoldersProvider](./formsandfolders) treat a template folder exactly like a form folder.
+
+## Supported Entities
+
+| Name | Description |
+| ---- | ----- |
+|"formfolder"||
+
+## Supported Columns
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|getAllRows|bool||  |
+|getNoRows|bool||  |
+|folderId|int|| x |
+|parentFolderId|int|| x |
+|folderName|string|| x |
+|registeredByFullName| *None* || x |
+|updatedDate| *None* || x |
+|formThumbnail| *None* ||  |
+|sortGroup| *None* || x |
+|sortName| *None* || x |
+|type| *None* ||  |
+|nameOrDescription|string||  |
+
+## Sample
+
+```http!
+GET /api/v1/archive/FormTemplateFolders?$select=folderName,updatedDate
+Authorization: Basic dGplMDpUamUw
+Accept: application/json; charset=utf-8
+Accept-Language: sv
+
+```
+
+See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).

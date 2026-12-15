@@ -1384,7 +1384,7 @@ Static archive Provider for the Selection sale archive.
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleStaticSelection?$select=who,person/personDeletedDate,person/correspondingAssociate/assocTooltip,contact/LastActivity,saleStakeholder/person/personUpdatedDate
+GET /api/v1/archive/SaleStaticSelection?$select=person/firstName,person/personDeletedDate,person/correspondingAssociate/personEmail,contact/phone/formattedNumber,contact/searchPhone/description
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

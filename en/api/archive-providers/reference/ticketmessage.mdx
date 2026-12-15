@@ -59,6 +59,7 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |ticket/readByOwner|datetime|| x |
 |ticket/firstReadByOwner|datetime|| x |
 |ticket/firstReadByUser|datetime|| x |
+|ticket/updatedSinceRead| *None* ||  |
 |ticket/readByCustomer|datetime|| x |
 |ticket/status|listAny|| x |
 |ticket/origin|listAny|| x |
@@ -121,12 +122,12 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |ticket/createdBy/portraitThumbnail| *None* ||  |
 |ticket/createdBy/otherGroups|userGroup||  |
 |ticket/createdBy/userName|string|| x |
-|ticket/createdBy/personEmail|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ticket/createdBy/personEmail|string|| x |
 |ticket/createdBy/locationAddress|string|| x |
 |ticket/createdBy/isLocation|bool|| x |
 |ticket/ownedBy/firstName|string|| x |
@@ -226,12 +227,12 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |ticket/person/createdByForm|listAny|| x |
 |ticket/person/phone/formattedNumber|string||  |
 |ticket/person/personDirectPhone/formattedNumber|string||  |
-|ticket/person/personDirectPhone/description|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ticket/person/personDirectPhone/description|string|| x |
 |ticket/person/personMobilePhone/formattedNumber|string||  |
 |ticket/person/personMobilePhone/description|string|| x |
 |ticket/person/personPrivate/formattedNumber|string||  |
@@ -331,12 +332,12 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |ticket/person/personAssociate/contactCategory|listAny|| x |
 |ticket/person/personAssociate/role|listAny|| x |
 |ticket/person/personAssociate/assocName|associate|| x |
-|ticket/person/personAssociate/assocTooltip|string||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ticket/person/personAssociate/assocTooltip|string||  |
 |ticket/person/personAssociate/assocType|listAny|| x |
 |ticket/person/personAssociate/ejUserId|int||  |
 |ticket/person/personAssociate/simultaneousEjUser|bool||  |
@@ -436,12 +437,12 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |ticket/contact/contactPhone/formattedNumber|string||  |
 |ticket/contact/contactPhone/description|string|| x |
 |ticket/contact/contactFax/formattedNumber|string||  |
-|ticket/contact/contactFax/description|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ticket/contact/contactFax/description|string|| x |
 |ticket/contact/searchPhone/formattedNumber|string||  |
 |ticket/contact/searchPhone/description|string|| x |
 |ticket/contact/email/emailProtocol|string|| x |
@@ -541,12 +542,12 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |ticket/contact/contactExtra/x\_contact\_hidden\_integer|int|| x |
 |ticket/contact/contactExtra/x\_contact\_default\_integer|int|| x |
 |ticket/contact/contactExtra/x\_contact\_float|decimal|| x |
-|ticket/contact/contactExtra/x\_contact\_longtext|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ticket/contact/contactExtra/x\_contact\_longtext|string|| x |
 |ticket/contact/contactExtra/x\_contact\_dropdown|listAny|| x |
 |ticket/contact/contactExtra/x\_contact\_date|date|| x |
 |ticket/contact/contactExtra/x\_contact\_datetime|datetime|| x |
@@ -646,12 +647,12 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |ticket/sale/saleTypeId| *None* || x |
 |ticket/sale/stageId| *None* || x |
 |ticket/sale/nextDueDate|date|| x |
-|ticket/sale/reopenDate|date|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ticket/sale/reopenDate|date|| x |
 |ticket/sale/stalledComment|listAny|| x |
 |ticket/sale/saleTypeCategory|listAny|| x |
 |ticket/sale/soldReason|listAny|| x |
@@ -751,12 +752,12 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |ticket/project/projectUrl/URLAddress|string|| x |
 |ticket/project/projectUrl/URLDescription|string|| x |
 |ticket/project/projectAssociate/firstName|string|| x |
-|ticket/project/projectAssociate/lastName|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ticket/project/projectAssociate/lastName|string|| x |
 |ticket/project/projectAssociate/middleName|string|| x |
 |ticket/project/projectAssociate/fullName|string|| x |
 |ticket/project/projectAssociate/contactId|int||  |
@@ -856,12 +857,12 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 |person/personRegisteredByFullName|associate|| x |
 |person/personRegisteredDate|date|| x |
 |person/portraitThumbnail| *None* ||  |
-|person/personActiveErpLinks|bool|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personActiveErpLinks|bool|| x |
 |person/personSourcedFrom|string|| x |
 |person/personLinkedinUrl|string|| x |
 |person/ticketPriority|listAny|| x |
@@ -897,7 +898,7 @@ Messages on support tickets. Messages are typically e-mail messages with attachm
 ## Sample
 
 ```http!
-GET /api/v1/archive/TicketMessage?$select=ticket/ownedBy/isActiveText,ticket/person/personLinkedinUrl,ticket/person/correspondingAssociate/isActive,ticket/contact/name,ticket/contact/streetAddress/wgs84longitude
+GET /api/v1/archive/TicketMessage?$select=ticket/repliedAt,ticket/person/phone/formattedNumber,ticket/person/personPager/description,ticket/contact/business,ticket/contact/NumberOfNotCompletedSales
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

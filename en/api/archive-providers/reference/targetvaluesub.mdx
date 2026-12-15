@@ -429,7 +429,7 @@ Archive of TargetValue - used by .
 ## Sample
 
 ```http!
-GET /api/v1/archive/TargetValueSub?$select=contact/mainContact,contact/streetAddress/line3,contact/contactSupportPerson/personExtra/y_rental/x_end
+GET /api/v1/archive/TargetValueSub?$select=contact/contactAssociate/contactId,contact/streetAddress/line3,contact/contactSupportAssociate/associateDbId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

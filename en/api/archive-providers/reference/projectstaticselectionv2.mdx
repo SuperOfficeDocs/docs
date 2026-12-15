@@ -842,7 +842,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Arch
 ## Sample
 
 ```http!
-GET /api/v1/archive/ProjectStaticSelectionV2?$select=projectUdef/SuperOffice:9,sale/associate/isActive,document/keywords,document/recordTypeText,projectMember/personExtra/y_rental/x_start
+GET /api/v1/archive/ProjectStaticSelectionV2?$select=completed,registeredDate,appointment/duration,appointment/associate/ejUserId,projectMember/personBusiness
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

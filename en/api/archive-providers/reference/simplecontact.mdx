@@ -379,7 +379,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Simp
 ## Sample
 
 ```http!
-GET /api/v1/archive/SimpleContact?$select=contactAssociate/ejStatus,contactAssociate/contactName,contactSupportAssociate/isLocation
+GET /api/v1/archive/SimpleContact?$select=contactSource,numEmployees,contactSupportAssociate/role,contactSupportPerson/personExtra/x_person_appointment_relation,contactSupportPerson/withdrawnEmarketingConsent
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

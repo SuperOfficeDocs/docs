@@ -779,7 +779,7 @@ Implementation of the provider for the combined selection
 ## Sample
 
 ```http!
-GET /api/v1/archive/AppointmentSelectionCombinedV2?$select=contact/postAddress/zip,contact/restrictionAddress/city,person/phone/formattedNumber,person/email/emailAddress,person/correspondingAssociate/locationAddress
+GET /api/v1/archive/AppointmentSelectionCombinedV2?$select=associateId,contact/contactUdef/SuperOffice:7,person/email/emailLastBounce,person/personAddress/formattedMultiLineAddress,sale/associate/usergroupId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

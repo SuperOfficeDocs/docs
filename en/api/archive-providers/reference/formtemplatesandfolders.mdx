@@ -1,0 +1,121 @@
+---
+title: FormTemplatesAndFolders
+description: Combined archive of form templates (form.type = Template) and form template folders
+keywords: FormTemplatesAndFolders archive provider
+generated: true
+content_type: reference
+envir: onsite, online
+---
+
+## "FormTemplatesAndFolders"
+
+This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.FormTemplatesAndFoldersProvider inside NetServer's SODatabase assembly.
+
+Combined archive of form templates (form.type = Template) and form template folders
+(s_picture_folder, folder_type = formTemplateFolder), behind the Form templates page.
+Same unified schema, filtering and ordering as [FormsAndFoldersProvider](./formsandfolders).
+
+## Supported Entities
+
+| Name | Description |
+| ---- | ----- |
+|"formfolder"||
+|"form"||
+
+## Supported Columns
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|getAllRows|bool||  |
+|getNoRows|bool||  |
+|folderId| *None* || x |
+|formFolderId|int|| x |
+|name|string|| x |
+|registeredByFullName| *None* || x |
+|updatedDate| *None* || x |
+|formThumbnail| *None* ||  |
+|sortGroup| *None* || x |
+|sortName| *None* || x |
+|type| *None* ||  |
+|nameOrDescription|string||  |
+|formId| *None* || x |
+|formDescription| *None* || x |
+|formActive| *None* || x |
+|formStatus| *None* ||  |
+|formStatusText| *None* || x |
+|formType| *None* || x |
+|formSubmissionCount| *None* || x |
+|formTotalSubmissionCount| *None* ||  |
+|formLastSubmissionDate| *None* ||  |
+|updatedBy| *None* || x |
+|registeredBy| *None* || x |
+|registeredDate| *None* || x |
+|emailFlow/emailFlowId| *None* || x |
+|emailFlow/emailFlowHierarchyId| *None* || x |
+|emailFlow/shipmentType| *None* || x |
+|emailFlow/overrideConsentSubscription| *None* || x |
+|emailFlow/thumbnail| *None* ||  |
+|emailFlow/mediumThumbnail| *None* ||  |
+|emailFlow/workflowId| *None* || x |
+|emailFlow/workflowName| *None* || x |
+|emailFlow/workflowDescription| *None* || x |
+|emailFlow/workflowDefinitionStatus| *None* || x |
+|emailFlow/workflowDefinitionStatusId| *None* || x |
+|emailFlow/jumpToFinish| *None* || x |
+|emailFlow/startOnlyOnce| *None* || x |
+|emailFlow/workflowEnrolledCount| *None* || x |
+|emailFlow/workflowInProgressCount| *None* || x |
+|emailFlow/workflowCompletedCount| *None* || x |
+|emailFlow/workflowSucceededCount| *None* || x |
+|emailFlow/workflowSuccessRate| *None* || x |
+|emailFlow/workflowLastTriggeredDate| *None* ||  |
+|emailFlow/updatedBy| *None* || x |
+|emailFlow/updatedDate| *None* || x |
+|emailFlow/registeredBy| *None* || x |
+|emailFlow/registeredDate| *None* || x |
+|associate/firstName| *None* || x |
+|associate/lastName| *None* || x |
+|associate/middleName| *None* || x |
+|associate/fullName| *None* || x |
+|associate/contactId| *None* ||  |
+|associate/personId| *None* ||  |
+|associate/mrMrs| *None* || x |
+|associate/title| *None* || x |
+|associate/associateDbId| *None* || x |
+|associate/contactName| *None* || x |
+|associate/contactDepartment| *None* || x |
+|associate/usergroup| *None* || x |
+|associate/usergroupId| *None* || x |
+|associate/contactFullName| *None* || x |
+|associate/contactCategory| *None* || x |
+|associate/role| *None* || x |
+|associate/assocName| *None* || x |
+|associate/assocTooltip| *None* ||  |
+|associate/assocType| *None* || x |
+|associate/ejUserId| *None* ||  |
+|associate/simultaneousEjUser| *None* ||  |
+|associate/ejDisplayName| *None* || x |
+|associate/ejStatus| *None* ||  |
+|associate/credentialType| *None* || x |
+|associate/credentialDisplayValue| *None* || x |
+|associate/isActive| *None* || x |
+|associate/isActiveText| *None* || x |
+|associate/portraitThumbnail| *None* ||  |
+|associate/otherGroups| *None* ||  |
+|associate/userName| *None* || x |
+|associate/personEmail| *None* || x |
+|associate/locationAddress| *None* || x |
+|associate/isLocation| *None* || x |
+|historyRank| *None* || x |
+
+## Sample
+
+```http!
+GET /api/v1/archive/FormTemplatesAndFolders?$select=emailFlow/overrideConsentSubscription,emailFlow/workflowDescription,associate/lastName
+Authorization: Basic dGplMDpUamUw
+Accept: application/json; charset=utf-8
+Accept-Language: sv
+
+```
+
+See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).

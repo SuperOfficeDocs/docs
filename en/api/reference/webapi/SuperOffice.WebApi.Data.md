@@ -1473,12 +1473,12 @@ HTML data for dash tiles with TileType = HTML
 
  [Dash\_SaveDashTilesRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Dash_SaveDashTilesRequest)
 
+ [UserPreferenceStrings.Dashboard](/en/api/reference/webapi/SuperOffice.WebApi.Data.UserPreferenceStrings.Dashboard)
+
  [Dashboard](/en/api/reference/webapi/SuperOffice.WebApi.Data.Dashboard)
 
 Carrier object for Dashboard.
 Dashboard configuration
-
- [UserPreferenceStrings.Dashboard](/en/api/reference/webapi/SuperOffice.WebApi.Data.UserPreferenceStrings.Dashboard)
 
  [DashboardTile](/en/api/reference/webapi/SuperOffice.WebApi.Data.DashboardTile)
 
@@ -3879,13 +3879,13 @@ The built-in product family list. Used by the SuperOffice Quote Connector to cat
 Carrier object for ProductType.
 The built-in product type list. Used by the SuperOffice Quote Connector to categorize products.
 
- [Project](/en/api/reference/webapi/SuperOffice.WebApi.Data.Project)
-
-Carrier object for Project.
-
  [UserPreferenceStrings.Project](/en/api/reference/webapi/SuperOffice.WebApi.Data.UserPreferenceStrings.Project)
 
 Project preferences
+
+ [Project](/en/api/reference/webapi/SuperOffice.WebApi.Data.Project)
+
+Carrier object for Project.
 
  [ProjectBoardViewSettings](/en/api/reference/webapi/SuperOffice.WebApi.Data.ProjectBoardViewSettings)
 
@@ -4050,14 +4050,14 @@ Preference keys for QuickLaunchBar settings
 
 Carrier object for QuickReply.
 
+ [UserPreferenceStrings.Quote](/en/api/reference/webapi/SuperOffice.WebApi.Data.UserPreferenceStrings.Quote)
+
+Preference keys for the quote system.
+
  [Quote](/en/api/reference/webapi/SuperOffice.WebApi.Data.Quote)
 
 Carrier object for Quote.
 Quote carrier with the active quote version and favorite alternative.
-
- [UserPreferenceStrings.Quote](/en/api/reference/webapi/SuperOffice.WebApi.Data.UserPreferenceStrings.Quote)
-
-Preference keys for the quote system.
 
  [QuoteAlternative](/en/api/reference/webapi/SuperOffice.WebApi.Data.QuoteAlternative)
 
@@ -4708,6 +4708,11 @@ Carrier object for SelectionEntity.
 Carrier object for SelectionForFind.
 Provider name and selection id for a Find temporary selection
 
+ [SelectionForPreview](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionForPreview)
+
+Carrier object for SelectionForPreview.
+Provider name and selection id for the selection that shows the result of unsaved criteria while a selection is edited
+
  [SelectionMemberEditValues](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionMemberEditValues)
 
 Carrier object for SelectionMemberEditValues.
@@ -4770,6 +4775,8 @@ The selection summary, for tabs or other concise views.
 
  [Selection\_GenerateFollowUpsRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GenerateFollowUpsRequest)
 
+ [Selection\_GetBoardViewSettingsForSelectionAndGuiNameRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetBoardViewSettingsForSelectionAndGuiNameRequest)
+
  [Selection\_GetBoardViewSettingsForSelectionRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetBoardViewSettingsForSelectionRequest)
 
  [Selection\_GetBoardViewSettingsRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetBoardViewSettingsRequest)
@@ -4791,6 +4798,8 @@ The selection summary, for tabs or other concise views.
  [Selection\_GetRecipientStatisticsRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetRecipientStatisticsRequest)
 
  [Selection\_GetSelectionForFindRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetSelectionForFindRequest)
+
+ [Selection\_GetSelectionForPreviewRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetSelectionForPreviewRequest)
 
  [Selection\_GetSelectionMembersArchiveRowsRequest](/en/api/reference/webapi/SuperOffice.WebApi.Data.Selection_GetSelectionMembersArchiveRowsRequest)
 

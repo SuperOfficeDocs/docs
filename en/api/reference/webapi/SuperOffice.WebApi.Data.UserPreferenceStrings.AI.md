@@ -198,7 +198,7 @@ public const string EnableAgentSalesAssistant = "EnableAgentSalesAssistant"
 
 ### <a id="SuperOffice_WebApi_Data_UserPreferenceStrings_AI_EnableAgents"></a> EnableAgents
 
-Allow Agents? Hide Agent nav-button/panel if false.  Can be set per-user during testing (when Feature toggle Agents99x is on) Defaults to true.
+Allow Agents? Hide Agent nav-button/panel if false.  Can be set per-user. Defaults to true.
 
 ```csharp
 public const string EnableAgents = "EnableAgents"

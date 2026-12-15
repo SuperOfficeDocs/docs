@@ -1384,7 +1384,7 @@ This is the archive Provider for the Selection sale archive.
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleSelectionV2?$select=contactId,personId,person/lastName,contact/contactUdef/SuperOffice:12,appointment/personId
+GET /api/v1/archive/SaleSelectionV2?$select=daysInStage,person/personPager/formattedNumber,person/personUdef/SuperOffice:10,person/personAssociate/lastName,contact/postAddress/county
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

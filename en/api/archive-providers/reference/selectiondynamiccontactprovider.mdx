@@ -1053,6 +1053,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Sele
 |request/readByOwner|datetime|| x |
 |request/firstReadByOwner|datetime|| x |
 |request/firstReadByUser|datetime|| x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer|datetime|| x |
 |request/status|listAny|| x |
 |request/origin|listAny|| x |
@@ -1064,12 +1065,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Sele
 |request/realTimeSpentQueue|timeSpan|| x |
 |request/realTimeSpentExternally|timeSpan|| x |
 |request/realTimeSpentInternally|timeSpan|| x |
-|request/timeSpentQueue|timeSpan|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/timeSpentQueue|timeSpan|| x |
 |request/timeSpentExternally|timeSpan|| x |
 |request/timeSpentInternally|timeSpan|| x |
 |request/timeSpent|timeSpan|| x |
@@ -1169,12 +1170,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Sele
 |request/extra/x\_ticket\_datetime|datetime|| x |
 |request/extra/x\_ticket\_time| *None* || x |
 |request/extra/x\_ticket\_boolean|bool|| x |
-|request/extra/x\_ticket\_timespan|timeSpan|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/extra/x\_ticket\_timespan|timeSpan|| x |
 |request/extra/x\_ticket\_short\_text|string|| x |
 |request/extra/x\_ticket\_shorttext\_list|listAny|| x |
 |request/extra/x\_ticket\_timestamp|datetime|| x |
@@ -1274,12 +1275,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Sele
 |projectMembers/NumberOfSalesInPeriod|int||  |
 |projectMembers/NumberOfNotCompletedSales|int||  |
 |projectMembers/NumberOfNotCompletedSalesInPeriod|int||  |
-|projectMembers/LastSale|date||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/LastSale|date||  |
 |projectMembers/LastCompletedSale|date||  |
 |projectMembers/LastDoBySale|date||  |
 |projectMembers/SaintStatus3|saintStatus||  |
@@ -1379,12 +1380,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Sele
 |personAppointment/associate/isActive|bool|| x |
 |personAppointment/associate/isActiveText|bool|| x |
 |personAppointment/associate/portraitThumbnail| *None* ||  |
-|personAppointment/associate/otherGroups|userGroup||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/associate/otherGroups|userGroup||  |
 |personAppointment/associate/userName|string|| x |
 |personAppointment/associate/personEmail|string|| x |
 |personAppointment/associate/locationAddress|string|| x |
@@ -1399,11 +1400,121 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Sele
 |personAppointment/appointment/textId|int|| x |
 |personAppointment/appointment/internalNotes|positiveString|| x |
 |personAppointment/appointment/internalNotesHtml|positiveString|| x |
+|personSale/completed|bool|| x |
+|personSale/icon|listAny|| x |
+|personSale/date|date|| x |
+|personSale/time| *None* ||  |
+|personSale/type|listAny|| x |
+|personSale/recordType|string|| x |
+|personSale/text|positiveString|| x |
+|personSale/associateId|associate|| x |
+|personSale/contactId|listAny|| x |
+|personSale/personId|listAny|| x |
+|personSale/projectId|listAny|| x |
+|personSale/saleId|int|| x |
+|personSale/userGroup|userGroup|| x |
+|personSale/who| *None* ||  |
+|personSale/updatedBy|associate|| x |
+|personSale/updatedByFullName|associate|| x |
+|personSale/updatedDate|date|| x |
+|personSale/registeredBy|associate|| x |
+|personSale/registeredByFullName|associate|| x |
+|personSale/registeredDate|date|| x |
+|personSale/currencyId|int|| x |
+|personSale/currency|listAny|| x |
+|personSale/credited|listAny|| x |
+|personSale/lossReason|listAny|| x |
+|personSale/source|listAny|| x |
+|personSale/competitor|listAny|| x |
+|personSale/heading|stringorPK|| x |
+|personSale/amount|decimal|| x |
+|personSale/amountWeighted|decimal|| x |
+|personSale/earning|decimal|| x |
+|personSale/earningPercent|decimal|| x |
+|personSale/probPercent|int|| x |
+|personSale/originalStage|listAny|| x |
+|personSale/stage|listAny|| x |
+|personSale/stageName| *None* || x |
+|personSale/saleStatus|listAny|| x |
+|personSale/stageRank| *None* || x |
+|personSale/saleType|listAny|| x |
+|personSale/saleTypeId| *None* || x |
+|personSale/stageId| *None* || x |
+|personSale/nextDueDate|date|| x |
+|personSale/reopenDate|date|| x |
+|personSale/stalledComment|listAny|| x |
+|personSale/saleTypeCategory|listAny|| x |
+|personSale/soldReason|listAny|| x |
+|personSale/saleNumber|string|| x |
+|personSale/hasStakeholders|bool|| x |
+|personSale/stakeholdersEnabled|bool|| x |
+|personSale/hasQuote|bool|| x |
+|personSale/hasGuide|bool|| x |
+|personSale/description|string||  |
+|personSale/activeErpLinks|bool|| x |
+|personSale/createdByWorkflow|listAny|| x |
+|personSale/amountInBaseCurrency| *None* || x |
+|personSale/amountWeightedInBaseCurrency| *None* || x |
+|personSale/daysInStage|int|| x |
+|personSale/saleCycle|int|| x |
+|personSale/visibleFor|listAny||  |
+|personSale/sale/textId|int|| x |
+|personSale/sale/description|positiveString|| x |
+|personSale/salePublish/isPublished|bool|| x |
+|personSale/salePublish/publishedFrom|date|| x |
+|personSale/salePublish/publishedTo|date|| x |
+|personSale/salePublish/publishedBy| *None* ||  |
+|personSale/associate/firstName|string|| x |
+|personSale/associate/lastName|string|| x |
+|personSale/associate/middleName|string|| x |
+|personSale/associate/fullName|string|| x |
+|personSale/associate/contactId|int||  |
+|personSale/associate/personId|int||  |
+|personSale/associate/mrMrs|string|| x |
+|personSale/associate/title|string|| x |
+|personSale/associate/associateDbId|associate|| x |
+|personSale/associate/contactName|string|| x |
+|personSale/associate/contactDepartment|string|| x |
+|personSale/associate/usergroup|userGroup|| x |
+|personSale/associate/usergroupId|int|| x |
+|personSale/associate/contactFullName|string|| x |
+|personSale/associate/contactCategory|listAny|| x |
+|personSale/associate/role|listAny|| x |
+|personSale/associate/assocName|associate|| x |
+|personSale/associate/assocTooltip|string||  |
+|personSale/associate/assocType|listAny|| x |
+|personSale/associate/ejUserId|int||  |
+|personSale/associate/simultaneousEjUser|bool||  |
+
+## Supported Columns (cont.)
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|personSale/associate/ejDisplayName|string|| x |
+|personSale/associate/ejStatus|int||  |
+|personSale/associate/credentialType| *None* || x |
+|personSale/associate/credentialDisplayValue| *None* || x |
+|personSale/associate/isActive|bool|| x |
+|personSale/associate/isActiveText|bool|| x |
+|personSale/associate/portraitThumbnail| *None* ||  |
+|personSale/associate/otherGroups|userGroup||  |
+|personSale/associate/userName|string|| x |
+|personSale/associate/personEmail|string|| x |
+|personSale/associate/locationAddress|string|| x |
+|personSale/associate/isLocation|bool|| x |
+|personSale/saleUdef/SuperOffice:1|string|| x |
+|personSale/saleUdef/SuperOffice:2|string|| x |
+|personSale/saleUdef/SuperOffice:3|int|| x |
+|personSale/saleUdef/SuperOffice:4|date|| x |
+|personSale/saleUdef/SuperOffice:5|unlimitedDate|| x |
+|personSale/saleUdef/SuperOffice:6|bool|| x |
+|personSale/saleUdef/SuperOffice:7|listAny|| x |
+|personSale/saleUdef/SuperOffice:8|decimal|| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/SelectionDynamicContactProvider?$select=contactAssociate/userName,contactExtra/x_contact_contact,sale/sale/textId,appointment/endDate,appointment/appointment/title
+GET /api/v1/archive/SelectionDynamicContactProvider?$select=postAddress/state,streetAddress/line2,sourceRelation/sharecapitalBasecurrency,sale/probPercent,sale/associate/ejDisplayName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

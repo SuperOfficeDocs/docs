@@ -852,7 +852,7 @@ This is the archive Provider for the Selection Project archive.
 ## Sample
 
 ```http!
-GET /api/v1/archive/AssociateProjectSelection?$select=appointment/associate/fullName,projectMember/deletedDate,projectMember/contactEmail/emailLastSent
+GET /api/v1/archive/AssociateProjectSelection?$select=projectEvent/hasSignOn,NumberOfActivities,sale/updatedByFullName,appointment/associate/usergroupId,appointment/associate/ejUserId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -1,7 +1,7 @@
 ---
 title: recentnavigation
 keywords: mdoprovider mdo provider recentnavigation
-description: MDO list provider for the Recent navigation history of the current associate - the ranked list of recently visited entities written by the ViewState agent's &lt;c&gt;UpsertRecentNavigation&lt;/c&gt; operation. Items are returned most-recent first (descending &lt;c&gt;navigation_history.rank&lt;/c&gt;). Keys of the form &lt;c&gt;&lt;table&gt;|&lt;pkfield&gt;=&lt;id&gt;&lt;/c&gt; (e.g. &lt;c&gt;person|person_id=123&lt;/c&gt;) are resolved to display names for known tables (currently contact, person, dashboard, email_flow, selection, project, sale, ticket, form and the virtual mailing, mailitem, ticketselection, saleselection, projectselection and marketingselection); anything else falls back to the raw key as name. An entry of a known table that resolves to nothing — the record was deleted, or the associate's rights changed and the sentry-filtered lookup no longer sees it — is left OUT of the list - it can no longer be opened, so it must not linger as a raw key. (The stored row stays; it ages out.) A key of a table with no resolver here is still returned raw, but the CRM client drops any entity key it receives still labelled with its own key — so a newly recorded entity table needs a resolver in one of the two layers or its entries never reach the user. That drop rule makes the return-field order load-bearing - row-level access filtering happens on the FIRST return field's table (&lt;c&gt;SoDataReader&lt;/c&gt; checks &lt;c&gt;RF&lt;/c&gt; on it), so every fetcher below puts the entity's own primary key first. Reordering &lt;c&gt;ReturnFields&lt;/c&gt; would move the sentry onto a joined table and silently change which entries survive, not just how they are labelled. The name follows the functional spec's entry format (§4.1-4.9) - the record's own name followed by its context in parentheses — "Rema 1000 (Purchasing)", "John Smith (Rema 1000)". A record whose icon carries information of its own (the company's country flag §4.2) also returns an IconHint that replaces the generic entity icon.
+description: MDO list provider for the Recent navigation history of the current associate - the ranked list of recently visited entities written by the ViewState agent's UpsertRecentNavigation operation. Items are returned most-recent first (descending navigation_history.rank). Keys of the form &lt;table&gt;|&lt;pkfield&gt;=&lt;id&gt; (e.g. person|person_id=123) are resolved to display names for known tables (currently contact, person, dashboard, email_flow, selection, project, sale, ticket, form, every custom object (y_) table, and the virtual mailing, mailitem, chatsession, ticketselection, saleselection, projectselection, contactselection, personselection and marketingselection); anything else falls back to the raw key as name. An entry of a known table that resolves to nothing — the record was deleted, or the associate's rights changed and the sentry-filtered lookup no longer sees it — is left OUT of the list - it can no longer be opened, so it must not linger as a raw key. (The stored row stays; it ages out.) A key of a table with no resolver here is still returned raw, but the CRM client drops any entity key it receives still labelled with its own key — so a newly recorded entity table needs a resolver in one of the two layers or its entries never reach the user. That drop rule makes the return-field order load-bearing - row-level access filtering happens on the FIRST return field's table (SoDataReader checks RF on it), so every fetcher below puts the entity's own primary key first. Reordering ReturnFields would move the sentry onto a joined table and silently change which entries survive, not just how they are labelled. The name follows the functional spec's entry format (§4.1-4.9) - the record's own name followed by its context in parentheses — "Rema 1000 (Purchasing)", "John Smith (Rema 1000)". A record whose icon carries information of its own (the company's country flag §4.2) also returns an IconHint that replaces the generic entity icon.
 generated: true
 content_type: reference
 envir: online
@@ -10,13 +10,14 @@ envir: online
 ## "recentnavigation" MDO List
 
 MDO list provider for the Recent navigation history of the current associate: the ranked list of
-recently visited entities written by the ViewState agent's &lt;c&gt;UpsertRecentNavigation&lt;/c&gt; operation.
+recently visited entities written by the ViewState agent's `UpsertRecentNavigation` operation.
 
-Items are returned most-recent first (descending &lt;c&gt;navigation_history.rank&lt;/c&gt;). Keys of the form
-&lt;c&gt;&lt;table&gt;|&lt;pkfield&gt;=&lt;id&gt;&lt;/c&gt; (e.g. &lt;c&gt;person|person_id=123&lt;/c&gt;) are resolved to display
+Items are returned most-recent first (descending `navigation_history.rank`). Keys of the form
+`<table>|<pkfield>=<id>` (e.g. `person|person_id=123`) are resolved to display
 names for known tables (currently contact, person, dashboard, email_flow, selection, project, sale,
-ticket, form and the virtual mailing, mailitem, ticketselection, saleselection, projectselection and marketingselection); anything
-else falls back to the raw key as name.
+ticket, form, every custom object (`y_`) table, and the virtual mailing, mailitem, chatsession, ticketselection,
+saleselection, projectselection, contactselection, personselection and marketingselection); anything else falls
+back to the raw key as name.
 
 An entry of a known table that resolves to nothing — the record was deleted, or the associate's
 rights changed and the sentry-filtered lookup no longer sees it — is left OUT of the list: it can
@@ -26,8 +27,8 @@ key it receives still labelled with its own key — so a newly recorded entity t
 in one of the two layers or its entries never reach the user.
 
 That drop rule makes the return-field order load-bearing: row-level access filtering happens on the
-FIRST return field's table (&lt;c&gt;SoDataReader&lt;/c&gt; checks &lt;c&gt;RF&lt;/c&gt; on it), so every fetcher below puts
-the entity's own primary key first. Reordering &lt;c&gt;ReturnFields&lt;/c&gt; would move the sentry onto a
+FIRST return field's table (`SoDataReader` checks `RF` on it), so every fetcher below puts
+the entity's own primary key first. Reordering `ReturnFields` would move the sentry onto a
 joined table and silently change which entries survive, not just how they are labelled.
 
 The name follows the functional spec's entry format (§4.1-4.9): the record's own name followed by

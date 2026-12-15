@@ -14,7 +14,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Form
 Archive of form folders. Lists all rows of s_picture_folder where
 folder_type = formFolder. Mirrors [MailingFolderProvider](./mailingfolders).
 
-Named in the plural — <c>SuperOffice.CRM.Lists.FormFolderProvider</c> is the
+Named in the plural — `SuperOffice.CRM.Lists.FormFolderProvider` is the
 MDO list that backs the folder pickers, and several files in this assembly
 import both namespaces.
 
@@ -33,15 +33,18 @@ import both namespaces.
 |folderId|int|| x |
 |parentFolderId|int|| x |
 |folderName|string|| x |
+|registeredByFullName| *None* || x |
+|updatedDate| *None* || x |
 |formThumbnail| *None* ||  |
 |sortGroup| *None* || x |
 |sortName| *None* || x |
 |type| *None* ||  |
+|nameOrDescription|string||  |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/FormFolders?$select=parentFolderId,folderName
+GET /api/v1/archive/FormFolders?$select=getNoRows,folderName,updatedDate
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

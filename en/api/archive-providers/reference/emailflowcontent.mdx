@@ -271,6 +271,8 @@ Lists all email flow content
 |contentDescription| *None* ||  |
 |formFolderId| *None* ||  |
 |formActive| *None* ||  |
+|formStatus| *None* ||  |
+|formStatusText| *None* ||  |
 |formType| *None* ||  |
 |formSubmissionCount| *None* ||  |
 |formTotalSubmissionCount| *None* ||  |
@@ -316,7 +318,7 @@ Lists all email flow content
 ## Sample
 
 ```http!
-GET /api/v1/archive/EmailFlowContent?$select=shipment/updatedDate,shipment/emailFlow/workflowAssociate/contactCategory,shipment/project/imageThumbnail,shipment/project/projectAssociate/contactFullName,shipment/project/projectAssociate/otherGroups
+GET /api/v1/archive/EmailFlowContent?$select=shipment/project/projectPublish/publishedFrom,shipment/project/NumberOfNotCompletedActivities,associate/ejStatus
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

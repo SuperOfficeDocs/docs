@@ -751,7 +751,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Arch
 ## Sample
 
 ```http!
-GET /api/v1/archive/DocumentStaticSelection?$select=person/personId,person/personUrl/URLAddress,person/restrictionAddress/line1,person/personExtra/x_person_shorttext_list,contact/contactUdef/SuperOffice:3
+GET /api/v1/archive/DocumentStaticSelection?$select=person/email/emailLastBounce,person/personUdef/SuperOffice:4,contact/contactUdef/SuperOffice:8,project/projectAssociate/assocTooltip,project/LastCompletedActivity
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

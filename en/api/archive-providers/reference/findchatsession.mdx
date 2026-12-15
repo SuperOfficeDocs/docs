@@ -508,7 +508,7 @@ ChatSession provider for Find
 ## Sample
 
 ```http!
-GET /api/v1/archive/FindChatSession?$select=person/ticketPriority,person/personUdef/SuperOffice:6,person/personUdef/SuperOffice:8,person/personAssociate/contactFullName,contact/contactDeleted
+GET /api/v1/archive/FindChatSession?$select=associate/contactFullName,person/email/emailLastSent,contact/streetAddress/formattedAddress,contact/contactUdef/SuperOffice:2,contact/contactExtra/x_contact_date
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

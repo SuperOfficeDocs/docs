@@ -753,7 +753,7 @@ Implementation of the provider for the combined selection
 ## Sample
 
 ```http!
-GET /api/v1/archive/DocumenthadowSelectionCombined?$select=getAllRows,isReport,documentPublish/publishedTo,person/personUpdatedBy,person/correspondingAssociate/credentialDisplayValue
+GET /api/v1/archive/DocumenthadowSelectionCombined?$select=time,who,person/email/emailId,person/personExtra/x_person_shorttext_list,person/correspondingAssociate/personEmail
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

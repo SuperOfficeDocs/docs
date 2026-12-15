@@ -488,6 +488,165 @@
         ]
       }
     },
+    "/api/v1/Agents/Selection/GetBoardViewSettingsForSelectionAndGuiName": {
+      "post": {
+        "tags": [
+          "Selection_Agent"
+        ],
+        "summary": "Get Board View Settings For Selection And Gui Name",
+        "description": "Get BoardViewSettings by associate id, selection id and GUI name.\n\nSettings for all users win over the associate's own, within the given GUI name only; returns a blank carrier if nothing is stored under that name.\r\nNsApiSlow threshold: 1000 ms.\r\n<para />## Experimental: ## This method is experimental, subject to change, and not intended for partners.",
+        "operationId": "v1SelectionAgent_GetBoardViewSettingsForSelectionAndGuiName",
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Optional comma separated list of properties to include in the result. Other fields are then nulled out to reduce payload size: \"Name,department,category\". Default = show all fields.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code. Overrides Accept-Language value.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Culture",
+            "in": "header",
+            "description": "Number, date formatting in a specified culture (iso2 language) code. Partially overrides SO-Language/Accept-Language value. Ignored if no Language set.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-TimeZone",
+            "in": "header",
+            "description": "Specify the timezone code that you would like date/time responses converted to.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-AppToken",
+            "in": "header",
+            "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Impersonate",
+            "in": "header",
+            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetBoardViewSettingsForSelectionAndGuiNameRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetBoardViewSettingsForSelectionAndGuiNameRequest"
+              }
+            },
+            "application/xml": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetBoardViewSettingsForSelectionAndGuiNameRequest"
+              }
+            },
+            "text/xml": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetBoardViewSettingsForSelectionAndGuiNameRequest"
+              }
+            },
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetBoardViewSettingsForSelectionAndGuiNameRequest"
+              }
+            },
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetBoardViewSettingsForSelectionAndGuiNameRequest"
+              }
+            },
+            "application/merge-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetBoardViewSettingsForSelectionAndGuiNameRequest"
+              }
+            }
+          },
+          "description": "AssociateId, SelectionId, GuiName",
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.BoardViewSettingsBase"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.BoardViewSettingsBase"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.BoardViewSettingsBase"
+                }
+              },
+              "text/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.BoardViewSettingsBase"
+                }
+              },
+              "application/json-patch+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.BoardViewSettingsBase"
+                }
+              },
+              "application/merge-patch+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.BoardViewSettingsBase"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "SOPassword": [],
+            "SuperId": []
+          }
+        ]
+      }
+    },
     "/api/v1/Agents/Selection/SaveBoardViewSettings": {
       "post": {
         "tags": [
@@ -7964,6 +8123,165 @@
         ]
       }
     },
+    "/api/v1/Agents/Selection/GetSelectionForPreview": {
+      "post": {
+        "tags": [
+          "Selection_Agent"
+        ],
+        "summary": "Get Selection For Preview",
+        "description": "Obtain a selection for the given entity, for the current user, of type PersonalForSelectionPreview.\n\nIt shows the result of unsaved criteria while a selection is edited, and keeps the criteria last written to it\r\nNsApiSlow threshold: 5000 ms.",
+        "operationId": "v1SelectionAgent_GetSelectionForPreview",
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Optional comma separated list of properties to include in the result. Other fields are then nulled out to reduce payload size: \"Name,department,category\". Default = show all fields.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code. Overrides Accept-Language value.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Culture",
+            "in": "header",
+            "description": "Number, date formatting in a specified culture (iso2 language) code. Partially overrides SO-Language/Accept-Language value. Ignored if no Language set.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-TimeZone",
+            "in": "header",
+            "description": "Specify the timezone code that you would like date/time responses converted to.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-AppToken",
+            "in": "header",
+            "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Impersonate",
+            "in": "header",
+            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetSelectionForPreviewRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetSelectionForPreviewRequest"
+              }
+            },
+            "application/xml": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetSelectionForPreviewRequest"
+              }
+            },
+            "text/xml": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetSelectionForPreviewRequest"
+              }
+            },
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetSelectionForPreviewRequest"
+              }
+            },
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetSelectionForPreviewRequest"
+              }
+            },
+            "application/merge-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetSelectionForPreviewRequest"
+              }
+            }
+          },
+          "description": "EntityName",
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.SelectionForPreview"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.SelectionForPreview"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.SelectionForPreview"
+                }
+              },
+              "text/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.SelectionForPreview"
+                }
+              },
+              "application/json-patch+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.SelectionForPreview"
+                }
+              },
+              "application/merge-patch+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.SelectionForPreview"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "SOPassword": [],
+            "SuperId": []
+          }
+        ]
+      }
+    },
     "/api/v1/Agents/Selection/GetSelectionSummaries": {
       "post": {
         "tags": [
@@ -8308,10 +8626,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:58622"
+      "url": "http://localhost:57416"
     },
     {
-      "url": "https://localhost:58622"
+      "url": "https://localhost:57416"
     }
   ],
   "components": {
@@ -8408,6 +8726,10 @@
           "Filters": {
             "description": "Column names to filter on, comma separated",
             "type": "string"
+          },
+          "GuiName": {
+            "description": "Client-defined name of the place the board is shown, settings are kept separately per name; empty for the default (the selection panel)",
+            "type": "string"
           }
         }
       },
@@ -8432,6 +8754,23 @@
           "SelectionId": {
             "format": "int32",
             "type": "integer"
+          }
+        }
+      },
+      "SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetBoardViewSettingsForSelectionAndGuiNameRequest": {
+        "description": "GetBoardViewSettingsForSelectionAndGuiName: Get BoardViewSettings by associate id, selection id and GUI name. Settings for all users win over the associate's own, within the given GUI name only; returns a blank carrier if nothing is stored under that name.",
+        "type": "object",
+        "properties": {
+          "AssociateId": {
+            "format": "int32",
+            "type": "integer"
+          },
+          "SelectionId": {
+            "format": "int32",
+            "type": "integer"
+          },
+          "GuiName": {
+            "type": "string"
           }
         }
       },
@@ -11969,6 +12308,40 @@
           "SelectionEntityHeading": {
             "description": "'Companies', or whatever else is appropriate - the plural form of the entity name, intended for the Selection.Details tab before it is saved (!!); this string will contain resource references",
             "type": "string"
+          },
+          "TableRight": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
+          },
+          "FieldProperties": {
+            "description": "Field property dictionary mapping field names to field access rights.",
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
+            }
+          }
+        }
+      },
+      "SuperOffice.WebApi.v1.Carriers.SelectionCarriers.GetSelectionForPreviewRequest": {
+        "description": "GetSelectionForPreview: Obtain a selection for the given entity, for the current user, of type PersonalForSelectionPreview. It shows the result of unsaved criteria while a selection is edited, and keeps the criteria last written to it",
+        "type": "object",
+        "properties": {
+          "EntityName": {
+            "type": "string"
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.SelectionForPreview": {
+        "description": "Provider name and selection id for the selection that shows the result of unsaved criteria while a selection is edited\r\n<para />\r\nCarrier object for SelectionForPreview.\r\nServices for the SelectionForPreview Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.ISelectionAgent\">Selection Agent</see>.",
+        "type": "object",
+        "properties": {
+          "ProviderName": {
+            "description": "The name of the Archive Provider to use when working with this selection; this is the main entity provider, never Shadow, Combined or anything else fancy",
+            "type": "string"
+          },
+          "SelectionId": {
+            "format": "int32",
+            "description": "Primary key",
+            "type": "integer"
           },
           "TableRight": {
             "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"

@@ -1384,7 +1384,7 @@ Shadow contact provider for the static sale provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleShadowStaticSelectionV2?$select=daysInStage,person/personUdef/SuperOffice:4,person/personAssociate/associateDbId,person/hasEmarketingConsent,person/consentSourceEmarketing
+GET /api/v1/archive/SaleShadowStaticSelectionV2?$select=person/correspondingAssociate/portraitThumbnail,contact/postAddress/line1,contact/restrictionAddress/zip,appointment/endDate,appointment/appointmentUdef/SuperOffice:5
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -527,7 +527,7 @@ Lists all email flow Instances
 ## Sample
 
 ```http!
-GET /api/v1/archive/EmailFlowInstances?$select=person/correspondingAssociate/contactCategory,contact/contactSource,contact/email/emailBounceCount
+GET /api/v1/archive/EmailFlowInstances?$select=person/consentSourceEmarketing,contact/streetAddress/addressId,contact/contactAssociate/usergroup
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

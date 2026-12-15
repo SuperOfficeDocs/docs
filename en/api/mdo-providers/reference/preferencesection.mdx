@@ -15,6 +15,7 @@ Preferences are described in the prefdesc table. This provider will retrieve des
 
 If addidionalInfo contains crmgui and/or admingui, only sections with any of the named access flags are
 returned (default, when neither is given: crmgui OR admingui).
+With includecustom, non-built-in sections are also returned when they have either GUI flag.
 
 Each item contains the programmatic section name in the extraInfo field.
 
@@ -25,7 +26,7 @@ The name of the MDO list is 'preferencesection'.
 
 | Description | Name | Example Value |
 |-----|-----|------|
-|Optional ';'-separated tokens: crmgui and/or admingui to restrict to sections that have any of the named GUI access flags (default: both)| |admingui|
+|Optional ';'-separated tokens: crmgui and/or admingui to restrict to sections that have any of the named GUI access flags (default: both); includecustom to also accept non-built-in sections with either GUI flag| |admingui;includecustom|
 
 ## Sample Request
 
@@ -51,27 +52,27 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1000539|||AI|
+|1000540|||AI|
 |1000010|||ccAuthentication|
 |1000007|||Client|
-|1000557|||Copilot|
+|1000558|||Copilot|
 |1000020|||DataCollection|
 |1000025|||Defaults|
 |1000060|||DiaryView|
-|1000311|||emailNotification|
+|1000312|||emailNotification|
 |1000087|||FilterDialog|
 |1000089|||Freetext|
 |1000093|||Functions|
-|1000534|||InApp|
+|1000535|||InApp|
 |1000150|||Mail|
-|1000208|||Mailing|
-|1000216|||MDOList|
-|1000531|||Mirroring|
-|1000287|||NetServices|
-|1000317|||notification|
-|1000326|||notificationEmail|
-|1000334|||notificationSms|
-|1000350|||Person|
+|1000209|||Mailing|
+|1000217|||MDOList|
+|1000532|||Mirroring|
+|1000288|||NetServices|
+|1000318|||notification|
+|1000327|||notificationEmail|
+|1000335|||notificationSms|
+|1000351|||Person|
 
 ## Related MDO Lists
 

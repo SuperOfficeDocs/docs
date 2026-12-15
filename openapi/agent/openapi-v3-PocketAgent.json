@@ -585,7 +585,7 @@
           "Pocket_Agent"
         ],
         "summary": "Get Registered Devices",
-        "description": "Retrieve all registered devices for an associate\n\nNsApiSlow threshold: 5000 ms.",
+        "description": "Deprecated, this call now throws an exception.\n\nRetrieve all registered devices for an associate\r\nNsApiSlow threshold: 5000 ms.",
         "operationId": "v1PocketAgent_GetRegisteredDevices",
         "parameters": [
           {
@@ -1103,7 +1103,7 @@
           "Pocket_Agent"
         ],
         "summary": "Send Push Notification",
-        "description": "Send a push notification to one or more associates\n\nNsApiSlow threshold: 5000 ms.",
+        "description": "Deprecated, this call now throws an exception.\n\nSend a push notification to one or more associates\r\nNsApiSlow threshold: 5000 ms.",
         "operationId": "v1PocketAgent_SendPushNotification",
         "parameters": [
           {
@@ -1519,10 +1519,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:58622"
+      "url": "http://localhost:57416"
     },
     {
-      "url": "https://localhost:58622"
+      "url": "https://localhost:57416"
     }
   ],
   "components": {
@@ -2238,7 +2238,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.PocketCarriers.GetRegisteredDevicesRequest": {
-        "description": "GetRegisteredDevices: Retrieve all registered devices for an associate",
+        "description": "GetRegisteredDevices: Deprecated, this call now throws an exception. Retrieve all registered devices for an associate",
         "type": "object",
         "properties": {
           "AssociateId": {
@@ -2282,7 +2282,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.PocketCarriers.SendPushNotificationRequest": {
-        "description": "SendPushNotification: Send a push notification to one or more associates",
+        "description": "SendPushNotification: Deprecated, this call now throws an exception. Send a push notification to one or more associates",
         "type": "object",
         "properties": {
           "AssociateIds": {

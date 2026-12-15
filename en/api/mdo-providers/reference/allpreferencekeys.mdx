@@ -15,6 +15,7 @@ All preferences that are not sections are returned, grouped alphabetically.
 If addidionalInfo contains OrderBySection, it is first grouped alphabetically by section.
 If addidionalInfo contains crmgui and/or admingui, only preferences with any of the named access
 flags are returned (default, when neither is given: crmgui OR admingui).
+With includecustom, non-built-in preferences are also returned when they have either GUI flag.
 Preferences that have list of values are bolded.
 
 Implemented by the AllPreferenceKeysProvider class.
@@ -24,7 +25,7 @@ The name of the MDO list is 'allpreferencekeys'.
 
 | Description | Name | Example Value |
 |-----|-----|------|
-|Optional ';'-separated tokens: OrderBySection to group alphabetically by section; crmgui and/or admingui to restrict to preferences that have any of the named GUI access flags (default: both)| |OrderBySection|
+|Optional ';'-separated tokens: OrderBySection to group alphabetically by section; crmgui and/or admingui to restrict to preferences that have any of the named GUI access flags (default: both); includecustom to also accept non-built-in preferences with either GUI flag| |OrderBySection|
 
 ## Sample Request
 
@@ -51,26 +52,26 @@ foreach (var item in listProvider.RootItems) {
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
 |1000098|||[SR_PD_Functions_NAME]|
-|1000519||bold|[SR_PD_Visual_NAME]|
-|1000157||bold|[SR_PD_Mail_NAME]|
-|1000549||bold|[SR_PD_AI_NAME]|
+|1000520||bold|[SR_PD_Visual_NAME]|
+|1000158||bold|[SR_PD_Mail_NAME]|
 |1000061|||[SR_PD_DiaryView_NAME]|
 |1000064||bold|[SR_PD_DiaryView_NAME]|
 |1000063||bold|[SR_PD_DiaryView_NAME]|
-|1000546||bold|[SR_PD_AI_NAME]|
 |1000547||bold|[SR_PD_AI_NAME]|
-|1000562||bold|[SR_PD_Copilot_NAME]|
-|1000442|||[SR_PD_serviceSettings_NAME]|
-|1000158|||[SR_PD_Mail_NAME]|
+|1000548||bold|[SR_PD_AI_NAME]|
+|1000563||bold|[SR_PD_Copilot_NAME]|
+|1000443|||[SR_PD_serviceSettings_NAME]|
 |1000159|||[SR_PD_Mail_NAME]|
 |1000160|||[SR_PD_Mail_NAME]|
-|1000099|||[SR_PD_Functions_NAME]|
 |1000161|||[SR_PD_Mail_NAME]|
-|1000162||bold|[SR_PD_Mail_NAME]|
-|1000163|||[SR_PD_Mail_NAME]|
+|1000099|||[SR_PD_Functions_NAME]|
+|1000162|||[SR_PD_Mail_NAME]|
+|1000163||bold|[SR_PD_Mail_NAME]|
 |1000164|||[SR_PD_Mail_NAME]|
-|1000100|||[SR_PD_Functions_NAME]|
 |1000165|||[SR_PD_Mail_NAME]|
+|1000100|||[SR_PD_Functions_NAME]|
+|1000166|||[SR_PD_Mail_NAME]|
+|1000383||bold|[SR_PD_request_NAME]|
 
 ## Related MDO Lists
 

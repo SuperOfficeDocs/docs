@@ -753,7 +753,7 @@ Implementation of the provider for the combined selection
 ## Sample
 
 ```http!
-GET /api/v1/archive/DocumentSelectionCombined?$select=person/consentSourceStore,contact/email/emailLastBounce,contact/email/emailHasBounced,project/projectEvent/isExternalEvent,sale/daysInStage
+GET /api/v1/archive/DocumentSelectionCombined?$select=mailMergeDraft,person/personDirectPhone/description,contact/sourcedFrom,project/registeredByFullName,project/projectAssociate/middleName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

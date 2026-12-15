@@ -697,7 +697,7 @@ Archive provider for the list of mailings
 ## Sample
 
 ```http!
-GET /api/v1/archive/Mailings?$select=mailingAddr/person/lastName,mailingAddr/person/correspondingAssociate/assocType,associate/mrMrs,associate/isActive,project/projectAssociate/ejStatus
+GET /api/v1/archive/Mailings?$select=mailingAddr/contact/LastCompletedSale,mailingAddr/contact/saintIntention,mailingAddr/person/personHasInterests,mailingAddr/person/personUpdatedByFullName,mailingAddr/person/ticketPriority
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

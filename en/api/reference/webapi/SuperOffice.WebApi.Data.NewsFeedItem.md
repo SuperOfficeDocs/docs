@@ -61,6 +61,18 @@ public virtual NewsFeedCTA[] Actions { get; set; }
 
  [NewsFeedCTA](/en/api/reference/webapi/SuperOffice.WebApi.Data.NewsFeedCTA)\[\]
 
+### <a id="SuperOffice_WebApi_Data_NewsFeedItem_AgentOwnerId"></a> AgentOwnerId
+
+Associate id of the user who owns the agent instance that published this item. Optional. 0 if not set, e.g. for items posted before this field existed.
+
+```csharp
+public virtual int AgentOwnerId { get; set; }
+```
+
+#### Property Value
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
 ### <a id="SuperOffice_WebApi_Data_NewsFeedItem_ApplicationId"></a> ApplicationId
 
 The id of the application that registered this news item. Used to resolve where any CTA should be posted when clicked.

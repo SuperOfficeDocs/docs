@@ -47,6 +47,7 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 |readByOwner|datetime|| x |
 |firstReadByOwner|datetime|| x |
 |firstReadByUser|datetime|| x |
+|updatedSinceRead| *None* ||  |
 |readByCustomer|datetime|| x |
 |status|listAny|| x |
 |origin|listAny|| x |
@@ -121,12 +122,12 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 |ownedBy/mrMrs|string|| x |
 |ownedBy/title|string|| x |
 |ownedBy/associateDbId|associate|| x |
-|ownedBy/contactName|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ownedBy/contactName|string|| x |
 |ownedBy/contactDepartment|string|| x |
 |ownedBy/usergroup|userGroup|| x |
 |ownedBy/usergroupId|int|| x |
@@ -226,12 +227,12 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 |person/searchPhone/formattedNumber|string||  |
 |person/searchPhone/description|string|| x |
 |person/personInfo/textId|int|| x |
-|person/personInfo/infoText|positiveString|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personInfo/infoText|positiveString|| x |
 |person/email/emailProtocol|string|| x |
 |person/email/emailAddress|string|| x |
 |person/email/emailDescription|string|| x |
@@ -331,12 +332,12 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 |person/personAssociate/isActiveText|bool|| x |
 |person/personAssociate/portraitThumbnail| *None* ||  |
 |person/personAssociate/otherGroups|userGroup||  |
-|person/personAssociate/userName|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personAssociate/userName|string|| x |
 |person/personAssociate/personEmail|string|| x |
 |person/personAssociate/locationAddress|string|| x |
 |person/personAssociate/isLocation|bool|| x |
@@ -436,12 +437,12 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 |contact/email/emailLastBounce|datetime|| x |
 |contact/email/emailHasBounced|bool|| x |
 |contact/postAddress/addressId|int|| x |
-|contact/postAddress/line1|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/postAddress/line1|string|| x |
 |contact/postAddress/line2|string|| x |
 |contact/postAddress/line3|string|| x |
 |contact/postAddress/county|string|| x |
@@ -541,12 +542,12 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 |contact/contactExtra/x\_contact\_contact\_relation|stringorPK|| x |
 |contact/contactExtra/x\_contact\_request\_relation|stringorPK|| x |
 |contact/contactExtra/x\_contact\_contact|stringorPK|| x |
-|contact/contactExtra/y\_organization/x\_name|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/contactExtra/y\_organization/x\_name|string|| x |
 |contact/NumberOfActivities|int||  |
 |contact/NumberOfActivitiesInPeriod|int||  |
 |contact/NumberOfNotCompletedActivities|int||  |
@@ -646,12 +647,12 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 |sale/description|string||  |
 |sale/activeErpLinks|bool|| x |
 |sale/createdByWorkflow|listAny|| x |
-|sale/amountInBaseCurrency| *None* || x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/amountInBaseCurrency| *None* || x |
 |sale/amountWeightedInBaseCurrency| *None* || x |
 |sale/daysInStage|int|| x |
 |sale/saleCycle|int|| x |
@@ -751,12 +752,12 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 |project/projectAssociate/contactDepartment|string|| x |
 |project/projectAssociate/usergroup|userGroup|| x |
 |project/projectAssociate/usergroupId|int|| x |
-|project/projectAssociate/contactFullName|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|project/projectAssociate/contactFullName|string|| x |
 |project/projectAssociate/contactCategory|listAny|| x |
 |project/projectAssociate/role|listAny|| x |
 |project/projectAssociate/assocName|associate|| x |
@@ -814,7 +815,7 @@ Combined multi-query ticket search provider supporting freetext and finding tick
 ## Sample
 
 ```http!
-GET /api/v1/archive/FreetextTicket?$select=createdBy/assocType,person/personExtra/x_person_longtext,person/correspondingAssociate/isActive,person/legalBaseEmarketing,contact/postAddress/state
+GET /api/v1/archive/FreetextTicket?$select=title,timeToClose,person/personHasInterests,person/kanaLastName,person/personAddress/formattedMultiLineAddress
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

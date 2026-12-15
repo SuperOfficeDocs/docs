@@ -1384,7 +1384,7 @@ Implementation of the provider for the combined selection
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleShadowSelectionCombined?$select=person/personAssociate/usergroupId,person/correspondingAssociate/otherGroups,contact/contactFax/description,contact/contactAssociate/middleName,contact/contactAssociate/credentialType
+GET /api/v1/archive/SaleShadowSelectionCombined?$select=saleType,person/personUdef/SuperOffice:11,person/personAssociate/contactId,person/correspondingAssociate/middleName,contact/linkedinUrl
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

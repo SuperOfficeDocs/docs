@@ -45,6 +45,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 |readByOwner|datetime|| x |
 |firstReadByOwner|datetime|| x |
 |firstReadByUser|datetime|| x |
+|updatedSinceRead| *None* ||  |
 |readByCustomer|datetime|| x |
 |status|listAny|| x |
 |origin|listAny|| x |
@@ -120,12 +121,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 |ownedBy/title|string|| x |
 |ownedBy/associateDbId|associate|| x |
 |ownedBy/contactName|string|| x |
-|ownedBy/contactDepartment|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ownedBy/contactDepartment|string|| x |
 |ownedBy/usergroup|userGroup|| x |
 |ownedBy/usergroupId|int|| x |
 |ownedBy/contactFullName|string|| x |
@@ -225,12 +226,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 |person/searchPhone/description|string|| x |
 |person/personInfo/textId|int|| x |
 |person/personInfo/infoText|positiveString|| x |
-|person/email/emailProtocol|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/email/emailProtocol|string|| x |
 |person/email/emailAddress|string|| x |
 |person/email/emailDescription|string|| x |
 |person/email/emailId|int|| x |
@@ -330,12 +331,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 |person/personAssociate/portraitThumbnail| *None* ||  |
 |person/personAssociate/otherGroups|userGroup||  |
 |person/personAssociate/userName|string|| x |
-|person/personAssociate/personEmail|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personAssociate/personEmail|string|| x |
 |person/personAssociate/locationAddress|string|| x |
 |person/personAssociate/isLocation|bool|| x |
 |person/correspondingAssociate/firstName|string|| x |
@@ -435,12 +436,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 |contact/email/emailHasBounced|bool|| x |
 |contact/postAddress/addressId|int|| x |
 |contact/postAddress/line1|string|| x |
-|contact/postAddress/line2|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/postAddress/line2|string|| x |
 |contact/postAddress/line3|string|| x |
 |contact/postAddress/county|string|| x |
 |contact/postAddress/city|string|| x |
@@ -540,12 +541,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 |contact/contactExtra/x\_contact\_request\_relation|stringorPK|| x |
 |contact/contactExtra/x\_contact\_contact|stringorPK|| x |
 |contact/contactExtra/y\_organization/x\_name|string|| x |
-|contact/NumberOfActivities|int||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/NumberOfActivities|int||  |
 |contact/NumberOfActivitiesInPeriod|int||  |
 |contact/NumberOfNotCompletedActivities|int||  |
 |contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
@@ -645,12 +646,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 |sale/activeErpLinks|bool|| x |
 |sale/createdByWorkflow|listAny|| x |
 |sale/amountInBaseCurrency| *None* || x |
-|sale/amountWeightedInBaseCurrency| *None* || x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/amountWeightedInBaseCurrency| *None* || x |
 |sale/daysInStage|int|| x |
 |sale/saleCycle|int|| x |
 |sale/visibleFor|listAny||  |
@@ -750,12 +751,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 |project/projectAssociate/usergroup|userGroup|| x |
 |project/projectAssociate/usergroupId|int|| x |
 |project/projectAssociate/contactFullName|string|| x |
-|project/projectAssociate/contactCategory|listAny|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|project/projectAssociate/contactCategory|listAny|| x |
 |project/projectAssociate/role|listAny|| x |
 |project/projectAssociate/assocName|associate|| x |
 |project/projectAssociate/assocTooltip|string||  |
@@ -813,7 +814,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Favo
 ## Sample
 
 ```http!
-GET /api/v1/archive/FavouriteTickets?$select=createdBy/simultaneousEjUser,person/middleName,contact/contactSource,contact/email/emailLastSent,contact/restrictionAddress/city
+GET /api/v1/archive/FavouriteTickets?$select=realTimeToClose,person/position,person/associateType,person/personAddress/line1,person/withdrawnEmarketingConsent
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -719,7 +719,7 @@ EmailFlowsAndFoldersProvider (workflowName / hierarchyName both → name).
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailingsAndFolders?$select=mailingAddr/contact/linkedinUrl,project/projectAssociate/contactCategory,project/NumberOfNotCompletedActivitiesInPeriod,project/NumberOfNotCompletedSales
+GET /api/v1/archive/MailingsAndFolders?$select=sortDefault,mailingAddr/contact/contactExtra/x_contact_contact,mailingAddr/contact/SaintStatus2,mailingAddr/person/personAssociate/firstName,mailingAddr/person/personAssociate/assocName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

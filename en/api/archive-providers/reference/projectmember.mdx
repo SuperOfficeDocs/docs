@@ -574,7 +574,7 @@ from the result.
 ## Sample
 
 ```http!
-GET /api/v1/archive/ProjectMember?$select=project/projectEvent/hasSignOn,project/projectUdef/SuperOffice:1,person/hasInterests,person/personUpdatedByFullName,person/personDeletedDate
+GET /api/v1/archive/ProjectMember?$select=project/startDate,project/projectAssociate/usergroup,project/projectAssociate/userName,project/projectUdef/SuperOffice:8,person/personPrivate/description
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

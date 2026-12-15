@@ -697,7 +697,7 @@ Archive provider for the list of mailings
 ## Sample
 
 ```http!
-GET /api/v1/archive/simpleshipment?$select=mailingSent,sortDefault,mailingAddr/contact/contactExtra/x_contact_request_relation,mailingAddr/person/personId,mailingAddr/person/personAssociate/personId
+GET /api/v1/archive/simpleshipment?$select=mailingSentCount,mailingAddr/contact/contactAssociate/ejDisplayName,mailingAddr/contact/contactAssociate/isActive,mailingAddr/contact/LastDoByTicket,mailingAddr/person/personAssociate/assocName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

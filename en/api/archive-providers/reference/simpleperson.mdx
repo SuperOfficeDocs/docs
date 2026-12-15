@@ -756,6 +756,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Simp
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
 |request/firstReadByUser|datetime|| x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer|datetime|| x |
 |request/status|listAny|| x |
 |request/origin|listAny|| x |
@@ -854,12 +855,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Simp
 |request/ownedBy/personEmail|string|| x |
 |request/ownedBy/locationAddress|string|| x |
 |request/ownedBy/isLocation|bool|| x |
-|request/ticketStatus/ticketStatusId|int|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/ticketStatus/ticketStatusId|int|| x |
 |request/ticketStatus/name|string|| x |
 |request/ticketStatus/rank|int|| x |
 |request/ticketPriority/ticketPriorityId|int|| x |
@@ -959,12 +960,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Simp
 |projectMembers/projectUdef/SuperOffice:6|bool|| x |
 |projectMembers/projectUdef/SuperOffice:7|listAny|| x |
 |projectMembers/projectUdef/SuperOffice:8|decimal|| x |
-|projectMembers/projectUdef/SuperOffice:9|int|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/projectUdef/SuperOffice:9|int|| x |
 |projectMembers/projectUdef/SuperOffice:10|int|| x |
 |projectMembers/NumberOfActivities|int||  |
 |projectMembers/NumberOfActivitiesInPeriod|int||  |
@@ -1064,12 +1065,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Simp
 |personAppointment/associate/usergroupId|int|| x |
 |personAppointment/associate/contactFullName|string|| x |
 |personAppointment/associate/contactCategory|listAny|| x |
-|personAppointment/associate/role|listAny|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/associate/role|listAny|| x |
 |personAppointment/associate/assocName|associate|| x |
 |personAppointment/associate/assocTooltip|string||  |
 |personAppointment/associate/assocType|listAny|| x |
@@ -1101,7 +1102,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Simp
 ## Sample
 
 ```http!
-GET /api/v1/archive/SimplePerson?$select=isStakeholder,personAddress/addressId,personContact/contactSupportPerson/mrMrs,personContact/contactSupportPerson/supportAssociateFullName,personContact/contactSupportPerson/leadstatusRank
+GET /api/v1/archive/SimplePerson?$select=personAddress/city,personContact/contactSupportPerson/mrMrs,personContact/contactUdef/SuperOffice:9,projectMembers/projectAssociate/mrMrs,projectMembers/SaintStatus3
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

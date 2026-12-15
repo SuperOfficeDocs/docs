@@ -802,7 +802,7 @@ Activity archive provider for the Sale card
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleActivity?$select=person/personAddress/city,person/personUdef/SuperOffice:1,contact/contactUdef/SuperOffice:1,contact/contactUdef/SuperOffice:5,contact/contactExtra/x_contact_float
+GET /api/v1/archive/SaleActivity?$select=attention,mailMergeDraft,person/personUdef/SuperOffice:9,person/correspondingAssociate/locationAddress,contact/NumberOfSales
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

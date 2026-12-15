@@ -17,10 +17,10 @@ Activity archive provider for the Person card
 
 | Name | Description |
 | ---- | ----- |
-|"formSubmission"||
 |"chat"||
-|"document"||
+|"formSubmission"||
 |"mailing"||
+|"document"||
 |"appointment"||
 
 ## Supported Columns
@@ -29,24 +29,32 @@ Activity archive provider for the Person card
 | ---- | ----- | ------- | ------ |
 |getAllRows|bool||  |
 |getNoRows|bool||  |
-|formSubmissionId|int|| x |
-|formSubmissionFormId|int|| x |
-|formSubmissionName|string|| x |
-|formSubmissionStatus|listAny|| x |
-|formSubmissionEmail|string|| x |
+|chatSessionId|int|| x |
+|firstMessage|string|| x |
+|lastMessage|string|| x |
+|whenRequested|datetime|| x |
+|whenStarted|datetime|| x |
+|whenEnded|datetime|| x |
+|duration|timeSpan||  |
+|timeInQueue|timeSpan|| x |
+|queueLength|int|| x |
+|rating|int|| x |
+|agent|ejUser|| x |
+|status|listAny|| x |
 |icon| *None* || x |
 |date|date|| x |
-|time| *None* ||  |
 |type|listAny|| x |
 |text|positiveString|| x |
 |associateId|associate|| x |
 |contactId|listAny|| x |
 |personId|listAny|| x |
-|updatedBy|associate|| x |
 |updatedDate|date|| x |
-|registeredBy|associate|| x |
 |registeredDate|date|| x |
 |recordTypeText| *None* || x |
+|chatTopic/chatTopicId|int|| x |
+|chatTopic/name|string|| x |
+|chatTopic/description|string|| x |
+|chatTopic/badgeHeader|string|| x |
 |associate/firstName|string|| x |
 |associate/lastName|string|| x |
 |associate/middleName|string|| x |
@@ -55,7 +63,6 @@ Activity archive provider for the Person card
 |associate/personId|int||  |
 |associate/mrMrs|string|| x |
 |associate/title|string|| x |
-|associate/associateDbId|associate|| x |
 |associate/contactName|string|| x |
 |associate/contactDepartment|string|| x |
 |associate/usergroup|userGroup|| x |
@@ -119,6 +126,11 @@ Activity archive provider for the Person card
 |person/personLinkedinUrl|string|| x |
 |person/ticketPriority|listAny|| x |
 |person/supportLanguage|listAny|| x |
+
+## Supported Columns (cont.)
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
 |person/supportAssociate|associate|| x |
 |person/supportAssociateFullName|associate|| x |
 |person/personAssociateId|associate|| x |
@@ -126,11 +138,6 @@ Activity archive provider for the Person card
 |person/personCategory|listAny|| x |
 |person/personCategoryGroup|listAny|| x |
 |person/personCategoryRank|int|| x |
-
-## Supported Columns (cont.)
-
-| Name | Restriction | Description | OrderBy |
-| ---- | ----- | ------- | ------ |
 |person/personBusiness|listAny|| x |
 |person/leadStatus|listAny|| x |
 |person/leadstatusRank|int|| x |
@@ -224,6 +231,11 @@ Activity archive provider for the Person card
 |person/personExtra/y\_rental/x\_end|date|| x |
 |person/personExtra/y\_rental/x\_amount|int|| x |
 |person/personExtra/y\_rental/x\_contact|stringorPK|| x |
+
+## Supported Columns (cont.)
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
 |person/personExtra/y\_rental/y\_equipment/x\_name|string|| x |
 |person/personExtra/y\_car/id|int|| x |
 |person/personAssociate/firstName|string|| x |
@@ -231,11 +243,6 @@ Activity archive provider for the Person card
 |person/personAssociate/middleName|string|| x |
 |person/personAssociate/fullName|string|| x |
 |person/personAssociate/contactId|int||  |
-
-## Supported Columns (cont.)
-
-| Name | Restriction | Description | OrderBy |
-| ---- | ----- | ------- | ------ |
 |person/personAssociate/personId|int||  |
 |person/personAssociate/mrMrs|string|| x |
 |person/personAssociate/title|string|| x |
@@ -329,6 +336,11 @@ Activity archive provider for the Person card
 |contact/updatedByFullName|associate|| x |
 |contact/updatedDate|date|| x |
 |contact/registeredBy|associate|| x |
+
+## Supported Columns (cont.)
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
 |contact/registeredByFullName|associate|| x |
 |contact/registeredDate|date|| x |
 |contact/contactSource|listAny|| x |
@@ -336,11 +348,6 @@ Activity archive provider for the Person card
 |contact/phone/formattedNumber|string||  |
 |contact/activeErpLinks|bool|| x |
 |contact/numEmployees|int|| x |
-
-## Supported Columns (cont.)
-
-| Name | Restriction | Description | OrderBy |
-| ---- | ----- | ------- | ------ |
 |contact/yearFounded|int|| x |
 |contact/revenueYear|int|| x |
 |contact/revenueBasecurrency|decimal|| x |
@@ -434,6 +441,11 @@ Activity archive provider for the Person card
 |contact/contactAssociate/userName|string|| x |
 |contact/contactAssociate/personEmail|string|| x |
 |contact/contactAssociate/locationAddress|string|| x |
+
+## Supported Columns (cont.)
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
 |contact/contactAssociate/isLocation|bool|| x |
 |contact/contactInterestIds|listInterest||  |
 |contact/contactUdef/SuperOffice:1|string|| x |
@@ -441,11 +453,6 @@ Activity archive provider for the Person card
 |contact/contactUdef/SuperOffice:3|int|| x |
 |contact/contactUdef/SuperOffice:4|date|| x |
 |contact/contactUdef/SuperOffice:5|unlimitedDate|| x |
-
-## Supported Columns (cont.)
-
-| Name | Restriction | Description | OrderBy |
-| ---- | ----- | ------- | ------ |
 |contact/contactUdef/SuperOffice:6|bool|| x |
 |contact/contactUdef/SuperOffice:7|listAny|| x |
 |contact/contactUdef/SuperOffice:8|decimal|| x |
@@ -501,56 +508,113 @@ Activity archive provider for the Person card
 |contact/saintIntention|listAny||  |
 |contact/saintTicketStatus|listAny||  |
 |contact/saintTicketCategory|listAny||  |
-|chatSessionId|int|| x |
-|firstMessage|string|| x |
-|lastMessage|string|| x |
-|whenRequested|datetime|| x |
-|whenStarted|datetime|| x |
-|whenEnded|datetime|| x |
-|duration|timeSpan||  |
-|timeInQueue|timeSpan|| x |
-|queueLength|int|| x |
-|rating|int|| x |
-|agent|ejUser|| x |
-|status|listAny|| x |
-|chatTopic/chatTopicId|int|| x |
-|chatTopic/name|string|| x |
-|chatTopic/description|string|| x |
-|chatTopic/badgeHeader|string|| x |
-|completed|bool|| x |
-|recordType|string|| x |
+|formSubmissionId|int|| x |
+|formSubmissionFormId|int|| x |
+|formSubmissionName|string|| x |
+|formSubmissionStatus|listAny|| x |
+|formSubmissionEmail|string|| x |
+|time| *None* ||  |
+|updatedBy|associate|| x |
+|registeredBy|associate|| x |
+|associate/associateDbId|associate|| x |
+|mailingId|int|| x |
+|mailingFolderId|int|| x |
+|mailingSelectionId|int|| x |
+|mailingDescription|string|| x |
+|mailingSent|listAny|| x |
+|mailingSimpleStatus|listAny|| x |
+|mailingEndDate|date|| x |
+|scheduledAt|date|| x |
+|mailingType|listAny|| x |
+|mailingTypeId| *None* ||  |
+|mailingStatusId|int||  |
+|mailingConfiguration|int||  |
+|mailingSubscriptionType|listAny|| x |
+|mailingSentTo|int|| x |
+|mailingOwner|associate|| x |
+|mailingFrom|string|| x |
+|mailingReplyTo|string|| x |
+|mailingSentCount|int|| x |
+|mailingOpenRate|decimal|| x |
+|mailingClickRate|decimal|| x |
+|mailingBounceRate|decimal|| x |
+|mailingDeleted|bool||  |
+|recipientStatus|listAny||  |
+|thumbnail| *None* ||  |
 |projectId|listAny|| x |
-|saleId|int|| x |
-|userGroup|userGroup|| x |
-|who| *None* ||  |
-|updatedByFullName|associate|| x |
-|registeredByFullName|associate|| x |
-|documentId|int|| x |
-|keywords|string|| x |
-|ourref|string|| x |
-|yourref|string|| x |
-|attention|string|| x |
-|subject|string|| x |
-|name|string|| x |
-|mailMergeDraft|bool|| x |
-|snum|int|| x |
-|isReport|bool||  |
-|suggestedDocumentId|int|| x |
-|isMail|bool||  |
-|visibleFor|listAny||  |
-|documentPublish/isPublished|bool|| x |
-|documentPublish/publishedFrom|date|| x |
-|documentPublish/publishedTo|date|| x |
-|documentPublish/publishedBy| *None* ||  |
-|project/completed|bool|| x |
-|project/projectId|int|| x |
-|project/name|stringorPK|| x |
-|project/number|string|| x |
+|sortName| *None* || x |
+|sortDefault| *None* || x |
+|mailingAddr/mailingAddrId|int|| x |
+|emailFlow/emailFlowId|int|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|emailFlow/emailFlowHierarchyId|int|| x |
+|emailFlow/shipmentType|listAny|| x |
+|emailFlow/overrideConsentSubscription|bool|| x |
+|emailFlow/thumbnail| *None* ||  |
+|emailFlow/mediumThumbnail| *None* ||  |
+|emailFlow/workflowId|int|| x |
+|emailFlow/workflowName|string|| x |
+|emailFlow/workflowDescription|string|| x |
+|emailFlow/workflowDefinitionStatus|listAny|| x |
+|emailFlow/workflowDefinitionStatusId|listAny|| x |
+|emailFlow/jumpToFinish|bool|| x |
+|emailFlow/startOnlyOnce|bool|| x |
+|emailFlow/workflowEnrolledCount|int|| x |
+|emailFlow/workflowInProgressCount|int|| x |
+|emailFlow/workflowCompletedCount|int|| x |
+|emailFlow/workflowSucceededCount|int|| x |
+|emailFlow/workflowSuccessRate|decimal|| x |
+|emailFlow/workflowLastTriggeredDate| *None* ||  |
+|emailFlow/updatedBy|associate|| x |
+|emailFlow/updatedDate|date|| x |
+|emailFlow/registeredBy|associate|| x |
+|emailFlow/registeredDate|date|| x |
+|emailFlow/workflowAssociate/firstName|string|| x |
+|emailFlow/workflowAssociate/lastName|string|| x |
+|emailFlow/workflowAssociate/middleName|string|| x |
+|emailFlow/workflowAssociate/fullName|string|| x |
+|emailFlow/workflowAssociate/contactId|int||  |
+|emailFlow/workflowAssociate/personId|int||  |
+|emailFlow/workflowAssociate/mrMrs|string|| x |
+|emailFlow/workflowAssociate/title|string|| x |
+|emailFlow/workflowAssociate/associateDbId|associate|| x |
+|emailFlow/workflowAssociate/contactName|string|| x |
+|emailFlow/workflowAssociate/contactDepartment|string|| x |
+|emailFlow/workflowAssociate/usergroup|userGroup|| x |
+|emailFlow/workflowAssociate/usergroupId|int|| x |
+|emailFlow/workflowAssociate/contactFullName|string|| x |
+|emailFlow/workflowAssociate/contactCategory|listAny|| x |
+|emailFlow/workflowAssociate/role|listAny|| x |
+|emailFlow/workflowAssociate/assocName|associate|| x |
+|emailFlow/workflowAssociate/assocTooltip|string||  |
+|emailFlow/workflowAssociate/assocType|listAny|| x |
+|emailFlow/workflowAssociate/ejUserId|int||  |
+|emailFlow/workflowAssociate/simultaneousEjUser|bool||  |
+|emailFlow/workflowAssociate/ejDisplayName|string|| x |
+|emailFlow/workflowAssociate/ejStatus|int||  |
+|emailFlow/workflowAssociate/credentialType| *None* || x |
+|emailFlow/workflowAssociate/credentialDisplayValue| *None* || x |
+|emailFlow/workflowAssociate/isActive|bool|| x |
+|emailFlow/workflowAssociate/isActiveText|bool|| x |
+|emailFlow/workflowAssociate/portraitThumbnail| *None* ||  |
+|emailFlow/workflowAssociate/otherGroups|userGroup||  |
+|emailFlow/workflowAssociate/userName|string|| x |
+|emailFlow/workflowAssociate/personEmail|string|| x |
+|emailFlow/workflowAssociate/locationAddress|string|| x |
+|emailFlow/workflowAssociate/isLocation|bool|| x |
+|emailFlow/hierarchyId|int|| x |
+|emailFlow/hierarchyFullname|string|| x |
+|emailFlow/hierarchyName|string|| x |
+|emailFlow/hierarchyParentId|int|| x |
+|emailFlow/hierarchyFullpathIds| *None* ||  |
+|project/completed|bool|| x |
+|project/projectId|int|| x |
+|project/name|stringorPK|| x |
+|project/number|string|| x |
 |project/type|listAny|| x |
 |project/status|listAny|| x |
 |project/statusRank| *None* || x |
@@ -587,6 +651,11 @@ Activity archive provider for the Person card
 |project/projectAssociate/middleName|string|| x |
 |project/projectAssociate/fullName|string|| x |
 |project/projectAssociate/contactId|int||  |
+
+## Supported Columns (cont.)
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
 |project/projectAssociate/personId|int||  |
 |project/projectAssociate/mrMrs|string|| x |
 |project/projectAssociate/title|string|| x |
@@ -649,13 +718,33 @@ Activity archive provider for the Person card
 |project/saintTicketCategory|listAny||  |
 |project/project/textId|int|| x |
 |project/project/infoText|positiveString|| x |
+|historyRank|int|| x |
+|completed|bool|| x |
+|recordType|string|| x |
+|saleId|int|| x |
+|userGroup|userGroup|| x |
+|who| *None* ||  |
+|updatedByFullName|associate|| x |
+|registeredByFullName|associate|| x |
+|documentId|int|| x |
+|keywords|string|| x |
+|ourref|string|| x |
+|yourref|string|| x |
+|attention|string|| x |
+|subject|string|| x |
+|name|string|| x |
+|mailMergeDraft|bool|| x |
+|snum|int|| x |
+|isReport|bool||  |
+|suggestedDocumentId|int|| x |
+|isMail|bool||  |
+|visibleFor|listAny||  |
+|documentPublish/isPublished|bool|| x |
+|documentPublish/publishedFrom|date|| x |
+|documentPublish/publishedTo|date|| x |
+|documentPublish/publishedBy| *None* ||  |
 |documentUdef/SuperOffice:1|string|| x |
 |documentUdef/SuperOffice:2|string|| x |
-
-## Supported Columns (cont.)
-
-| Name | Restriction | Description | OrderBy |
-| ---- | ----- | ------- | ------ |
 |documentUdef/SuperOffice:3|int|| x |
 |documentUdef/SuperOffice:4|date|| x |
 |documentUdef/SuperOffice:5|unlimitedDate|| x |
@@ -667,6 +756,11 @@ Activity archive provider for the Person card
 |sale/date|date|| x |
 |sale/time| *None* ||  |
 |sale/type|listAny|| x |
+
+## Supported Columns (cont.)
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
 |sale/recordType|string|| x |
 |sale/text|positiveString|| x |
 |sale/associateId|associate|| x |
@@ -756,11 +850,6 @@ Activity archive provider for the Person card
 |sale/associate/portraitThumbnail| *None* ||  |
 |sale/associate/otherGroups|userGroup||  |
 |sale/associate/userName|string|| x |
-
-## Supported Columns (cont.)
-
-| Name | Restriction | Description | OrderBy |
-| ---- | ----- | ------- | ------ |
 |sale/associate/personEmail|string|| x |
 |sale/associate/locationAddress|string|| x |
 |sale/associate/isLocation|bool|| x |
@@ -772,102 +861,13 @@ Activity archive provider for the Person card
 |sale/saleUdef/SuperOffice:6|bool|| x |
 |sale/saleUdef/SuperOffice:7|listAny|| x |
 |sale/saleUdef/SuperOffice:8|decimal|| x |
-|document/textId|int|| x |
-|document/description|positiveString|| x |
-|mailingId|int|| x |
-|mailingFolderId|int|| x |
-|mailingSelectionId|int|| x |
-|mailingDescription|string|| x |
-|mailingSent|listAny|| x |
-|mailingSimpleStatus|listAny|| x |
-|mailingEndDate|date|| x |
-|scheduledAt|date|| x |
-|mailingType|listAny|| x |
-|mailingTypeId| *None* ||  |
-|mailingStatusId|int||  |
-|mailingConfiguration|int||  |
-|mailingSubscriptionType|listAny|| x |
-|mailingSentTo|int|| x |
-|mailingOwner|associate|| x |
-|mailingFrom|string|| x |
-|mailingReplyTo|string|| x |
-|mailingSentCount|int|| x |
-|mailingOpenRate|decimal|| x |
-|mailingClickRate|decimal|| x |
-|mailingBounceRate|decimal|| x |
-|mailingDeleted|bool||  |
-|recipientStatus|listAny||  |
-|thumbnail| *None* ||  |
-|sortName| *None* || x |
-|sortDefault| *None* || x |
-|mailingAddr/mailingAddrId|int|| x |
-|emailFlow/emailFlowId|int|| x |
-|emailFlow/emailFlowHierarchyId|int|| x |
-|emailFlow/shipmentType|listAny|| x |
-|emailFlow/overrideConsentSubscription|bool|| x |
-|emailFlow/thumbnail| *None* ||  |
-|emailFlow/mediumThumbnail| *None* ||  |
-|emailFlow/workflowId|int|| x |
-|emailFlow/workflowName|string|| x |
-|emailFlow/workflowDescription|string|| x |
-|emailFlow/workflowDefinitionStatus|listAny|| x |
-|emailFlow/workflowDefinitionStatusId|listAny|| x |
-|emailFlow/jumpToFinish|bool|| x |
-|emailFlow/startOnlyOnce|bool|| x |
-|emailFlow/workflowEnrolledCount|int|| x |
-|emailFlow/workflowInProgressCount|int|| x |
-|emailFlow/workflowCompletedCount|int|| x |
-|emailFlow/workflowSucceededCount|int|| x |
-|emailFlow/workflowSuccessRate|decimal|| x |
-|emailFlow/workflowLastTriggeredDate| *None* ||  |
-|emailFlow/updatedBy|associate|| x |
-|emailFlow/updatedDate|date|| x |
-|emailFlow/registeredBy|associate|| x |
-|emailFlow/registeredDate|date|| x |
-|emailFlow/workflowAssociate/firstName|string|| x |
-|emailFlow/workflowAssociate/lastName|string|| x |
-|emailFlow/workflowAssociate/middleName|string|| x |
-|emailFlow/workflowAssociate/fullName|string|| x |
-|emailFlow/workflowAssociate/contactId|int||  |
-|emailFlow/workflowAssociate/personId|int||  |
-|emailFlow/workflowAssociate/mrMrs|string|| x |
-|emailFlow/workflowAssociate/title|string|| x |
-|emailFlow/workflowAssociate/associateDbId|associate|| x |
-|emailFlow/workflowAssociate/contactName|string|| x |
-|emailFlow/workflowAssociate/contactDepartment|string|| x |
-|emailFlow/workflowAssociate/usergroup|userGroup|| x |
-|emailFlow/workflowAssociate/usergroupId|int|| x |
-|emailFlow/workflowAssociate/contactFullName|string|| x |
-|emailFlow/workflowAssociate/contactCategory|listAny|| x |
-|emailFlow/workflowAssociate/role|listAny|| x |
-|emailFlow/workflowAssociate/assocName|associate|| x |
-|emailFlow/workflowAssociate/assocTooltip|string||  |
-|emailFlow/workflowAssociate/assocType|listAny|| x |
-|emailFlow/workflowAssociate/ejUserId|int||  |
-|emailFlow/workflowAssociate/simultaneousEjUser|bool||  |
-|emailFlow/workflowAssociate/ejDisplayName|string|| x |
-|emailFlow/workflowAssociate/ejStatus|int||  |
-|emailFlow/workflowAssociate/credentialType| *None* || x |
-|emailFlow/workflowAssociate/credentialDisplayValue| *None* || x |
-|emailFlow/workflowAssociate/isActive|bool|| x |
-|emailFlow/workflowAssociate/isActiveText|bool|| x |
-|emailFlow/workflowAssociate/portraitThumbnail| *None* ||  |
-|emailFlow/workflowAssociate/otherGroups|userGroup||  |
-|emailFlow/workflowAssociate/userName|string|| x |
-|emailFlow/workflowAssociate/personEmail|string|| x |
-|emailFlow/workflowAssociate/locationAddress|string|| x |
-|emailFlow/workflowAssociate/isLocation|bool|| x |
-|emailFlow/hierarchyId|int|| x |
-|emailFlow/hierarchyFullname|string|| x |
-|emailFlow/hierarchyName|string|| x |
-|emailFlow/hierarchyParentId|int|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
-|emailFlow/hierarchyFullpathIds| *None* ||  |
-|historyRank|int|| x |
+|document/textId|int|| x |
+|document/description|positiveString|| x |
 |participating|bool||  |
 |appointmentId|int|| x |
 |endDate|date|| x |
@@ -919,7 +919,7 @@ Activity archive provider for the Person card
 ## Sample
 
 ```http!
-GET /api/v1/archive/PersonActivity?$select=associate/fullName,person/personAssociate/role,contact/countryId,contact/contactAssociate/usergroupId,contact/contactAssociate/personEmail
+GET /api/v1/archive/PersonActivity?$select=person/correspondingAssociate/mrMrs,contact/postAddress/line1,mailingConfiguration,sortName,emailFlow/workflowAssociate/locationAddress
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

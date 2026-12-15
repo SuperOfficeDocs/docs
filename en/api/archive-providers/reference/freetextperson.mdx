@@ -769,6 +769,7 @@ as well as before any ORDER BY, are applied.
 | ---- | ----- | ------- | ------ |
 |request/firstReadByOwner|datetime|| x |
 |request/firstReadByUser|datetime|| x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer|datetime|| x |
 |request/status|listAny|| x |
 |request/origin|listAny|| x |
@@ -866,12 +867,12 @@ as well as before any ORDER BY, are applied.
 |request/ownedBy/userName|string|| x |
 |request/ownedBy/personEmail|string|| x |
 |request/ownedBy/locationAddress|string|| x |
-|request/ownedBy/isLocation|bool|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/ownedBy/isLocation|bool|| x |
 |request/ticketStatus/ticketStatusId|int|| x |
 |request/ticketStatus/name|string|| x |
 |request/ticketStatus/rank|int|| x |
@@ -971,12 +972,12 @@ as well as before any ORDER BY, are applied.
 |projectMembers/projectUdef/SuperOffice:5|unlimitedDate|| x |
 |projectMembers/projectUdef/SuperOffice:6|bool|| x |
 |projectMembers/projectUdef/SuperOffice:7|listAny|| x |
-|projectMembers/projectUdef/SuperOffice:8|decimal|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/projectUdef/SuperOffice:8|decimal|| x |
 |projectMembers/projectUdef/SuperOffice:9|int|| x |
 |projectMembers/projectUdef/SuperOffice:10|int|| x |
 |projectMembers/NumberOfActivities|int||  |
@@ -1076,12 +1077,12 @@ as well as before any ORDER BY, are applied.
 |personAppointment/associate/usergroup|userGroup|| x |
 |personAppointment/associate/usergroupId|int|| x |
 |personAppointment/associate/contactFullName|string|| x |
-|personAppointment/associate/contactCategory|listAny|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/associate/contactCategory|listAny|| x |
 |personAppointment/associate/role|listAny|| x |
 |personAppointment/associate/assocName|associate|| x |
 |personAppointment/associate/assocTooltip|string||  |
@@ -1114,7 +1115,7 @@ as well as before any ORDER BY, are applied.
 ## Sample
 
 ```http!
-GET /api/v1/archive/FreetextPerson?$select=personAssociate/credentialType,personContact/restrictionPostalAddress/formattedAddress,personContact/contactSupportPerson/personUdef/SuperOffice:9,personContact/contactSupportPerson/personExtra/x_person_date,personContact/contactSupportPerson/personExtra/x_person_priority_relation
+GET /api/v1/archive/FreetextPerson?$select=personExtra/x_person_appointment_relation,personSourceRelation/personCountryId,personTargetRelation/personCategoryGroup,personContact/contactId,personContact/registeredByFullName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

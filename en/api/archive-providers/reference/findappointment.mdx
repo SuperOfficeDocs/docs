@@ -775,7 +775,7 @@ Find appointment provider
 ## Sample
 
 ```http!
-GET /api/v1/archive/FindAppointment?$select=contact/searchPhone/description,contact/contactAssociate/portraitThumbnail,contact/contactAssociate/userName,contact/LastDoByActivity,person/personPager/description
+GET /api/v1/archive/FindAppointment?$select=isMilestone,contact/restrictionAddress/wgs84latitude,contact/contactAssociate/middleName,contact/NumberOfNotCompletedActivities,person/restrictionAddress/wgs84latitude
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

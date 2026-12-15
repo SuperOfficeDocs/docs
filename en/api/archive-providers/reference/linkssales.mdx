@@ -1201,7 +1201,7 @@ Link data provider for sales, handles both addressing by source or by destinatio
 ## Sample
 
 ```http!
-GET /api/v1/archive/LinksSales?$select=sourceProjectRestrictionId,time,person/personAssociate/locationAddress,person/correspondingAssociate/ejUserId,project/registeredDate
+GET /api/v1/archive/LinksSales?$select=personId,person/personUpdatedByFullName,person/searchPhone/description,contact/registeredByFullName,saleStakeholder/person/personAddress/state
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -697,7 +697,7 @@ Mailings selection archive using the selectionId as criterionmapping.
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailingsDynamicSelectionSingleCriteriaGroup?$select=mailingAddr/contact/mainContact,project/projectAssociate/assocName,project/LastCompletedActivity,project/LastSale
+GET /api/v1/archive/MailingsDynamicSelectionSingleCriteriaGroup?$select=getNoRows,mailingAddr/contact/restrictionAddress/line3,mailingAddr/person/personBusiness,associate/contactDepartment,emailFlow/workflowAssociate/contactId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

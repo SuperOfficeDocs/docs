@@ -217,7 +217,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Recy
 ## Sample
 
 ```http!
-GET /api/v1/archive/RecycleContact?$select=postAddress/wgs84latitude,contactAssociate/lastName
+GET /api/v1/archive/RecycleContact?$select=orgnr,contactNoMail,email/emailId,postAddress/addressId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

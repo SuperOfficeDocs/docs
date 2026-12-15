@@ -1381,7 +1381,7 @@ Sale selection archive using the selectionId as criterionmapping.
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleDynamicSelection?$select=type,person/personNoMail,person/legalBaseStore,document/subject,project/projectAssociate/ejDisplayName
+GET /api/v1/archive/SaleDynamicSelection?$select=contact/contactSource,contact/contactAssociate/credentialType,appointment/visibleFor,appointment/associate/contactCategory,document/documentPublish/publishedTo
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

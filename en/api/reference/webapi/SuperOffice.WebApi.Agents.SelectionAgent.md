@@ -864,6 +864,38 @@ Override language/culture codes on this request.
 
 The settings, of appropriate sub type
 
+### GetBoardViewSettingsForSelectionAndGuiNameAsync\(int, int, string, RequestOptions\) {#SuperOffice_WebApi_Agents_SelectionAgent_GetBoardViewSettingsForSelectionAndGuiNameAsync_System_Int32_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_}
+
+Get BoardViewSettings by associate id, selection id and GUI name. Settings for all users win over the associate's own, within the given GUI name only; returns a blank carrier if nothing is stored under that name.
+
+```csharp
+public Task<BoardViewSettingsBase> GetBoardViewSettingsForSelectionAndGuiNameAsync(int associateId, int selectionId, string guiName, RequestOptions requestOptions = null)
+```
+
+#### Parameters
+
+`associateId` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+Id of associate
+
+`selectionId` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+Id of selection
+
+`guiName` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+String that identifies where the board is shown in the GUI, must be the same when fetching and storing settings, but does not otherwise have to match anything. Empty for the default (the selection panel).
+
+`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+
+Override language/culture codes on this request.
+
+#### Returns
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[BoardViewSettingsBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.BoardViewSettingsBase)\&gt;
+
+The settings, of appropriate sub type
+
 ### GetBoardViewSettingsForSelectionAsync\(int, int, RequestOptions\) {#SuperOffice_WebApi_Agents_SelectionAgent_GetBoardViewSettingsForSelectionAsync_System_Int32_System_Int32_SuperOffice_WebApi_RequestOptions_}
 
 Get BoardViewSettings by associate id and selection id
@@ -1129,6 +1161,30 @@ Override language/culture codes on this request.
 #### Returns
 
  [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[SelectionForFind](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionForFind)\&gt;
+
+Target selection id and provider name
+
+### GetSelectionForPreviewAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_SelectionAgent_GetSelectionForPreviewAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+
+Obtain a selection for the given entity, for the current user, of type PersonalForSelectionPreview. It shows the result of unsaved criteria while a selection is edited, and keeps the criteria last written to it
+
+```csharp
+public Task<SelectionForPreview> GetSelectionForPreviewAsync(string entityName, RequestOptions requestOptions = null)
+```
+
+#### Parameters
+
+`entityName` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+The name of the entity to make a selection for; examples 'sale', 'project', 'y_equipment'
+
+`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+
+Override language/culture codes on this request.
+
+#### Returns
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[SelectionForPreview](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionForPreview)\&gt;
 
 Target selection id and provider name
 

@@ -157,6 +157,8 @@ Override language/culture codes on this request.
 
 ### ChangeProductImageAsync\(int, int, RequestOptions\) {#SuperOffice_WebApi_Agents_BLOBAgent_ChangeProductImageAsync_System_Int32_System_Int32_SuperOffice_WebApi_RequestOptions_}
 
+Changes the product image link and rebuilds the product thumbnail from the new image. If the Binary object id is 0, the image and thumbnail links are removed from the product, and the thumbnail is deleted if nothing else links to it. The image itself is kept in the product image library.
+
 ```csharp
 public Task ChangeProductImageAsync(int productId, int blobId, RequestOptions requestOptions = null)
 ```
@@ -169,7 +171,7 @@ The product the image is linked to
 
 `blobId` [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
-The Binary object id. If the Binary object id is 0, any image link is removed from the product.
+The Binary object id. If the Binary object id is 0, the product image and thumbnail links are removed from the product.
 
 `requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
 

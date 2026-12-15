@@ -779,7 +779,7 @@ Shadow contact provider for the static appointment provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/AppointmentShadowStaticSelectionV2?$select=person/personAssociate/contactId,project/projectAssociate/personEmail,project/projectUdef/SuperOffice:4,project/saintSaleStatus,project/saintTicketCategory
+GET /api/v1/archive/AppointmentShadowStaticSelectionV2?$select=associateId,person/hasInfoText,person/correspondingAssociate/role
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

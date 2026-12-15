@@ -847,7 +847,7 @@ Shadow contact provider for the dynamic Project provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/ProjectShadowDynamicSelection?$select=rowKind,sale/associate/isActive,appointment/who,document/snum,document/associate/contactId
+GET /api/v1/archive/ProjectShadowDynamicSelection?$select=projectUdef/SuperOffice:2,sale/updatedBy,appointment/associate/contactId,appointment/associate/ejDisplayName,appointment/associate/locationAddress
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

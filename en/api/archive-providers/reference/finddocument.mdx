@@ -748,7 +748,7 @@ Archive provider for finding documents
 ## Sample
 
 ```http!
-GET /api/v1/archive/FindDocument?$select=person/personActiveErpLinks,person/correspondingAssociate/firstName,contact/country,contact/restrictionAddress/state,contact/contactUdef/SuperOffice:6
+GET /api/v1/archive/FindDocument?$select=person/correspondingAssociate/locationAddress,person/hasStoreConsent,contact/contactAssociate/lastName,contact/contactAssociate/portraitThumbnail,project/projectAssociate/portraitThumbnail
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

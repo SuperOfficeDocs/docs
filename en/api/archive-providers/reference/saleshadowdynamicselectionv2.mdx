@@ -1381,7 +1381,7 @@ Sale shadow selection archive with OR-able selection groups. Each group is repre
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleShadowDynamicSelectionV2?$select=updatedDate,contact/streetAddress/state,contact/restrictionAddress/addressId,appointment/completed,project/LastDoByActivity
+GET /api/v1/archive/SaleShadowDynamicSelectionV2?$select=who,person/personNumber,person/phone/formattedNumber,person/restrictionAddress/line3,person/correspondingAssociate/usergroupId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

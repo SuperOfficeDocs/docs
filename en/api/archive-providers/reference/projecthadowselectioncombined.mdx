@@ -844,7 +844,7 @@ Implementation of the provider for the combined selection
 ## Sample
 
 ```http!
-GET /api/v1/archive/ProjecthadowSelectionCombined?$select=projectAssociate/contactCategory,saintTicketStatus,document/updatedByFullName,projectMember/isProjectMember,projectMember/personDirectFax/formattedNumber
+GET /api/v1/archive/ProjecthadowSelectionCombined?$select=projectAssociate/isActiveText,projectMember/fullName,projectMember/restrictionAddress/line1,projectMember/personUdef/SuperOffice:10,projectMember/legalBaseEmarketing
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

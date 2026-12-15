@@ -527,6 +527,7 @@ table data; this will also pull in contact udef and related fields.
 |request/readByOwner|datetime|| x |
 |request/firstReadByOwner|datetime|| x |
 |request/firstReadByUser|datetime|| x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer|datetime|| x |
 |request/status|listAny|| x |
 |request/origin|listAny|| x |
@@ -544,12 +545,12 @@ table data; this will also pull in contact udef and related fields.
 |request/timeSpent|timeSpan|| x |
 |request/timeToReply|timeSpan|| x |
 |request/timeToClose|timeSpan|| x |
-|request/realTimeToReply|timeSpan|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/realTimeToReply|timeSpan|| x |
 |request/realTimeToClose|timeSpan|| x |
 |request/repliedAt|datetime|| x |
 |request/closedAt|datetime|| x |
@@ -649,12 +650,12 @@ table data; this will also pull in contact udef and related fields.
 |request/extra/x\_ticket\_timestamp|datetime|| x |
 |request/extra/x\_ticket\_project\_relation|stringorPK|| x |
 |request/extra/x\_ticket\_faq|stringorPK|| x |
-|request/extra/x\_ticket\_category\_relation|listAny|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/extra/x\_ticket\_category\_relation|listAny|| x |
 |request/extra/y\_equipment/x\_name|string|| x |
 |request/extra/y\_car/id|int|| x |
 |projectMembers/completed|bool|| x |
@@ -754,12 +755,12 @@ table data; this will also pull in contact udef and related fields.
 |projectMembers/SaintStatus3|saintStatus||  |
 |projectMembers/saintSaleStatus|listAny||  |
 |projectMembers/saintAmountClass|listAny||  |
-|projectMembers/saintActivityType|listAny||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/saintActivityType|listAny||  |
 |projectMembers/saintDirection|listAny||  |
 |projectMembers/saintIntention|listAny||  |
 |projectMembers/saintTicketStatus|listAny||  |
@@ -859,12 +860,12 @@ table data; this will also pull in contact udef and related fields.
 |personAppointment/associate/locationAddress|string|| x |
 |personAppointment/associate/isLocation|bool|| x |
 |personAppointment/appointment/text|positiveString|| x |
-|personAppointment/appointment/description|positiveString|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/appointment/description|positiveString|| x |
 |personAppointment/appointment/title|positiveString|| x |
 |personAppointment/appointment/titleHtml| *None* || x |
 |personAppointment/appointment/agenda|positiveString|| x |
@@ -877,7 +878,7 @@ table data; this will also pull in contact udef and related fields.
 ## Sample
 
 ```http!
-GET /api/v1/archive/Person?$select=birthMonth,leadStatus,personSourceRelation/isProjectMember,personTargetRelation/personActiveErpLinks,personContact/contactAssociate/personId
+GET /api/v1/archive/Person?$select=personAddress/formattedAddress,personUdef/SuperOffice:5,correspondingAssociate/isLocation,personContact/hasInterests,personContact/streetAddress/addressId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

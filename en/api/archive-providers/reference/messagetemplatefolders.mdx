@@ -1,0 +1,49 @@
+---
+title: MessageTemplateFolders
+description: Archive of message template folders - s_picture_folder rows where folder_type = messageFolder. Sub-provider of
+keywords: MessageTemplateFolders archive provider
+generated: true
+content_type: reference
+envir: onsite, online
+---
+
+## "MessageTemplateFolders"
+
+This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.MessageTemplateFoldersProvider inside NetServer's SODatabase assembly.
+
+Archive of message template folders: s_picture_folder rows where folder_type = messageFolder. Sub-provider of
+[MessageTemplatesAndFoldersProvider](./messagetemplatesandfolders).
+
+## Supported Entities
+
+| Name | Description |
+| ---- | ----- |
+|"messagetemplatefolder"||
+
+## Supported Columns
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|getAllRows|bool||  |
+|getNoRows|bool||  |
+|folderId|int|| x |
+|parentFolderId|int|| x |
+|folderName|string|| x |
+|registeredByFullName| *None* || x |
+|updatedDate| *None* || x |
+|messageTemplateThumbnail| *None* ||  |
+|sortGroup| *None* || x |
+|sortName| *None* || x |
+|type| *None* ||  |
+
+## Sample
+
+```http!
+GET /api/v1/archive/MessageTemplateFolders?$select=parentFolderId,registeredByFullName
+Authorization: Basic dGplMDpUamUw
+Accept: application/json; charset=utf-8
+Accept-Language: sv
+
+```
+
+See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).

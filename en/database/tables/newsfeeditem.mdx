@@ -43,6 +43,7 @@ Contains news feed items - published to one or more users, with one or more lang
 |Type|Type identifier for the message type. Optional. To allow clients to filter for specific message types without analyzing the CTAs or message content. e.g. &apos;mergeContact&apos; or &apos;mergeOrphan&apos; |String(40)|No|
 |FromCategoryIdentifier|Language-independent identifier for the agent type. To allow clients to filter for specific agents without worrying about translations. e.g. &apos;lead&apos; or &apos;dataQuality&apos;. Defaults to value based on the FromCategoryName if not set.|String(40)|No|
 |FromIdentifier|Language-independent identifier for the agent. To allow clients to filter for specific agents without worrying about translations. e.g. &apos;xyz123&apos; or &apos;543qew&apos;. Defaults to value based on the FromName if not set.|String(40)|No|
+|AgentOwnerId|Associate id of the user who owns the agent instance that published this item. Optional. 0 if not set, e.g. for items posted before this field existed.|FK [associate](./associate.mdx)|No|
 
 ![NewsFeedItem table relationship diagram](/media/loc/en/database/tables/NewsFeedItem.png)
 
@@ -58,6 +59,7 @@ Contains news feed items - published to one or more users, with one or more lang
 |project\_id |FK |Index |
 |sale\_id |FK |Index |
 |registered |UtcDateTime |Index |
+|AgentOwnerId |FK |Index |
 
 ## Relationships
 

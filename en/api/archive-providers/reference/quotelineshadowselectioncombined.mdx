@@ -799,7 +799,7 @@ Implementation of the provider for the combined selection
 ## Sample
 
 ```http!
-GET /api/v1/archive/QuoteLineShadowSelectionCombined?$select=alternative/status,alternative/erpDiscountAmount,alternative/version/quote/sale/person/personCountryId,alternative/version/quote/sale/person/birthdate,alternative/version/quote/sale/person/ticketPriority
+GET /api/v1/archive/QuoteLineShadowSelectionCombined?$select=alternative/version/quote/sale/text,alternative/version/quote/sale/saleTypeId,alternative/version/quote/sale/contact/contactExtra/x_contact_contact_relation,alternative/version/quote/sale/contact/NumberOfSales
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

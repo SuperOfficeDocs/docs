@@ -383,7 +383,7 @@ Archive provider for the list of own contacts in SoAdmin
 ## Sample
 
 ```http!
-GET /api/v1/archive/OwnerContacts?$select=restrictionAddress/city,contactSupportPerson/birthMonth,contactAssociate/title
+GET /api/v1/archive/OwnerContacts?$select=phone/formattedNumber,postAddress/line3,contactSupportAssociate/contactFullName,contactSupportPerson/personExtra/x_person_datetime
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -506,7 +506,7 @@ Shadow contact provider for the static FormSubmission provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/FormSubmissionShadowStaticSelectionV2?$select=person/personExtra/y_rental/x_amount,person/hasEmarketingConsent,person/restrictionAddress/state
+GET /api/v1/archive/FormSubmissionShadowStaticSelectionV2?$select=registeredBy,person/personExtra/x_person_float,person/personAssociate/ejUserId,contact/restrictionAddress/addressId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

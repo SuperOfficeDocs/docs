@@ -780,7 +780,7 @@ This is an optional entity and is fetched only if the user checks the correspond
 ## Sample
 
 ```http!
-GET /api/v1/archive/CancelledInvitation?$select=colorIndex,contact/hasInfoText,contact/contactAssociate/ejUserId,person/personHasInterests,person/personUpdatedBy
+GET /api/v1/archive/CancelledInvitation?$select=invitationStatus,contact/email/emailHasBounced,contact/contactAssociate/personEmail,person/personAssociate/otherGroups,sale/currency
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

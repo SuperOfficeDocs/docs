@@ -427,7 +427,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Targ
 ## Sample
 
 ```http!
-GET /api/v1/archive/TargetValue?$select=contact/registeredByFullName,contact/contactSupportPerson/rank,contact/contactSupportPerson/personUpdatedDate
+GET /api/v1/archive/TargetValue?$select=contact/searchPhone/formattedNumber,contact/restrictionPostalAddress/line2,contact/streetAddress/line3
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -775,7 +775,7 @@ This is the archive Provider for the Configurable appointment Archive.
 ## Sample
 
 ```http!
-GET /api/v1/archive/ConfigurableArchiveAppointment?$select=contact/associateId,contact/searchPhone/description,person/personId,person/email/emailHasBounced,project/registeredDate
+GET /api/v1/archive/ConfigurableArchiveAppointment?$select=contact/contactExtra/x_contact_boolean,contact/NumberOfNotCompletedSalesInPeriod,person/hasEmarketingConsent,sale/associate/ejUserId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

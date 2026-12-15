@@ -37,6 +37,12 @@ The name of the MDO list is 'emailaddress'.
 |-----|-----|------|
 |excludeEmailDescription| |false|
 |Operator used for search. Available values: 'contains', 'startsWith'. Default value is 'contains'.| operator|contains|
+|Restrict results to persons of the company.| contact_id|0|
+|Restrict results to stakeholders of the sale.| sale_id|0|
+|Restrict results to members of the project.| project_id|0|
+|Restrict results to active associates in the user group (primary or secondary).| group_id|0|
+|Rank users (associates) higher in search results, more so in the current user's company and user group.| boostAssociates|False|
+|Rank persons of this person's company highest in search results.| boostPersonId|0|
 
 ## Sample Request
 

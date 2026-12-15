@@ -262,7 +262,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Docu
 ## Sample
 
 ```http!
-GET /api/v1/archive/DocumentQuoteLineInnerData?$select=getNoRows,totalCost,alternative/version/quote/sale/associate/usergroup,alternative/version/quote/sale/associate/assocType,alternative/version/quote/connection/erpConnection/connector/id
+GET /api/v1/archive/DocumentQuoteLineInnerData?$select=erpProductKey,alternative/version/quote/sale/credited,alternative/version/quote/sale/associate/title,alternative/version/quote/connection/erpConnection/name
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

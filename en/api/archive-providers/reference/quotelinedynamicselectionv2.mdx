@@ -794,7 +794,7 @@ QuoteLine selection archive with OR-able selection groups. Each group is represe
 ## Sample
 
 ```http!
-GET /api/v1/archive/QuoteLineDynamicSelectionV2?$select=rowKind,alternative/version/quote/sale/person/contactId,alternative/version/quote/sale/person/personAssociateFullName,alternative/version/quote/sale/person/personExtra/y_rental/x_start,alternative/version/quote/sale/contact/streetAddress/line3
+GET /api/v1/archive/QuoteLineDynamicSelectionV2?$select=alternative/version/quote/sale/contact/streetAddress/zip,alternative/version/quote/sale/contact/contactAssociate/personEmail,alternative/version/quote/sale/contact/contactExtra/x_contact_float,alternative/version/quote/sale/contact/contactExtra/x_contact_datetime,alternative/version/quote/sale/project/projectAssociate/ejStatus
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

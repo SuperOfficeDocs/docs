@@ -794,7 +794,7 @@ to drive the sentry calculations, as well as the specialization with the correct
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleGuideAppointment?$select=appointmentInstance/updatedDate,appointmentInstance/contact/contactExtra/x_contact_dropdown,appointmentInstance/contact/NumberOfNotCompletedActivities,appointmentInstance/person/personDeletedDate,appointmentInstance/person/personUdef/SuperOffice:9
+GET /api/v1/archive/SaleGuideAppointment?$select=appointmentInstance/contact/streetAddress/line2,appointmentInstance/contact/contactAssociate/middleName,appointmentInstance/person/correspondingAssociate/associateDbId,appointmentInstance/sale/text,appointmentInstance/sale/saleId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

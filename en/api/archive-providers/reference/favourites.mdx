@@ -811,6 +811,7 @@ Archive provider for the list of favourites
 |readByOwner| *None* ||  |
 |firstReadByOwner| *None* ||  |
 |firstReadByUser| *None* ||  |
+|updatedSinceRead| *None* ||  |
 |readByCustomer| *None* ||  |
 |origin| *None* ||  |
 |slevel| *None* ||  |
@@ -864,12 +865,12 @@ Archive provider for the list of favourites
 |createdBy/simultaneousEjUser| *None* ||  |
 |createdBy/ejDisplayName| *None* ||  |
 |createdBy/ejStatus| *None* ||  |
-|createdBy/credentialType| *None* ||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|createdBy/credentialType| *None* ||  |
 |createdBy/credentialDisplayValue| *None* ||  |
 |createdBy/isActive| *None* ||  |
 |createdBy/isActiveText| *None* ||  |
@@ -938,7 +939,7 @@ Archive provider for the list of favourites
 ## Sample
 
 ```http!
-GET /api/v1/archive/Favourites?$select=sourcedFrom,streetAddress/line3,NumberOfActivities,withdrawnEmarketingConsent,selectionAssociate/contactCategory
+GET /api/v1/archive/Favourites?$select=registeredBy,soldReason,associate/isActive,streetAddress/county,restrictionAddress/county
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

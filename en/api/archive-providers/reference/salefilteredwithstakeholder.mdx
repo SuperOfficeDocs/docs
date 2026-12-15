@@ -1192,7 +1192,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Sale
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleFilteredWithStakeholder?$select=registeredByFullName,activeErpLinks,person/email/emailLastBounce,person/personUdef/SuperOffice:7,person/personUdef/SuperOffice:11
+GET /api/v1/archive/SaleFilteredWithStakeholder?$select=person/birthYear,saleStakeholder/person/contactId,saleStakeholder/person/personDirectFax/description,saleStakeholder/person/personAddress/zip,saleStakeholder/person/correspondingAssociate/usergroup
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

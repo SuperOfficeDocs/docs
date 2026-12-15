@@ -1192,7 +1192,7 @@ Archive provider for Sale type activities. This provider can be used on its own,
 ## Sample
 
 ```http!
-GET /api/v1/archive/Sale?$select=person/middleName,person/useAsMailingAddress,person/restrictionAddress/formattedMultiLineAddress,person/personAssociate/assocType,person/personAssociate/userName
+GET /api/v1/archive/Sale?$select=text,person/useAsMailingAddress,person/personDirectFax/formattedNumber,contact/contactUdef/SuperOffice:9,project/hasGuide
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

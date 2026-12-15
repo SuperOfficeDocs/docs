@@ -777,7 +777,7 @@ Shadow contact provider for the dynamic appointmnet provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/AppointmentShadowDynamicSelection?$select=contact/updatedBy,contact/sourcedFrom,person/correspondingAssociate/lastName,project/NumberOfNotCompletedSales,sale/associate/contactFullName
+GET /api/v1/archive/AppointmentShadowDynamicSelection?$select=project/projectEvent/hasSignOff,project/project/textId,contact/saintTicketStatus
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -753,7 +753,7 @@ This is the archive Provider for the Selection document archive.
 ## Sample
 
 ```http!
-GET /api/v1/archive/DocumentSelectionV2?$select=person/personInterestIds,person/personAssociate/assocType,person/correspondingAssociate/portraitThumbnail,contact/email/emailLastSent,contact/contactAssociate/contactId
+GET /api/v1/archive/DocumentSelectionV2?$select=registeredByFullName,person/personUdef/SuperOffice:8,contact/email/emailDescription,contact/contactAssociate/portraitThumbnail,project/projectAssociate/contactId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

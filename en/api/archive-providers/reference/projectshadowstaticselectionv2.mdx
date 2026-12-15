@@ -844,7 +844,7 @@ Shadow contact provider for the static Project provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/ProjectShadowStaticSelectionV2?$select=appointment/appointment/isConverted,projectMember/eventParticipantStatus,projectMember/registeredDate,projectMember/contactPhone/description,projectMember/contactExtra/x_contact_boolean
+GET /api/v1/archive/ProjectShadowStaticSelectionV2?$select=registeredDate,projectMember/contactExtra/x_contact_longtext,appointment/appointmentUdef/SuperOffice:3
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

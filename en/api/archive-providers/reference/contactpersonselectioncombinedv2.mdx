@@ -974,6 +974,7 @@ Implementation of the provider for the combined selection
 |request/readByOwner| *None* || x |
 |request/firstReadByOwner| *None* || x |
 |request/firstReadByUser| *None* || x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer| *None* || x |
 |request/status| *None* || x |
 |request/origin| *None* || x |
@@ -1067,12 +1068,12 @@ Implementation of the provider for the combined selection
 |request/ownedBy/isActive| *None* || x |
 |request/ownedBy/isActiveText| *None* || x |
 |request/ownedBy/portraitThumbnail| *None* ||  |
-|request/ownedBy/otherGroups| *None* ||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/ownedBy/otherGroups| *None* ||  |
 |request/ownedBy/userName| *None* || x |
 |request/ownedBy/personEmail| *None* || x |
 |request/ownedBy/locationAddress| *None* || x |
@@ -1172,12 +1173,12 @@ Implementation of the provider for the combined selection
 |projectMembers/projectUdef/SuperOffice:1| *None* || x |
 |projectMembers/projectUdef/SuperOffice:2| *None* || x |
 |projectMembers/projectUdef/SuperOffice:3| *None* || x |
-|projectMembers/projectUdef/SuperOffice:4| *None* || x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/projectUdef/SuperOffice:4| *None* || x |
 |projectMembers/projectUdef/SuperOffice:5| *None* || x |
 |projectMembers/projectUdef/SuperOffice:6| *None* || x |
 |projectMembers/projectUdef/SuperOffice:7| *None* || x |
@@ -1277,12 +1278,12 @@ Implementation of the provider for the combined selection
 |personAppointment/associate/title| *None* || x |
 |personAppointment/associate/associateDbId| *None* || x |
 |personAppointment/associate/contactName| *None* || x |
-|personAppointment/associate/contactDepartment| *None* || x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/associate/contactDepartment| *None* || x |
 |personAppointment/associate/usergroup| *None* || x |
 |personAppointment/associate/usergroupId| *None* || x |
 |personAppointment/associate/contactFullName| *None* || x |
@@ -1319,7 +1320,7 @@ Implementation of the provider for the combined selection
 ## Sample
 
 ```http!
-GET /api/v1/archive/ContactPersonSelectionCombinedV2?$select=who,contactExtra/x_contact_dropdown,sale/text,appointment/completed,appointment/associate/lastName
+GET /api/v1/archive/ContactPersonSelectionCombinedV2?$select=forceCompany,contactAssociate/ejStatus,contactUdef/SuperOffice:2,LastCompletedTicket,appointment/appointment/isConverted
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -1,5 +1,6 @@
 ---
 title: Enum values for TicketPriorityFlags
+sidebarTitle: "TicketPriorityFlags"
 description: Lists the enum values for TicketPriorityFlags.
 generated: true
 keywords: database enum
@@ -14,9 +15,11 @@ A bitmask of flags.
 | Name | Value | Description |
 |------|-------|-------------|
 |Unknown|0|No flags set|
-|External|1|The ticket priority will be avilable in the Customer Centre|
+|External|1|The ticket priority will be available in the Customer Centre|
 |Default|2|This is the ticket priority that should default be set in the UI when creating a request|
 |AlertSchedule|4|Escalate requests according to time frame|
+|HideDeadlinePassed|8|Hide the deadline-passed indicator on active requests|
+|WarnBeforeDeadline|16|Show active requests as approaching in the last deadline_warning minutes before the deadline|
 
 ## Usage
 

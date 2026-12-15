@@ -1381,7 +1381,7 @@ Shadow contact provider for the dynamic sale provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleShadowDynamicSelection?$select=person/personAssociate/firstName,person/correspondingAssociate/middleName,contact/hasInfoText,contact/activeErpLinks,contact/restrictionAddress/line1
+GET /api/v1/archive/SaleShadowDynamicSelection?$select=person/personPrivate/description,contact/searchPhone/formattedNumber,associate/simultaneousEjUser,appointment/completed,appointment/associate/simultaneousEjUser
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

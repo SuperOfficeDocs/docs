@@ -506,7 +506,7 @@ Implementation of the provider for the combined selection
 ## Sample
 
 ```http!
-GET /api/v1/archive/FormSubmissionShadowSelectionCombinedV2?$select=getNoRows,contact/restrictionAddress/formattedAddress,person/restrictionAddress/state
+GET /api/v1/archive/FormSubmissionShadowSelectionCombinedV2?$select=person/lastName,person/personCategoryRank,contact/email/emailProtocol,contact/email/emailLastSent,contact/NumberOfNotCompletedSalesInPeriod
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

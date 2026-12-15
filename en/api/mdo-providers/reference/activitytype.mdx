@@ -1,0 +1,76 @@
+---
+title: activitytype
+keywords: mdoprovider mdo provider activitytype
+description: Activity types for a list that mixes appointments and documents - the follow-up types (task list) followed by the document templates (doctmpl list), both flattened.
+generated: true
+content_type: reference
+envir: online
+---
+
+## "activitytype" MDO List
+
+Activity types for a list that mixes appointments and documents: the follow-up types (task list) followed by the
+document templates (doctmpl list), both flattened.
+
+Both kinds store their type in `appointment.task_idx`, and the two id ranges overlap, so each kind keeps
+its own id space here: follow-up type items have the task id, document template items have the negative doctmpl id.
+The `type` restriction of the DiaryActivity archive provider interprets the ids the same way.
+
+Implemented by the ActivityTypeListProvider class.
+The name of the MDO list is 'activitytype'.
+
+## Sample Request
+
+```http!
+GET /api/v1/MDOList/activitytype
+Authorization: Basic dGplMDpUamUw
+Accept: application/json; charset=utf-8
+Accept-Language: *
+
+```
+
+## Sample Code
+
+```cs
+var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("activitytype", forceFlatList: true);
+foreach (var item in listProvider.RootItems) {
+    Console.WriteLine("{0} {1} {2} {3}", 
+         item.Id, ResourceManager.ParseInlineResources(item.Name), item.StyleHint, item.ExtraInfo);
+}
+```
+
+## Sample Output
+
+|Id   | Name  |StyleHint|ExtraInfo |
+| --- | ----- | ------- | -------- |
+|1|Møte inne|||
+|2|Møte ute|||
+|3|Telefon ut|||
+|4|Telefon inn|||
+|5|Oppfølging|||
+|6|Planlegging|||
+|7|Besøk|||
+|8|Lunsj|||
+|9|Tilbud|||
+|10|Service|||
+|11|Privat|||
+|12|Annet|||
+|13|Messe|||
+|14|Kampanje|||
+|-1|Brev|||
+|-4|Brev - Internasjonal|||
+|-20|Confirmation - Contact added|||
+|-6|E-post|||
+|-7|E-post SV:|||
+|-8|E-post VS:|||
+|-3|Faks|||
+
+## Related MDO Lists
+
+* "activitytypeheadings"
+* "activitytypeheadingswithallitem"
+* "activitytypeheadingswithallitemwithnoselection"
+* "activitytypeheadingswithnoselection"
+* "activitytypewithallitem"
+* "activitytypewithallitemwithnoselection"
+* "activitytypewithnoselection"

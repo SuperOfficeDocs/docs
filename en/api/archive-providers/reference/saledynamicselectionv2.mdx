@@ -1381,7 +1381,7 @@ Sale selection archive with OR-able selection groups. Each group is represented 
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleDynamicSelectionV2?$select=person/email/emailProtocol,person/personUdef/SuperOffice:1,person/personExtra/x_person_datetime,person/personAssociate/isLocation,contact/postAddress/city
+GET /api/v1/archive/SaleDynamicSelectionV2?$select=person/personPager/formattedNumber,person/personAddress/formattedMultiLineAddress,person/personAssociate/middleName,project/projectEvent/hasSignOn,project/LastCompletedSale
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

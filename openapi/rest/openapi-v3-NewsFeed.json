@@ -901,10 +901,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:58622"
+      "url": "http://localhost:57416"
     },
     {
-      "url": "https://localhost:58622"
+      "url": "https://localhost:57416"
     }
   ],
   "components": {
@@ -1062,6 +1062,11 @@
           "FromIdentifier": {
             "description": "Language-independent identifier for the agent. To allow clients to filter for specific agents without worrying about translations. e.g. 'xyz123' or '543qew'. Defaults to value based on the FromName if not set.",
             "type": "string"
+          },
+          "AgentOwnerId": {
+            "format": "int32",
+            "description": "Associate id of the user who owns the agent instance that published this item. Optional. 0 if not set, e.g. for items posted before this field existed.",
+            "type": "integer"
           },
           "_Links": {
             "type": "object",
@@ -2000,6 +2005,11 @@
           "FromIdentifier": {
             "description": "Language-independent identifier for the agent. To allow clients to filter for specific agents without worrying about translations. e.g. 'xyz123' or '543qew'. Defaults to value based on the FromName if not set.",
             "type": "string"
+          },
+          "AgentOwnerId": {
+            "format": "int32",
+            "description": "Associate id of the user who owns the agent instance that published this item. Optional. 0 if not set, e.g. for items posted before this field existed.",
+            "type": "integer"
           }
         }
       }

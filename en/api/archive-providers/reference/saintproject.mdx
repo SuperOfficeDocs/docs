@@ -846,7 +846,7 @@ Archive provider for Project Saint Status - same as Find Project, but adds abili
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaintProject?$select=projectMember/personAddress/wgs84latitude,projectMember/personAssociate/contactDepartment,projectMember/subscription,projectMember/contactAssociate/assocTooltip,projectMember/contactAssociate/personEmail
+GET /api/v1/archive/SaintProject?$select=sale/associate/credentialType,document/subject,projectMember/personAssociate/associateDbId,projectMember/contactAssociate/contactCategory
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -229,7 +229,7 @@ Sale histories. Contains all changes to the sale records over time.
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleHistory?$select=project/updatedDate,associate/ejDisplayName,person/retired
+GET /api/v1/archive/SaleHistory?$select=earning,person/hasCompany,contact/department,contact/countryId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

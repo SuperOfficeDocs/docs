@@ -128,7 +128,7 @@ A comma separated list of events this device should receive push events for
 
 ### GetRegisteredDevicesAsync\(int, RequestOptions\) {#SuperOffice_WebApi_Agents_IPocketAgent_GetRegisteredDevicesAsync_System_Int32_SuperOffice_WebApi_RequestOptions_}
 
-Retrieve all registered devices for an associate
+Deprecated, this call now throws an exception. Retrieve all registered devices for an associate
 
 ```csharp
 Task<PocketDeviceInfo[]> GetRegisteredDevicesAsync(int associateId, RequestOptions requestOptions = null)
@@ -274,7 +274,7 @@ This method has no return value
 
 ### SendPushNotificationAsync\(int\[\], PocketNotificationMessage, RequestOptions\) {#SuperOffice_WebApi_Agents_IPocketAgent_SendPushNotificationAsync_System_Int32___SuperOffice_WebApi_Data_PocketNotificationMessage_SuperOffice_WebApi_RequestOptions_}
 
-Send a push notification to one or more associates
+Deprecated, this call now throws an exception. Send a push notification to one or more associates
 
 ```csharp
 Task SendPushNotificationAsync(int[] associateIds, PocketNotificationMessage message, RequestOptions requestOptions = null)

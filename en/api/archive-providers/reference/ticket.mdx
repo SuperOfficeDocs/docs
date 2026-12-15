@@ -49,6 +49,7 @@ table data; this will also pull in contact udef and related fields.
 |readByOwner|datetime|| x |
 |firstReadByOwner|datetime|| x |
 |firstReadByUser|datetime|| x |
+|updatedSinceRead| *None* ||  |
 |readByCustomer|datetime|| x |
 |status|listAny|| x |
 |origin|listAny|| x |
@@ -124,12 +125,12 @@ table data; this will also pull in contact udef and related fields.
 |ownedBy/title|string|| x |
 |ownedBy/associateDbId|associate|| x |
 |ownedBy/contactName|string|| x |
-|ownedBy/contactDepartment|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|ownedBy/contactDepartment|string|| x |
 |ownedBy/usergroup|userGroup|| x |
 |ownedBy/usergroupId|int|| x |
 |ownedBy/contactFullName|string|| x |
@@ -229,12 +230,12 @@ table data; this will also pull in contact udef and related fields.
 |person/searchPhone/description|string|| x |
 |person/personInfo/textId|int|| x |
 |person/personInfo/infoText|positiveString|| x |
-|person/email/emailProtocol|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/email/emailProtocol|string|| x |
 |person/email/emailAddress|string|| x |
 |person/email/emailDescription|string|| x |
 |person/email/emailId|int|| x |
@@ -334,12 +335,12 @@ table data; this will also pull in contact udef and related fields.
 |person/personAssociate/portraitThumbnail| *None* ||  |
 |person/personAssociate/otherGroups|userGroup||  |
 |person/personAssociate/userName|string|| x |
-|person/personAssociate/personEmail|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|person/personAssociate/personEmail|string|| x |
 |person/personAssociate/locationAddress|string|| x |
 |person/personAssociate/isLocation|bool|| x |
 |person/correspondingAssociate/firstName|string|| x |
@@ -439,12 +440,12 @@ table data; this will also pull in contact udef and related fields.
 |contact/email/emailHasBounced|bool|| x |
 |contact/postAddress/addressId|int|| x |
 |contact/postAddress/line1|string|| x |
-|contact/postAddress/line2|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/postAddress/line2|string|| x |
 |contact/postAddress/line3|string|| x |
 |contact/postAddress/county|string|| x |
 |contact/postAddress/city|string|| x |
@@ -544,12 +545,12 @@ table data; this will also pull in contact udef and related fields.
 |contact/contactExtra/x\_contact\_request\_relation|stringorPK|| x |
 |contact/contactExtra/x\_contact\_contact|stringorPK|| x |
 |contact/contactExtra/y\_organization/x\_name|string|| x |
-|contact/NumberOfActivities|int||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|contact/NumberOfActivities|int||  |
 |contact/NumberOfActivitiesInPeriod|int||  |
 |contact/NumberOfNotCompletedActivities|int||  |
 |contact/NumberOfNotCompletedActivitiesInPeriod|int||  |
@@ -649,12 +650,12 @@ table data; this will also pull in contact udef and related fields.
 |sale/activeErpLinks|bool|| x |
 |sale/createdByWorkflow|listAny|| x |
 |sale/amountInBaseCurrency| *None* || x |
-|sale/amountWeightedInBaseCurrency| *None* || x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|sale/amountWeightedInBaseCurrency| *None* || x |
 |sale/daysInStage|int|| x |
 |sale/saleCycle|int|| x |
 |sale/visibleFor|listAny||  |
@@ -754,12 +755,12 @@ table data; this will also pull in contact udef and related fields.
 |project/projectAssociate/usergroup|userGroup|| x |
 |project/projectAssociate/usergroupId|int|| x |
 |project/projectAssociate/contactFullName|string|| x |
-|project/projectAssociate/contactCategory|listAny|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|project/projectAssociate/contactCategory|listAny|| x |
 |project/projectAssociate/role|listAny|| x |
 |project/projectAssociate/assocName|associate|| x |
 |project/projectAssociate/assocTooltip|string||  |
@@ -816,7 +817,7 @@ table data; this will also pull in contact udef and related fields.
 ## Sample
 
 ```http!
-GET /api/v1/archive/Ticket?$select=createdBy/locationAddress,person/lastName,person/correspondingAssociate/mrMrs,contact/email/emailLastBounce,sale/associate/assocTooltip
+GET /api/v1/archive/Ticket?$select=realTimeToReply,person/retired,person/restrictionAddress/city,person/correspondingAssociate/contactDepartment,contact/contactPhone/formattedNumber
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

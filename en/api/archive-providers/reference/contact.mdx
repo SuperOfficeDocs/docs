@@ -381,7 +381,7 @@ Contact provider for general use
 ## Sample
 
 ```http!
-GET /api/v1/archive/Contact?$select=contactSupportPerson/leadStatus,NumberOfNotCompletedSalesInPeriod,contactAssociate/contactName
+GET /api/v1/archive/Contact?$select=contactAssociate/contactDepartment,LastCompletedTicket,contactAssociate/contactName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

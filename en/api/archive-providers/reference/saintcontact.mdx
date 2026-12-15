@@ -821,7 +821,7 @@ Archive provider for Contact Saint Status - same as Find Contact, but adds abili
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaintContact?$select=contactAssociate/portraitThumbnail,targetRelation/name,targetRelation/nameDepartment,appointment/associate/simultaneousEjUser,appointment/appointment/textId
+GET /api/v1/archive/SaintContact?$select=restrictionAddress/line1,sourceRelation/hasInfoText,targetRelation/sharecapitalBasecurrency,correspondingAssociate/middleName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

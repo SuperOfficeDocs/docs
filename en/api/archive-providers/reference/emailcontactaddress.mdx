@@ -397,7 +397,7 @@ the email_id.
 ## Sample
 
 ```http!
-GET /api/v1/archive/emailcontactaddress?$select=contactAssociate/usergroupId,contactSupportAssociate/credentialType,contactSupportPerson/useAsMailingAddress
+GET /api/v1/archive/emailcontactaddress?$select=orgnr,activeErpLinks,contactSupportPerson/kanaLastName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -780,7 +780,7 @@ This is the archive Provider for the Selection appouintment archive.
 ## Sample
 
 ```http!
-GET /api/v1/archive/AppointmentSelectionV2?$select=contactId,appointmentPublish/isPublished,contact/registeredByFullName,person/personAssociate/credentialType,sale/associate/contactFullName
+GET /api/v1/archive/AppointmentSelectionV2?$select=project/projectAssociate/firstName,sale/icon,person/lastName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

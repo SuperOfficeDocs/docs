@@ -702,7 +702,7 @@ Shadow contact provider for the Mailings provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailingsShadowSelectionV2?$select=mailingAddr/person/personHasInterests,mailingAddr/person/correspondingAssociate/userName,mailingAddr/contact/SaintStatus1
+GET /api/v1/archive/MailingsShadowSelectionV2?$select=mailingSentTo,mailingSentCount,mailingAddr/contact/registeredByFullName,mailingAddr/contact/contactAssociate/usergroup,mailingAddr/person/personAssociate/associateDbId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

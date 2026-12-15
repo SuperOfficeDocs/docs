@@ -402,6 +402,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Exte
 |request/readByOwner|datetime|| x |
 |request/firstReadByOwner|datetime|| x |
 |request/firstReadByUser|datetime|| x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer|datetime|| x |
 |request/status|listAny|| x |
 |request/origin|listAny|| x |
@@ -434,12 +435,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Exte
 |request/sentimentConfidence|int|| x |
 |request/suggestedCategory|listAny||  |
 |request/createdByWorkflow|listAny|| x |
-|request/createdBy/firstName|string|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/createdBy/firstName|string|| x |
 |request/createdBy/lastName|string|| x |
 |request/createdBy/middleName|string|| x |
 |request/createdBy/fullName|string|| x |
@@ -539,12 +540,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Exte
 |projectMembers/icon| *None* || x |
 |projectMembers/text|string|| x |
 |projectMembers/description|string|| x |
-|projectMembers/updatedBy|associate|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/updatedBy|associate|| x |
 |projectMembers/updatedByFullName|associate|| x |
 |projectMembers/updatedDate|date|| x |
 |projectMembers/registeredBy|associate|| x |
@@ -644,12 +645,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Exte
 |personAppointment/recordType|string|| x |
 |personAppointment/text|positiveString|| x |
 |personAppointment/associateId|associate|| x |
-|personAppointment/contactId|listAny|| x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/contactId|listAny|| x |
 |personAppointment/personId|listAny|| x |
 |personAppointment/projectId|listAny|| x |
 |personAppointment/saleId|int|| x |
@@ -747,7 +748,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Exte
 ## Sample
 
 ```http!
-GET /api/v1/archive/ExternalPersons?$select=supportAssociateFullName,personSourceRelation/contactId,personSourceRelation/kanaLastName,personTargetRelation/hasCompany,personTargetRelation/whenUpdatedByWorkflow
+GET /api/v1/archive/ExternalPersons?$select=personCountry,supportLanguage,personSourceRelation/personCountry,personTargetRelation/portraitThumbnail,request/has_attachment
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

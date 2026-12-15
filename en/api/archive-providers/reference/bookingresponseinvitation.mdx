@@ -781,7 +781,7 @@ must be &gt;= start of today. This is an optional entity and is fetched if the u
 ## Sample
 
 ```http!
-GET /api/v1/archive/BookingResponseInvitation?$select=contact/updatedDate,person/personCountryId,person/birthYear,person/birthDay,person/personAssociateFullName
+GET /api/v1/archive/BookingResponseInvitation?$select=updatedDate,contact/contactUdef/SuperOffice:11,appointmentUdef/SuperOffice:8,project/activeErpLinks,project/projectAssociate/contactDepartment
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

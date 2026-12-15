@@ -780,7 +780,7 @@ Shadow contact provider for the appointment provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/AppointmentShadowSelection?$select=excludeParticipants,contact/name,contact/orgnr,contact/contactAssociate/contactFullName,contact/contactInterestIds
+GET /api/v1/archive/AppointmentShadowSelection?$select=contact/searchPhone/description,contact/restrictionAddress/wgs84longitude,contact/contactAssociate/simultaneousEjUser,person/personId,person/personPager/formattedNumber
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

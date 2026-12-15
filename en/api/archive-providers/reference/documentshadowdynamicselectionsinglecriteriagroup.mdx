@@ -748,7 +748,7 @@ Shadow contact provider for the dynamic document provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/DocumentShadowDynamicSelectionSingleCriteriaGroup?$select=person/supportAssociate,contact/contactUdef/SuperOffice:2,contact/saintSaleStatus,project/project/infoText,sale/saleType
+GET /api/v1/archive/DocumentShadowDynamicSelectionSingleCriteriaGroup?$select=contact/restrictionAddress/line3,contact/contactAssociate/firstName,project/NumberOfNotCompletedActivitiesInPeriod,project/LastActivity,associate/personEmail
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

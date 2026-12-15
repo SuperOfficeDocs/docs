@@ -274,7 +274,7 @@ Lists all email flow message content
 ## Sample
 
 ```http!
-GET /api/v1/archive/EmailFlowEmailContent?$select=shipment/updatedBy,shipment/emailFlow/workflowAssociate/usergroup,shipment/project/hasGuide,shipment/project/projectAssociate/contactDepartment,shipment/project/projectAssociate/isActive
+GET /api/v1/archive/EmailFlowEmailContent?$select=shipment/project/eventId,shipment/project/projectUdef/SuperOffice:10,shipment/emailFlow/workflowId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

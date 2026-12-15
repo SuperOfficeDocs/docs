@@ -8,6 +8,83 @@ content_type: release-note
 envir: online
 ---
 
+<Update label="12.8" description="15.12.2026">
+
+### SuperOffice
+
+**Step 169**
+
+Mark associate.name (initials), userName, tooltip and locationAddress as freetext index sources; the associate owns their words in the index (FreetextAssociatePlugin), and a search for associates searches the person and the associate together. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+
+* Modify table associate
+name, userName, tooltip, locationAddress
+
+**Step 170**
+
+Mark s_shipment.description (the mailing name) as a freetext index source for marketing search. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+
+* Modify table s\_shipment
+description
+
+**Step 171**
+
+Create the **temporary_tables** table, the registry of the physical temp tables that mass operations create (rows are only inserted and deleted). It lets a cleanup find the tables a crash left behind, so they are no longer saved in the database model. Drops the temp tables that are still in the saved model, and removes them from it. Also drops the temp tables that exist in the database without a model entry (named T, a number of at least 5 digits, _ and the base table, with the columns FK_ and ST_ of the base table). Deletes the **foreigndevice** row MassOperations of the foreign app SuperOffice and its **foreignkey** rows, the counter that used to number the temp tables
+
+* Add table temporary\_tables
+
+### CS
+
+**Step 79**
+
+Add ticket_priority.deadline_warning, the minutes before the deadline at which requests are shown as approaching (default 15)
+
+* Modify table ticket\_priority
+deadline\_warning
+
+**Step 80**
+
+Create ticket_user_activity, recording when each user last had each kind of activity on a ticket; currently only reading (opening) it
+
+* Add table ticket\_user\_activity
+
+### forms
+
+**Step 12**
+
+Mark form.name and form.description as freetext index sources for marketing search. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+
+* Modify table form
+name, description
+
+### NewSelection
+
+**Step 13**
+
+Add gui_name to board_view_settings (and replace its selection/associate index with one that includes it), so each place a board is shown can keep its own settings for the same selection.
+
+* Modify table board\_view\_settings
+gui\_name
+
+### NewsFeed
+
+**Step 7**
+
+Add AgentOwnerId to `NewsFeedItem` so that clients can group, sort and filter items by the user who owns the agent instance that published them.
+
+* Modify table NewsFeedItem
+AgentOwnerId
+
+### Workflows
+
+**Step 23**
+
+Mark workflow.name and workflow.description as freetext index sources for marketing search of flows. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+
+* Modify table workflow
+name, description
+
+</Update>
+
 <Update label="12.7" description="24.11.2026">
 
 ### SuperOffice

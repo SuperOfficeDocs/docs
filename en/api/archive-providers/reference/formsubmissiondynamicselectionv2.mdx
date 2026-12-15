@@ -503,7 +503,7 @@ FormSubmission selection archive with OR-able selection groups. Each group is re
 ## Sample
 
 ```http!
-GET /api/v1/archive/FormSubmissionDynamicSelectionV2?$select=person/personAddress/zip,person/personExtra/y_rental/x_start,person/personAssociate/credentialType,person/correspondingAssociate/isLocation,contact/registeredByFullName
+GET /api/v1/archive/FormSubmissionDynamicSelectionV2?$select=person/personNoMail,person/personAssociateId,person/personExtra/y_rental/x_end,contact/contactUdef/SuperOffice:10,contact/NumberOfNotCompletedSalesInPeriod
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

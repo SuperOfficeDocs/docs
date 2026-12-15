@@ -501,7 +501,7 @@ FormSubmission selection archive using the selectionId as criterionmapping.
 ## Sample
 
 ```http!
-GET /api/v1/archive/FormSubmissionDynamicSelectionSingleCriteriaGroup?$select=person/personAddress/wgs84latitude,person/personExtra/y_rental/x_amount,person/personAssociate/isActive,person/hasStoreConsent,contact/contactSource
+GET /api/v1/archive/FormSubmissionDynamicSelectionSingleCriteriaGroup?$select=person/birthdate,person/personCategory,person/personExtra/y_rental/x_contact,contact/contactUdef/SuperOffice:12,contact/LastCompletedSale
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

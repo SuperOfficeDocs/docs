@@ -799,7 +799,7 @@ Shadow contact provider for the static quoteline provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/QuoteLineShadowStaticSelection?$select=alternative/extraField5,alternative/version/quote/sale/amountInBaseCurrency,alternative/version/quote/sale/person/hasInterests,alternative/version/quote/sale/person/personAssociate/userName,alternative/version/quote/sale/contact/SaintStatus2
+GET /api/v1/archive/QuoteLineShadowStaticSelection?$select=updatedBy,alternative/version/quote/sale/activeErpLinks,alternative/version/quote/sale/associate/mrMrs,alternative/version/quote/sale/project/number,alternative/version/quote/sale/project/projectPublish/publishedBy
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -837,7 +837,7 @@ This is the archive Provider for the Configurable project Archive.
 ## Sample
 
 ```http!
-GET /api/v1/archive/ConfigurableArchiveProject?$select=document/documentPublish/isPublished,projectMember/lastName,projectMember/email/emailLastBounce,projectMember/categoryGroup,projectMember/contactAssociate/assocName
+GET /api/v1/archive/ConfigurableArchiveProject?$select=projectUdef/SuperOffice:9,sale/associate/personId,sale/associate/ejDisplayName,appointment/contactId,appointment/visibleFor
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

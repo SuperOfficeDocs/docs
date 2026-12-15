@@ -1191,7 +1191,7 @@ Sale archive provider for the Contact/Project card
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleFiltered?$select=hasQuote,person/personDirectFax/description,person/personUdef/SuperOffice:4,project/projectUrl/URLAddress,project/projectAssociate/firstName
+GET /api/v1/archive/SaleFiltered?$select=updatedByFullName,credited,person/kanaFirstName,contact/contactAssociate/usergroupId,contact/contactUdef/SuperOffice:9
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

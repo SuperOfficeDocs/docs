@@ -777,7 +777,7 @@ Appointment shadow selection archive with OR-able selection groups. Each group i
 ## Sample
 
 ```http!
-GET /api/v1/archive/AppointmentShadowDynamicSelectionV2?$select=contact/postAddress/formattedAddress,contact/saintIntention,person/personNoMail,person/correspondingAssociate/title,person/correspondingAssociate/credentialType
+GET /api/v1/archive/AppointmentShadowDynamicSelectionV2?$select=person/personPrivate/formattedNumber,person/personUdef/SuperOffice:1,person/personExtra/x_person_integer,person/personExtra/x_person_contact_relation,sale/saleId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

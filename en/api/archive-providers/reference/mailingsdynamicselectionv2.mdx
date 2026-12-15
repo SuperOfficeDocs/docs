@@ -699,7 +699,7 @@ Mailings selection archive with OR-able selection groups. Each group is represen
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailingsDynamicSelectionV2?$select=registeredDate,mailingAddr/person/restrictionAddress/state,associate/isLocation,emailFlow/workflowAssociate/middleName,project/NumberOfActivitiesInPeriod
+GET /api/v1/archive/MailingsDynamicSelectionV2?$select=mailingSentTo,date,mailingAddr/contact/NumberOfTicketsInPeriod,mailingAddr/person/personUdef/SuperOffice:3,mailingAddr/person/personUdef/SuperOffice:7
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

@@ -304,6 +304,7 @@ public class Carrier
 [SelectionCategory](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionCategory),
 [SelectionEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionEntity),
 [SelectionForFind](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionForFind),
+[SelectionForPreview](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionForPreview),
 [SelectionMemberEditValues](/en/api/reference/webapi/SuperOffice.WebApi.Data.SelectionMemberEditValues),
 [Sentiment](/en/api/reference/webapi/SuperOffice.WebApi.Data.Sentiment),
 [Sentry](/en/api/reference/webapi/SuperOffice.WebApi.Data.Sentry),

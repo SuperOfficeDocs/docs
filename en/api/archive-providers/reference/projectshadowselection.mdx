@@ -852,7 +852,7 @@ Shadow contact provider for the Project provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/ProjectShadowSelection?$select=projectAssociate/ejStatus,saintTicketCategory,sale/completed,sale/associate/isActive,document/registeredBy
+GET /api/v1/archive/ProjectShadowSelection?$select=projectId,LastDoByActivity,appointment/suggestedAppointmentId,appointment/colorIndex,projectMember/title
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

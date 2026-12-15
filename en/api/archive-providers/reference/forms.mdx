@@ -39,6 +39,8 @@ both from this one provider.
 |formThumbnail| *None* ||  |
 |formFolderId|int|| x |
 |formActive|bool|| x |
+|formStatus|int||  |
+|formStatusText| *None* || x |
 |formType|int|| x |
 |formSubmissionCount|int|| x |
 |formTotalSubmissionCount| *None* ||  |
@@ -50,6 +52,7 @@ both from this one provider.
 |registeredByFullName|associate|| x |
 |type| *None* ||  |
 |sortName| *None* || x |
+|nameOrDescription|string||  |
 |emailFlow/emailFlowId|int|| x |
 |emailFlow/emailFlowHierarchyId|int|| x |
 |emailFlow/shipmentType|listAny|| x |
@@ -111,7 +114,7 @@ both from this one provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/Forms?$select=associate/assocType,emailFlow/workflowId,emailFlow/updatedBy
+GET /api/v1/archive/Forms?$select=getNoRows,associate/assocType,emailFlow/thumbnail
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

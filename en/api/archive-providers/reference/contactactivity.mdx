@@ -20,8 +20,8 @@ Activity archive provider for the Company card
 |"chat"||
 |"document"||
 |"formSubmission"||
-|"appointment"||
 |"mailing"||
+|"appointment"||
 
 ## Supported Columns
 
@@ -774,53 +774,6 @@ Activity archive provider for the Company card
 |formSubmissionName|string|| x |
 |formSubmissionStatus|listAny|| x |
 |formSubmissionEmail|string|| x |
-|participating|bool||  |
-|appointmentId|int|| x |
-|endDate|date|| x |
-|priority|listAny|| x |
-|alarm|bool|| x |
-|isFree|bool|| x |
-|recurring|bool|| x |
-|booking|bool|| x |
-|excludeParticipants|bool||  |
-|intention|listAny|| x |
-|location|string|| x |
-|recurrenceRuleId|int|| x |
-|rawType|int|| x |
-|rawStatus|int|| x |
-|cautionWarning|listAny|| x |
-|ownedExternally|listAny|| x |
-|visibleInDiary|bool|| x |
-|endTime| *None* ||  |
-|suggestedAppointmentId|int|| x |
-|completedDate|date|| x |
-|isMilestone|bool|| x |
-|invitedPersonId|int|| x |
-|joinVideomeetUrl| *None* || x |
-|createdByWorkflow|listAny|| x |
-|colorIndex|listAny|| x |
-|appointmentPublish/isPublished|bool|| x |
-|appointmentPublish/publishedFrom|date|| x |
-|appointmentPublish/publishedTo|date|| x |
-|appointmentPublish/publishedBy| *None* ||  |
-|appointmentUdef/SuperOffice:1|string|| x |
-|appointmentUdef/SuperOffice:2|string|| x |
-|appointmentUdef/SuperOffice:3|int|| x |
-|appointmentUdef/SuperOffice:4|date|| x |
-|appointmentUdef/SuperOffice:5|unlimitedDate|| x |
-|appointmentUdef/SuperOffice:6|bool|| x |
-|appointmentUdef/SuperOffice:7|listAny|| x |
-|appointmentUdef/SuperOffice:8|decimal|| x |
-|appointment/text|positiveString|| x |
-|appointment/description|positiveString|| x |
-|appointment/title|positiveString|| x |
-|appointment/titleHtml| *None* || x |
-|appointment/agenda|positiveString|| x |
-|appointment/agendaHtml| *None* || x |
-|appointment/isConverted| *None* ||  |
-|appointment/textId|int|| x |
-|appointment/internalNotes|positiveString|| x |
-|appointment/internalNotesHtml|positiveString|| x |
 |mailingId|int|| x |
 |mailingFolderId|int|| x |
 |mailingSelectionId|int|| x |
@@ -861,11 +814,6 @@ Activity archive provider for the Company card
 |emailFlow/workflowDefinitionStatusId|listAny|| x |
 |emailFlow/jumpToFinish|bool|| x |
 |emailFlow/startOnlyOnce|bool|| x |
-
-## Supported Columns (cont.)
-
-| Name | Restriction | Description | OrderBy |
-| ---- | ----- | ------- | ------ |
 |emailFlow/workflowEnrolledCount|int|| x |
 |emailFlow/workflowInProgressCount|int|| x |
 |emailFlow/workflowCompletedCount|int|| x |
@@ -913,13 +861,65 @@ Activity archive provider for the Company card
 |emailFlow/hierarchyFullname|string|| x |
 |emailFlow/hierarchyName|string|| x |
 |emailFlow/hierarchyParentId|int|| x |
+
+## Supported Columns (cont.)
+
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
 |emailFlow/hierarchyFullpathIds| *None* ||  |
 |historyRank|int|| x |
+|participating|bool||  |
+|appointmentId|int|| x |
+|endDate|date|| x |
+|priority|listAny|| x |
+|alarm|bool|| x |
+|isFree|bool|| x |
+|recurring|bool|| x |
+|booking|bool|| x |
+|excludeParticipants|bool||  |
+|intention|listAny|| x |
+|location|string|| x |
+|recurrenceRuleId|int|| x |
+|rawType|int|| x |
+|rawStatus|int|| x |
+|cautionWarning|listAny|| x |
+|ownedExternally|listAny|| x |
+|visibleInDiary|bool|| x |
+|endTime| *None* ||  |
+|suggestedAppointmentId|int|| x |
+|completedDate|date|| x |
+|isMilestone|bool|| x |
+|invitedPersonId|int|| x |
+|joinVideomeetUrl| *None* || x |
+|createdByWorkflow|listAny|| x |
+|colorIndex|listAny|| x |
+|appointmentPublish/isPublished|bool|| x |
+|appointmentPublish/publishedFrom|date|| x |
+|appointmentPublish/publishedTo|date|| x |
+|appointmentPublish/publishedBy| *None* ||  |
+|appointmentUdef/SuperOffice:1|string|| x |
+|appointmentUdef/SuperOffice:2|string|| x |
+|appointmentUdef/SuperOffice:3|int|| x |
+|appointmentUdef/SuperOffice:4|date|| x |
+|appointmentUdef/SuperOffice:5|unlimitedDate|| x |
+|appointmentUdef/SuperOffice:6|bool|| x |
+|appointmentUdef/SuperOffice:7|listAny|| x |
+|appointmentUdef/SuperOffice:8|decimal|| x |
+|appointment/text|positiveString|| x |
+|appointment/description|positiveString|| x |
+|appointment/title|positiveString|| x |
+|appointment/titleHtml| *None* || x |
+|appointment/agenda|positiveString|| x |
+|appointment/agendaHtml| *None* || x |
+|appointment/isConverted| *None* ||  |
+|appointment/textId|int|| x |
+|appointment/internalNotes|positiveString|| x |
+|appointment/internalNotesHtml|positiveString|| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/ContactActivity?$select=personId,associate/role,contact/sharecapitalBasecurrency,contact/postAddress/state,contact/contactUdef/SuperOffice:12
+GET /api/v1/archive/ContactActivity?$select=icon,text,associate/personId,person/personExtra/x_person_boolean,contact/contactAssociate/middleName
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

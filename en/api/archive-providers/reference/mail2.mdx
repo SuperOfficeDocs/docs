@@ -511,7 +511,7 @@ Provides populated mail envelope rows as an archive
 ## Sample
 
 ```http!
-GET /api/v1/archive/Mail2?$select=folderName,person/personUdef/SuperOffice:6,accountAssociate/title
+GET /api/v1/archive/Mail2?$select=person/personPrivate/description,person/email/emailHasBounced,contact/streetAddress/addressId,contact/contactUdef/SuperOffice:12,contact/saintIntention
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

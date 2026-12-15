@@ -972,6 +972,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Arch
 |request/readByOwner| *None* || x |
 |request/firstReadByOwner| *None* || x |
 |request/firstReadByUser| *None* || x |
+|request/updatedSinceRead| *None* ||  |
 |request/readByCustomer| *None* || x |
 |request/status| *None* || x |
 |request/origin| *None* || x |
@@ -1065,12 +1066,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Arch
 |request/ownedBy/isActive| *None* || x |
 |request/ownedBy/isActiveText| *None* || x |
 |request/ownedBy/portraitThumbnail| *None* ||  |
-|request/ownedBy/otherGroups| *None* ||  |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|request/ownedBy/otherGroups| *None* ||  |
 |request/ownedBy/userName| *None* || x |
 |request/ownedBy/personEmail| *None* || x |
 |request/ownedBy/locationAddress| *None* || x |
@@ -1170,12 +1171,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Arch
 |projectMembers/projectUdef/SuperOffice:1| *None* || x |
 |projectMembers/projectUdef/SuperOffice:2| *None* || x |
 |projectMembers/projectUdef/SuperOffice:3| *None* || x |
-|projectMembers/projectUdef/SuperOffice:4| *None* || x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|projectMembers/projectUdef/SuperOffice:4| *None* || x |
 |projectMembers/projectUdef/SuperOffice:5| *None* || x |
 |projectMembers/projectUdef/SuperOffice:6| *None* || x |
 |projectMembers/projectUdef/SuperOffice:7| *None* || x |
@@ -1275,12 +1276,12 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Arch
 |personAppointment/associate/title| *None* || x |
 |personAppointment/associate/associateDbId| *None* || x |
 |personAppointment/associate/contactName| *None* || x |
-|personAppointment/associate/contactDepartment| *None* || x |
 
 ## Supported Columns (cont.)
 
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
+|personAppointment/associate/contactDepartment| *None* || x |
 |personAppointment/associate/usergroup| *None* || x |
 |personAppointment/associate/usergroupId| *None* || x |
 |personAppointment/associate/contactFullName| *None* || x |
@@ -1317,7 +1318,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Arch
 ## Sample
 
 ```http!
-GET /api/v1/archive/ContactPersonStaticSelectionV2?$select=getAllRows,postAddress/wgs84longitude,streetAddress/formattedMultiLineAddress,contactExtra/x_contact_contact,sale/competitor
+GET /api/v1/archive/ContactPersonStaticSelectionV2?$select=restrictionAddress/line3,sourceRelation/linkedinUrl,sale/source,sale/competitor,sale/saleStatus
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

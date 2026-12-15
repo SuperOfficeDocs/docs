@@ -845,7 +845,7 @@ Provider for searching in projects
 ## Sample
 
 ```http!
-GET /api/v1/archive/FindProject?$select=projectUdef/SuperOffice:1,sale/originalStage,sale/associate/contactCategory,appointment/appointment/internalNotes,document/date
+GET /api/v1/archive/FindProject?$select=endDate,document/associate/contactId,document/associate/isActive,projectMember/withdrawnStoreConsent,projectMember/contactEmail/emailLastSent
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

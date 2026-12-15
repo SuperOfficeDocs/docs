@@ -799,7 +799,7 @@ Shadow contact provider for the quoteline provider.
 ## Sample
 
 ```http!
-GET /api/v1/archive/QuoteLineShadowSelection?$select=alternative/status,alternative/erpDiscountAmount,alternative/version/quote/sale/person/personCountryId,alternative/version/quote/sale/person/birthdate,alternative/version/quote/sale/person/ticketPriority
+GET /api/v1/archive/QuoteLineShadowSelection?$select=quoteLineThumbnail,alternative/version/number,alternative/version/quote/sale/person/personExtra/x_person_hidden_integer,alternative/version/quote/sale/contact/restrictionAddress/wgs84latitude,alternative/version/quote/sale/contact/contactInterestIds
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv

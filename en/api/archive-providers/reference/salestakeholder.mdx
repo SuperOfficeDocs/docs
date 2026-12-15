@@ -455,7 +455,7 @@ This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.Sale
 ## Sample
 
 ```http!
-GET /api/v1/archive/SaleStakeholder?$select=person/personHasInterests,person/personUdef/SuperOffice:3,contact/sourcedFrom
+GET /api/v1/archive/SaleStakeholder?$select=person/personMobilePhone/description,person/personUdef/SuperOffice:3,contact/email/emailDescription,contact/restrictionAddress/wgs84longitude,contact/contactAssociate/usergroupId
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
