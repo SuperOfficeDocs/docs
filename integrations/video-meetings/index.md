@@ -3,8 +3,9 @@ uid: video-meeting-intro
 title: Video Meetings for SuperOffice
 description: Video Meetings for SuperOffice
 keywords: ['video meeting', 'template variable']
-author: SuperOffice Product and Engineering
-date: 12.10.2024
+author: digitaldiina
+date: 12.15.2026
+so_version: 12.8
 content_type: concept
 category: integration
 topic: video meetings
@@ -30,10 +31,10 @@ userflow_index: true
 | Provider | Account user | Account for set-up |
 |---|---|---|
 | Zoom | Zoom Pro | SuperOffice admin |
-| Webex Meetings | Webex account | SuperOffice admin |
+| Webex Meetings ([end of life May 2027][8]) | Webex account | SuperOffice admin |
 | Microsoft Teams | MS365 business account | SuperOffice admin, MS365 admin account |
 | Google Meet | Google account (Gmail or Google Workspace) | SuperOffice admin |
-| Jitsi | | SuperOffice admin |
+| Jitsi ([end of life May 2027][8]) | | SuperOffice admin |
 
 ## Getting started
 
@@ -68,6 +69,7 @@ With SuperOffice Inbox, you need to update the invitation template.
 [5]: /integrations/video-meetings/howto/connect-provider
 [6]: /integrations/video-meetings/howto/disconnect-user
 [7]: /integrations/video-meetings/troubleshooting
+[8]: /release-notes/eol/index#current-end-of-life-notices
 
 [img1]: /media/loc/en/integrations/video-meetings/image99xdi.png
 [img2]: /media/loc/en/integrations/video-meetings/imageloql6.png
