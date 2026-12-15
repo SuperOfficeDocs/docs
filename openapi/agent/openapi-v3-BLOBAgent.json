@@ -2893,7 +2893,7 @@
           "BLOB_Agent"
         ],
         "summary": "Change Product Image",
-        "description": "NsApiSlow threshold: 3000 ms.",
+        "description": "Changes the product image link and rebuilds the product thumbnail from the new image.\n\nIf the Binary object id is 0, the image and thumbnail links are removed from the product, and the thumbnail is deleted if nothing else links to it. The image itself is kept in the product image library.\r\nNsApiSlow threshold: 3000 ms.",
         "operationId": "v1BLOBAgent_ChangeProductImage",
         "parameters": [
           {
@@ -5101,10 +5101,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:58622"
+      "url": "http://localhost:57416"
     },
     {
-      "url": "https://localhost:58622"
+      "url": "https://localhost:57416"
     }
   ],
   "components": {
@@ -5568,7 +5568,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.BLOBCarriers.ChangeProductImageRequest": {
-        "description": "ChangeProductImage:",
+        "description": "ChangeProductImage: Changes the product image link and rebuilds the product thumbnail from the new image. If the Binary object id is 0, the image and thumbnail links are removed from the product, and the thumbnail is deleted if nothing else links to it. The image itself is kept in the product image library.",
         "type": "object",
         "properties": {
           "ProductId": {

@@ -17693,10 +17693,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:58622"
+      "url": "http://localhost:57416"
     },
     {
-      "url": "https://localhost:58622"
+      "url": "https://localhost:57416"
     }
   ],
   "components": {
@@ -19184,6 +19184,10 @@
             "format": "int32",
             "description": "Associate/owner of the mother appointment",
             "type": "integer"
+          },
+          "IsTicketLinked": {
+            "description": "True if the appointment is linked to a request the user may know about: readable or not, but not deleted, merged or spam.",
+            "type": "boolean"
           },
           "TableRight": {
             "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"

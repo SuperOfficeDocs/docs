@@ -84623,10 +84623,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:58622"
+      "url": "http://localhost:57416"
     },
     {
-      "url": "https://localhost:58622"
+      "url": "https://localhost:57416"
     }
   ],
   "components": {
@@ -86941,7 +86941,9 @@
               "Unknown",
               "External",
               "Default",
-              "AlertSchedule"
+              "AlertSchedule",
+              "HideDeadlinePassed",
+              "WarnBeforeDeadline"
             ],
             "type": "string"
           },
@@ -87099,6 +87101,11 @@
             "items": {
               "$ref": "#/components/schemas/SuperOffice.CRM.Services.TicketPriorityEscalationLevelEntity"
             }
+          },
+          "DeadlineWarning": {
+            "format": "int32",
+            "description": "Minutes before the deadline at which requests are shown as approaching, when Flags has WarnBeforeDeadline. On save, 0 keeps the stored value and the stored HideDeadlinePassed/WarnBeforeDeadline flags",
+            "type": "integer"
           },
           "TableRight": {
             "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
