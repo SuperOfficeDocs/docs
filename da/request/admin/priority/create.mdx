@@ -2,10 +2,10 @@
 uid: help-da-request-priority-create
 title: Opret sagsprioritet
 description: Opret prioritet
-keywords: ['sag', 'prioritet', 'opret prioritet', 'tilføj prioritet', 'ny prioritet', 'eskaleringshændelser', 'eskaleringskæde']
+keywords: ['sag', 'prioritet', 'opret prioritet', 'tilføj prioritet', 'ny prioritet', 'eskaleringshændelser', 'eskaleringskæde', 'deadlineindikator', 'orange ur']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -35,6 +35,8 @@ Standardprioriteterne, der følger med systemet, er **Høj**, **Middel** og **La
     * Ekstern
     * Anvend som standard
     * Deadline
+    * Vis overskredet deadline som rød
+    * Vis som orange X min. før deadline overskrides
     * Slettet
 
     Du kan finde flere oplysninger om hvert felt under [Prioritetsindstillinger](#priority-settings).
@@ -73,6 +75,8 @@ Standardprioriteterne, der følger med systemet, er **Høj**, **Middel** og **La
 | Eksternt | Hvis du markerer denne, vil prioriteten være tilgængelig fra SuperOffice Customer Centre. |
 | Anvend som standard | Hvis du markerer denne, vil denne prioritet blive valgt som standard. |
 | Deadline | Angiv den frist, som sager med denne prioritet bør have. Denne værdi beregnes ud fra tidsrammen for prioriteten og gemmes for hver sag. Resultatværdien angiver, når sagens tidsfrist udløber. |
+| Vis overskredet deadline som rød | Hvis du markerer denne, vises en rød markering på sagsikonet, når en sag med denne prioritet har overskredet sin deadline. Prioriteter med en **Deadline** på 0h 0m viser aldrig den røde markering. Se [Indikatorer for deadline][2]. |
+| Vis som orange X min. før deadline overskrides | Hvor længe før deadlinen der vises et orange ur på sager med denne prioritet. Tiden tælles kun inden for de timer, der er angivet under **Tidsramme**. |
 | Tidsramme | Tidsintervaller for hver ugedag, der gælder for sagsbehandling. |
 | Helligdage (dag/måned) | Dage, der skal udelukkes fra tidsrammen. Det bruges normalt til feriedage, hvor det ikke er ønskeligt, at sager skal eskaleres. Formatet er en kommasepareret liste med dag/måned. Hvis du f.eks. vil ekskludere 25. og 26. december, skal du indtaste følgende: 25/12, 26/12. Du kan også tilføje datoer ved hjælp af datofeltet nedenfor. |
 | Medtag år | Hvis du markerer dette, medtages året i feriedatoerne. |
@@ -90,3 +94,4 @@ Standardprioriteterne, der følger med systemet, er **Høj**, **Middel** og **La
 | Ny sag | Hvis du markerer denne, styres eskaleringskæden som angivet i rullemenuen til højre, når en ny sag med denne prioritet kommer ind i systemet. |
 
 [1]: ./escalation-levels
+[2]: ./index#deadline

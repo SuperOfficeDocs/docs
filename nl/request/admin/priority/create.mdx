@@ -2,10 +2,10 @@
 uid: help-nl-request-priority-create
 title: Verzoekprioriteit maken
 description: Prioriteit maken
-keywords: ['verzoek', 'prioriteit']
+keywords: ['verzoek', 'prioriteit', 'deadline-indicator', 'oranje klok']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 tier: starter
 audience: settings
@@ -34,6 +34,8 @@ De standaardprioriteiten in het systeem zijn **Hoog**, **Gemiddeld** en **Laag**
     * Extern
     * Als standaard gebruiken
     * Deadline
+    * Verstreken deadline rood weergeven
+    * X min. voor het verstrijken van de deadline oranje weergeven
     * Verwijderd
 
     Zie [Prioriteitsinstellingen](#priority-settings) voor meer informatie over elk veld.
@@ -71,6 +73,8 @@ De standaardprioriteiten in het systeem zijn **Hoog**, **Gemiddeld** en **Laag**
 | Extern | wanneer deze optie wordt ingeschakeld, wordt de prioriteit toegankelijk vanuit SuperOffice Customer Centre. |
 | Als standaard gebruiken | wanneer deze optie wordt ingeschakeld, wordt dit de standaardprioriteit. |
 | Deadline | De deadline voor verzoeken met deze prioriteit. Deze waarde wordt berekend op basis van de tijdsperiode voor de prioriteit en wordt voor elk verzoek afzonderlijk opgeslagen. De resulterende waarde geeft aan hoeveel tijd nog resteert tot de deadline. |
+| Verstreken deadline rood weergeven | Indien ingeschakeld, wordt een rode markering op het verzoekpictogram weergegeven wanneer een verzoek met deze prioriteit de deadline heeft overschreden. Prioriteiten met een **Deadline** van 0h 0m tonen nooit de rode markering. Zie [Deadline-indicatoren][2]. |
+| X min. voor het verstrijken van de deadline oranje weergeven | Hoe lang voor de deadline een oranje klok wordt weergegeven bij verzoeken met deze prioriteit. De tijd wordt alleen geteld binnen de uren die zijn ingesteld onder **Tijdsperiode**. |
 | Tijdsperiode | Tijdsintervallen voor elke dag van de week die van toepassing zijn op de verwerking van verzoeken. |
 | Feestdagen (dag/maand) | Dagen uitgesloten van de tijdsperiode. Dit betreft normaalgesproken nationale feestdagen waarop escalaties niet moeten plaatsvinden. De lijst bestaat uit door komma's gescheiden waarden, met de notatie dag/maand. Als u bijvoorbeeld 25 en 26 december wilt uitsluiten, voert u in: 25/12, 26/12. U kunt ook datums toevoegen met behulp van het onderstaande datumveld. |
 | Jaar toevoegen | als u dit activeert, wordt het jaartal toegevoegd aan de vakantiedatums. |
@@ -88,3 +92,4 @@ De standaardprioriteiten in het systeem zijn **Hoog**, **Gemiddeld** en **Laag**
 | Nieuw verzoek | Indien ingeschakeld, wordt de escalatieketen uitgevoerd zoals aangegeven in de keuzelijst rechts, wanneer een nieuw verzoek met deze prioriteit in het systeem wordt geregistreerd. |
 
 [1]: ./escalation-levels
+[2]: ./index#deadline
