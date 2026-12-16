@@ -4,8 +4,8 @@ sidebarTitle: "Startside"
 description: Startsiden viser møtene og oppgavene dine, og salgene, sakene, utsendelsene og agentresultatene som trenger oppmerksomhet, i widgeter du selv velger og ordner.
 keywords: ['widget', 'fremhevet', 'oppgave', 'oppsummering', 'anbefalt oppsett', 'agent']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.17.2026
+so_version: 12.8
 content_type: concept
 tier: starter
 audience: person
@@ -226,34 +226,31 @@ Du kan gjøre følgende fra widgeten:
 
 Når ingen utsendelser samsvarer, står det "Ingenting å fremheve akkurat nå" i widgeten.
 
-### Velg hvilke utsendelser som skal vises {#mailings-criteria}
+### Velg hvilke utsendelser som skal vises {#mailings-settings}
 
-1. Klikk på <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> på widgeten og velg **Widgetfilter** i menyen.
-1. Aktiver kriteriene du vil bruke, og angi målene dine.
+1. Klikk på <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> på widgeten. Dialogboksen **Innstillinger for Utsendelser – Fremhevet** åpnes.
+1. Under **Eier av utsendelse** og **Tidspunkt** velger du hvem sine utsendelser som skal kontrolleres, og hvor langt tilbake det skal letes.
+1. Under **Anbefalinger** aktiverer du kriteriene du vil bruke, og angir målene dine.
 1. Under **Abonnementstype** velger du typene som skal tas med. Alle typer er valgt som standard.
 1. Klikk på **Lagre**.
 
-![Widgetfilteret for Utsendelser – Fremhevet med de tre kriteriene og abonnementstypene -screenshot][img6]
-
-| Kriterium | Viser en utsendelse når | Standard |
-|---|---|---|
-| Åpningsrate under X % | Færre enn X % av mottakerne åpnet den. | På, 20 % |
-| Klikkrate under X % | Færre enn X % av mottakerne klikket på en lenke. | På, 5 % |
-| Returrate over X % | Mer enn X % av e-postene ble returnert. | På, 2 % |
-
-Hvis du deaktiverer alle kriteriene, aktiveres **Åpningsrate under 20 %** igjen.
-
-### Velg eier av utsendelsene og periode {#mailings-settings}
-
-1. Klikk på <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> på widgeten og velg **Utsendelsesinnstillinger** i menyen.
-1. Endre innstillingene.
-1. Klikk på **Lagre**.
+![Dialogboksen Innstillinger for Utsendelser – Fremhevet med eier av utsendelse, tidspunkt, anbefalinger og abonnementstyper -screenshot][img6]
 
 | Innstilling | Hva den gjør | Standard |
 |---|---|---|
-| Velg eier av utsendelse | Hvilke utsendelser som skal vises, etter eier: **Mine**, **Primærgruppe** eller **Alle**. | Mine |
+| Eier av utsendelse | Hvilke utsendelser som skal vises, etter eier: **Mine**, **Primærgruppe** eller **Alle**. | Mine |
 | Vent før visning | Hvor mange dager etter at en utsendelse er ferdig sendt før den kontrolleres, 0–7. | 2 dager |
 | Vis bare de siste | Hvor langt tilbake det skal letes etter utsendelser: 7, 30, 60, 90, 180 eller 365 dager. Alltid minst én dag lenger enn **Vent før visning**. | 30 dager |
+
+#### Anbefalinger {#mailings-criteria}
+
+| Kriterium | Viser en utsendelse når | Standard |
+|---|---|---|
+| Åpningsrate under | Andelen mottakere som åpnet den, er under målet ditt. | På, 20 % |
+| Klikkrate under | Andelen mottakere som klikket på en lenke, er under målet ditt. | På, 5 % |
+| Returrate over | Andelen e-poster som ble returnert, er over målet ditt. | På, 2 % |
+
+Hvis du deaktiverer alle kriteriene, aktiveres **Åpningsrate under** igjen med 20 %.
 
 ## Widgeter for KI-agenter {#agents}
 

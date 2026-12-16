@@ -4,8 +4,8 @@ sidebarTitle: "Start page"
 description: The Start page shows your meetings, to-dos, and the sales, requests, mailings, and agent results that need attention, in widgets you choose and arrange.
 keywords: ['widget', 'spotlight', 'to-do', 'summary', 'recommended setup', 'agent']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.17.2026
+so_version: 12.8
 content_type: concept
 tier: starter
 audience: person
@@ -226,34 +226,31 @@ You can do the following from the widget:
 
 When no mailings match, the widget says "Nothing to spotlight right now".
 
-### Choose which mailings to show {#mailings-criteria}
+### Choose which mailings to show {#mailings-settings}
 
-1. Click <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> on the widget and select **Widget filter** from the menu.
-1. Turn on the criteria you want and set your goals.
+1. Click <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> on the widget. The **Mailings Spotlight settings** dialog opens.
+1. Under **Mailing owner** and **Timing**, choose whose mailings to check and how far back to look.
+1. Under **Recommendations**, turn on the criteria you want and set your goals.
 1. Under **Subscription type**, select the types to include. All types are selected by default.
 1. Click **Save**.
 
-![The Mailings - Spotlight widget filter with the three criteria and the subscription types -screenshot][img6]
-
-| Criterion | Shows a mailing when | Default |
-|---|---|---|
-| Open rate below X% | Fewer than X% of the recipients opened it. | On, 20% |
-| Click rate below X% | Fewer than X% of the recipients clicked a link. | On, 5% |
-| Bounce rate above X% | More than X% of the emails bounced. | On, 2% |
-
-If you turn off every criterion, **Open rate below 20%** is turned on again.
-
-### Choose whose mailings and which period {#mailings-settings}
-
-1. Click <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> on the widget and select **Mailing settings** from the menu.
-1. Change the settings.
-1. Click **Save**.
+![The Mailings Spotlight settings dialog with mailing owner, timing, recommendations, and subscription types -screenshot][img6]
 
 | Setting | What it does | Default |
 |---|---|---|
-| Choose mailing owner | Whose mailings to show: **Mine**, **Primary group**, or **All**. | Mine |
+| Mailing owner | Whose mailings to show: **Mine**, **Primary group**, or **All**. | Mine |
 | Wait before showing | How many days after a mailing has finished before it is checked, 0–7. | 2 days |
 | Only show the last | How far back to look for mailings: 7, 30, 60, 90, 180, or 365 days. Always at least one day longer than **Wait before showing**. | 30 days |
+
+#### Recommendations {#mailings-criteria}
+
+| Criterion | Shows a mailing when | Default |
+|---|---|---|
+| Open rate below | The share of recipients who opened it is below your goal. | On, 20% |
+| Click rate below | The share of recipients who clicked a link is below your goal. | On, 5% |
+| Bounce rate above | The share of emails that bounced is above your goal. | On, 2% |
+
+If you turn off every criterion, **Open rate below** is turned on again at 20%.
 
 ## AI agent widgets {#agents}
 
