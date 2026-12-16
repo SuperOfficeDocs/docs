@@ -3,8 +3,8 @@ uid: config-sharepoint-permissions-documents
 title: How to set up SharePoint permissions for documents
 description: How to set up the SharePoint using site permissions and Microsoft Entra domain groups
 keywords: ['SharePoint', 'permission', 'security', 'access control', 'Microsoft Entra', 'domain group', 'ME-ID', 'AAD']
-author: digitaldiina
-date: 12.10.2026
+author: digitaldiina, mawax
+date: 12.16.2026
 so_version:
 content_type: howto
 category: integration
@@ -69,13 +69,13 @@ To see who has owner access, check both:
 * The owners of the site's Microsoft 365 group. In the Microsoft 365 admin center, go to **Teams & groups** > **Active teams & groups**. These owners aren't shown as members of the SharePoint group &lt;*site name*&gt; Owners, but they have full control.
 * The members of the SharePoint group &lt;*site name*&gt; Owners. In **Advanced permissions settings**, select the group.
 
-When the setup is complete, make sure that only dedicated site owner accounts are owners, and no personal user accounts. The person who runs the configuration wizard must be an owner until the wizard is complete. See [SharePoint site owners][3].
+The person who runs the configuration wizard must be a site owner until the wizard is complete. When the setup is complete, make sure that only dedicated site owner accounts are site owners. See [SharePoint site owners][3].
 
 ![Review SharePoint site groups -screenshot][img4]
 
 [1]: /en/admin/user-management/add-associate
 [2]: https://id.superoffice.com/identityprovider/register
-[3]: /integrations/sharepoint-documents/permissions-in-sharepoint#site-owners
+[3]: ./permissions-in-sharepoint#site-owners
 
 [img1]: /media/loc/en/integrations/sharepoint-documents/so-sharepoint-home.png
 [img2]: /media/loc/en/integrations/sharepoint-documents/advanced-permissions.png
