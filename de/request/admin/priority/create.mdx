@@ -2,10 +2,10 @@
 uid: help-de-request-priority-create
 title: Priorität erstellen
 description: Priorität erstellen
-keywords: ['Anfragepriorität erstellen', 'Anfragepriorität hinzufügen', 'neue Anfragepriorität', 'Anfragepriorität', 'Prioritäten-Registerkarte', 'Eskalationsereignisse', 'Eskalationskette', 'Eskalationssequenz', 'Anfrage', 'Priorität']
+keywords: ['Anfragepriorität erstellen', 'Anfragepriorität hinzufügen', 'neue Anfragepriorität', 'Anfragepriorität', 'Prioritäten-Registerkarte', 'Eskalationsereignisse', 'Eskalationskette', 'Eskalationssequenz', 'Anfrage', 'Priorität', 'Fristanzeige', 'orange Uhr']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -35,6 +35,8 @@ Standardmäßig enthält das System die Prioritäten **Hoch**, **Mittel** und **
     * **Extern**
     * **Als Standard verwenden**
     * **Frist**
+    * **Überschrittene Frist rot anzeigen**
+    * **X Min. vor Ablauf der Frist orange anzeigen**
     * **Gelöscht**
 
     Details zu den einzelnen Feldern finden Sie unter [Prioritätseinstellungen](#priority-settings).
@@ -73,6 +75,8 @@ Standardmäßig enthält das System die Prioritäten **Hoch**, **Mittel** und **
 | Extern | Falls aktiviert, ist die Priorität im SuperOffice Kundenzentrum sichtbar. |
 | Als Standard verwenden | Falls aktiviert, wird diese Priorität als Standardpriorität verwendet. |
 | Frist | Die Bearbeitungsfrist für Anfragen mit dieser Priorität. Dieser Wert wird anhand des definierten Zeitrahmens berechnet und für jede Anfrage gespeichert. |
+| Überschrittene Frist rot anzeigen | Falls aktiviert, wird auf dem Anfragesymbol eine rote Markierung angezeigt, wenn eine Anfrage mit dieser Priorität ihre Frist überschritten hat. Prioritäten mit einer **Frist** von 0h 0m zeigen nie die rote Markierung an. Siehe [Fristanzeigen][2]. |
+| X Min. vor Ablauf der Frist orange anzeigen | Wie lange vor Ablauf der Frist bei Anfragen mit dieser Priorität eine orange Uhr angezeigt wird. Die Zeit wird nur innerhalb der Stunden gezählt, die unter **Zeitrahmen** festgelegt sind. |
 | Zeitrahmen | Zeitintervalle für jeden Wochentag, die für die Anfragenbearbeitung gelten. |
 | Sonn- und Feiertage (Tag/Monat) | Tage, die aus dem Zeitrahmen ausgeschlossen werden sollen. Diese werden im Format Tag/Monat angegeben, z. B. **25/12, 26/12** für den 25. und 26. Dezember. |
 | Einschließlich Jahr | Falls aktiviert, wird das Jahr in den Feiertagsterminen berücksichtigt. |
@@ -90,3 +94,4 @@ Standardmäßig enthält das System die Prioritäten **Hoch**, **Mittel** und **
 | Neue Anfrage | Falls aktiviert, wird die Eskalationskette gemäß der Auswahl in der rechten Liste gesteuert, wenn eine neue Anfrage mit dieser Priorität im System eingeht. |
 
 [1]: ./escalation-levels
+[2]: ./index#deadline

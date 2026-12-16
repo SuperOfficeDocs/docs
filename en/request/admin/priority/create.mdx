@@ -2,10 +2,10 @@
 uid: help-en-request-priority-create
 title: Create request priority
 description: Create priority
-keywords: ['add request priority', 'new request priority', 'Priorities tab', 'Escalation events', 'escalation chain']
+keywords: ['add request priority', 'new request priority', 'Priorities tab', 'Escalation events', 'escalation chain', 'deadline indicator', 'orange clock']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: starter
@@ -35,6 +35,8 @@ The default priorities included with the system are **High**, **Medium** and **L
     * External
     * Use as default
     * Deadline
+    * Display passed deadline as red
+    * Display as orange X min before passing deadline
     * Deleted
 
     For details about each field, see [Priority settings](#priority-settings).
@@ -73,6 +75,8 @@ The default priorities included with the system are **High**, **Medium** and **L
 | External | Checking here makes the priority accessible from SuperOffice Customer Centre. |
 | Use as default | Checking here makes this priority the default one. |
 | Deadline | The deadline that requests with this priority should have. This value is calculated on the basis of the time frame for the priority and saved for each request. The result specifies when the request's time frame expires. |
+| Display passed deadline as red | Checking here shows a red mark on the request icon when a request with this priority has passed its deadline. Priorities with a **Deadline** of 0h 0m never show the red mark. See [Deadline indicators][2]. |
+| Display as orange X min before passing deadline | How long before the deadline an orange clock is shown on requests with this priority. The time is counted only within the hours set under **Time frame**. |
 | Time frame | Time intervals for each day of the week that applies to request processing. |
 | Holidays (day/month) | Days to exclude from the time frame. This is normally used for public holidays when it is not desirable for requests to be escalated. The format is a comma-separated list of day/month entities. For example, to exclude 25th and 26th December, enter: 25/12, 26/12. You can also add dates using the date field below. |
 | Include year | Checking here includes the year in the holiday dates. |
@@ -90,3 +94,4 @@ The default priorities included with the system are **High**, **Medium** and **L
 | New request | If checked, the escalation chain is controlled as specified in the list on the right when a new request with this priority arrive in the system. |
 
 [1]: ./escalation-levels
+[2]: ./index#deadline

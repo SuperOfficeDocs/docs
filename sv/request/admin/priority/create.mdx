@@ -2,10 +2,10 @@
 uid: help-sv-request-priority-create
 title: Skapa ärendeprioritet
 description: Skapa prioritet
-keywords: ['skapa ärendeprioritet', 'lägg till prioritet', 'ny prioritet', 'ärendeprioritet', 'Prioriteter-fliken', 'eskaleringshändelser', 'eskaleringskedja', 'ärende', 'prioritet']
+keywords: ['skapa ärendeprioritet', 'lägg till prioritet', 'ny prioritet', 'ärendeprioritet', 'Prioriteter-fliken', 'eskaleringshändelser', 'eskaleringskedja', 'ärende', 'prioritet', 'tidsfristindikator', 'orange klocka']
 author: digitaldiina
-date: 06.10.2026
-so_version: 12.0
+date: 12.18.2026
+so_version: 12.8
 content_type: howto
 tier: starter
 audience: settings
@@ -34,6 +34,8 @@ De standardprioriteter som finns i systemet är **Hög**, **Medel** och **Låg**
     * Externt
     * Använd som standard
     * Tidsfrist
+    * Visa passerad tidsfrist som röd
+    * Visa som orange X min innan tidsfristen passeras
     * Borttagen
 
     Mer information om varje fält finns i [Prioriteringsinställningar](#priority-settings).
@@ -72,6 +74,8 @@ De standardprioriteter som finns i systemet är **Hög**, **Medel** och **Låg**
 | Externt | Markerad betyder att prioriteten är synlig i SuperOffice Customer Centre. |
 | Använd som standard | Markerad betyder att denna prioritet är standardprioritet. |
 | Tidsfrist | Anger den tidsfrist som ärenden med denna prioritet ska ha. Värdet beräknas baserat på tidsramen och sparas för varje ärende. |
+| Visa passerad tidsfrist som röd | Om markerad visas en röd markering på ärendeikonen när ett ärende med denna prioritet har passerat sin tidsfrist. Prioriteter med en **Tidsfrist** på 0h 0m visar aldrig den röda markeringen. Se [Tidsfristindikatorer][2]. |
+| Visa som orange X min innan tidsfristen passeras | Hur lång tid före tidsfristen en orange klocka visas på ärenden med denna prioritet. Tiden räknas bara inom de timmar som anges under **Tidsram**. |
 | Tidsram | Tidsintervall för varje veckodag som gäller för ärendehantering. |
 | Helgdagar (dag/månad) | Dagar att exkludera från tidsramen, t.ex. helgdagar då eskalering inte ska ske. Ange en kommaseparerad lista, t.ex. 25/12, 26/12. Du kan också använda datumfältet nedan. |
 | Inkludera år | Markera för att inkludera år i angivna helgdagar. |
@@ -89,3 +93,4 @@ De standardprioriteter som finns i systemet är **Hög**, **Medel** och **Låg**
 | Nytt ärende | Om markerad, styrs eskaleringskedjan enligt inställningarna i listan till höger när ett nytt ärende med denna prioritet skapas. |
 
 [1]: ./escalation-levels
+[2]: ./index#deadline
