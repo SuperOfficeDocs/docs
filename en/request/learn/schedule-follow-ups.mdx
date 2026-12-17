@@ -33,7 +33,7 @@ One request can have many follow-ups. A follow-up can belong to one request.
 
 ## Schedule a follow-up from a request {#schedule}
 
-{/* TODO screenshot: request-schedule-empty.png. Schedule section empty state with the split button's type list open. Demo data only. */}
+![The Schedule section on a request with nothing scheduled yet -screenshot][img1]
 
 1. Open the request.
 
@@ -47,7 +47,7 @@ One request can have many follow-ups. A follow-up can belong to one request.
 
 1. Click **Save**.
 
-{/* TODO screenshot: request-schedule-dialog.png. Follow-up dialog opened from a request, pre-filled, Request field read-only. Demo data only. */}
+![The Follow-up dialog opened from a request, with the Request field filled in -screenshot][img2]
 
 The title follows your default title preference. If you have no default title, the title is **ID:** and the request number, for example "ID: 729861389", so you can recognize it in your diary and in Outlook.
 
@@ -73,8 +73,6 @@ When you open the dialog from a request, the **Request** field is filled in and 
 
 * **Badge:** The calendar icon in the side panel shows how many upcoming follow-ups the request has, up to **9+**.
 
-{/* TODO screenshot: request-schedule-panel.png and request-next-booking.png. Schedule section with Upcoming and Completed cards, badge, Join meeting; next booking at the top of the request properties. Demo data only. */}
-
 * **Next booking:** The request properties show the next upcoming follow-up at the top, whatever its date.
 
 * **Schedule section:** Lists the follow-ups under **Upcoming** and **Completed**. You see the first 3 upcoming and the first 2 completed. Click **Show more** to see more. Each card shows the attendees, title, date and time, and type. A badge marks an **Outlook meeting**, **Google meeting**, or **Video meeting**. A follow-up moves to **Completed** when its end time has passed.
@@ -82,6 +80,10 @@ When you open the dialog from a request, the **Request** field is filled in and 
 * **Join a video meeting:** If the follow-up has a video meeting link, click **Join meeting** on the card.
 
 * **Preview or open a follow-up:** Click a card or the next booking to see a preview in the side panel, if you have the preview turned on. Double-click to open it.
+
+![The Schedule section with Upcoming and Completed follow-ups, and the Schedule button's type list open -screenshot][img3]
+
+![The next booking at the top of the request properties -screenshot][img4]
 
 A meeting with several attendees shows once. Each occurrence of a repeating follow-up shows as its own card. To-dos without a time don't show in the **Schedule** section. You find them in the **Activities** tab.
 
@@ -91,7 +93,7 @@ The **Schedule** section doesn't update when you change a linked follow-up in th
 
 ## See all activities for a request {#activities}
 
-{/* TODO screenshot: request-activities-tab.png. Activities tab with a to-do without a time. Demo data only. */}
+![The Activities tab on a request -screenshot][img5]
 
 The **Activities** tab on the request lists every follow-up linked to the request, also to-dos without a time. Like the **Activities** tab on a company or contact, it follows your activity filter for dates and users.
 
@@ -99,7 +101,7 @@ Your administrator can remove the tab from the request, or add it back, in Scree
 
 ## See the request in the diary {#diary}
 
-{/* TODO screenshot: media/loc/en/diary/diary-request-icon-tooltip.png. Week view with the request icon and the Request: tooltip line. Demo data only. */}
+![A follow-up in the diary with the request icon and the request in the tooltip -screenshot][img6]
 
 * A follow-up that's linked to a request shows a request icon in the **Day**, **Week**, and **Month** views.
 * Point to the follow-up to see **Request:** with the request number and title in the tooltip.
@@ -115,7 +117,7 @@ In Mobile CRM 11.2.0 and later, a follow-up that's linked to a request shows the
 
 Use these in request and follow-up selections:
 
-{/* TODO screenshot: request-follow-up-criteria.png. request selection with Number of follow-ups and the Follow-up criteria group. Demo data only. */}
+![A request selection with the Number of follow-ups criterion -screenshot][img7]
 
 * **Number of follow-ups:** A criterion and a column for requests. It counts every follow-up linked to the request, also completed ones and to-dos without a time. For example, **Number of follow-ups** greater than 0 finds requests with at least one follow-up. Your administrator can also add the field to the request in Screen Designer.
 
@@ -154,3 +156,10 @@ Saved selections that use these criteria keep running while linking is off, but 
 [1]: ./index#log
 [2]: /en/admin/preferences/service-settings
 [3]: /en/diary/learn/create-follow-up
+[img1]: /media/loc/en/request/request-schedule-empty.png
+[img2]: /media/loc/en/request/request-schedule-follow-up.png
+[img3]: /media/loc/en/request/request-schedule-follow-ups-overview.png
+[img4]: /media/loc/en/request/request-next-booking.png
+[img5]: /media/loc/en/request/request-activities-tab.png
+[img6]: /media/loc/en/diary/diary-request-icon-tooltip.png
+[img7]: /media/loc/en/request/request-follow-up-criteria.png
