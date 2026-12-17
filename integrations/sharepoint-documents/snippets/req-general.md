@@ -1,3 +1,3 @@
 * SuperOffice Online tenant.
 * Microsoft 365 for business subscription.
-* *Global Administrator* rights in Microsoft 365 or *Microsoft Entra service account* user.
+* A user with *Global Administrator* rights in Microsoft 365 for a one-time authorization of the SuperOffice Document Library app. The integration doesn't need these rights to run.
