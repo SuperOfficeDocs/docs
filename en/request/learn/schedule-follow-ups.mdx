@@ -1,0 +1,156 @@
+---
+uid: help-en-request-schedule-follow-ups
+title: Schedule follow-ups for a request
+description: Link meetings, follow-ups, and to-dos to a request, see what's scheduled from the request, and find requests by their follow-ups.
+keywords: ['schedule', 'follow-up', 'meeting', 'to-do', 'request in diary', 'link follow-up to request', 'Activities tab', 'Number of follow-ups']
+author: eren-donmez
+date: 12.18.2026
+so_version: 12.8
+content_type: howto
+license: serviceessentials
+tier: starter
+category: service
+topic: request
+audience: person
+audience_tooltip: SuperOffice Service
+related:
+  - Add follow-up: /en/diary/learn/create-follow-up
+  - Request relations: /en/request/learn/request-relations
+  - Service system settings: /en/admin/preferences/service-settings
+language: en
+---
+
+Plan the work for a request where the request lives. Book a meeting with the customer, block time to work on the case, or add a to-do, and link it to the request. From the request, you see what's scheduled and what's done. From the diary, you see which request a follow-up belongs to. You no longer need to type the request ID into the follow-up title to keep track.
+
+One request can have many follow-ups. A follow-up can belong to one request.
+
+## Before you start
+
+* Your administrator can turn linking requests and follow-ups off for the whole company. If you don't see the **Schedule** section or the **Request** field, ask your administrator. See [Turn request linking on or off](#admin).
+* If your user role hides Service, you don't see any of this.
+* To schedule from a request, you need the right to create follow-ups. Without it, **Schedule** is disabled.
+* Save a new request before you schedule. The **Schedule** section isn't shown on a request that isn't saved yet.
+
+## Schedule a follow-up from a request {#schedule}
+
+{/* TODO screenshot: request-schedule-empty.png. Schedule section empty state with the split button's type list open. Demo data only. */}
+
+1. Open the request.
+
+1. In the side panel, click the calendar icon to open the **Schedule** section. If nothing is linked yet, it says **Nothing scheduled yet**.
+
+1. Click **Schedule** to book a meeting with everything filled in, including the people to invite. To choose another type, click the arrow next to **Schedule** and choose **Meeting**, **Follow-up**, or **To-do**. Nobody is invited automatically when you use the arrow. Add the attendees yourself.
+
+    The **Follow-up** dialog opens with what the request already knows: the contact and company, the sale and project if the request has them, and the request in the **Request** field. You're the owner. If you clicked **Schedule**, the request's contact and its other contacts are invited.
+
+1. Set the date and time, and add anything else you need.
+
+1. Click **Save**.
+
+{/* TODO screenshot: request-schedule-dialog.png. Follow-up dialog opened from a request, pre-filled, Request field read-only. Demo data only. */}
+
+The title follows your default title preference. If you have no default title, the title is **ID:** and the request number, for example "ID: 729861389", so you can recognize it in your diary and in Outlook.
+
+When you choose **To-do**, the date and time are set as for **New** > **To-do**. After you save, the request switches to the **Activities** tab, because a to-do without a time doesn't show in the **Schedule** section.
+
+<Tip>
+You can also click **Task** > **Schedule** on the request, or select one request in a list, right-click it, and choose **Schedule follow-up**.
+</Tip>
+
+## Link a follow-up to a request {#link}
+
+You can link any follow-up to a request, also one you created from the diary. For all the fields in the dialog, see [Add follow-up][3].
+
+1. Open the follow-up.
+
+1. In the **Request** field, below **Sale** and **Project**, search for the request and choose it. The field shows the request number and title.
+
+1. Click **Save**.
+
+When you open the dialog from a request, the **Request** field is filled in and can't be changed.
+
+## See what's scheduled for a request {#see}
+
+* **Badge:** The calendar icon in the side panel shows how many upcoming follow-ups the request has, up to **9+**.
+
+{/* TODO screenshot: request-schedule-panel.png and request-next-booking.png. Schedule section with Upcoming and Completed cards, badge, Join meeting; next booking at the top of the request properties. Demo data only. */}
+
+* **Next booking:** The request properties show the next upcoming follow-up at the top, whatever its date.
+
+* **Schedule section:** Lists the follow-ups under **Upcoming** and **Completed**. You see the first 3 upcoming and the first 2 completed. Click **Show more** to see more. Each card shows the attendees, title, date and time, and type. A badge marks an **Outlook meeting**, **Google meeting**, or **Video meeting**. A follow-up moves to **Completed** when its end time has passed.
+
+* **Join a video meeting:** If the follow-up has a video meeting link, click **Join meeting** on the card.
+
+* **Preview or open a follow-up:** Click a card or the next booking to see a preview in the side panel, if you have the preview turned on. Double-click to open it.
+
+A meeting with several attendees shows once. Each occurrence of a repeating follow-up shows as its own card. To-dos without a time don't show in the **Schedule** section. You find them in the **Activities** tab.
+
+<Note>
+The **Schedule** section doesn't update when you change a linked follow-up in the diary while the request is open. Click the reload button to see the change.
+</Note>
+
+## See all activities for a request {#activities}
+
+{/* TODO screenshot: request-activities-tab.png. Activities tab with a to-do without a time. Demo data only. */}
+
+The **Activities** tab on the request lists every follow-up linked to the request, also to-dos without a time. Like the **Activities** tab on a company or contact, it follows your activity filter for dates and users.
+
+Your administrator can remove the tab from the request, or add it back, in Screen Designer.
+
+## See the request in the diary {#diary}
+
+{/* TODO screenshot: media/loc/en/diary/diary-request-icon-tooltip.png. Week view with the request icon and the Request: tooltip line. Demo data only. */}
+
+* A follow-up that's linked to a request shows a request icon in the **Day**, **Week**, and **Month** views.
+* Point to the follow-up to see **Request:** with the request number and title in the tooltip.
+* In the follow-up preview in the side panel, click the request to open it.
+
+If you don't have access to the request, you see the request number with **Access is denied** instead of the title, and you can't open it.
+
+## See the request in Mobile CRM {#mobile}
+
+In Mobile CRM 11.2.0 and later, a follow-up that's linked to a request shows the **Request** field with the request number and title. Tap it to open the request. If you don't have access to the request, the field shows the request number without the title, and you can't open it.
+
+## Find requests by their follow-ups {#find}
+
+Use these in request and follow-up selections:
+
+{/* TODO screenshot: request-follow-up-criteria.png. request selection with Number of follow-ups and the Follow-up criteria group. Demo data only. */}
+
+* **Number of follow-ups:** A criterion and a column for requests. It counts every follow-up linked to the request, also completed ones and to-dos without a time. For example, **Number of follow-ups** greater than 0 finds requests with at least one follow-up. Your administrator can also add the field to the request in Screen Designer.
+
+* **Follow-up:** A group of criteria in request selections. For example, find requests that have a follow-up with a start date after today.
+
+* **Request:** A group of criteria in follow-up selections, next to **Sale** and **Project**. For example, find follow-ups whose request is still open.
+
+**Number of follow-ups** can be higher than the number of follow-ups you see listed. For example, it counts private follow-ups you can't see, and follow-ups outside your activity filter.
+
+## When a request is deleted or merged {#delete-merge}
+
+* **Delete or mark as spam:** The linked follow-ups stay in the diary. You don't get a warning. If the request is restored within 14 days, the links come back. When the request is deleted for good, the **Request** field on its follow-ups is empty.
+
+* **Merge:** The follow-ups move to the request you keep.
+
+When a follow-up is linked to a request, unlinked, or deleted, the request's **Last changed** date is updated. If you have the [change log][1], it shows the old and new **Number of follow-ups**.
+
+## Turn request linking on or off {#admin}
+
+Linking requests and follow-ups is on by default. An administrator can turn it off for the whole company.
+
+1. In **Settings and maintenance**, select **Preferences**.
+
+1. On the **Global Preferences** tab, go to the **SuperOffice Service system settings** section. See [Service system settings][2] for all the settings in this section.
+
+1. Set **Request in diary** to **No**, and save.
+
+Users see the change the next time they load SuperOffice CRM.
+
+When it's off, users don't see the **Schedule** section and badge, the **Request** field, the **Activities** tab on requests, the request in the diary, or the **Number of follow-ups**, **Follow-up**, and **Request** criteria. Existing links are kept, and come back when you turn it on again.
+
+<Warning>
+Saved selections that use these criteria keep running while linking is off, but they ignore the criteria and return more requests. If someone saves the selection's criteria while linking is off, those criteria are removed.
+</Warning>
+
+[1]: ./index#log
+[2]: /en/admin/preferences/service-settings
+[3]: /en/diary/learn/create-follow-up
