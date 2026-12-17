@@ -4,8 +4,8 @@ sidebarTitle: "Startsida"
 description: Startsidan visar dina möten och uppgifter, och de försäljningar, ärenden, utskick och agentresultat som behöver uppmärksamhet, i widgetar som du själv väljer och ordnar.
 keywords: ['widget', 'spotlight', 'att göra', 'sammanfattning', 'rekommenderad konfiguration', 'agent', 'Dubblettagent', 'Duplicera agent']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.17.2026
+so_version: 12.8
 content_type: concept
 tier: starter
 audience: person
@@ -226,32 +226,28 @@ Du kan göra följande i widgeten:
 
 När inga utskick matchar står det "Inget att lyfta fram just nu" i widgeten.
 
-### Välj vilka utskick som ska visas {#mailings-criteria}
+### Välj vilka utskick som ska visas {#mailings-settings}
 
-1. Klicka på <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> på widgeten och välj **Widgetfilter** i menyn.
-1. Aktivera de kriterier du vill använda och ange dina mål.
+1. Klicka på <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> på widgeten. Dialogrutan **Inställningar för Utskick – Spotlight** öppnas.
+1. Under **Ägare för utskick** och **Tidsinställning** väljer du vems utskick som ska kontrolleras och hur långt tillbaka som ska sökas.
+1. Under **Rekommendationer** aktiverar du de kriterier du vill använda och anger dina mål.
+
+    | Kriterium | Visar ett utskick när | Standard |
+    |---|---|---|
+    | Öppningsfrekvens under | Andelen mottagare som öppnade det är under ditt mål. | På, 20% |
+    | Klickfrekvens under | Andelen mottagare som klickade på en länk är under ditt mål. | På, 5% |
+    | Studsfrekvens över | Andelen e-postmeddelanden som studsade är över ditt mål. | På, 2% |
+
+    Om du stänger av alla kriterier aktiveras **Öppningsfrekvens under** igen med 20%.
+
 1. Under **Prenumerationstyp** väljer du de typer som ska ingå. Alla typer är valda som standard.
 1. Klicka på **Spara**.
 
-![Widgetfiltret för Utskick – Spotlight med de tre kriterierna och prenumerationstyperna -screenshot][img6]
-
-| Kriterium | Visar ett utskick när | Standard |
-|---|---|---|
-| Öppningsfrekvens under X% | Färre än X% av mottagarna öppnade det. | På, 20% |
-| Klickfrekvens under X% | Färre än X% av mottagarna klickade på en länk. | På, 5% |
-| Studsfrekvens över X% | Fler än X% av e-postmeddelandena studsade. | På, 2% |
-
-Om du stänger av alla kriterier aktiveras **Öppningsfrekvens under 20%** igen.
-
-### Välj ägare och period för utskick {#mailings-settings}
-
-1. Klicka på <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> på widgeten och välj **Utskicksinställningar** i menyn.
-1. Ändra inställningarna.
-1. Klicka på **Spara**.
+![Dialogrutan Inställningar för Utskick – Spotlight med ägare för utskick, tidsinställning, rekommendationer och prenumerationstyper -screenshot][img6]
 
 | Inställning | Vad den gör | Standard |
 |---|---|---|
-| Välj ägare för utskick | Visa utskick som ägs av: **Mina**, **Primärgrupp** eller **Alla**. | Mina |
+| Ägare för utskick | Visa utskick som ägs av: **Mina**, **Primärgrupp** eller **Alla**. | Mina |
 | Vänta innan visning | Hur många dagar det dröjer efter att ett utskick har skickats klart innan det kontrolleras, 0–7. | 2 dagar |
 | Visa bara de senaste | Hur långt tillbaka utskick söks: 7, 30, 60, 90, 180 eller 365 dagar. Alltid minst en dag längre än **Vänta innan visning**. | 30 dagar |
 

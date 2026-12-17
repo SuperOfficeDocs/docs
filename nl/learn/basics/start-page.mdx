@@ -4,8 +4,8 @@ sidebarTitle: "Startpagina"
 description: De Startpagina toont uw vergaderingen, taken en de verkopen, verzoeken, mailings en agentresultaten die aandacht nodig hebben, in widgets die u zelf kiest en indeelt.
 keywords: ['widget', 'spotlight', 'taak', 'samenvatting', 'aanbevolen instelling', 'agent', 'Duplicaatagent']
 author: digitaldiina
-date: 11.26.2026
-so_version: 12.7
+date: 12.17.2026
+so_version: 12.8
 content_type: concept
 tier: starter
 audience: person
@@ -226,32 +226,28 @@ U kunt het volgende doen vanuit de widget:
 
 Als er geen mailings voldoen, staat er in de widget "Op dit moment is er niets om uit te lichten".
 
-### Kiezen welke mailings worden getoond {#mailings-criteria}
+### Kiezen welke mailings worden getoond {#mailings-settings}
 
-1. Klik in de widget op <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> en selecteer **Widgetfilter** in het menu.
-1. Schakel de gewenste criteria in en stel uw doelen in.
+1. Klik in de widget op <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i>. Het dialoogvenster **Instellingen voor Mailings - Spotlight** wordt geopend.
+1. Kies onder **Eigenaar van mailing** en **Timing** van wie de mailings worden gecontroleerd en hoe ver terug wordt gezocht.
+1. Schakel onder **Aanbevelingen** de gewenste criteria in en stel uw doelen in.
+
+    | Criterium | Toont een mailing wanneer | Standaard |
+    |---|---|---|
+    | Openingspercentage lager dan | Het percentage ontvangers dat de mailing heeft geopend, is lager dan uw doel. | Aan, 20% |
+    | Klikpercentage lager dan | Het percentage ontvangers dat op een link heeft geklikt, is lager dan uw doel. | Aan, 5% |
+    | Bouncepercentage hoger dan | Het percentage e-mails dat is gebounced, is hoger dan uw doel. | Aan, 2% |
+
+    Als u alle criteria uitschakelt, wordt **Openingspercentage lager dan** weer ingeschakeld met 20%.
+
 1. Selecteer onder **Abonnementstype** de typen die u wilt opnemen. Standaard zijn alle typen geselecteerd.
 1. Klik op **Opslaan**.
 
-![Het widgetfilter van Mailings - Spotlight met de drie criteria en de abonnementstypen -screenshot][img6]
-
-| Criterium | Toont een mailing wanneer | Standaard |
-|---|---|---|
-| Openingspercentage lager dan X% | Minder dan X% van de ontvangers heeft de mailing geopend. | Aan, 20% |
-| Klikpercentage lager dan X% | Minder dan X% van de ontvangers heeft op een link geklikt. | Aan, 5% |
-| Bouncepercentage hoger dan X% | Meer dan X% van de e-mails is gebounced. | Aan, 2% |
-
-Als u alle criteria uitschakelt, wordt **Openingspercentage lager dan 20%** weer ingeschakeld.
-
-### Kiezen van wie de mailings zijn en welke periode {#mailings-settings}
-
-1. Klik in de widget op <i class="ph ph-dots-three-vertical" aria-label="Task menu"></i> en selecteer **Mailinginstellingen** in het menu.
-1. Wijzig de instellingen.
-1. Klik op **Opslaan**.
+![Het dialoogvenster Instellingen voor Mailings - Spotlight met eigenaar van mailing, timing, aanbevelingen en abonnementstypen -screenshot][img6]
 
 | Instelling | Wat de instelling doet | Standaard |
 |---|---|---|
-| Eigenaar van mailing kiezen | Van wie de mailings worden getoond: **Mijn**, **Primaire groep** of **Alle**. | Mijn |
+| Eigenaar van mailing | Van wie de mailings worden getoond: **Mijn**, **Primaire groep** of **Alle**. | Mijn |
 | Wachten voor weergave | Het aantal dagen na het voltooien van een mailing voordat deze wordt gecontroleerd, 0–7. | 2 dagen |
 | Alleen de laatste tonen | Hoe ver terug naar mailings wordt gezocht: 7, 30, 60, 90, 180 of 365 dagen. Altijd minstens één dag langer dan **Wachten voor weergave**. | 30 dagen |
 
