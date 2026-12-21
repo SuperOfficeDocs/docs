@@ -1,11 +1,11 @@
 ---
 uid: help-da-service-mailbox-create
 title: Oprettelse af e-mailkonti
-description: Oprettelse af e-mailkonti
-keywords: ['e-mail', 'Ny mailboks', 'Egenskaber for e-mailkonto']
+description: Opret en e-mailkonto, så e-mail til din supportadresse bliver til sager i SuperOffice Service.
+keywords: ['e-mail', 'Ny mailboks', 'Egenskaber for e-mailkonto', 'videresendelsesadresse', 'Mailgun']
 author: digitaldiina
-date: 11.18.2026
-so_version: 12.7
+date: 12.21.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: core
@@ -16,7 +16,7 @@ audience_tooltip: Settings and maintenance
 userflow_index: true
 related:
   - Sletning af e-mail-konti: /da/email/admin/mailbox/delete-mailbox
-  - E-mail i Service og Marketing: /en/online/mail-services/curl/index
+  - Mailgun-e-mailtjeneste: /en/online/mail-services/mailgun
   - Opret e-mailkonto (onsite): https://help.superoffice.com/docs/11/da/email/admin/mailbox/create-mailbox.html
 language: da
 ---
@@ -24,31 +24,27 @@ language: da
 import GotoEmail from "./snippets/goto-email.md";
 import StepSetLanguage from "./snippets/step-set-language.md";
 
-Du kan oprette en e-mailkonto, der bruges til at importere e-mail i SuperOffice Service. Før du gør dette, er du nødt til at oprette en e-mailkonto på den e-mailserver, som e-mailen leveres til.
+Opret en e-mailkonto for hver e-mailadresse, som dine kunder skriver til, f.eks. `support@company.com`. SuperOffice Service opretter en sag for hver e-mail, der ankommer i e-mailkontoen.
 
-<Note>
-Før du opsætter en e-mailkonto, skal du sørge for, at der ikke ligger gamle meddelelser på denne e-mailkonto på e-mailserveren. SuperOffice Service importerer alle e-mails, der ligger på e-mailkontoen, og du risikerer derfor at sende kvitteringer til alle de personer, der har sendt e-mails til denne e-mailadresse. Hvis du vil importere disse gamle e-mailmeddelelser, bør du deaktivere funktionen for automatisk afsendelse af kvittering. Dette gælder først og fremmest funktionerne **Send ikke automatisk svar** i skærmbilledet **Egenskaber for e-mailkonto** og **Send ikke e-mail til nye personer** på fanen **Indstillinger** i skærmbilledet **System** i SuperOffice Service.
-</Note>
+Du forbinder ikke SuperOffice Service til en e-mailserver. SuperOffice-e-mailtjenesten (Mailgun) leverer nye e-mails til e-mailkontoen, efterhånden som de ankommer. SuperOffice Service henter ikke e-mail fra din e-mailserver og importerer ikke gamle meddelelser.
 
-## Trin
+## Vælg, hvilken adresse du vil bruge
+
+* **Din egen adresse:** Angiv din egen adresse, f.eks. `support@company.com`. SuperOffice Service giver e-mailkontoen en videresendelsesadresse, og du opsætter videresendelse fra din egen adresse til den.
+
+* **En SuperOffice-adresse:** Angiv et navn på dit SuperOffice-e-maildomæne, f.eks. `support@yourcompany.suocrm.eu`. Du behøver ikke at opsætte videresendelse.
+
+Du kan læse mere om mulighederne i [Mailgun-e-mailtjeneste][2].
+
+## Opret en e-mailkonto
 
 1. <GotoEmail />
 
-1. Klik på **Ny mailboks**. Skærmbilledet **Egenskaber for e-mailkonto** vises med fanen **Egenskaber** åben.
+1. Klik på **Ny mailboks**. Skærmbilledet **Egenskaber for e-mailkonto** vises.
 
-1. I feltet **Adresse** skal du angive navnet uden @domæne.xx og trykke på **TAB** for at føje CRM online-indstillingerne til e-mailadressen.
+1. I feltet **Adresse** angiver du den adresse, som dine kunder skriver til. Hvis du angiver et navn uden @domæne, skal du trykke på **TAB** for at tilføje dit SuperOffice-e-maildomæne. Hvis du vil tilføje et kaldenavn, skal du angive det i feltet **Navn**.
 
-    <Note>
-    Kaldenavne for e-mailadresser kan føjes til adresser ved at tilføje ("kaldenavn") ved slutningen af e-mail-adressen. Eksempel: `info@company.com` (Customer Ltd.).
-    </Note>
-
-1. Vælg kategori, prioritet, og sagstype:
-
-    * På listen **Kategori** skal du vælge, hvilken kategori meddelelserne i denne e-mailkonto skal tilhøre.
-
-    * I rullelisten **Prioritet** skal du vælge, hvilken prioritet sager fra denne e-mailkonto skal have.
-
-    * I rullelisten **Sagstype** skal du vælge den type beskeder, der hører til i denne postkasse.
+1. Vælg kategori, sagstype og prioritet for sager fra denne e-mailkonto.
 
     <Note>
     Sager, der oprettes fra indgående e-mail, får statussen **Aktiv**. Hvis et [e-mail-filter][1] har **Afslut sagen** markeret, får de i stedet statussen **Afsluttet**. Standardstatusserne for kategorien, sagstypen og brugerpræferencerne bruges ikke.
@@ -58,22 +54,43 @@ Før du opsætter en e-mailkonto, skal du sørge for, at der ikke ligger gamle m
 
 1. Angiv svar:
 
-    1. Marker **Send ikke automatisk svar**, hvis du vil deaktivere funktionen for automatisk svar. Se noten øverst i dette emne.
+    * **Send ikke automatisk svar:** Marker denne valgmulighed for at forhindre, at SuperOffice Service sender et automatisk svar til kunder, der skriver til denne e-mailkonto.
 
-    1. I feltet **E-mailfelt** kan du tilføje en kommasepareret liste med e-mailfelter (hovedfelter), der skal vises i sagsmeddelelsen. Eksempler på sådanne felter er Til og Kopi.
+    * **E-mailfelt:** Angiv en kommasepareret liste med e-mailfelter (hovedfelter), der skal vises i sagsmeddelelsen, f.eks. Til og Kopi.
 
-    1. På listen **Svarskabelon til svar til kunde** skal du vælge, hvilken svarskabelon der skal bruges ved automatisk besvarelse til kunden.
+    * **Svarskabelon til svar til kunde:** Vælg den svarskabelon, som SuperOffice Service bruger ved automatisk besvarelse til kunden.
 
-    1. **Foreslå FAQ-poster fra**: Hvis du markerer denne valgmulighed, foreslår systemet FAQ-poster ud fra teksten i indgående e-mail-meddelelser. De foreslåede FAQ-poster er tilgængelige som skabelonvariabler og kan derfor gentages i den valgte svarskabelon. Du kan også angive, hvilken gren af FAQ-træet der skal søges i, ved at angive den ønskede mappe.
+    * **Foreslå FAQ-poster fra:** Marker denne valgmulighed for at lade SuperOffice Service foreslå FAQ-poster ud fra teksten i indgående e-mails. Forslagene er tilgængelige som skabelonvariabler, så du kan genbruge dem i svarskabelonen. Hvis du kun vil søge i en del af FAQ-træet, skal du vælge den ønskede mappe.
 
-1. **Importér autosvar og systemmeddelelser**: Som standard importeres e-mails, der indeholder fraværsmeddelelser, systemmeddelelser og andre irrelevante meddelelser, ikke. Hvis du ønsker at importere sådanne e-mails, kan du markere denne mulighed.
+    <Note>
+    SuperOffice Service har også en [systemdækkende indstilling][5], **Send ikke e-mail til nye personer**.
+    </Note>
 
-1. **AI-tjenester**: Her kan du vælge følgende indstillinger for kategorisering og tekstanalyse ved hjælp af [AI][ai1]:
+1. **Importér autosvar og systemmeddelelser:** Som standard blokeres fraværsmeddelelser og systemmeddelelser. Marker denne valgmulighed for at lade dem passere.
 
-    * **Brug AI til at foreslå kategorier**: Vælg denne indstilling for at lade AI foreslå en kategori for sager baseret på indholdet af e-mails.
-    * **Brug tekstanalyse**: Vælg denne indstilling for at lade AI'en analysere teksten i e-mails for at registrere sprog (til oversættelse) og udføre synspunktsanalyse.
+1. **AI-tjenester:** Vælg indstillingerne for kategorisering og tekstanalyse ved hjælp af [AI][6]:
+
+    * **Brug AI til at foreslå kategorier:** Lad AI foreslå en kategori for sager baseret på indholdet af e-mails.
+
+    * **Brug tekstanalyse:** Lad AI analysere teksten i e-mails for at registrere sprog (til oversættelse) og udføre synspunktsanalyse.
 
 1. Klik på **OK**. E-mailkontoen oprettes.
 
+## Opsæt videresendelse
+
+Hvis du har angivet din egen adresse, skal du videresende dens e-mail til SuperOffice Service. Hvis du har brugt en SuperOffice-adresse, kan du springe dette afsnit over.
+
+1. På listen **E-mail-konti** finder du e-mailkontoen og kopierer **Videresendelsesadresse**.
+
+1. I dit eget e-mailsystem opsætter du videresendelse fra din adresse til videresendelsesadressen.
+
+1. Send en testmail til din adresse, og kontrollér, at der oprettes en sag.
+
+For at holde svar fra SuperOffice Service ude af spammapper skal du opsætte [SPF][3] og [DKIM][4] for dit domæne.
+
 [1]: ./create-email-filter
-[ai1]: ../../../ai/learn/index
+[2]: /en/online/mail-services/mailgun
+[3]: /en/online/mail-services/mailgun/spf
+[4]: /en/online/mail-services/mailgun/dkim
+[5]: /da/admin/preferences/service-settings
+[6]: /da/ai/learn

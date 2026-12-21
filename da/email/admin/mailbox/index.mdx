@@ -2,10 +2,10 @@
 uid: help-da-email-service
 title: Administration af e-mailkonti
 description: Administration af e-mailkonti
-keywords: ['e-mail-konto', 'e-mail']
+keywords: ['e-mail-konto', 'e-mail', 'videresendelsesadresse']
 author: digitaldiina
-date: 05.04.2026
-so_version: 11.13
+date: 12.21.2026
+so_version: 12.8
 content_type: concept
 functional_right:
 license: serviceessentials
@@ -35,24 +35,24 @@ import NoteInsufficientRights from "../../../learn/snippets/note-insufficient-ri
 
 <NoteInsufficientRights />
 
-I skærmbilledet **E-mail** kontrollerer du de mekanismer, som styrer indgående og udgående e-mails. Import af e-mail sker ved, at SuperOffice Service regelmæssigt henter e-mail fra en eller flere e-mail-konti. Disse e-mail-meddelelser kan scannes af e-mail-filtre, der behandler e-mail-meddelelserne alt efter indhold, og generere sager. Udgående e-mails (svar) fra systemet lægges i udbakken og sendes regelmæssigt til en e-mail-server, der videresender e-mail-meddelelserne. Importerede e-mail-meddelelser, der er blevet blokeret (af et filter), vises på fanen **Blokeret e-mail** og skal gennemgås manuelt.
+I skærmbilledet **E-mail** kontrollerer du de mekanismer, som styrer indgående og udgående e-mails. SuperOffice-e-mailtjenesten leverer nye e-mails til dine e-mailkonti, efterhånden som de ankommer. SuperOffice Service henter ikke e-mail fra din e-mailserver. E-mailfiltre kan scanne indgående e-mail, behandle den alt efter indhold og generere sager. Svar fra systemet lægges i udbakken og sendes regelmæssigt til en e-mail-server, der videresender dem. Indgående meddelelser, som et filter blokerer, vises på fanen **Blokeret e-mail** og skal gennemgås manuelt.
 
 ## E-mail-konti
 
 På fanen **E-mail-konti** finder du en oversigt over de installerede e-mail-konti. Denne oversigt indeholder følgende kolonner:
 
-* **Adresse**: E-mail-kontoens afsenderadresse.
-* **Kategori**: Sager fra e-mailkontoen vil blive tildelt til denne kategori.
-* **Prioritet**: Den prioritet, som nye sager får, når de registreres fra denne e-mail-konto.
-* **Videresendelsesadresse**: Hvis du ikke bruger e-mailfunktionerne i SuperOffice, videresendes e-mails til denne adresse.
+* **Adresse:** E-mail-kontoens afsenderadresse.
+* **Kategori:** Sager fra e-mailkontoen vil blive tildelt til denne kategori.
+* **Prioritet:** Den prioritet, som nye sager får, når de registreres fra denne e-mail-konto.
+* **Videresendelsesadresse:** Hvis du bruger din egen e-mailadresse, skal du videresende dens e-mail til denne adresse.
 
 ### Indbakke til e-mail {#email-in}
 
 På fanen **Indbakke til e-mail** finder du en oversigt over de e-mail-meddelelser, der venter på at blive læst. Følgende indstillinger er også tilgængelige fra knappen <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i>:
 
-* **Eksporter**: Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
+* **Eksporter:** Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
 
-* **Slet**: Klik her for at slette de markerede e-mails.
+* **Slet:** Klik her for at slette de markerede e-mails.
 
     <Note>
     Du kan ikke fortryde denne handling.
@@ -68,11 +68,11 @@ Vælg **Vis sendte e-mails** i nederste højre hjørne for også at få vist de 
 
 Følgende indstillinger er også tilgængelige fra knappen <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i>:
 
-* **Eksporter**: Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
+* **Eksporter:** Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
 
-* **Send**: Bruges kun til at sende de valgte e-mails igen, hvis der opstod en fejl med den automatiske mailing.
+* **Send:** Bruges kun til at sende de valgte e-mails igen, hvis der opstod en fejl med den automatiske mailing.
 
-* **Slet**: Klik her for at slette de markerede e-mails.
+* **Slet:** Klik her for at slette de markerede e-mails.
 
     <Note>
     Du kan ikke fortryde denne handling.
@@ -84,16 +84,16 @@ Hvis du klikker på en af meddelelserne på denne fane, vises skærmbilledet **U
 
 På fanen **Blokeret e-mail** finder du en oversigt over indgående e-mail-meddelelser, der er blevet blokeret af et e-mail-filter. Klik på en e-mail-meddelelse for at få vist indholdet. Hvis der ikke er tilstrækkelig plads til alle e-mails på en side, kan du klikke på <i class="ph ph-arrow-right" aria-label="Arrow right"></i> for at navigere til næste side. Denne oversigt indeholder følgende kolonner:
 
-* **Hvornår**: Angiver, hvornår e-mail-meddelelsen blev blokeret.
-* **E-mail-konto**: Angiver, hvilken e-mail-konto der importerede e-mail-meddelelsen.
+* **Hvornår:** Angiver, hvornår e-mail-meddelelsen blev blokeret.
+* **E-mail-konto:** Angiver, hvilken e-mail-konto der importerede e-mail-meddelelsen.
 * **E-mail-filter** Angiver, hvilket e-mail-filter der blokerede e-mail-meddelelsen.
-* **E-mailens emne**: Viser titlen på meddelelsen.
+* **E-mailens emne:** Viser titlen på meddelelsen.
 
 Følgende indstillinger er også tilgængelige fra <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i>:
 
-* **Eksporter**: Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
-* **Import**: Bruges til at importere de valgte e-mails. Det e-mail-filter, der blokerede e-mail-meddelelsen, vil så blive ignoreret, men andre e-mail-filtre vil kunne blive aktiveret.
-* **Slet**: Bruges til at slette de blokerede e-mail-meddelelser, der er markeret.
+* **Eksporter:** Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
+* **Import:** Bruges til at importere de valgte e-mails. Det e-mail-filter, der blokerede e-mail-meddelelsen, vil så blive ignoreret, men andre e-mail-filtre vil kunne blive aktiveret.
+* **Slet:** Bruges til at slette de blokerede e-mail-meddelelser, der er markeret.
 
 ### Indbakke til sms {#sms-in}
 
@@ -103,9 +103,9 @@ Hvis denne fane ikke vises, tyder det på, at du ikke har sms-modulet, eller at 
 
 På fanen **Indbakke til sms** finder du en oversigt over de sms-meddelelser, der venter på at blive læst. Følgende alternativer er også tilgængelige fra menuknappen:
 
-* **Eksporter**: Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
+* **Eksporter:** Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
 
-* **Slet**: Klik her for at slette de markerede meddelelser.
+* **Slet:** Klik her for at slette de markerede meddelelser.
 
     <Note>
     Du kan ikke fortryde denne handling.
@@ -123,11 +123,11 @@ Hvis denne fane ikke vises, tyder det på, at du ikke har sms-modulet, eller at 
 
 Følgende alternativer er også tilgængelige fra menuknappen:
 
-* **Eksporter**: Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
+* **Eksporter:** Bruges til at eksportere listen til en fil. Du kan vælge mellem disse formater: Excel, HTML og almindelig tekst.
 
-* **Send**: Bruges kun til at sende de valgte meddelelser igen, hvis der opstod en fejl med den automatiske mailing.
+* **Send:** Bruges kun til at sende de valgte meddelelser igen, hvis der opstod en fejl med den automatiske mailing.
 
-* **Slet**: Klik her for at slette de markerede meddelelser.
+* **Slet:** Klik her for at slette de markerede meddelelser.
 
     <Note>
     Du kan ikke fortryde denne handling.

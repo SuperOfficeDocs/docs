@@ -2,10 +2,10 @@
 uid: help-sv-email-service
 title: Servicemejl
 description: Servicemejl
-keywords: ['brevlåda']
+keywords: ['brevlåda', 'e-post', 'adress för vidarebefordran']
 author: digitaldiina
-date: 05.04.2026
-so_version: 11.13
+date: 12.21.2026
+so_version: 12.8
 content_type: concept
 functional_right:
 license: serviceessentials
@@ -25,8 +25,8 @@ redirect_from:
 boost: 1.5
 userflow_index: true
 related:
-  - Skapa e-postlådor: /sv/email/admin/mailbox/create-mailbox
-  - Ta bort e-postlådor: /sv/email/admin/mailbox/delete-mailbox
+  - /sv/email/admin/mailbox/create-mailbox
+  - Ta bort brevlådor: /sv/email/admin/mailbox/delete-mailbox
   - /sv/email/admin/mailbox/create-email-filter
 language: sv
 ---
@@ -35,24 +35,24 @@ import NoteInsufficientRights from "../../../learn/snippets/note-insufficient-ri
 
 <NoteInsufficientRights />
 
-I fönstret **E-post** kontrollerar du de mekanismer som styr inkommande och utgående e-post. E-postmeddelanden importeras genom att SuperOffice Service regelbundet samlar in e-post från en eller flera brevlådor. Dessa e-postmeddelanden kan skannas av e-postfilter som behandlar meddelandena baserat på deras innehåll och generar ärenden. Utgående e-post (svar) från systemet placeras i utkorgen och skickas regelbundet till en e-postserver som vidarebefordrar dem. Importerade e-postmeddelanden som har blockerats (av ett filter) visas på fliken **Blockerad e-post** och måste gås igenom manuellt.
+I fönstret **E-post** kontrollerar du de mekanismer som styr inkommande och utgående e-post. E-posttjänsten i SuperOffice levererar nya e-postmeddelanden till dina brevlådor när de kommer in. SuperOffice Service hämtar inte e-post från din e-postserver. E-postfilter kan skanna inkommande e-post, behandla den baserat på innehållet och generera ärenden. Svar från systemet placeras i utkorgen och skickas regelbundet till en e-postserver som vidarebefordrar dem. Inkommande meddelanden som ett filter blockerar visas på fliken **Blockerad e-post** och måste gås igenom manuellt.
 
 ## E-postlådor
 
 På fliken **E-postlådor** visas en översikt över installerade e-postlådor. I översikten finns följande kolumner:
 
-* **Adress**: E-postlådans avsändaradress.
-* **Kategori**: Ärenden från e-postlådan placeras i denna kategori.
-* **Prioritet**: Prioritet som nya ärenden får när de registreras från den här brevlådan.
-* **Adress för vidarebefordran**: Om du inte använder e-postfunktionerna i SuperOffice vidarebefordras e-postmeddelanden till denna adress.
+* **Adress:** E-postlådans avsändaradress.
+* **Kategori:** Ärenden från e-postlådan placeras i denna kategori.
+* **Prioritet:** Prioritet som nya ärenden får när de registreras från den här brevlådan.
+* **Adress för vidarebefordran:** Om du använder din egen e-postadress vidarebefordrar du dess e-post till den här adressen.
 
 ### Inkorg för e-post {#email-in}
 
 På fliken **Inkorg för e-post** finns en lista med alla e-postmeddelanden i inläsningskön. Följande alternativ är också tillgängliga via knappen <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i>:
 
-* **Exportera**: Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
+* **Exportera:** Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
 
-* **Ta bort**: Används för att ta bort de valda e-postmeddelandena.
+* **Ta bort:** Används för att ta bort de valda e-postmeddelandena.
 
     <Note>
     Denna åtgärd kan inte ångras.
@@ -68,11 +68,11 @@ Välj **Visa skickade e-postmeddelanden** längst ner till höger om du även vi
 
 Följande alternativ är också tillgängliga via knappen <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i>:
 
-* **Exportera**: Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
+* **Exportera:** Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
 
-* **Skicka**: Används för att bara skicka om de markerade e-postmeddelandena om det uppstod fel i det automatiska utskicket.
+* **Skicka:** Används för att bara skicka om de markerade e-postmeddelandena om det uppstod fel i det automatiska utskicket.
 
-* **Ta bort**: Används för att ta bort de valda e-postmeddelandena.
+* **Ta bort:** Används för att ta bort de valda e-postmeddelandena.
 
     <Note>
     Denna åtgärd kan inte ångras.
@@ -84,16 +84,16 @@ Om du klickar på ett av meddelandena på den här fliken visas fönstret **Utg�
 
 På fliken **Blockerad e-post** finns en lista över inkommande e-postmeddelanden som har blockerats av ett e-postfilter. Klicka på ett e-postmeddelande om du vill visa innehållet. Om alla e-postmeddelanden inte ryms på en sida kan du klicka på <i class="ph ph-arrow-right" aria-label="Arrow right"></i> för att navigera till nästa sida. I översikten finns följande kolumner:
 
-* **När**: Anger när e-postmeddelandet blockerades.
-* **E-postlåda**: Anger vilken brevlåda som importerade e-postmeddelandet.
-* **E-postfilter**: Anger vilket e-postfilter som blockerade e-postmeddelandet.
-* **E-postmeddelandets rubrik**: Visar meddelandets rubrik.
+* **När:** Anger när e-postmeddelandet blockerades.
+* **E-postlåda:** Anger vilken brevlåda som importerade e-postmeddelandet.
+* **E-postfilter:** Anger vilket e-postfilter som blockerade e-postmeddelandet.
+* **E-postmeddelandets rubrik:** Visar meddelandets rubrik.
 
 Följande alternativ är också tillgängliga via <i class="ph ph-dots-three-circle-vertical" aria-label="Task menu"></i>:
 
-* **Exportera**: Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
-* **Import**: Används för att importera de valda e-postmeddelandena. Det e-postfilter som blockerade e-postmeddelandet ignoreras medan övriga e-postfilter kan vara aktiverade.
-* **Ta bort**: Används för att ta bort de markerade blockerade e-postmeddelandena.
+* **Exportera:** Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
+* **Import:** Används för att importera de valda e-postmeddelandena. Det e-postfilter som blockerade e-postmeddelandet ignoreras medan övriga e-postfilter kan vara aktiverade.
+* **Ta bort:** Används för att ta bort de markerade blockerade e-postmeddelandena.
 
 ### Inkorg för SMS {#sms-in}
 
@@ -103,9 +103,9 @@ Om fliken inte syns betyder det att SMS-modulen inte är installerad eller att S
 
 På fliken **Inkorg för SMS** finns en lista över alla SMS-meddelanden i inläsningskön. Följande alternativ är också tillgängliga via menyknappen:
 
-* **Exportera**: Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
+* **Exportera:** Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
 
-* **Ta bort**: Används för att ta bort de valda meddelandena.
+* **Ta bort:** Används för att ta bort de valda meddelandena.
 
     <Note>
     Denna åtgärd kan inte ångras.
@@ -123,11 +123,11 @@ Om fliken inte syns betyder det att SMS-modulen inte är installerad eller att S
 
 Följande alternativ är också tillgängliga via menyknappen:
 
-* **Exportera**: Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
+* **Exportera:** Används för att exportera listan till en fil. Du kan välja mellan följande format: Excel, HTML och oformaterad text.
 
-* **Skicka**: Används för att bara skicka om de markerade e-postmeddelandena om det uppstod fel i det automatiska utskicket.
+* **Skicka:** Används för att bara skicka om de markerade e-postmeddelandena om det uppstod fel i det automatiska utskicket.
 
-* **Ta bort**: Används för att ta bort de valda meddelandena.
+* **Ta bort:** Används för att ta bort de valda meddelandena.
 
     <Note>
     Denna åtgärd kan inte ångras.

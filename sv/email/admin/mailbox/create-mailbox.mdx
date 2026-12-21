@@ -1,11 +1,11 @@
 ---
 uid: help-sv-service-mailbox-create
 title: Skapa brevlåda
-description: Skapa brevlåda
-keywords: ['e-post', 'Ny brevlåda', 'Egenskaper för brevlåda']
+description: Skapa en brevlåda så att e-post till din supportadress blir ärenden i SuperOffice Service.
+keywords: ['e-post', 'Ny brevlåda', 'Egenskaper för brevlåda', 'adress för vidarebefordran', 'Mailgun']
 author: digitaldiina
-date: 11.18.2026
-so_version: 12.7
+date: 12.21.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: core
@@ -16,7 +16,7 @@ audience_tooltip: Settings and maintenance
 userflow_index: true
 related:
   - Ta bort brevlådor: /sv/email/admin/mailbox/delete-mailbox
-  - E-post i Service och Marketing: /en/online/mail-services/curl/index
+  - E-posttjänsten Mailgun: /en/online/mail-services/mailgun
   - Skapa brevlåda (lokalt): https://help.superoffice.com/docs/11/sv/email/admin/mailbox/create-mailbox.html
 language: sv
 ---
@@ -24,31 +24,27 @@ language: sv
 import GotoEmail from "./snippets/goto-email.md";
 import StepSetLanguage from "./snippets/step-set-language.md";
 
-Du kan skapa en brevlåda som ska användas för att importera e-post till SuperOffice Service. Innan du kan göra detta måste du skapa en brevlåda på den e-postserver som e-posten levereras till.
+Skapa en brevlåda för varje e-postadress som dina kunder skriver till, till exempel `support@company.com`. SuperOffice Service skapar ett ärende av varje e-postmeddelande som kommer in i brevlådan.
 
-<Note>
-Innan du konfigurerar en brevlåda måste du kontrollera att det inte finns gamla meddelanden i denna brevlåda på e-postservern. SuperOffice Service importerar all e-post i brevlådan och du riskerar att skicka autosvar till alla kontakter som har skickat e-post till adressen. Om du vill importera dessa gamla e-postmeddelanden bör du inaktivera autosvarfunktionen. Först och främst gäller detta alternativet **Skicka inte automatiskt svar** i fönstret **Egenskaper för brevlåda** och alternativet **Skicka inte e-post till nya kontakter** på fliken **Inställningar** i fönstret **System** i SuperOffice Service.
-</Note>
+Du ansluter inte SuperOffice Service till en e-postserver. E-posttjänsten i SuperOffice (Mailgun) levererar nya e-postmeddelanden till brevlådan när de kommer in. SuperOffice Service hämtar inte e-post från din e-postserver och importerar inte gamla meddelanden.
 
-## Steg
+## Välj vilken adress du ska använda
+
+* **Din egen adress:** Ange din egen adress, till exempel `support@company.com`. SuperOffice Service ger brevlådan en adress för vidarebefordran, och du ställer in vidarebefordran från din egen adress till den.
+
+* **En SuperOffice-adress:** Ange ett namn på din SuperOffice-e-postdomän, till exempel `support@yourcompany.suocrm.eu`. Du behöver inte ställa in vidarebefordran.
+
+Mer information om alternativen finns i [E-posttjänsten Mailgun][2].
+
+## Skapa en brevlåda
 
 1. <GotoEmail />
 
-1. Klicka på **Ny brevlåda**. Skärmen **Egenskaper för brevlåda** visas med fliken **Egenskaper** öppen.
+1. Klicka på **Ny brevlåda**. Skärmen **Egenskaper för brevlåda** visas.
 
-1. I fältet **Adress** anger du namnet utan @domän.xx och trycker på **tabbtangenten** för att lägga till CRM Online-inställningarna till e-postadressen.
+1. I fältet **Adress** anger du adressen som dina kunder skriver till. Om du anger ett namn utan @domän trycker du på tabbtangenten för att lägga till din SuperOffice-e-postdomän. Om du vill lägga till ett vänligt namn anger du det i fältet **Namn**.
 
-    <Note>
-    En vänlig e-postadress kan läggas till på adressen genom att ("vänligt namn") läggs till i slutet av e-postadressen. Exempel: `info@company.com` (Kund AB).
-    </Note>
-
-1. Välj kategori, prioritet, och ärendetyp:
-
-    * I listrutan **Kategori** väljer du vilken kategori meddelandena i den här brevlådan ska höra till.
-
-    * I listrutan **Prioritet** väljer du vilken prioritet ärenden från den här brevlådan ska få.
-
-    * I listrutan **Ärendetyp** väljer du typen av meddelanden som hör hemma i den här brevlådan.
+1. Välj kategori, ärendetyp och prioritet för ärenden från den här brevlådan.
 
     <Note>
     Ärenden som skapas från inkommande e-post får statusen **Aktivt**. Om ett [e-postfilter][1] har **Stäng ärende** markerat får de i stället statusen **Avslutat**. Standardstatus från kategorin, ärendetypen och användarinställningarna används inte.
@@ -58,22 +54,43 @@ Innan du konfigurerar en brevlåda måste du kontrollera att det inte finns gaml
 
 1. Ange svar:
 
-    1. Markera **Skicka inte automatiskt svar** om du vill inaktivera den automatiska svarsfunktionen. Se anmärkningen högst upp i det här avsnittet.
+    * **Skicka inte automatiskt svar:** Markera det här alternativet om du vill att SuperOffice Service inte ska skicka ett automatiskt svar till kunder som skriver till den här brevlådan.
 
-    1. I fältet **E-postfält** kan du lägga in en kommaseparerad lista med e-postfält (sidhuvud) som ska visas i ärendemeddelandet, till exempel Till och Kopia.
+    * **E-postfält:** Ange en kommaseparerad lista med e-postfält (sidhuvud) som ska visas i ärendemeddelandet, till exempel Till och Kopia.
 
-    1. I listrutan **Svarsmall för svar till kund** väljer du vilken svarsmall som ska användas för autosvar till kunden.
+    * **Svarsmall för svar till kund:** Välj den svarsmall som SuperOffice Service använder när den svarar automatiskt till kunden.
 
-    1. **Föreslå FAQ-poster från**: Om du markerar det här alternativet föreslår systemet FAQ-poster baserat på texten i inkommande e-postmeddelanden. De föreslagna FAQ-posterna blir tillgängliga som mallvariabler och kan därför upprepas i den valda svarsmallen. Du kan även specificera vilken gren av FAQ-trädet sökningen ska göras i, genom att specificera önskad mapp.
+    * **Föreslå FAQ-poster från:** Markera det här alternativet om du vill att SuperOffice Service ska föreslå FAQ-poster baserat på texten i inkommande e-postmeddelanden. Förslagen blir tillgängliga som mallvariabler, så du kan återanvända dem i svarsmallen. Om du bara vill söka i en del av FAQ-trädet väljer du den mapp du vill ha.
 
-1. **Importera automatiska svar och systemmeddelanden**: Som standard importeras inte e-postmeddelanden som innehåller meddelanden, systemmeddelanden och andra irrelevanta meddelanden. Om du vill importera sådana e-postmeddelanden kan du markera det här alternativet.
+    <Note>
+    SuperOffice Service har också en [systemövergripande inställning][5], **Skicka inte e-post till nya kontakter**.
+    </Note>
 
-1. **AI-tjänster**: Här kan du välja följande alternativ för kategorisering och textanalys med [AI][ai1]:
+1. **Importera automatiska svar och systemmeddelanden:** Som standard blockeras frånvaromeddelanden och systemmeddelanden. Markera det här alternativet om du vill släppa igenom dem.
 
-    * **Använd AI för att föreslå kategorier**: Välj det här alternativet om du vill låta AI:n föreslå en kategori för ärenden baserat på innehållet i e-postmeddelanden.
-    * **Använd textanalys**: Välj det här alternativet om du vill låta AI:n analysera texten i e-postmeddelanden för att identifiera språk (för översättning) och utföra sentimentanalys.
+1. **AI-tjänster:** Välj alternativen för kategorisering och textanalys med [AI][6]:
+
+    * **Använd AI för att föreslå kategorier:** Låt AI:n föreslå en kategori för ärenden baserat på innehållet i e-postmeddelanden.
+
+    * **Använd textanalys:** Låt AI:n analysera texten i e-postmeddelanden för att identifiera språk (för översättning) och utföra sentimentanalys.
 
 1. Klicka på **OK**. Brevlådan skapas.
 
+## Ställ in vidarebefordran
+
+Om du angav din egen adress vidarebefordrar du dess e-post till SuperOffice Service. Om du använde en SuperOffice-adress hoppar du över det här avsnittet.
+
+1. Leta upp brevlådan i listan **E-postlådor** och kopiera **Adress för vidarebefordran**.
+
+1. Ställ in vidarebefordran från din adress till adressen för vidarebefordran i ditt eget e-postsystem.
+
+1. Skicka ett testmeddelande till din adress och kontrollera att ett ärende skapas.
+
+Ställ in [SPF][3] och [DKIM][4] för din domän för att hålla svar från SuperOffice Service borta från skräppostmappar.
+
 [1]: ./create-email-filter
-[ai1]: ../../../ai/learn/index
+[2]: /en/online/mail-services/mailgun
+[3]: /en/online/mail-services/mailgun/spf
+[4]: /en/online/mail-services/mailgun/dkim
+[5]: /sv/admin/preferences/service-settings
+[6]: /sv/ai/learn
