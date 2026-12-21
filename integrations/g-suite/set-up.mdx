@@ -4,7 +4,7 @@ title: Set up Google Workspace Document Integration
 description: How to set up Google Workspace Document Integration for SuperOffice.
 keywords: ['set up Google Workspace', 'add document integration']
 author: Frode B, Martin Pavlas, digitaldiina
-date: 07.12.2024
+date: 12.21.2026
 content_type: howto
 category: integration
 topic: Google Workspace documents
@@ -43,9 +43,9 @@ Due to the requirements of recycling the site, it is best practice to plan ahead
 
 * All usernames in CRM Online must match the Google domain username, and can be set in advance at any time. Remember to notify users of any change to their username.
 
-## Step 1 - Prepare your SuperOffice installation
+## Step 1: Prepare your SuperOffice installation
 
-### 1. Update usernames in SuperOffice Settings and maintenance
+### Update usernames in SuperOffice Settings and maintenance
 
 All SuperOffice usernames must match the email address of a Google-account that belongs to `<customerdomain.com>`.
 
@@ -61,11 +61,11 @@ Make sure the user's username in SuperOffice CRM Online is what the their userna
 
 You see the Google usernames here: [https://admin.google.com/ac/users][4]
 
-### 2. Make sure you have registered your IDP for your domain
+### Make sure you have registered your IDP for your domain
 
 Read how-to here: [How to configure IDP][3]
 
-## Step 2 - Create a Google Workspace "service-account" (recommended)
+## Step 2: Create a Google Workspace "service-account" (recommended)
 
 <GSuiteServiceAccountRecommended />
 
@@ -90,7 +90,7 @@ To create a Google Google Workspace service-account for SuperOffice in your Goog
 
 If successful, you should be brought to a page that shows you information about your current account.
 
-## Step 3 - Connect Google Workspace and SuperOffice CRM Online
+## Step 3: Connect Google Workspace and SuperOffice CRM Online
 
 To connect Google Workspace and CRM Online - you may use standard setup (Root folder in Drive) or choose to specify where in the Drive folder structure to store the templates and documents.
 
@@ -130,7 +130,7 @@ To connect your SuperOffice Online installation to Google:
 
 Your SuperOffice Online installation is now able to talk to Google Workspace and use your service account's Google Drive as a document-storage backend.
 
-## Step 4 - Update document template storage location in SuperOffice
+## Step 4: Update document template storage location in SuperOffice
 
 Follow the instructions to [link document templates][7]. This will store the template in the Google cloud, and when the user uses this template - the document created will also be saved in the Google cloud and opened with Google Drive.
 

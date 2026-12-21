@@ -3,8 +3,8 @@ uid: mirroring_migrate
 title: Migrate from the legacy mirroring service
 description: How to migrate from the legacy WCF-based Database Mirroring service to the new outbound-only client.
 keywords: ['database mirroring', 'replication', 'migration', 'cutover']
-author: Margrethe Romnes
-date: 11.27.2026
+author: digitaldiina, Margrethe Romnes
+date: 12.21.2026
 so_version: 12
 content_type: howto
 platform: web
@@ -45,13 +45,13 @@ The two implementations are **independent**. They do not share state, and there 
 
 ## Step-by-step migration
 
-### 1. Create a new replica database
+### Step 1: Create a new replica database
 
 Create an empty database alongside the existing one, with a clearly distinct name. The convention used here is `<existing_name>_new`, for example, if the legacy replica is `SuperOfficeReplica`, create `SuperOfficeReplica_new`.
 
 The database should be empty: the new client performs an initial CDC snapshot during provisioning.
 
-### 2. Provision the new client against the new database
+### Step 2: Provision the new client against the new database
 
 Follow the [setup guide][1]. When you configure `appsettings.json`, point `ReplicaDatabase.ConnectionString` at `SuperOfficeReplica_new`. Then run:
 
@@ -65,11 +65,11 @@ During `provision`, you're asked for a [technical contact][9]: the person SuperO
 
 The legacy mirroring service continues to feed the existing replica untouched.
 
-### 3. Run both services in parallel
+### Step 3: Run both services in parallel
 
 The legacy service populates the original replica; the new client populates the `_new` replica. They are independent and do not contend.
 
-### 4. Validate the new replica
+### Step 4: Validate the new replica
 
 While both services are running:
 
@@ -78,7 +78,7 @@ While both services are running:
 * Confirm that schema changes pushed during the parallel period reach both replicas.
 * Verify that any auxiliary objects on the legacy replica (custom indexes, views, synonyms, triggers) have been re-created on the new replica. See [What does not carry over][7].
 
-### 5. Cut over with a database rename
+### Step 5: Cut over with a database rename
 
 When validation is complete:
 
@@ -105,7 +105,7 @@ When validation is complete:
 
 5. **Start the Windows Service.** The session state lives in the `_ReplicationState` table inside the database itself, so it follows the database through the rename - no re-provisioning is required.
 
-### 6. Switch existing service connections
+### Step 6: Switch existing service connections
 
 Downstream services and applications that consume the replica typically reference the database by name in their connection strings. Because the renamed database now carries the original name, the connection strings themselves do not need to change. However, the consuming services do need to **reconnect** so that pooled connections and any cached schema metadata are refreshed:
 
@@ -113,7 +113,7 @@ Downstream services and applications that consume the replica typically referenc
 * **Long-lived processes** that hold prepared statements or schema handles must be cycled; a pool reset alone is not always sufficient.
 * **Confirm SQL Server logins, database users, and role memberships** on the renamed database are intact. A rename preserves principals, but it is worth a check - especially for service accounts that downstream applications depend on.
 
-### 7. Turn off the legacy mirroring on both sides
+### Step 7: Turn off the legacy mirroring on both sides
 
 On the **customer side**, stop the legacy mirroring client (or stop and disable the IIS site that hosts it).
 
