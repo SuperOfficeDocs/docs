@@ -3,8 +3,8 @@ uid: sms-connector-config
 title: Configure outgoing SMS connector
 description: How to set up an SMS connector for SuperOffice.
 keywords: ['SMS plugin', 'Compaya', 'CM', 'Intelecom', 'Link Mobility', 'PSWinCom', 'SMSTeknik', 'Twilio', 'TxtLocal']
-author: digitaldiina
-date: 12.08.2026
+author: digitaldiina, eren-donmez
+date: 12.21.2026
 so_version: 12.8
 content_type: howto
 category: Marketing
@@ -27,7 +27,7 @@ This page describes how to set up an SMS connector for SuperOffice.
 
 ## Pre-requisites
 
-You need an **account with the SMS provider** to obtain a username and password to connect to their service.
+You need an **account with the SMS provider** to obtain a username and password to connect to their service (for Compaya: a username and an API key).
 
 **Supported connectors:**
 
@@ -41,17 +41,17 @@ You need an **account with the SMS provider** to obtain a username and password 
 
 ## Steps
 
-1. Select **Marketing** in the navigator.
+1. Click <i class="ph ph-list" aria-label="Main menu"></i> and select **Settings and maintenance**.
 
-1. Click <i class="ph ph-target" aria-hidden="true"></i> **Mailings** in the left panel.
+1. Click <i class="ph ph-gear" aria-hidden="true"></i> **Preferences** in the navigator.
 
-1. Click the **Settings** button in the lower-right corner.
+1. Select the **Global preferences** tab and scroll to **SMS configuration**.
 
 1. Choose your SMS provider from the **Module** list.
 
 1. Enter default country code and sender.
 
-1. In the **Plugin configuration** box, add the following provider-specific settings. Then click **OK**.
+1. In the **Plugin configuration** box, add the following provider-specific settings. Then click **Save**.
 
 <Tabs>
 <Tab title="CM">
@@ -67,8 +67,12 @@ cm_password =
 <Tab title="Compaya">
 ```text
 compaya_username =
-compaya_password =
+compaya_apikey =
 ```
+
+<Note>
+From 10 January 2027, Compaya no longer accepts passwords. Create an API key in the Compaya control panel under **Settings** > **API** and enter it in `compaya_apikey`. Requires SuperOffice 12.8 or later. When `compaya_apikey` is set, `compaya_password` is not used.
+</Note>
 
 ![Compaya SMS plugin configuration -screenshot][img2]
 </Tab>

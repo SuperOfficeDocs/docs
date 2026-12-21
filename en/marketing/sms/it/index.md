@@ -3,9 +3,9 @@ uid: sms-connectors
 title: SMS connectors
 description: NetServer SMS connectors for SuperOffice
 keywords: ['SMS connector', 'SMS plugin', 'SMS plug-in']
-author: digitalidiina
-date: 10.07.2025
-so_version: 11.5
+author: digitaldiina, eren-donmez
+date: 12.21.2026
+so_version: 12.8
 content_type: concept
 category: Marketing
 topic: SMS
@@ -15,6 +15,7 @@ redirect_from: /en/service/sms/index
 userflow_index: true
 related:
   - How to set up an outgoing SMS connector: /en/marketing/sms/it/set-up
+  - SMS configuration in Global preferences: /en/admin/preferences/sms
   - SMS configuration for mailings: /en/marketing/mailing/admin/define-settings-for-mailings#sms
   - About SMS mailboxes: /en/email/admin/mailbox/index#sms-in
 language: en
