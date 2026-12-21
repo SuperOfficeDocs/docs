@@ -2,10 +2,10 @@
 uid: help-no-email-service
 title: Service-e-poster
 description: Service-e-poster
-keywords: ['e-postkasse']
+keywords: ['e-postkasse', 'e-post', 'videresendingsadresse']
 author: digitaldiina
-date: 05.04.2026
-so_version: 11.13
+date: 12.21.2026
+so_version: 12.8
 content_type: concept
 functional_right:
 license: serviceessentials
@@ -35,7 +35,7 @@ import NoteInsufficientRights from "../../../learn/snippets/note-insufficient-ri
 
 <NoteInsufficientRights />
 
-I **E-post**-skjermbildet kontrollerer du mekanismene som håndterer innkommende og utgående e-post . E-poster importeres av SuperOffice Service som regelmessig samler inn e-post fra en eller flere e-postkasser. Disse e-postmeldingene kan skannes av e-postfiltre som behandler e-postmeldinger basert på innhold og genererer saker. Utgående e-post (svar) fra systemet plasseres i utboksen og sendes regelmessig til en e-postserver som videresender meldingene. Importerte e-postmeldinger som er blokkert (av et filter), vises i fanen**Blokkert e-post** og må gjennomgås manuelt.
+I **E-post**-skjermbildet kontrollerer du mekanismene som håndterer innkommende og utgående e-post. E-posttjenesten i SuperOffice leverer ny e-post til e-postkassene dine etter hvert som den kommer. SuperOffice Service henter ikke e-post fra e-postserveren din. E-postfiltre kan skanne innkommende e-post, behandle den basert på innholdet og generere saker. Utgående e-post (svar) fra systemet plasseres i utboksen og sendes regelmessig til en e-postserver som videresender meldingene. Innkommende e-poster som er blokkert av et filter, vises i fanen **Blokkert e-post** og må gjennomgås manuelt.
 
 ## E-postkasser
 
@@ -44,7 +44,7 @@ I fanen **E-postkasser** finner du en oversikt over de installerte e-postkassene
 * **Adresse**: E-postkassens avsenderadresse.
 * **Kategori**: Saker fra e-postkassen tilordnes til denne kategorien.
 * **Prioritet**: Prioriteten som nye saker tilordnes når de registreres fra denne e-postkassen.
-* **Videresendingsadresse**: Hvis du ikke bruker e-postfunksjonene i SuperOffice, videresendes e-poster til denne adressen.
+* **Videresendingsadresse**: Hvis du bruker din egen e-postadresse, videresender du e-posten fra den til denne adressen.
 
 ### Innboks for e-post {#email-in}
 
