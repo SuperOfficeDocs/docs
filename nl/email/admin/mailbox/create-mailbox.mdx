@@ -1,11 +1,11 @@
 ---
 uid: help-nl-service-mailbox-create
 title: Postbussen maken
-description: Postbussen maken
-keywords: ['e-mail', 'Nieuwe postbus', 'Postbuseigenschappen']
+description: Maak een postbus zodat e-mail naar uw supportadres verzoeken wordt in SuperOffice Service.
+keywords: ['e-mail', 'Nieuwe postbus', 'Postbuseigenschappen', 'doorstuuradres', 'Mailgun']
 author: digitaldiina
-date: 11.18.2026
-so_version: 12.7
+date: 12.21.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: core
@@ -16,39 +16,37 @@ audience_tooltip: Settings and maintenance
 userflow_index: true
 related:
   - Postbussen verwijderen: /nl/email/admin/mailbox/delete-mailbox
-  - E-mail in Service en Marketing: /en/online/mail-services/curl/index
-  - Postbus maken (lokaal): https://help.superoffice.com/docs/11/nl/email/admin/mailbox/create-mailbox.html
+  - Mailgun e-mailservice: /en/online/mail-services/mailgun
 language: nl
 ---
 
 import GotoEmail from "./snippets/goto-email.md";
 import StepSetLanguage from "./snippets/step-set-language.md";
 
-U kunt een postbus maken voor het importeren van e-mailberichten in SuperOffice Service. Voordat u dit doet, moet u een postbus maken op de e-mailserver waarnaar de e-mailberichten worden bezorgd.
+Maak een postbus voor elk e-mailadres waar uw klanten naartoe schrijven, bijvoorbeeld `support@company.com`. SuperOffice Service maakt een verzoek van elk e-mailbericht dat in de postbus binnenkomt.
 
-<Note>
-Voordat u een postbus instelt, moet u ervoor zorgen dat er geen oude berichten in deze postbus op de e-mailserver staan. SuperOffice Service importeert alle e-mailberichten in de postbus, hierdoor worden er mogelijk automatische antwoorden verzonden naar alle personen die e-mailberichten naar dit adres hebben gestuurd. Om deze oude e-mails te importeren, moet u de functie voor automatisch beantwoorden uitschakelen. Het gaat om de optie **Niet automatisch antwoorden** in het scherm **Postbuseigenschappen** en de optie **Geen e-mail naar nieuwe personen verzenden** op het tabblad **Instellingen** in het scherm **Systeem** in SuperOffice Service.
-</Note>
+U verbindt SuperOffice Service niet met een e-mailserver. De SuperOffice e-mailservice (Mailgun) levert nieuwe e-mail in de postbus af zodra deze binnenkomt. SuperOffice Service verzamelt geen e-mail van uw e-mailserver en importeert geen oude berichten.
 
-## Stappen
+## Kies welk adres u gebruikt
+
+* **Uw eigen adres**: Voer uw eigen adres in, bijvoorbeeld `support@company.com`. SuperOffice Service geeft de postbus een doorstuuradres en u stelt het doorsturen in van uw eigen adres naar dit doorstuuradres.
+* **Een SuperOffice-adres**: Voer een naam in op uw SuperOffice e-maildomein, bijvoorbeeld `support@yourcompany.suocrm.eu`. U hoeft het doorsturen niet in te stellen.
+
+Zie [Mailgun e-mailservice][2] voor meer informatie over de opties.
+
+## Een postbus maken
 
 1. <GotoEmail />
 
-1. Klik op **Nieuwe postbus**. Het scherm **Postbuseigenschappen** wordt weergegeven met het geopende tabblad **Eigenschappen**.
+1. Klik op **Nieuwe postbus**. Het scherm **Postbuseigenschappen** wordt weergegeven.
 
-1. in het veld **Adres** voert u de naam zonder @domein.xx in en drukt u op **TAB** om de instellingen van CRM Online aan het e-mailadres toe te voegen.
+1. Voer in het veld **Adres** het adres in waar uw klanten naartoe schrijven. Als u een naam zonder @domein invoert, drukt u op TAB om uw SuperOffice e-maildomein toe te voegen. Als u een gebruiksvriendelijke naam wilt toevoegen, voert u deze in het veld **Naam** in.
 
-    <Note>
-    Een gebruiksvriendelijk e-mailadres kan aan het adres worden toegevoegd door toevoeging van ("gebruiksvriendelijke naam") aan het einde van het e-mailadres. Voorbeeld: `info@company.com` (Klant B.V.).
-    </Note>
+1. Selecteer categorie, verzoektype en prioriteit:
 
-1. Selecteer categorie, prioriteit, en verzoektype:
-
-    * In de keuzelijst **Categorie** selecteert u tot welke categorie de berichten in deze postbus behoren.
-
-    * Selecteer in de keuzelijst **Prioriteit** de prioriteit om verzoeken uit deze postbus te geven.
-
-    * Selecteer in de keuzelijst **Verzoektype** het type berichten dat bij deze postbus hoort.
+    * **Categorie**: Selecteer de categorie voor verzoeken uit deze postbus.
+    * **Verzoektype**: Selecteer het type voor verzoeken uit deze postbus.
+    * **Prioriteit**: Selecteer de prioriteit voor verzoeken uit deze postbus.
 
     <Note>
     Verzoeken die vanuit inkomende e-mail worden gemaakt, krijgen de status **Openstaand**. Als **Verzoek sluiten** is ingeschakeld in een [e-mailfilter][1], krijgen ze in plaats daarvan de status **Gesloten**. De standaardstatussen van de categorie, het verzoektype en de gebruikersvoorkeuren worden niet gebruikt.
@@ -58,22 +56,39 @@ Voordat u een postbus instelt, moet u ervoor zorgen dat er geen oude berichten i
 
 1. Stel antwoord in:
 
-    1. Selecteer **Niet automatisch antwoorden** om de functie voor automatisch antwoorden uit te schakelen. Zie de opmerking boven aan dit onderwerp.
+    * **Niet automatisch antwoorden**: Schakel deze optie in om te voorkomen dat SuperOffice Service een automatisch antwoord verzendt naar klanten die naar deze postbus schrijven.
+    * **E-mailvelden**: Voer een door komma's gescheiden lijst in met e-mailvelden (kopteksten) die u in het verzoekbericht wilt weergeven, bijvoorbeeld Aan en Cc.
+    * **Antwoordsjabloon voor antwoord aan contactpersoon**: Selecteer de antwoordsjabloon die SuperOffice Service gebruikt voor het automatisch antwoorden aan de klant.
+    * **Items uit Veelgestelde vragen voorstellen vanuit**: Schakel deze optie in om SuperOffice Service items voor Veelgestelde vragen te laten voorstellen op basis van de tekst in inkomende e-mailberichten. De voorgestelde items zijn beschikbaar als sjabloonvariabelen en kunnen dus worden hergebruikt in de antwoordsjabloon. Als u slechts een deel van de boomstructuur voor Veelgestelde vragen wilt doorzoeken, selecteert u de gewenste map.
 
-    1. In het veld **E-mailvelden** kunt u een door komma's gescheiden lijst met e-mailvelden (kopteksten) invoeren die u in het verzoekbericht wilt weergeven (bijvoorbeeld Aan en Cc).
+    <Note>
+    SuperOffice Service heeft ook een systeembrede instelling, **Geen e-mail naar nieuwe personen verzenden**. Zie [Algemene voorkeuren voor SuperOffice Service-systeeminstellingen][5] voor meer informatie hierover.
+    </Note>
 
-    1. In de keuzelijst **Antwoordsjabloon voor antwoord aan contactpersoon** selecteert u de antwoordsjabloon die u wilt gebruiken voor het verzenden van automatische antwoorden naar de klant.
+1. **Automatische antwoorden en systeemberichten importeren**: Standaard worden niet-aanwezigheidsberichten en systeemberichten geblokkeerd. Schakel deze optie in om ze door te laten.
 
-    1. **Items uit Veelgestelde vragen voorstellen vanuit**: Wanneer u deze optie inschakelt, zal het systeem op basis van de tekst in het inkomende e-mailbericht items voor Veelgestelde vragen voorstellen. De voorgestelde items in Veelgestelde vragen zijn beschikbaar als sjabloonvariabelen en kunnen dus worden hergebruikt in de geselecteerde antwoordsjabloon. U kunt ook aangeven in welke tak van de boomstructuur voor Veelgestelde vragen moet worden gezocht door de map op te geven.
+1. **AI-diensten**: Selecteer de opties voor categorisering en tekstanalyse met behulp van [AI][ai1]:
 
-1. **Automatische antwoorden en systeemberichten importeren**: Standaard worden e-mails die niet-aanwezigheidsberichten, systeemberichten en andere irrelevante berichten bevatten, niet geïmporteerd. Als u dergelijke e-mails wilt importeren, kunt u deze optie aanvinken.
-
-1. **AI-diensten**: Hier kunt u de volgende opties selecteren voor categorisering en tekstanalyse met behulp van [AI][ai1]:
-
-    * **AI gebruiken om categorieën voor te stellen**: Selecteer deze optie om AI een categorie te laten voorstellen voor verzoeken op basis van de inhoud van e-mailberichten.
-    * **Tekstanalyse gebruiken**: Selecteer deze optie om AI de tekst in e-mailberichten te laten analyseren om taal te detecteren (voor vertaling) en sentimentanalyse uit te voeren.
+    * **AI gebruiken om categorieën voor te stellen**: Laat AI een categorie voorstellen voor verzoeken op basis van de inhoud van e-mailberichten.
+    * **Tekstanalyse gebruiken**: Laat AI de tekst in e-mailberichten analyseren om taal te detecteren (voor vertaling) en sentimentanalyse uit te voeren.
 
 1. Klik op **OK**. De postbus wordt gemaakt.
 
+## Het doorsturen instellen
+
+Als u uw eigen adres hebt ingevoerd, stuurt u de e-mail van dit adres door naar SuperOffice Service. Als u een SuperOffice-adres hebt gebruikt, slaat u deze sectie over.
+
+1. Zoek de postbus in de lijst **Postbussen** en kopieer het **Doorstuuradres**.
+
+1. Stel in uw eigen e-mailsysteem het doorsturen in van uw adres naar het doorstuuradres.
+
+1. Stuur een testbericht naar uw adres en controleer of er een verzoek wordt gemaakt.
+
+Stel [SPF][3] en [DKIM][4] in voor uw domein om te voorkomen dat antwoorden van SuperOffice Service in spammappen terechtkomen.
+
 [1]: ./create-email-filter
+[2]: /en/online/mail-services/mailgun
+[3]: /en/online/mail-services/mailgun/spf
+[4]: /en/online/mail-services/mailgun/dkim
+[5]: /nl/admin/preferences/service-settings
 [ai1]: ../../../ai/learn/index
