@@ -2,10 +2,10 @@
 uid: help-sv-email-service
 title: Servicemejl
 description: Servicemejl
-keywords: ['brevlåda']
+keywords: ['brevlåda', 'e-post', 'adress för vidarebefordran']
 author: digitaldiina
-date: 05.04.2026
-so_version: 11.13
+date: 12.21.2026
+so_version: 12.8
 content_type: concept
 functional_right:
 license: serviceessentials
@@ -25,8 +25,8 @@ redirect_from:
 boost: 1.5
 userflow_index: true
 related:
-  - Skapa e-postlådor: /sv/email/admin/mailbox/create-mailbox
-  - Ta bort e-postlådor: /sv/email/admin/mailbox/delete-mailbox
+  - /sv/email/admin/mailbox/create-mailbox
+  - Ta bort brevlådor: /sv/email/admin/mailbox/delete-mailbox
   - /sv/email/admin/mailbox/create-email-filter
 language: sv
 ---
@@ -35,7 +35,7 @@ import NoteInsufficientRights from "../../../learn/snippets/note-insufficient-ri
 
 <NoteInsufficientRights />
 
-I fönstret **E-post** kontrollerar du de mekanismer som styr inkommande och utgående e-post. E-postmeddelanden importeras genom att SuperOffice Service regelbundet samlar in e-post från en eller flera brevlådor. Dessa e-postmeddelanden kan skannas av e-postfilter som behandlar meddelandena baserat på deras innehåll och generar ärenden. Utgående e-post (svar) från systemet placeras i utkorgen och skickas regelbundet till en e-postserver som vidarebefordrar dem. Importerade e-postmeddelanden som har blockerats (av ett filter) visas på fliken **Blockerad e-post** och måste gås igenom manuellt.
+I fönstret **E-post** kontrollerar du de mekanismer som styr inkommande och utgående e-post. E-posttjänsten i SuperOffice levererar nya e-postmeddelanden till dina brevlådor när de kommer in. SuperOffice Service hämtar inte e-post från din e-postserver. E-postfilter kan skanna inkommande e-post, behandla den baserat på innehållet och generera ärenden. Utgående e-post (svar) från systemet placeras i utkorgen och skickas regelbundet till en e-postserver som vidarebefordrar dem. Inkommande e-postmeddelanden som har blockerats av ett filter visas på fliken **Blockerad e-post** och måste gås igenom manuellt.
 
 ## E-postlådor
 
@@ -44,7 +44,7 @@ På fliken **E-postlådor** visas en översikt över installerade e-postlådor. 
 * **Adress**: E-postlådans avsändaradress.
 * **Kategori**: Ärenden från e-postlådan placeras i denna kategori.
 * **Prioritet**: Prioritet som nya ärenden får när de registreras från den här brevlådan.
-* **Adress för vidarebefordran**: Om du inte använder e-postfunktionerna i SuperOffice vidarebefordras e-postmeddelanden till denna adress.
+* **Adress för vidarebefordran**: Om du använder din egen e-postadress vidarebefordrar du dess e-post till den här adressen.
 
 ### Inkorg för e-post {#email-in}
 
