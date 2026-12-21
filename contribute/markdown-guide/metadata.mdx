@@ -70,7 +70,7 @@ Product content pages (everything outside `contribute/`) use a larger property s
 | 21 | `hidden` | If present | `true` to remove the page from sidebar navigation and from `sitemap.xml`/`robots.txt` (still reachable by URL). Used when consolidating several pages into one: pair with `redirect_from` and a `docs.json` redirect. Never set to `false`. Independent of `boost` and the site's own search box: pair with `searchable: true` at the `docs.json` nav-group level (see existing legacy release-notes groups) to keep a hidden page findable in Mintlify's own search despite being out of the nav and off the external sitemap. |
 | 22 | `boost` | If present | Numeric multiplier, for example `0.5` or `2`, on the page's relevance in Mintlify's own search box. **Not** an SEO or Google-indexing setting (see [SEO and social previews][3] for that, a separate `docs.json` concern). Mintlify's own guidance: `0.1`–`0.9` to de-prioritize legacy/deprecated content, `1` is the default (no change, and thus never written), `2`–`5` for landing/quickstart pages, `5`–`10` reserved for pages that should almost always appear first. Avoid values above `10`, since an unreviewed large multiplier can make a barely-relevant page dominate results, which is also why a CI guard pings a technical writer on any `boost` change. Can also be set at the `docs.json`/`config/nav-*.json` group level, applied to every page in that group. Prefer the group level whenever a single nav group cleanly covers the whole set of pages that need the same value, using page-level frontmatter only when the target pages are scattered across otherwise-unrelated groups. |
 | 23 | `userflow_index` | If present | `true` if the page is outside a *learn* folder and should be included in the per-language userhelp sitemap Userflow's in-app Resource Center reads (see [SEO and social previews][3]) |
-| 24 | `related` | If present | Curated related-topics list, only where Mintlify's own automatic suggestions risk a bad match (for example a short, reused action verb repeated across many entities, a broad hub topic, or version pages that pull in the wrong versions). A YAML block sequence in [Mintlify's related pages format][6], where each item is one of three forms. A bare internal path, for example `- /en/ai/admin/index`: Mintlify infers the label, which on this site is the target page's own `title` (also for `index` pages), not its sidebar label. An unquoted `Custom label: /path` mapping, for example `- Set up AI agents: /en/ai/learn/set-up-ai-agents`, when the curated wording should differ from the target's title. An external URL, which opens in a new tab: give it a `Custom label:` too, since there's no page title to infer from. **Never quote the whole entry** (`- "Label: /path"`). YAML reads it as a plain string, so Mintlify drops the label and shows the URL slug instead (`V12`, or `12` for `/release-notes/12`). Quote only the label, and only when it contains a colon followed by a space or starts with a YAML special character, for example `- "Mobile CRM: Access your CRM on the go": /en/mobile/index`. Never use a nested `title`/`href` object, which isn't part of Mintlify's format. On translated pages, keep custom labels in the page's own language. Omit the property entirely to let automatic suggestions run, or set it to `false` to hide the widget (generated-reference trees, release notes, navigation hub pages) |
+| 24 | `related` | If present | Curated related-topics list, only where Mintlify's automatic suggestions risk a bad match. Omit it to let automatic suggestions run, or set it to `false` to hide the widget. See [Related pages][7] |
 | 25 | `noindex` | If present | `true` excludes the page from **all four** of: external search-engine indexing, `sitemap.xml`, this site's own search box, and the AI assistant's context, as one bundled switch rather than an external-only setting. Used on old-version release notes and on category/subcategory navigation hub pages (link lists, not real content) |
 | 26 | `language` | Always | Language code: always last |
 
@@ -103,6 +103,31 @@ A subcategory map page (`mode: "custom"`, `<div id="subcategory">` in the body �
 
 If you're writing release-notes content, or don't know which version or date applies, ask the technical writer rather than guessing.
 
+### Related pages
+
+Mintlify shows a list of related pages at the bottom of each page. By default it picks them from the search index, using the page title. Add `related` only where those automatic suggestions risk a bad match, for example a short action verb reused across many entities, a broad hub topic, or version pages that pull in the wrong versions. Set it to `false` to hide the list, for example on generated-reference trees, release notes, and navigation hub pages.
+
+`related` is a YAML list in [Mintlify's related pages format][6]. Each item takes one of three forms:
+
+```yaml
+related:
+  - /en/ai/admin/index
+  - Set up AI agents: /en/ai/learn/set-up-ai-agents
+  - OAuth 2.0 spec: https://oauth.net/2/
+```
+
+* **Bare internal path**: Mintlify shows the target page's own `title`, also for `index` pages.
+* **Custom label**: use `Label: /path` when the wording should differ from the target's title.
+* **External URL**: always give it a label, since there's no page title to use. It opens in a new tab.
+
+Never quote the whole entry, as in `- "Label: /path"`. YAML reads it as a plain string, so Mintlify drops the label and shows the URL slug instead, such as `V12` or `12`. Quote only the label, and only when it contains a colon followed by a space or starts with a YAML special character:
+
+```yaml
+  - "Mobile CRM: Access your CRM on the go": /en/mobile/index
+```
+
+Don't use nested `title` and `href` keys: they aren't part of Mintlify's format. On translated pages, write custom labels in the page's own language.
+
 ## What to do
 
 If you're creating a new document, fill in as much of the metadata as you can.
@@ -120,3 +145,4 @@ Before any updates get merged in the repo, the reviewers will check this section
 [3]: ../seo
 [5]: ../automated-tests
 [6]: https://www.mintlify.com/docs/organize/related-pages
+[7]: #related-pages
