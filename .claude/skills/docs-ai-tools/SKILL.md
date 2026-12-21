@@ -28,3 +28,7 @@ Run `mint dev` from the repo root. See `contribute/getting-started.mdx` ("Previe
 ## Verify before pushing
 
 Run `markdownlint-cli2` and `mint validate` locally before opening a PR. Full check list, including which are advisory vs. blocking, is in `contribute/automated-tests.mdx` ("Per-PR checks").
+
+## Add a screenshot
+
+Take screenshots on demo data. If one shows personal or tenant data, follow the `redact-screenshot` skill (`.claude/skills/redact-screenshot/SKILL.md`), which uses `tools/redact-screenshot.py`.

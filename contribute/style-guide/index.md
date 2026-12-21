@@ -4,7 +4,7 @@ title: Documentation style guide
 description: Style guide covering tone of voice, capitalization, numbers, links, images, headings, and lists for SuperOffice documentation.
 keywords: ['style guide', 'tone of voice', 'capitalization', 'headings', 'lists']
 author: digitaldiina
-date: 07.09.2026
+date: 12.21.2026
 content_type: reference
 related: false
 language: en
@@ -71,6 +71,14 @@ We use a 24-hour clock and metric units of measurement.
 * Always use alt text!
 * Don't change file names added or delivered by Marketing.
 * Capture screenshots at the highest resolution available.
+
+### Screenshots and personal data
+
+Screenshots are published on a public site. Take them on a tenant with demo data, such as the docs test tenant, so they show fictional companies, contacts and requests.
+
+* Never publish a screenshot that shows real customer data. Retake it on demo data. Don't redact it.
+* Check every screenshot for real names, email addresses, phone numbers, tenant or company names, IDs, hostnames and credentials. Look at tooltips, lists and title bars too.
+* If a screen can't be retaken on demo data, for example a Microsoft or partner consent screen, cover the details with `tools/redact-screenshot.py`. It uses a flat light grey box or fictional text such as `user@example.com` or *Contoso*, never blur. Run it with `--help` for the steps.
 
 ## Headings
 
