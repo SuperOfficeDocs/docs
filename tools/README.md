@@ -71,6 +71,7 @@ Scripts that convert, generate, or verify content for this repo. Not published t
 | `check-vale-spelling-density.py` | top level | Flags per-file Vale spelling-density outliers (language-leakage proxy) | Yes |
 | `compact-redirects.py` | top level | Collapses 1:1 redirects into wildcard rules where safe | Yes |
 | `fix-encoding.ps1` | top level | Fixes UTF-8 mojibake in content files (actively used, e.g. issue #244) | Yes |
+| `redact-screenshot.py` | top level | Covers personal or tenant data in a screenshot with a flat box or fictional text, crops, removes metadata, and verifies nothing original is left; tests in `test_redact_screenshot.py`; see #530 and `.claude/skills/redact-screenshot/` | Yes |
 | `generate-crmscript-nav.ps1` | top level | Generates `config/nav-crmscript-ref.json` from reference MDX | Yes |
 | `generate-footer.ps1` | top level | Generates `components/custom-mode-footer.mdx` from `docs.json` | Yes |
 | `regenerate-crmscript-reference.ps1` | top level | One-command orchestration of the CRMScript regeneration + nav + verify | Yes |
