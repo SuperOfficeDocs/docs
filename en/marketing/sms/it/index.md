@@ -3,9 +3,9 @@ uid: sms-connectors
 title: SMS connectors
 description: NetServer SMS connectors for SuperOffice
 keywords: ['SMS connector', 'SMS plugin', 'SMS plug-in']
-author: eren-donmez
-date: 12.17.2026
-so_version: 11.5
+author: digitaldiina, eren-donmez
+date: 12.21.2026
+so_version: 12.8
 content_type: concept
 category: Marketing
 topic: SMS
