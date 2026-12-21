@@ -3,8 +3,8 @@ uid: help-no-follow-ups
 title: Oppfølging
 description: Oppfølging - Møte, oppgave, telefonsamtale
 keywords: ['oppfølging', 'avtale', 'møte', 'oppgave', 'telefon', 'samtale', 'dagbok']
-author: Bergfrid Dias
-date: 10.13.2026
+author: digitaldiina
+date: 12.21.2026
 so_version: 12.5
 content_type: concept
 license: salesessentials, serviceessentials, marketingessentials
@@ -49,17 +49,19 @@ Oppfølgninger opprettet fra dagboken er som standard møter. Du kan imidlertid 
 
 ## Finn dine oppfølginger
 
-I dagboken vises møter og telefonsamtaler i fanene **Dag**, **Uke**, **Måned**, og **Oversikt**, samt i sidepanelene **Dag**, **Måned**, **Neste dag** og **Uke**.
+I dagboken vises møter og telefonsamtaler med starttid i kalenderen: i fanene **Dag**, **Uke**, **Måned** og **Oversikt**, og i sidepanelene **Dag**, **Måned**, **Neste dag** og **Uke**.
 
-Detaljkortet **Aktiviteter** (i skjermbildene Firma, Person, Salg, Prosjekt og Dagbok) viser alle oppfølginger, inkludert oppgaver.
+Oppgaver og samtaler du ikke har tatt ennå, ligger i dagbokens oppgaveliste, detaljkortet **Aktiviteter**. Som standard finner du den i fanen **Oppgaveliste**. Med innstillingen **Vis aktivitetslister under dagboken** vises den i stedet under kalenderen. Se [Detaljkortene i Dagbok-bildet][21].
+
+Detaljkortet **Aktiviteter** i skjermbildene Firma, Person, Salg og Prosjekt viser alle oppfølginger for firmaet, personen, salget eller prosjektet, inkludert oppgaver.
 
 ## Oppfølgingstyper
 
-| Type | Starttid | Sluttid | Varighet | Frist | Vises i | Beskrivelse | Eksempel |
+| Type | Starttid | Sluttid | Frist | Standard varighet | Vises i | Beskrivelse | Eksempel |
 |---|:-:|:-:|:-:|:-:|---|---|---|
-| Møte (avtale) | &#10003; | &#10003; | Beregnet | | Kalender | Aktivitet med definert start- og sluttid | Eksternt møte med leverandør |
-| Oppgave | | | | &#10003; | Seksjon Aktiviteter | Oppfølging uten starttid | Påminnelse for oppgaver som forfaller til en bestemt tid |
-| Oppfølging (samtale) | &#10003; | | &#10003; | | Seksjon Aktiviteter | Telefonsamtale | Innkommende samtale fra kunde |
+| Møte (avtale) | &#10003; | &#10003; | | 1 time | Kalender | Har fast start- og sluttid. | Eksternt møte med en leverandør |
+| Oppgave | | | &#10003; | | Oppgaveliste | Har en frist, men ingen starttid. | Påminnelse om å sende et tilbud innen fredag |
+| Oppfølging (samtale) | Når samtalen tas | | Når samtalen planlegges | 15 minutter | Oppgaveliste til samtalen er tatt, deretter kalender | En telefonsamtale. | Innkommende samtale fra en kunde |
 
 ## Møte {#meeting}
 
@@ -111,3 +113,4 @@ Standard varighet er **1 time for møter** og **15 minutter for telefonsamtaler*
 [5]: ./invitation/index
 [12]: ../../custom-objects/learn/more-tab
 [20]: ./change-completed-status#auto-complete
+[21]: ./index#section-tabs

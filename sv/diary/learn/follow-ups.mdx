@@ -3,8 +3,8 @@ uid: help-sv-follow-ups
 title: Händelser
 description: Händelser - möte, att göra, samtal
 keywords: ['kalender', 'uppgift', 'händelse', 'bokning', 'möte', 'telefon', 'ringa upp', 'att göra']
-author: Bergfrid Dias
-date: 10.13.2026
+author: digitaldiina
+date: 12.21.2026
 so_version: 12.5
 content_type: concept
 license: salesessentials, serviceessentials, marketingessentials
@@ -49,17 +49,19 @@ Händelser som skapas från fönstret Kalender är som standard möten. Du kan d
 
 ## Hitta dina händelser
 
-I fönstret Kalender visas möten och telefonsamtal på flikarna **Dag**, **Vecka**, **Månad** och **Översikt**, samt i sidopanelerna **Dag**, **Månad**, **Nästa dag** och **Vecka**.
+I fönstret Kalender visas möten och telefonsamtal med en starttid i kalendern: på flikarna **Dag**, **Vecka**, **Månad** och **Översikt**, samt i sidopanelerna **Dag**, **Månad**, **Nästa dag** och **Vecka**.
 
-Detaljkortet **Aktiviteter** i fönstren Företag, Kontakt, Försäljning, Projekt och Kalender visar alla händelser, inklusive att-göra.
+Att göra och samtal som du inte har ringt ännu finns i kalenderns att-göra-lista, detaljkortet **Aktiviteter**. Som standard hittar du den på fliken **Att-göra-lista**. Med inställningen **Visa aktivitetslistor under dagbok** visas den i stället under kalendern. Se [Detaljkorten i kalenderfönstret][21].
+
+Detaljkortet **Aktiviteter** i fönstren Företag, Kontakt, Försäljning och Projekt visar alla händelser för företaget, kontakten, försäljningen eller projektet, inklusive att göra.
 
 ## Händelsetyper
 
-| Typ | Starttid | Sluttid | Varaktighet | Deadline | Visas i | Beskrivning | Exempel |
+| Typ | Starttid | Sluttid | Deadline | Standardvaraktighet | Visas i | Beskrivning | Exempel |
 |---|:-:|:-:|:-:|:-:|---|---|---|
-| Möte (bokning) | &#10003; | &#10003; | Beräknad | | Kalender | Händelse med definierad start- och sluttid | Externt möte med leverantör |
-| Att göra (uppgift) | | | | &#10003; | Detaljkortet Aktiviteter | Händelse utan starttid | Påminnelse om uppgifter som ska vara klara vid en viss tidpunkt |
-| Händelse (samtal) | &#10003; | | &#10003; | | Detaljkortet Aktiviteter | Telefonsamtal | Inkommande samtal från kund |
+| Möte (bokning) | &#10003; | &#10003; | | 1 timme | Kalender | Har en definierad start- och sluttid. | Externt möte med en leverantör |
+| Att göra (uppgift) | | | &#10003; | | Att-göra-lista | Har en deadline men ingen starttid. | Påminnelse om att skicka en offert före fredag |
+| Händelse (samtal) | När samtalet rings | | När samtalet planeras | 15 minuter | Att-göra-lista tills samtalet rings, sedan kalender | Ett telefonsamtal. | Inkommande samtal från en kund |
 
 ## Möte (bokning) {#meeting}
 
@@ -111,3 +113,4 @@ På [fliken Mer][12] visas användardefinierade fält för händelsen.
 [5]: ./invitation/index
 [12]: ../../custom-objects/learn/more-tab
 [20]: ./change-completed-status#auto-complete
+[21]: ./index#section-tabs

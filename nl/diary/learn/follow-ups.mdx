@@ -3,8 +3,8 @@ uid: help-nl-follow-ups
 title: Vervolgactiviteiten
 description: Vervolgactiviteiten - vergadering, taak, gesprek
 keywords: ['agenda', 'vervolgactiviteit', 'afspraak', 'vergadering', 'telefoon', 'bellen', 'taak', 'gesprek']
-author: Bergfrid Dias
-date: 10.13.2026
+author: digitaldiina
+date: 12.21.2026
 so_version: 12.5
 content_type: concept
 license: salesessentials, serviceessentials, marketingessentials
@@ -49,17 +49,19 @@ Vervolgactiviteiten die worden aangemaakt vanuit het scherm Agenda zijn standaar
 
 ## Uw vervolgactiviteiten vinden
 
-In het scherm Agenda verschijnen afspraken en telefoongesprekken op de tabbladen **Dag**, **Week**, **Maand** en **Weergave**, evenals in de zijpanelen **Dag**, **Maand**, **Volgende dag** en **Week**.
+In het scherm Agenda verschijnen vergaderingen en gesprekken met een starttijd in de kalender: op de tabbladen **Dag**, **Week**, **Maand** en **Weergave**, en in de zijpanelen **Dag**, **Maand**, **Volgende dag** en **Week**.
 
-Het sectietabblad **Activiteiten** (in de schermen Bedrijf, Persoon, Verkoop, Project en Agenda) toont alle vervolgactiviteiten, inclusief taken.
+Taken en gesprekken die u nog niet hebt gevoerd, staan in de takenlijst van de agenda, het sectietabblad **Activiteiten**. Standaard vindt u deze op het tabblad **Takenlijst**. Met de voorkeur **Activiteitenlijsten onder agenda weergeven** wordt deze in plaats daarvan onder de kalender weergegeven. Zie [Sectietabbladen in het scherm Agenda][21].
+
+Het sectietabblad **Activiteiten** in de schermen Bedrijf, Persoon, Verkoop en Project toont alle vervolgactiviteiten van het bedrijf, de persoon, de verkoop of het project, inclusief taken.
 
 ## Soorten vervolgactiviteiten
 
-| Type | Starttijd | Eindtijd | Duur | Deadline | Weergegeven in | Beschrijving | Voorbeeld |
+| Type | Starttijd | Eindtijd | Deadline | Standaardduur | Weergegeven in | Beschrijving | Voorbeeld |
 |---|:-:|:-:|:-:|:-:|---|---|---|
-| Vergadering (afspraak) | &#10003; | &#10003; | Berekend | | Agenda | Activiteit met vaste begin- en eindtijd | Externe meeting met leverancier |
-| Taak | | | | &#10003; | Sectietabblad Activiteiten | Vervolgactiviteit zonder starttijd | Herinnering voor een taak met deadline |
-| Gesprek | &#10003; | | &#10003; | | Sectietabblad Activiteiten | Telefoongesprek | Inkomend gesprek van een klant |
+| Vergadering (afspraak) | &#10003; | &#10003; | | 1 uur | Agenda | Heeft een vaste begin- en eindtijd. | Externe vergadering met een leverancier |
+| Taak | | | &#10003; | | Takenlijst | Heeft een deadline, maar geen starttijd. | Herinnering om vóór vrijdag een offerte te sturen |
+| Gesprek | Bij het gesprek | | Bij het plannen | 15 minuten | Takenlijst tot het gesprek, daarna agenda | Een telefoongesprek. | Inkomend gesprek van een klant |
 
 ## Vergadering (afspraak) {#meeting}
 
@@ -111,3 +113,4 @@ Het [tabblad Meer][12] toont gebruikers gedefinieerde velden voor de vervolgacti
 [5]: ./invitation/index
 [12]: ../../custom-objects/learn/more-tab
 [20]: ./change-completed-status#auto-complete
+[21]: ./index#section-tabs
