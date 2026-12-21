@@ -2,8 +2,8 @@
 uid: upgrade-to-11
 title: Upgrade to SuperOffice 11
 description: Upgrade to 11
-author: pavlas77
-date: 06.11.2026
+author: digitaldiina, pavlas77
+date: 12.21.2026
 so_version: 11
 content_type: howto
 deployment: onsite
@@ -25,7 +25,7 @@ If you are running SuperOffice 8.0, you need to make sure the full stack of Supe
 
 A SuperOffice 8.1 or newer installation already has the full stack of SuperOffice applications installed, and it is running under one domain, which makes it easier to upgrade.
 
-### 1. Upgrade SuperOffice Server
+### Step 1: Upgrade SuperOffice Server
 
 From SuperOffice 11, the SuperOffice server and database are upgraded with [CrmSetup][2] utility.
 
@@ -64,19 +64,19 @@ upgrade-existing
 --country NO
 ```
 
-### 2. Upgrade SuperOffice Web
+### Step 2: Upgrade SuperOffice Web
 
 To upgrade SuperOffice Web, run *Setup.exe* from *SnMWeb* installation file. The setup can upgrade both NetServer and SuperOffice Web files.
 
 <RemoteNetserverWeb />
 
-### 3. Upgrade SuperOffice Service
+### Step 3: Upgrade SuperOffice Service
 
 To upgrade SuperOffice Service, run the *SuperOffice.CustomerService.exe* file from the *CS* installation folder. After the Service program files are upgraded you need to run *upgrade.exe* to upgrade Service's database values.
 
 <ServiceWebview />
 
-### 4. Uninstall SuperOffice 8 Win clients
+### Step 4: Uninstall SuperOffice 8 Win clients
 
 The SuperOffice Win app has been discontinued since SuperOffice 9. If you used the SuperOffice 8 Win app, it needs to be uninstalled from all clients.
 
