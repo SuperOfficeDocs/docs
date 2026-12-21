@@ -103,7 +103,7 @@ A subcategory map page (`mode: "custom"`, `<div id="subcategory">` in the body â
 
 If you're writing release-notes content, or don't know which version or date applies, ask the technical writer rather than guessing.
 
-### Related pages
+### Related pages {#related}
 
 Mintlify shows a list of related pages at the bottom of each page. By default it picks them from the search index, using the page title. Add `related` only where those automatic suggestions risk a bad match, for example a short action verb reused across many entities, a broad hub topic, or version pages that pull in the wrong versions. Set it to `false` to hide the list, for example on generated-reference trees, release notes, and navigation hub pages.
 
@@ -116,9 +116,9 @@ related:
   - OAuth 2.0 spec: https://oauth.net/2/
 ```
 
-* **Bare internal path**: Mintlify shows the target page's own `title`, also for `index` pages.
-* **Custom label**: use `Label: /path` when the wording should differ from the target's title.
-* **External URL**: always give it a label, since there's no page title to use. It opens in a new tab.
+* **Bare internal path:** Mintlify shows the target page's own `title`, also for `index` pages.
+* **Custom label:** use `Label: /path` when the wording should differ from the target's title.
+* **External URL:** always give it a label, since there's no page title to use. It opens in a new tab.
 
 Never quote the whole entry, as in `- "Label: /path"`. YAML reads it as a plain string, so Mintlify drops the label and shows the URL slug instead, such as `V12` or `12`. Quote only the label, and only when it contains a colon followed by a space or starts with a YAML special character:
 
@@ -145,4 +145,4 @@ Before any updates get merged in the repo, the reviewers will check this section
 [3]: ../seo
 [5]: ../automated-tests
 [6]: https://www.mintlify.com/docs/organize/related-pages
-[7]: #related-pages
+[7]: #related
