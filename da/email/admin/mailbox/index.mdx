@@ -2,10 +2,10 @@
 uid: help-da-email-service
 title: Administration af e-mailkonti
 description: Administration af e-mailkonti
-keywords: ['e-mail-konto', 'e-mail']
+keywords: ['e-mail-konto', 'e-mail', 'videresendelsesadresse']
 author: digitaldiina
-date: 05.04.2026
-so_version: 11.13
+date: 12.21.2026
+so_version: 12.8
 content_type: concept
 functional_right:
 license: serviceessentials
@@ -35,7 +35,7 @@ import NoteInsufficientRights from "../../../learn/snippets/note-insufficient-ri
 
 <NoteInsufficientRights />
 
-I skærmbilledet **E-mail** kontrollerer du de mekanismer, som styrer indgående og udgående e-mails. Import af e-mail sker ved, at SuperOffice Service regelmæssigt henter e-mail fra en eller flere e-mail-konti. Disse e-mail-meddelelser kan scannes af e-mail-filtre, der behandler e-mail-meddelelserne alt efter indhold, og generere sager. Udgående e-mails (svar) fra systemet lægges i udbakken og sendes regelmæssigt til en e-mail-server, der videresender e-mail-meddelelserne. Importerede e-mail-meddelelser, der er blevet blokeret (af et filter), vises på fanen **Blokeret e-mail** og skal gennemgås manuelt.
+I skærmbilledet **E-mail** kontrollerer du de mekanismer, som styrer indgående og udgående e-mails. SuperOffice-e-mailtjenesten leverer nye e-mails til dine e-mailkonti, efterhånden som de ankommer. SuperOffice Service henter ikke e-mail fra din e-mailserver. E-mailfiltre kan scanne indgående e-mail, behandle den alt efter indhold og generere sager. Udgående e-mails (svar) fra systemet lægges i udbakken og sendes regelmæssigt til en e-mail-server, der videresender e-mail-meddelelserne. Indgående e-mails, der er blokeret af et filter, vises på fanen **Blokeret e-mail** og skal gennemgås manuelt.
 
 ## E-mail-konti
 
@@ -44,7 +44,7 @@ På fanen **E-mail-konti** finder du en oversigt over de installerede e-mail-kon
 * **Adresse**: E-mail-kontoens afsenderadresse.
 * **Kategori**: Sager fra e-mailkontoen vil blive tildelt til denne kategori.
 * **Prioritet**: Den prioritet, som nye sager får, når de registreres fra denne e-mail-konto.
-* **Videresendelsesadresse**: Hvis du ikke bruger e-mailfunktionerne i SuperOffice, videresendes e-mails til denne adresse.
+* **Videresendelsesadresse**: Hvis du bruger din egen e-mailadresse, skal du videresende dens e-mail til denne adresse.
 
 ### Indbakke til e-mail {#email-in}
 
