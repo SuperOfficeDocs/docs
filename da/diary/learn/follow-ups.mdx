@@ -3,8 +3,8 @@ uid: help-da-follow-ups
 title: Opfølgninger
 description: Opfølgninger - møde, skal udføres, samtale
 keywords: ['opfølgning', 'aftale', 'møde', 'telefon', 'ring til', 'opgave', 'deltager', 'dagbog']
-author: Bergfrid Dias
-date: 10.13.2026
+author: digitaldiina
+date: 12.21.2026
 so_version: 12.5
 content_type: concept
 license: salesessentials, serviceessentials, marketingessentials
@@ -49,17 +49,19 @@ Opfølgninger oprettet fra dagbogsskærmen er som standard møder. Du kan dog æ
 
 ## Find dine opfølgninger
 
-I dagbogen vises møder og telefonopkald på fanerne **Dag**, **Uge**, **Måned**, og **Oversigt**, samt i sidepanelerne **Dag**, **Måned**, **Næste dag** og **Uge**.
+I dagbogen vises møder og telefonopkald med et starttidspunkt i kalenderen: på fanerne **Dag**, **Uge**, **Måned** og **Oversigt** samt i sidepanelerne **Dag**, **Måned**, **Næste dag** og **Uge**.
 
-Detaljekortet **Aktiviteter** (i Firma, Person, Salg, Projekt og Dagbog) viser alle opfølgninger, herunder opgaver.
+Opgaver og opkald, som du endnu ikke har foretaget, findes i dagbogens opgaveliste, detaljekortet **Aktiviteter**. Som standard finder du den på fanen **To-do-liste**. Med indstillingen **Vis aktivitetslister under dagbog** vises den i stedet under kalenderen. Se [Detaljekortene i skærmbilledet Dagbog][21].
+
+Detaljekortet **Aktiviteter** i Firma, Person, Salg og Projekt viser alle opfølgninger for firmaet, personen, salget eller projektet, herunder opgaver.
 
 ## Typer af opfølgninger
 
-| Type | Starttidspunkt | Sluttidspunkt | Varighed | Deadline | Vises i | Beskrivelse | Eksempel |
+| Type | Starttidspunkt | Sluttidspunkt | Deadline | Standardvarighed | Vises i | Beskrivelse | Eksempel |
 |---|:-:|:-:|:-:|:-:|---|---|---|
-| Møde (aftale) | &#10003; | &#10003; | Beregnet | | Kalender | Aktivitet med defineret start- og sluttidspunkt | Eksternt møde med leverandør |
-| Skal udføres (opgave) | | | | &#10003; | Detaljekortet Aktiviteter | Opfølgning uden starttidspunkt | Påmindelse om opgaver, der forfalder på et bestemt tidspunkt |
-| Opfølgning (telefonopkald) | &#10003; | | &#10003; | | Detaljekortet Aktiviteter | Telefonopkald | Indgående opkald fra kunde |
+| Møde (aftale) | &#10003; | &#10003; | | 1 time | Kalender | Har et fastsat start- og sluttidspunkt. | Eksternt møde med en leverandør |
+| Skal udføres (opgave) | | | &#10003; | | Opgavelisten | Har en deadline, men intet starttidspunkt. | Påmindelse om at sende et tilbud inden fredag |
+| Opfølgning (telefonopkald) | Når opkaldet foretages | | Når opkaldet planlægges | 15 minutter | Opgavelisten, indtil opkaldet foretages, derefter kalenderen | Et telefonopkald. | Indgående opkald fra en kunde |
 
 ## Møde (aftale) {#meeting}
 
@@ -111,3 +113,4 @@ Standardvarigheden er 1 time for et møde og 15 minutter for et opkald. For at �
 [5]: ./invitation/index
 [12]: ../../custom-objects/learn/more-tab
 [20]: ./change-completed-status#auto-complete
+[21]: ./index#section-tabs

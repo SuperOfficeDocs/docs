@@ -3,8 +3,8 @@ uid: help-de-follow-ups
 title: Folgeaufgaben
 description: Folgeaufgaben - Besprechung, Aufgabe, Anruf
 keywords: ['Folgeaufgabe', 'Termin', 'Besprechung', 'Aufgabe', 'Zu erledigen', 'To-do', 'Telefon', 'Anruf', 'Teilnehmer', 'Kalender']
-author: Bergfrid Dias
-date: 10.13.2026
+author: digitaldiina
+date: 12.21.2026
 so_version: 12.5
 content_type: concept
 license: salesessentials, serviceessentials, marketingessentials
@@ -49,17 +49,19 @@ Folgeaufgaben, die in der Kalenderansicht erstellt werden, sind standardmäßig 
 
 ## Folgeaufgaben finden
 
-In der Kalenderansicht erscheinen Besprechungen und Anrufe auf den Registerkarten **Tag**, **Woche**, **Monat** und **Übersicht** sowie in den Seitenfeldern **Tag**, **Monat**, **Nächster Tag** und **Woche**.
+In der Kalenderansicht erscheinen Besprechungen und Anrufe mit Startzeit im Kalender: auf den Registerkarten **Tag**, **Woche**, **Monat** und **Übersicht** sowie in den Seitenfeldern **Tag**, **Monat**, **Nächster Tag** und **Woche**.
 
-Die Bereichsregisterkarte **Aktivitäten** (in den Ansichten Firma, Person, Verkauf, Projekt und Kalender) zeigt alle Folgeaufgaben, einschließlich Aufgaben.
+Aufgaben und noch nicht geführte Anrufe stehen in der Aufgabenliste des Kalenders, der Bereichsregisterkarte **Aktivitäten**. Standardmäßig finden Sie sie auf der Registerkarte **Aufgabenliste**. Mit der Einstellung **Aktivitätslisten unter dem Kalender anzeigen** wird sie stattdessen unter dem Kalender angezeigt. Siehe [Bereichsregisterkarten in der Kalenderansicht][21].
+
+Die Bereichsregisterkarte **Aktivitäten** in den Ansichten Firma, Person, Verkauf und Projekt zeigt alle Folgeaufgaben der Firma, der Person, des Verkaufs oder des Projekts, einschließlich Aufgaben.
 
 ## Folgeaufgabentypen
 
-| Typ | Startzeit | Endzeit | Dauer | Fälligkeitsdatum | Angezeigt in | Beschreibung | Beispiel |
+| Typ | Startzeit | Endzeit | Fälligkeitsdatum | Standarddauer | Angezeigt in | Beschreibung | Beispiel |
 |---|:-:|:-:|:-:|:-:|---|---|---|
-| Besprechung | &#10003; | &#10003; | Berechnet | | Kalender | Aktivität mit definiertem Start- und Endzeitpunkt | Externes Treffen mit Lieferanten |
-| Aufgabe (Zu erledigen) | | | | &#10003; | Aktivitäten-Registerkarte | Folgeaufgabe ohne Startzeit | Erinnerung für Aufgaben, die zu einer bestimmten Zeit fällig sind |
-| Telefonanruf | &#10003; | | &#10003; | | Aktivitäten-Registerkarte | Telefonanruf | Eingehender Anruf von einem Kunden |
+| Besprechung | &#10003; | &#10003; | | 1 Stunde | Kalender | Hat eine feste Start- und Endzeit. | Externes Treffen mit einem Lieferanten |
+| Aufgabe (Zu erledigen) | | | &#10003; | | Aufgabenliste | Hat ein Fälligkeitsdatum, aber keine Startzeit. | Erinnerung, bis Freitag ein Angebot zu senden |
+| Telefonanruf | Beim Anruf | | Bei der Planung | 15 Minuten | Aufgabenliste bis zum Anruf, danach Kalender | Ein Telefonanruf. | Eingehender Anruf von einem Kunden |
 
 ## Besprechung {#meeting}
 
@@ -111,3 +113,4 @@ Die [Registerkarte Mehr][12] enthält benutzerdefinierte Felder für die Folgeau
 [5]: ./invitation/index
 [12]: ../../custom-objects/learn/more-tab
 [20]: ./change-completed-status#auto-complete
+[21]: ./index#section-tabs

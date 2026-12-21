@@ -3,8 +3,8 @@ uid: help-en-follow-ups
 title: Follow-ups
 description: Follow-ups - meeting, to-do, call
 keywords: ['follow-up', 'appointment', 'meeting', 'task', 'to-do', 'phone', 'call', 'attendee', 'participant', 'diary']
-author: Bergfrid Dias
-date: 10.13.2026
+author: digitaldiina
+date: 12.21.2026
 so_version: 12.5
 content_type: concept
 license: salesessentials, serviceessentials, marketingessentials
@@ -35,9 +35,9 @@ Open an existing follow-up by double-clicking it in the Diary or the **Activitie
 | <i class="ph ph-bell" aria-label="Bell"></i> | Alarm | If and when to notify the person. |
 | <i class="ph ph-currency-circle-dollar" aria-label="Sale"></i> | Sale | A sale linked to the follow-up. |
 | <i class="ph ph-clipboard-text" aria-label="Clipboard"></i> | Project | A project linked to the follow-up. |
-| <i class="ph ph-users" aria-label="Users"></i> | Attendees | A project linked to the follow-up. |
-| <i class="ph ph-chair" aria-label="Clipboard"></i> | Resource | Meeting rooms, locations, or resources. |
-| <i class="ph ph-map-pin" aria-label="Clipboard"></i> | Location | The location or address where the meeting takes place. |
+| <i class="ph ph-users" aria-label="Users"></i> | Attendees | People invited to the follow-up. |
+| <i class="ph ph-chair" aria-label="Resource"></i> | Resource | Meeting rooms, locations, or resources. |
+| <i class="ph ph-map-pin" aria-label="Location"></i> | Location | The location or address where the meeting takes place. |
 
 ## Create new
 
@@ -49,17 +49,19 @@ Follow-ups created from the Diary screen are by default meetings. However, you c
 
 ## Locate your follow-ups
 
-In in the Diary screen, meetings and phone calls appear on the **Day**, **Week**, **Month**, and **View** tabs - and in the **Day**, **Month**, **Next day**, and **Week** side panels.
+In the Diary screen, meetings and calls with a start time appear in the calendar: the **Day**, **Week**, **Month**, and **View** tabs, and the **Day**, **Month**, **Next day**, and **Week** side panels.
 
-The **Activities** section tab (in the Company, Contact, Sale, Project, and Diary screen) shows all follow-ups, including to-dos.
+To-dos and calls you have not made yet are in the Diary's to-do list, the **Activities** section tab. By default, you find it on the **To-do list** tab. With the **Display activities lists below diary** preference, it is shown below the calendar instead. See [Section tabs in the Diary screen][21].
+
+The **Activities** section tab in the Company, Contact, Sale, and Project screens shows all follow-ups for that company, contact, sale, or project, including to-dos.
 
 ## Follow-up types
 
-| Type | Start time | End time | Duration | Deadline | Shown in | Description | Example |
+| Type | Start time | End time | Deadline | Default duration | Shown in | Description | Example |
 |---|:-:|:-:|:-:|:-:|---|---|---|
-| Meeting (appointment) | &#10003; | &#10003; | Calculated | | Calendar | Activity w/ defined start and end time | External meeting with supplier |
-| To-do (task) | | | | &#10003; | Activities section tab | Follow-up w/ no start time | reminder for stuff due by a specific time |
-| Follow-up (call) | &#10003; | | &#10003; | | Activities section tab | Phone call | Incoming call from customer |
+| Meeting (appointment) | &#10003; | &#10003; | | 1 hour | Calendar | Has a defined start and end time. | External meeting with a supplier |
+| To-do (task) | | | &#10003; | | To-do list | Has a deadline but no start time. | Reminder to send a quote by Friday |
+| Follow-up (call) | When made | | When planned | 15 minutes | To-do list until made, then calendar | A phone call. | Incoming call from a customer |
 
 ## Meeting (appointment) {#meeting}
 
@@ -83,14 +85,14 @@ When the owner of a meeting marks it as completed, the linked follow-ups of all 
 
 A *to-do* is a follow-up without a start time. It usually does not have a duration either, but it always has a **deadline**. To-dos are typically used for things you have to remember to do by a certain time.
 
-By default, you will find to-dos in the diary todo list, where they can be checked off when completed. If you specify a start and end time for a to-do, it is entered in the diary at the given day and time.
+By default, you will find to-dos in the Diary to-do list, where they can be checked off when completed. If you specify a start and end time for a to-do, it is entered in the diary at the given day and time.
 
 ## Follow-up (phone call) {#call}
 
-A *call* represents a very specific action - the phone call - and is a hybrid between an meeting and a to-do:
+A *call* represents a very specific action - the phone call - and is a hybrid between a meeting and a to-do:
 
-* When you initially plan a call, it lives in the todo list with a deadline much like a to-do.
-* When you make the call, it gets fixed in time and now resembles an meeting.
+* When you initially plan a call, it lives in the to-do list with a deadline much like a to-do.
+* When you make the call, it gets fixed in time and now resembles a meeting.
   * The start time becomes the current time and today's date.
   * The default duration is 15 minutes.
 
@@ -111,3 +113,4 @@ The [More tab][12] displays custom fields for the follow-up.
 [5]: ./invitation/index
 [12]: ../../custom-objects/learn/more-tab
 [20]: ./change-completed-status#auto-complete
+[21]: ./index#section-tabs
