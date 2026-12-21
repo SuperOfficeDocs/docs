@@ -4,7 +4,7 @@ title: Skicka ditt utskick på nytt
 description: När du har hanterat de returnerade e-postmeddelandena är det en bra idé att skicka ditt utskick på nytt.
 keywords: ['resend mailing', 'recipients']
 author: digitaldiina
-date: 12.08.2026
+date: 12.21.2026
 so_version: 12.8
 content_type: howto
 license: marketingessentials
@@ -24,7 +24,7 @@ Det finns två sätt att skicka ditt utskick på nytt.
 
 Klicka på <i class="ph ph-target" aria-hidden="true"></i> **Utskick** i vänsterpanelen på marknadsföringsskärmen. Hitta det utskick du vill skicka på nytt genom att söka efter det eller genom att [filtrera listan][2].
 
-Öppna [menyn][9] för utskicket och välj **Ladda igen och skicka på nytt**.
+Öppna [menyn][9] för utskicket och välj **Ladda om och skicka på nytt**.
 
 ![Med menyknappen kan du skicka om utskicket från din mapp -screenshot][img1]
 
