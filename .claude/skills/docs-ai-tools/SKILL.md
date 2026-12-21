@@ -31,4 +31,4 @@ Run `markdownlint-cli2` and `mint validate` locally before opening a PR. Full ch
 
 ## Add a screenshot
 
-Take screenshots on demo data. If one shows personal or tenant data, follow the `redact-screenshot` skill (`.claude/skills/redact-screenshot/SKILL.md`), which uses `tools/redact-screenshot.py`.
+Take screenshots on a tenant with GDPR-safe data, and retake them if they show real data. If a retake isn't possible and one shows personal or tenant data, follow the `redact-screenshot` skill (`.claude/skills/redact-screenshot/SKILL.md`), which uses `tools/redact-screenshot.py`.

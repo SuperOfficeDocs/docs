@@ -37,11 +37,11 @@ def make_shot(path: Path, with_metadata: bool = True) -> Path:
     return path
 
 
-def test_box_is_flat_house_grey_and_metadata_removed(tmp_path):
+def test_box_is_flat_house_gray_and_metadata_removed(tmp_path):
     shot = make_shot(tmp_path / "shot.png")
     assert mod.main([str(shot), "--box", "15,15,250,35"]) == 0
     with Image.open(shot) as im:
-        assert im.convert("RGB").crop((15, 15, 250, 35)).getcolors() == [(235 * 20, mod.HOUSE_GREY)]
+        assert im.convert("RGB").crop((15, 15, 250, 35)).getcolors() == [(235 * 20, mod.HOUSE_GRAY)]
         assert "Author" not in im.info and "Comment" not in im.info
         assert round(im.info["dpi"][0]) == 144
     assert any((tmp_path / "temp").glob("shot-original-*.png"))
@@ -57,7 +57,7 @@ def test_replace_writes_text_and_no_original_pixels(tmp_path):
     assert not any((tmp_path / "temp").glob("*-original-*"))  # --out leaves the source alone
 
 
-def test_auto_fill_uses_surrounding_colour(tmp_path):
+def test_auto_fill_uses_surrounding_color(tmp_path):
     shot = make_shot(tmp_path / "shot.png")
     assert mod.main([str(shot), "--box", "15,55,210,80", "--fill", "auto"]) == 0
     with Image.open(shot) as im:
@@ -110,5 +110,5 @@ def test_rgba_image_keeps_alpha(tmp_path):
     assert mod.main([str(path), "--box", "10,10,20,20"]) == 0
     with Image.open(path) as im:
         assert im.mode == "RGBA"
-        assert im.getpixel((15, 15)) == (*mod.HOUSE_GREY, 255)
+        assert im.getpixel((15, 15)) == (*mod.HOUSE_GRAY, 255)
         assert im.getpixel((5, 5))[3] == 0

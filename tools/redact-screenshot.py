@@ -33,8 +33,8 @@ screen is redacted again later:
      "boxes": [{"box": [120, 40, 380, 62]},
                {"box": [120, 70, 300, 92], "replace": "user@example.com"}]}
 
-Do not use this tool on screenshots that show real customer data. Retake those
-on demo data instead.
+Retake screenshots on a tenant with GDPR-safe data first. Use this tool only
+when a retake isn't possible.
 
 Exit codes: 0 done, 1 verification failed, 2 usage error.
 """
@@ -55,7 +55,7 @@ try:
 except ImportError:  # pragma: no cover
     sys.exit("Pillow is missing. Install it with: python3 -m pip install Pillow")
 
-HOUSE_GREY = (220, 220, 220)  # the flat light grey used in published screenshots
+HOUSE_GRAY = (220, 220, 220)  # the flat light gray used in published screenshots
 TEMP_DIR = Path(tempfile.gettempdir()) / "redact-screenshot"
 # Metadata kept on save. Everything else (text chunks, EXIF, XMP) is dropped.
 KEEP_INFO = ("icc_profile", "dpi")
@@ -89,23 +89,23 @@ def parse_box(text: str) -> tuple[int, int, int, int]:
 
 def parse_color(text: str | None, image: Image.Image | None = None,
                 box: tuple[int, int, int, int] | None = None) -> tuple[int, int, int]:
-    if text is None or text == "grey":
-        return HOUSE_GREY
+    if text is None or text in ("gray", "grey"):
+        return HOUSE_GRAY
     if text == "auto":
         if image is None or box is None:
-            return HOUSE_GREY
+            return HOUSE_GRAY
         return border_color(image, box)
     value = text.lstrip("#")
     if len(value) != 6:
-        raise UsageError(f"not a colour: {text!r} (use grey, auto or #RRGGBB)")
+        raise UsageError(f"not a color: {text!r} (use gray, auto, or #RRGGBB)")
     try:
         return tuple(int(value[i:i + 2], 16) for i in (0, 2, 4))  # type: ignore[return-value]
     except ValueError:
-        raise UsageError(f"not a colour: {text!r} (use grey, auto or #RRGGBB)")
+        raise UsageError(f"not a color: {text!r} (use gray, auto, or #RRGGBB)")
 
 
 def border_color(image: Image.Image, box: tuple[int, int, int, int]) -> tuple[int, int, int]:
-    """Most common colour in a 2 px ring just outside the box (the background)."""
+    """Most common color in a 2 px ring just outside the box (the background)."""
     x1, y1, x2, y2 = box
     w, h = image.size
     rgb = image.convert("RGB")
@@ -119,7 +119,7 @@ def border_color(image: Image.Image, box: tuple[int, int, int, int]) -> tuple[in
             c = rgb.getpixel((x, y))
             counts[c] = counts.get(c, 0) + 1
     if not counts:
-        return HOUSE_GREY
+        return HOUSE_GRAY
     return max(counts, key=counts.get)
 
 
@@ -307,20 +307,20 @@ def preview_image(image: Image.Image, regions: list[Region], crop) -> Image.Imag
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         description="Redact regions of a screenshot with a flat box or replacement text, then verify.",
-        epilog="Do not use on screenshots with real customer data: retake them on demo data.")
+        epilog="Retake on a tenant with GDPR-safe data first. Redact only when a retake isn't possible.")
     p.add_argument("image", help="screenshot to redact (PNG or JPEG)")
     p.add_argument("--box", action="append", metavar="X1,Y1,X2,Y2", help="region to cover with a flat box (repeatable)")
     p.add_argument("--replace", nargs=2, action="append", metavar=("X1,Y1,X2,Y2", "TEXT"),
                    help="region to cover and write fictional TEXT on, for example user@example.com (repeatable)")
     p.add_argument("--boxes", metavar="JSON", help="read boxes, crop and fill from a JSON file")
     p.add_argument("--crop", metavar="X1,Y1,X2,Y2", help="crop to this region after redacting")
-    p.add_argument("--fill", metavar="COLOUR",
-                   help="grey (default, the house light grey), auto (the colour around each box) or #RRGGBB")
-    p.add_argument("--text-color", metavar="#RRGGBB", default="#222222", help="colour of replacement text")
+    p.add_argument("--fill", metavar="COLOR",
+                   help="gray (default, the house light gray), auto (the color around each box), or #RRGGBB")
+    p.add_argument("--text-color", metavar="#RRGGBB", default="#222222", help="color of replacement text")
     p.add_argument("--font", metavar="TTF", help="font file for replacement text (default: Segoe UI, Helvetica or Arial if found)")
     p.add_argument("--font-size", type=int, help="font size in pixels (default: about 80%% of the box height)")
     p.add_argument("--out", metavar="PATH", help="write here instead of overwriting the image")
-    p.add_argument("--quantize", action="store_true", help="reduce a PNG to 256 colours to make it smaller")
+    p.add_argument("--quantize", action="store_true", help="reduce a PNG to 256 colors to make it smaller")
     mode = p.add_mutually_exclusive_group()
     mode.add_argument("--grid", action="store_true", help="write a copy with a pixel grid to the temp folder and stop")
     mode.add_argument("--preview", action="store_true", help="write a copy with the boxes outlined to the temp folder and stop")
@@ -349,7 +349,7 @@ def main(argv: list[str] | None = None) -> int:
 
         if args.check:
             extra = metadata_report(src)
-            print("metadata: " + (", ".join(extra) if extra else "none besides colour profile and DPI"))
+            print("metadata: " + (", ".join(extra) if extra else "none besides color profile and DPI"))
             failed = bool(extra)
             for region in regions:
                 if region.replace:
@@ -395,7 +395,7 @@ def main(argv: list[str] | None = None) -> int:
             final = saved.copy()
         failed = False
         if args.quantize:
-            # Quantizing shifts colours, so check flatness instead of exact pixels.
+            # Quantizing shifts colors, so check flatness instead of exact pixels.
             # Regions with replacement text were checked exactly before saving.
             for region, (box, _tile) in zip(regions, expected):
                 vis = clip((box[0] - offset[0], box[1] - offset[1], box[2] - offset[0], box[3] - offset[1]), final.size)

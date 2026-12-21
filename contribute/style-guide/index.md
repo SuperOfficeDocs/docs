@@ -74,11 +74,13 @@ We use a 24-hour clock and metric units of measurement.
 
 ### Screenshots and personal data
 
-Screenshots are published on a public site. Take them on a tenant with demo data, such as the docs test tenant, so they show fictional companies, contacts and requests.
+Screenshots are published on a public site. Take them on a tenant with GDPR-safe data, so they show fictional companies, contacts, and requests.
 
-* Never publish a screenshot that shows real customer data. Retake it on demo data. Don't redact it.
-* Check every screenshot for real names, email addresses, phone numbers, tenant or company names, IDs, hostnames and credentials. Look at tooltips, lists and title bars too.
-* If a screen can't be retaken on demo data, for example a Microsoft or partner consent screen, cover the details with `tools/redact-screenshot.py`. It uses a flat light grey box or fictional text such as `user@example.com` or *Contoso*, never blur. Run it with `--help` for the steps.
+* Never publish a screenshot that shows real customer data. Retake it on a tenant with GDPR-safe data.
+
+* Check every screenshot for real names, email addresses, phone numbers, tenant or company names, IDs, hostnames, and credentials. Look at tooltips, lists, and title bars too.
+
+* Redact only when a retake isn't possible, for example on a Microsoft or partner consent screen. Cover the details with `tools/redact-screenshot.py`. It uses a flat light gray box or fictional text such as `user@example.com` or *Contoso*, never blur. Run it with `--help` for the steps.
 
 ## Headings
 
