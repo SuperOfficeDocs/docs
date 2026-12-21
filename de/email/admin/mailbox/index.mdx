@@ -2,10 +2,10 @@
 uid: help-de-email-service
 title: Service-E-Mails
 description: Service-E-Mails
-keywords: ['postfach']
+keywords: ['Postfach', 'E-Mail', 'Weiterleitungsadresse']
 author: digitaldiina
-date: 05.04.2026
-so_version: 11.13
+date: 12.21.2026
+so_version: 12.8
 content_type: concept
 functional_right:
 license: serviceessentials
@@ -35,7 +35,7 @@ import NoteInsufficientRights from "../../../learn/snippets/note-insufficient-ri
 
 <NoteInsufficientRights />
 
-In der Ansicht **E-Mail** konfigurieren Sie die Mechanismen, nach denen eingehende und ausgehende E-Mails verwaltet werden. E-Mails werden von SuperOffice Service regelmäßig importiert, wobei Nachrichten von einem oder mehreren Postfächern gesammelt werden. Diese E-Mails können mit E-Mail-Filtern gescannt werden, um sie entsprechend ihrem Inhalt zu verarbeiten und Anfragen zu erzeugen. Ausgehende E-Mails (Antworten) werden in den Postausgang gestellt und regelmäßig zur Weiterleitung an den konfigurierten E-Mail-Server gesendet. Importierte E-Mails, die (durch einen Filter) blockiert sind, werden auf der Registerkarte **Blockierte E-Mails** angezeigt und müssen manuell überprüft werden.
+In der Ansicht **E-Mail** steuern Sie die Mechanismen, mit denen eingehende und ausgehende E-Mails verwaltet werden. Der SuperOffice E-Mail-Service liefert neue E-Mails an Ihre Postfächer, sobald sie eintreffen. SuperOffice Service holt keine E-Mails von Ihrem E-Mail-Server ab. E-Mail-Filter können eingehende E-Mails scannen, sie anhand ihres Inhalts verarbeiten und Anfragen erzeugen. Ausgehende E-Mails (Antworten) werden in den Postausgang gestellt und regelmäßig an einen E-Mail-Server gesendet, der die Nachrichten weiterleitet. Eingehende E-Mails, die durch einen Filter blockiert sind, werden auf der Registerkarte **Blockierte E-Mails** angezeigt und müssen manuell überprüft werden.
 
 ## Postfächer
 
@@ -44,7 +44,7 @@ Die Registerkarte **Postfächer** enthält eine Liste der installierten Postfäc
 * **Adresse**: Die Absenderadresse des Postfachs.
 * **Kategorie**: Anfragen aus dem Postfach werden dieser Kategorie zugewiesen.
 * **Priorität**: Die Priorität, die neue Anfragen zugewiesen wird, wenn sie vom Postfach erfasst werden.
-* **Weiterleitungsadresse**: Wenn Sie die E-Mail-Funktionen in SuperOffice nicht verwenden, werden die E-Mails an diese Adresse weitergeleitet.
+* **Weiterleitungsadresse**: Wenn Sie Ihre eigene E-Mail-Adresse verwenden, leiten Sie deren E-Mails an diese Adresse weiter.
 
 ### Posteingang für E-Mail {#email-in}
 

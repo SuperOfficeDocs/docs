@@ -1,11 +1,11 @@
 ---
 uid: help-de-service-mailbox-create
 title: Postfächer erstellen
-description: Postfächer erstellen
-keywords: ['E-Mail', 'Neues Postfach', 'Eigenschaften des Postfachs']
+description: Erstellen Sie ein Postfach, damit E-Mails an Ihre Support-Adresse in SuperOffice Service zu Anfragen werden.
+keywords: ['E-Mail', 'Neues Postfach', 'Eigenschaften des Postfachs', 'Weiterleitungsadresse', 'Mailgun']
 author: digitaldiina
-date: 11.18.2026
-so_version: 12.7
+date: 12.21.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: core
@@ -16,39 +16,37 @@ audience_tooltip: Settings and maintenance
 userflow_index: true
 related:
   - Postfächer löschen: /de/email/admin/mailbox/delete-mailbox
-  - E-Mail in Service und Marketing: /en/online/mail-services/curl/index
-  - Postfach erstellen (vor Ort): https://help.superoffice.com/docs/11/de/email/admin/mailbox/create-mailbox.html
+  - Mailgun-E-Mail-Service: /en/online/mail-services/mailgun
 language: de
 ---
 
 import GotoEmail from "./snippets/goto-email.md";
 import StepSetLanguage from "./snippets/step-set-language.md";
 
-Sie können ein Postfach erstellen, das zum Importieren von E-Mails in SuperOffice Service verwendet wird. Vorher müssen Sie allerdings ein Postfach auf dem E-Mail-Server erstellen, an den die E-Mails gesendet werden.
+Erstellen Sie für jede E-Mail-Adresse, an die Ihre Kunden schreiben, ein Postfach, zum Beispiel `support@company.com`. SuperOffice Service erstellt aus jeder E-Mail, die im Postfach eintrifft, eine Anfrage.
 
-<Note>
-Stellen Sie vor dem Einrichten eines Postfachs sicher, dass sich in diesem Postfach auf dem E-Mail-Server keine alten Nachrichten befinden. Von SuperOffice Service werden alle E-Mails in das Postfach importiert. Daher besteht die Gefahr, dass automatische Antworten an alle Personen, die eine E-Mail an diese Adresse gesendet haben, erfolgen. Um diese alten E-Mails zu importieren, sollten Sie die Funktion Automatische Antwort deaktivieren. Dies betrifft vor allem die Option **automatische Antwort deaktivieren** in der Ansicht **Eigenschaften des Postfachs** und die Option **Keine E-Mail an neue Personen senden** auf der Registerkarte **Einstellungen** in der Ansicht **System** in SuperOffice Service.
-</Note>
+Sie verbinden SuperOffice Service nicht mit einem E-Mail-Server. Der SuperOffice E-Mail-Service (Mailgun) liefert neue E-Mails an das Postfach, sobald sie eintreffen. SuperOffice Service holt keine E-Mails von Ihrem E-Mail-Server ab und importiert keine alten Nachrichten.
 
-## Schritte
+## Adresse auswählen
+
+* **Ihre eigene Adresse**: Geben Sie Ihre eigene Adresse ein, zum Beispiel `support@company.com`. SuperOffice Service weist dem Postfach eine Weiterleitungsadresse zu, und Sie richten die Weiterleitung von Ihrer eigenen Adresse an diese Adresse ein.
+* **Eine SuperOffice-Adresse**: Geben Sie einen Namen in Ihrer SuperOffice E-Mail-Domäne ein, zum Beispiel `support@yourcompany.suocrm.eu`. Sie müssen keine Weiterleitung einrichten.
+
+Weitere Informationen zu den Optionen finden Sie unter [Mailgun-E-Mail-Service][2].
+
+## Postfach erstellen
 
 1. <GotoEmail />
 
-1. Klicken Sie auf **Neues Postfach**. Die Ansicht **Eigenschaften des Postfachs** wird angezeigt, wobei die Registerkarte **Eigenschaften** geöffnet ist.
+1. Klicken Sie auf **Neues Postfach**. Die Ansicht **Eigenschaften des Postfachs** wird angezeigt.
 
-1. Geben Sie in das Feld **Adresse** den Namen ohne @domain.xx ein und drücken Sie die **TAB-Taste**, um die CRM Online-Einstellungen zur E-Mail-Adresse hinzuzufügen.
+1. Geben Sie in das Feld **E-Mail-Adresse** die Adresse ein, an die Ihre Kunden schreiben. Wenn Sie einen Namen ohne @domain eingeben, drücken Sie die Tabulatortaste, um Ihre SuperOffice E-Mail-Domäne hinzuzufügen. Um einen Anzeigenamen hinzuzufügen, geben Sie ihn in das Feld **Name** ein.
 
-    <Note>
-    Der Adresse kann eine freundliche E-Mail-Adresse hinzugefügt werden, indem ("Anzeigename") am Ende der E-Mail-Adresse hinzugefügt wird. Zum Beispiel: `info@company.com` (Customer Ltd.).
-    </Note>
+1. Wählen Sie Kategorie, Anfragetyp und Priorität aus:
 
-1. Wählen Sie Kategorie, Priorität, und Anfragetyp aus:
-
-    * Wählen Sie im Listenfeld **Kategorie** aus, zu welcher Kategorie Nachrichten in diesem Postfach gehören.
-
-    * Wählen Sie im Listenfeld **Priorität** die Priorität für Anfragen von diesem Postfach aus.
-
-    * Wählen Sie im Listenfeld **Anfragetyp** den Typ, dem die Nachrichten in diesem Postfach angehören.
+    * **Kategorie**: Wählen Sie die Kategorie für Anfragen aus diesem Postfach aus.
+    * **Anfragetyp**: Wählen Sie den Typ für Anfragen aus diesem Postfach aus.
+    * **Priorität**: Wählen Sie die Priorität für Anfragen aus diesem Postfach aus.
 
     <Note>
     Anfragen, die aus eingehenden E-Mails erstellt werden, erhalten den Status **Geöffnet**. Wenn bei einem [E-Mail-Filter][1] **Anfrage abschließen** aktiviert ist, erhalten sie stattdessen den Status **Geschlossen**. Die Standardstatus der Kategorie, des Anfragetyps und der Benutzereinstellungen werden nicht verwendet.
@@ -56,24 +54,41 @@ Stellen Sie vor dem Einrichten eines Postfachs sicher, dass sich in diesem Postf
 
 1. <StepSetLanguage />
 
-1. Antwort bearbeiten:
+1. Antwort festlegen:
 
-    1. Aktivieren Sie das Kontrollkästchen **Nicht automatisch antworten**, um die Funktion zur automatischen Beantwortung von E-Mails zu deaktivieren. Siehe den Hinweis oben in diesem Thema.
+    * **Nicht automatisch antworten**: Aktivieren Sie diese Option, damit SuperOffice Service keine automatische Antwort an Kunden sendet, die an dieses Postfach schreiben.
+    * **E-Mail-Felder**: Geben Sie eine durch Kommas getrennte Liste mit E-Mail-Feldern (Kopfzeilen) ein, die in der Anfragemitteilung angezeigt werden sollen, zum Beispiel An und CC.
+    * **Vorlage für Antwort an Personen**: Wählen Sie die Antwortvorlage aus, die SuperOffice Service für die automatische Antwort an den Kunden verwendet.
+    * **FAQ-Einträge vorschlagen**: Aktivieren Sie diese Option, damit SuperOffice Service anhand des Textes in eingehenden E-Mails FAQ-Einträge vorschlägt. Die Vorschläge stehen als Vorlagenvariablen zur Verfügung, sodass Sie sie in der Antwortvorlage verwenden können. Um nur einen Teil der FAQ-Hierarchie zu durchsuchen, wählen Sie den gewünschten Ordner aus.
 
-    1. Im Feld **E-Mail-Felder** können Sie eine durch Kommas getrennte Liste mit E-Mail-Feldern (Kopfzeilen), zum Beispiel An und CC eingeben, die in der Anfragemitteilung angezeigt werden sollen.
+    <Note>
+    SuperOffice Service hat auch eine systemweite Einstellung, **Keine E-Mail an neue Personen senden**. Weitere Informationen dazu finden Sie unter [Globale Einstellungen für Benutzereinstellungen für SuperOffice Service][5].
+    </Note>
 
-    1. Im Listenfeld **Vorlage für Antwort an Personen** wählen Sie die Antwortvorlage für die automatische Beantwortung von Nachrichten an den Kunden aus.
+1. **Automatische Antworten und Systemmeldungen importieren**: Standardmäßig werden Abwesenheitsnachrichten und Systemmeldungen blockiert. Aktivieren Sie diese Option, um sie durchzulassen.
 
-    1. **FAQ-Einträge vorschlagen**: Wenn Sie diese Option aktivieren, schlägt das System die Option FAQ-Einträge anhand des Textes vorschlagen in der eingehenden E-Mail vor. Die vorgeschlagenen FAQ-Einträge stehen als Vorlagenvariablen zur Verfügung und können daher in der gewählten Antwortvorlage verwendet werden. Außerdem können Sie festlegen, welcher Teil der FAQ-Hierarchie durchsucht werden soll, indem Sie den gewünschten Ordner festlegen.
+1. **KI-Services**: Wählen Sie die Optionen für Kategorisierung und Textanalyse mit [KI][ai1] aus:
 
-1. **Automatische Antworten und Systemmeldungen importieren**: Standardmäßig werden E-Mails, die Abwesenheitsnachrichten, Systemnachrichten und andere irrelevante Nachrichten enthalten, nicht importiert. Wenn Sie solche E-Mails importieren möchten, können Sie diese Option aktivieren.
-
-1. **KI-Services**: Hier können Sie die folgenden Optionen für Kategorisierung und Textanalyse anhand von [KI][ai1] auswählen:
-
-    * **KI Kategorien vorschlagen lassen**: Wählen Sie diese Option, damit Sie die KI anhand des Inhalts von E-Mail-Nachrichten eine Kategorie für Anfragen vorschlagen lassen können.
-    * **Textanalyse verwenden:** Wählen Sie diese Option, damit Sie die KI den Text in E-Mail-Nachrichten analysieren lassen können, um die Sprache zu erkennen (für Übersetzung) und eine Stimmungsanalyse durchzuführen.
+    * **KI Kategorien vorschlagen lassen**: Lassen Sie die KI anhand des Inhalts von E-Mail-Nachrichten eine Kategorie für Anfragen vorschlagen.
+    * **Textanalyse verwenden**: Lassen Sie die KI den Text in E-Mail-Nachrichten analysieren, um die Sprache zu erkennen (für Übersetzung) und eine Stimmungsanalyse durchzuführen.
 
 1. Klicken Sie auf **OK**. Das Postfach wird erstellt.
 
+## Weiterleitung einrichten
+
+Wenn Sie Ihre eigene Adresse eingegeben haben, leiten Sie deren E-Mails an SuperOffice Service weiter. Wenn Sie eine SuperOffice-Adresse verwendet haben, überspringen Sie diesen Abschnitt.
+
+1. Suchen Sie in der Liste **Postfächer** das Postfach und kopieren Sie die **Weiterleitungsadresse**.
+
+1. Richten Sie in Ihrem eigenen E-Mail-System die Weiterleitung von Ihrer Adresse an die Weiterleitungsadresse ein.
+
+1. Senden Sie eine Test-E-Mail an Ihre Adresse und prüfen Sie, ob eine Anfrage erstellt wird.
+
+Damit Antworten von SuperOffice Service nicht in Spam-Ordnern landen, richten Sie [SPF][3] und [DKIM][4] für Ihre Domäne ein.
+
 [1]: ./create-email-filter
-[ai1]: ../../../ai/learn/index
+[2]: /en/online/mail-services/mailgun
+[3]: /en/online/mail-services/mailgun/spf
+[4]: /en/online/mail-services/mailgun/dkim
+[5]: /de/admin/preferences/service-settings
+[ai1]: /de/ai/learn
