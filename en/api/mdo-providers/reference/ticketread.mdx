@@ -1,15 +1,13 @@
 ---
-title: ticketread
+title: "ticketread"
 keywords: mdoprovider mdo provider ticketread
-description:
+description: ""
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "ticketread" MDO List
-
-Implemented by the TicketReadStatusProvider class.
+Implemented by the `SuperOffice.CRM.Lists.TicketReadStatusProvider` class.
 The name of the MDO list is 'ticketread'.
 
 ## Sample Request
@@ -23,7 +21,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("ticketread", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -36,17 +33,18 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
-|1||||
-|2||||
-|3||||
+|0|Unknown|||
+|1|Read|||
+|2|Changed|||
+|3|Unread|||
+
 
 ## Related MDO Lists
 
-* "ticketreadheadings"
-* "ticketreadheadingswithallitem"
-* "ticketreadheadingswithallitemwithnoselection"
-* "ticketreadheadingswithnoselection"
-* "ticketreadwithallitem"
-* "ticketreadwithallitemwithnoselection"
-* "ticketreadwithnoselection"
+* `ticketreadheadings`
+* `ticketreadheadingswithallitem`
+* `ticketreadheadingswithallitemwithnoselection`
+* `ticketreadheadingswithnoselection`
+* `ticketreadwithallitem`
+* `ticketreadwithallitemwithnoselection`
+* `ticketreadwithnoselection`

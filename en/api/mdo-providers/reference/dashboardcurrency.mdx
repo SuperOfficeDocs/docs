@@ -1,15 +1,13 @@
 ---
-title: dashboardcurrency
+title: "dashboardcurrency"
 keywords: mdoprovider mdo provider dashboardcurrency
-description:
+description: ""
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "dashboardcurrency" MDO List
-
-Implemented by the CurrencyProvider class.
+Implemented by the `SuperOffice.CRM.Lists.CurrencyProvider` class.
 The name of the MDO list is 'dashboardcurrency'.
 
 ## Sample Request
@@ -23,7 +21,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("dashboardcurrency", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -36,9 +33,9 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
-|-1| (NOK)|||
-|-2| (NOK)|||
+|0|None|||
+|-1|Base (NOK)|||
+|-2|Own (NOK)|||
 |1|ADF|||
 |2|AED|||
 |3|AFA|||
@@ -58,12 +55,13 @@ foreach (var item in listProvider.RootItems) {
 |17|CAD|||
 |18|CHF|||
 
+
 ## Related MDO Lists
 
-* "dashboardcurrencyheadings"
-* "dashboardcurrencyheadingswithallitem"
-* "dashboardcurrencyheadingswithallitemwithnoselection"
-* "dashboardcurrencyheadingswithnoselection"
-* "dashboardcurrencywithallitem"
-* "dashboardcurrencywithallitemwithnoselection"
-* "dashboardcurrencywithnoselection"
+* `dashboardcurrencyheadings`
+* `dashboardcurrencyheadingswithallitem`
+* `dashboardcurrencyheadingswithallitemwithnoselection`
+* `dashboardcurrencyheadingswithnoselection`
+* `dashboardcurrencywithallitem`
+* `dashboardcurrencywithallitemwithnoselection`
+* `dashboardcurrencywithnoselection`

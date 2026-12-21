@@ -1,19 +1,17 @@
 ---
-title: quotedocumentgroupfields
+title: "quotedocumentgroupfields"
 keywords: mdoprovider mdo provider quotedocumentgroupfields
-description: Possible choices for fields that you can GROUP BY in quote detail documents.
+description: "Possible choices for fields that you can GROUP BY in quote detail documents."
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "quotedocumentgroupfields" MDO List
-
 Possible choices for fields that you can GROUP BY in quote detail documents.
 
 Candidate fields have to be on the QuoteLine table, and not be numeric (can't group by price, for instance...)
 
-Implemented by the QuoteDocumentGroupFields class.
+Implemented by the `SuperOffice.CRM.Lists.QuoteDocumentGroupFields` class.
 The name of the MDO list is 'quotedocumentgroupfields'.
 
 ## Sample Request
@@ -27,7 +25,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("quotedocumentgroupfields", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -40,18 +37,19 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1|||productCategoryKey|
-|2|||productFamilyKey|
-|3|||productTypeKey|
-|4|||isSubscription|
-|5|||vatInfo|
+|1|Product category||productCategoryKey|
+|2|Product family||productFamilyKey|
+|3|Product type||productTypeKey|
+|4|Subscription||isSubscription|
+|5|VAT info||vatInfo|
+
 
 ## Related MDO Lists
 
-* "quotedocumentgroupfieldsheadings"
-* "quotedocumentgroupfieldsheadingswithallitem"
-* "quotedocumentgroupfieldsheadingswithallitemwithnoselection"
-* "quotedocumentgroupfieldsheadingswithnoselection"
-* "quotedocumentgroupfieldswithallitem"
-* "quotedocumentgroupfieldswithallitemwithnoselection"
-* "quotedocumentgroupfieldswithnoselection"
+* `quotedocumentgroupfieldsheadings`
+* `quotedocumentgroupfieldsheadingswithallitem`
+* `quotedocumentgroupfieldsheadingswithallitemwithnoselection`
+* `quotedocumentgroupfieldsheadingswithnoselection`
+* `quotedocumentgroupfieldswithallitem`
+* `quotedocumentgroupfieldswithallitemwithnoselection`
+* `quotedocumentgroupfieldswithnoselection`

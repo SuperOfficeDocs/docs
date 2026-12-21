@@ -1,17 +1,15 @@
 ---
-title: importproductduplicatematch
+title: "importproductduplicatematch"
 keywords: mdoprovider mdo provider importproductduplicatematch
-description: Import product detect duplicates based on field - Name, Code, Name+Code
+description: "Import product detect duplicates based on field: Name, Code, Name+Code"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "importproductduplicatematch" MDO List
-
 Import product detect duplicates based on field:  Name, Code, Name+Code
 
-Implemented by the ImportProductDuplicateMatchProvider class.
+Implemented by the `SuperOffice.CRM.Lists.ImportProductDuplicateMatchProvider` class.
 The name of the MDO list is 'importproductduplicatematch'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("importproductduplicatematch", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,16 +35,17 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|2||||
-|3||||
+|1|Name:|||
+|2|Code|||
+|3|Name + Code|||
+
 
 ## Related MDO Lists
 
-* "importproductduplicatematchheadings"
-* "importproductduplicatematchheadingswithallitem"
-* "importproductduplicatematchheadingswithallitemwithnoselection"
-* "importproductduplicatematchheadingswithnoselection"
-* "importproductduplicatematchwithallitem"
-* "importproductduplicatematchwithallitemwithnoselection"
-* "importproductduplicatematchwithnoselection"
+* `importproductduplicatematchheadings`
+* `importproductduplicatematchheadingswithallitem`
+* `importproductduplicatematchheadingswithallitemwithnoselection`
+* `importproductduplicatematchheadingswithnoselection`
+* `importproductduplicatematchwithallitem`
+* `importproductduplicatematchwithallitemwithnoselection`
+* `importproductduplicatematchwithnoselection`

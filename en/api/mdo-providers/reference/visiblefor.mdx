@@ -1,13 +1,11 @@
 ---
-title: visiblefor
+title: "visiblefor"
 keywords: mdoprovider mdo provider visiblefor
-description: List provider for the VisibleFor dropdown control. Items are of type associate, usergroup or all, with a separate id space for each type. The current associate, its primary and secondary groups, and 'all' are the returned elements. MDO list sorting preferences for the UserGroup list are respected.
+description: "List provider for the VisibleFor dropdown control. Items are of type associate, usergroup or all, with a separate id space for each type. The current associate, its primary and secondary groups, and 'all' are the returned elements. MDO list sorting preferences for the UserGroup list are respected."
 generated: true
 content_type: reference
 envir: online
 ---
-
-## "visiblefor" MDO List
 
 List provider for the VisibleFor dropdown control. Items are of type associate, usergroup or all, with
 a separate id space for each type. The current associate, its primary and secondary groups, and 'all' are
@@ -24,14 +22,17 @@ Example: '1, 2, 45, 999,12'. In this case, you will get a VisibleFor populated w
 plus the intersection of all the groups of all the associates. I.e., something set as Visible For
 one of these choices will be visible to all these associates.
 
-Implemented by the VisibleForListProvider class.
+Implemented by the `SuperOffice.CRM.Lists.VisibleForListProvider` class.
 The name of the MDO list is 'visiblefor'.
 
 ## Additional Attributes
 
 | Description | Name | Example Value |
 |-----|-----|------|
-|Comma separated list of associate ids| |123,234,34|
+|Comma separated list of associate ids| 123,234,34||
+
+
+
 
 ## Sample Request
 
@@ -44,7 +45,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("visiblefor", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -59,14 +59,15 @@ foreach (var item in listProvider.RootItems) {
 | --- | ----- | ------- | -------- |
 |17|Sal0||17|
 |-2|Salg||2|
-|-2147483648|||-2147483648|
+|-2147483648|All||-2147483648|
+
 
 ## Related MDO Lists
 
-* "visibleforheadings"
-* "visibleforheadingswithallitem"
-* "visibleforheadingswithallitemwithnoselection"
-* "visibleforheadingswithnoselection"
-* "visibleforwithallitem"
-* "visibleforwithallitemwithnoselection"
-* "visibleforwithnoselection"
+* `visibleforheadings`
+* `visibleforheadingswithallitem`
+* `visibleforheadingswithallitemwithnoselection`
+* `visibleforheadingswithnoselection`
+* `visibleforwithallitem`
+* `visibleforwithallitemwithnoselection`
+* `visibleforwithnoselection`

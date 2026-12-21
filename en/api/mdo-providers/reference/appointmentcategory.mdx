@@ -1,15 +1,13 @@
 ---
-title: appointmentcategory
+title: "appointmentcategory"
 keywords: mdoprovider mdo provider appointmentcategory
-description:
+description: ""
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "appointmentcategory" MDO List
-
-Implemented by the AppointmentCategoryListProvider class.
+Implemented by the `SuperOffice.CRM.Lists.AppointmentCategoryListProvider` class.
 The name of the MDO list is 'appointmentcategory'.
 
 ## Sample Request
@@ -23,7 +21,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("appointmentcategory", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -36,16 +33,17 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|2||||
-|3||||
+|1|Meeting|||
+|2|Follow-up|||
+|3|To-do|||
+
 
 ## Related MDO Lists
 
-* "appointmentcategoryheadings"
-* "appointmentcategoryheadingswithallitem"
-* "appointmentcategoryheadingswithallitemwithnoselection"
-* "appointmentcategoryheadingswithnoselection"
-* "appointmentcategorywithallitem"
-* "appointmentcategorywithallitemwithnoselection"
-* "appointmentcategorywithnoselection"
+* `appointmentcategoryheadings`
+* `appointmentcategoryheadingswithallitem`
+* `appointmentcategoryheadingswithallitemwithnoselection`
+* `appointmentcategoryheadingswithnoselection`
+* `appointmentcategorywithallitem`
+* `appointmentcategorywithallitemwithnoselection`
+* `appointmentcategorywithnoselection`

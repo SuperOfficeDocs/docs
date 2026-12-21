@@ -1,15 +1,13 @@
 ---
-title: shipmentaddrstatusprovider
+title: "shipmentaddrstatusprovider"
 keywords: mdoprovider mdo provider shipmentaddrstatusprovider
-description:
+description: ""
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "shipmentaddrstatusprovider" MDO List
-
-Implemented by the ShipmentAddrStatusProvider class.
+Implemented by the `SuperOffice.CRM.Lists.ShipmentAddrStatusProvider` class.
 The name of the MDO list is 'shipmentaddrstatusprovider'.
 
 ## Sample Request
@@ -23,7 +21,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("shipmentaddrstatusprovider", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -36,25 +33,26 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
-|1||||
-|2||||
-|3||||
-|4||||
-|5||||
-|6||||
-|7||||
-|8||||
-|9||||
-|10||||
-|11||||
+|0|Undefined|||
+|1|Ready to send|||
+|2|Duplicate|||
+|3|No consent|||
+|4|Sent|||
+|5|Bounced|||
+|6|Read by recipient|||
+|7|Test mailing|||
+|8|Soft bounced|||
+|9|No subscription|||
+|10|Recipient complained|||
+|11|Too many bounces|||
+
 
 ## Related MDO Lists
 
-* "shipmentaddrstatusproviderheadings"
-* "shipmentaddrstatusproviderheadingswithallitem"
-* "shipmentaddrstatusproviderheadingswithallitemwithnoselection"
-* "shipmentaddrstatusproviderheadingswithnoselection"
-* "shipmentaddrstatusproviderwithallitem"
-* "shipmentaddrstatusproviderwithallitemwithnoselection"
-* "shipmentaddrstatusproviderwithnoselection"
+* `shipmentaddrstatusproviderheadings`
+* `shipmentaddrstatusproviderheadingswithallitem`
+* `shipmentaddrstatusproviderheadingswithallitemwithnoselection`
+* `shipmentaddrstatusproviderheadingswithnoselection`
+* `shipmentaddrstatusproviderwithallitem`
+* `shipmentaddrstatusproviderwithallitemwithnoselection`
+* `shipmentaddrstatusproviderwithnoselection`

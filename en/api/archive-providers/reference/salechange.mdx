@@ -1,0 +1,112 @@
+---
+title: "SaleChange"
+description: "Sale changes: one row per save of a sale, built by comparing each salehist copy with the copy before it. The copies are read through SaleHistoryProvider, so values are formatted and access rights applied the same way as there; this provider adds no checks of its own."
+keywords: SaleChange archive provider
+generated: true
+content_type: reference
+envir: onsite, online
+---
+
+This provider name is implemented by the class `SuperOffice.CRM.ArchiveLists.SaleChangeProvider` inside NetServer's SODatabase assembly.
+
+Sale changes: one row per save of a sale, built by comparing each salehist copy with the copy before it.
+The copies are read through [SaleHistoryProvider](/en/api/archive-providers/reference/salehistory), so values are formatted and access rights
+applied the same way as there; this provider adds no checks of its own.
+
+A save where no compared field changed gives a row too, with empty `changedFields`: it has
+nothing meaningful to show, and clients hide it. The first copy of the sale lists every compared field,
+with the values the sale was created with.
+
+A row holds the values of its changed fields, before and after the save. When the amount is one
+of them it holds the currency too, changed or not, since an amount is shown with its currency.
+
+Required restriction: `saleId` with `=` or `oneOf`. Optional: `changeDate`
+(passed on to SaleHistory's registeredDate), `changedBy` (SaleHistory's registeredBy, applied after
+comparing) and `changedFields contains` a field name.
+
+Paging is SaleHistory's: page N here is page N of the salehist copies, in salehist id order.
+Every copy on the page gives a row. Saves that don't match `changedBy` or `changedFields` are
+left out after comparing, so with one of those restrictions a page can hold fewer rows than the page size,
+or none, before the last page.
+
+Sort on `changeDate` or `changeId`, both in save order; the default is newest first.
+
+Gated by the `SaleChangeLog` feature toggle, see `IsEnabled`.
+
+## Supported Entities
+| Name | Description |
+| ---- | ----- |
+|"sale"|Sale|
+
+## Supported Columns
+| Name | Restriction | Description | OrderBy |
+| ---- | ----- | ------- | ------ |
+|amount| *None* |Amount: Amount|  |
+|amountPrev| *None* |Amount (previous): Amount (previous)|  |
+|associateId| *None* |ID: ID|  |
+|associateIdPrev| *None* |ID (previous): ID (previous)|  |
+|badge| *None* |Status: The status of the sale - open, lost or sold|  |
+|badgeType| *None* |Badge type: The kind of badge: stage, open, stalled, sold or lost|  |
+|changeDate|date|Registered date: The date/time the data was registered in UTC.| x |
+|changeId| *None* |Change ID: The database ID of the saved change| x |
+|changedBy|associate|Registered by: The user who registered the data|  |
+|changedFields|string|Changed fields: The names of the fields that were changed|  |
+|competitor| *None* |Competitor: Competitor|  |
+|competitorPrev| *None* |Competitor (previous): Competitor (previous)|  |
+|contactId| *None* |Company ID: Company ID|  |
+|contactIdPrev| *None* |Company ID (previous): Company ID (previous)|  |
+|credited| *None* |Credited: Credited|  |
+|creditedPrev| *None* |Credited (previous): Credited (previous)|  |
+|currency| *None* |Currency: Currency|  |
+|currencyPrev| *None* |Currency (previous): Currency (previous)|  |
+|earning| *None* |Profit: Profit|  |
+|earningPercent| *None* |Profit as % : Profit as %|  |
+|earningPercentPrev| *None* |Profit as % (previous): Profit as % (previous)|  |
+|earningPrev| *None* |Profit (previous): Profit (previous)|  |
+|entryText| *None* |Text: A sentence that describes the change|  |
+|event| *None* |Event: The kind of change: created, sold, lost, stalled, reopened, stage changed or fields changed|  |
+|heading| *None* |Sale: Sale|  |
+|headingPrev| *None* |Sale (previous): Sale (previous)|  |
+|isCreated| *None* |Sale created: Shows whether this change created the sale|  |
+|lossReason| *None* |Reason (lost): Reason (lost)|  |
+|lossReasonPrev| *None* |Reason (lost) (previous): Reason (lost) (previous)|  |
+|personId| *None* |Contact ID: Contact ID|  |
+|personIdPrev| *None* |Contact ID (previous): Contact ID (previous)|  |
+|probPercent| *None* |Probability as %: Probability as %|  |
+|probPercentPrev| *None* |Probability as % (previous): Probability as % (previous)|  |
+|projectId| *None* |Project ID: Project ID|  |
+|projectIdPrev| *None* |Project ID (previous): Project ID (previous)|  |
+|reopenDate| *None* |Reopen date: Reopen date|  |
+|reopenDatePrev| *None* |Reopen date (previous): Reopen date (previous)|  |
+|saleDate| *None* |Date: Date|  |
+|saleDatePrev| *None* |Date (previous): Date (previous)|  |
+|saleId|int|Sale ID: The database ID of the sale record|  |
+|saleNumber| *None* |Number: Number|  |
+|saleNumberPrev| *None* |Number (previous): Number (previous)|  |
+|saleStatus| *None* |Status: Status|  |
+|saleStatusPrev| *None* |Status (previous): Status (previous)|  |
+|saleType| *None* |Sale type: Sale type|  |
+|saleTypePrev| *None* |Sale type (previous): Sale type (previous)|  |
+|soldReason| *None* |Reason (sold): Reason (sold)|  |
+|soldReasonPrev| *None* |Reason (sold) (previous): Reason (sold) (previous)|  |
+|source| *None* |Source: Source|  |
+|sourcePrev| *None* |Source (previous): Source (previous)|  |
+|stage| *None* |Stage: Stage|  |
+|stagePrev| *None* |Stage (previous): Stage (previous)|  |
+|stalledComment| *None* |Reason (stalled): Reason (stalled)|  |
+|stalledCommentPrev| *None* |Reason (stalled) (previous): Reason (stalled) (previous)|  |
+|userGroup| *None* |User group : User group|  |
+|userGroupPrev| *None* |User group (previous): User group (previous)|  |
+
+## Sample
+
+```http!
+GET /api/v1/archive/SaleChange?$select=amount,contactId,lossReason,saleNumber,userGroup
+Authorization: Basic dGplMDpUamUw
+Accept: application/json; charset=utf-8
+Accept-Language: sv
+
+```
+
+See also: `IArchiveAgent`.
+

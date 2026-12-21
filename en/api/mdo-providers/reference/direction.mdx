@@ -1,17 +1,15 @@
 ---
-title: direction
+title: "direction"
 keywords: mdoprovider mdo provider direction
-description: Document and Task directions - TaskDirection.Incoming, Outgoing
+description: "Document and Task directions: TaskDirection.Incoming, Outgoing"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "direction" MDO List
-
 Document and Task directions: TaskDirection.Incoming, Outgoing
 
-Implemented by the DirectionProvider class.
+Implemented by the `SuperOffice.CRM.Lists.DirectionProvider` class.
 The name of the MDO list is 'direction'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("direction", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,15 +35,16 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|2||||
+|1|Incoming|||
+|2|Outgoing|||
+
 
 ## Related MDO Lists
 
-* "directionheadings"
-* "directionheadingswithallitem"
-* "directionheadingswithallitemwithnoselection"
-* "directionheadingswithnoselection"
-* "directionwithallitem"
-* "directionwithallitemwithnoselection"
-* "directionwithnoselection"
+* `directionheadings`
+* `directionheadingswithallitem`
+* `directionheadingswithallitemwithnoselection`
+* `directionheadingswithnoselection`
+* `directionwithallitem`
+* `directionwithallitemwithnoselection`
+* `directionwithnoselection`

@@ -1,18 +1,16 @@
 ---
-title: simplemailingstatus
+title: "simplemailingstatus"
 keywords: mdoprovider mdo provider simplemailingstatus
-description: Mailing statuses as users see them - each item groups one or more ShipmentStatus values, and its id is the status it is named after, so criteria saved before the grouping still resolve.
+description: "Mailing statuses as users see them: each item groups one or more ShipmentStatus values, and its id is the status it is named after, so criteria saved before the grouping still resolve."
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "simplemailingstatus" MDO List
-
-Mailing statuses as users see them: each item groups one or more [ShipmentStatus](/en/api/reference/webapi/SuperOffice.WebApi.Data.ShipmentStatus) values,
+Mailing statuses as users see them: each item groups one or more `ShipmentStatus` values,
 and its id is the status it is named after, so criteria saved before the grouping still resolve.
 
-Implemented by the SimpleMailingStatusProvider class.
+Implemented by the `SuperOffice.CRM.Lists.SimpleMailingStatusProvider` class.
 The name of the MDO list is 'simplemailingstatus'.
 
 ## Sample Request
@@ -26,7 +24,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("simplemailingstatus", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -39,20 +36,21 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
-|3||||
-|4||||
-|1||||
-|2||||
-|13||||
-|8||||
+|0|Under construction|||
+|3|Scheduled|||
+|4|Sending|||
+|1|Finished|||
+|2|Cancelled|||
+|13|Too many recipients|||
+|8|Deleted|||
+
 
 ## Related MDO Lists
 
-* "simplemailingstatusheadings"
-* "simplemailingstatusheadingswithallitem"
-* "simplemailingstatusheadingswithallitemwithnoselection"
-* "simplemailingstatusheadingswithnoselection"
-* "simplemailingstatuswithallitem"
-* "simplemailingstatuswithallitemwithnoselection"
-* "simplemailingstatuswithnoselection"
+* `simplemailingstatusheadings`
+* `simplemailingstatusheadingswithallitem`
+* `simplemailingstatusheadingswithallitemwithnoselection`
+* `simplemailingstatusheadingswithnoselection`
+* `simplemailingstatuswithallitem`
+* `simplemailingstatuswithallitemwithnoselection`
+* `simplemailingstatuswithnoselection`

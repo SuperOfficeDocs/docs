@@ -1,27 +1,28 @@
 ---
-title: quotedocumenttype
+title: "quotedocumenttype"
 keywords: mdoprovider mdo provider quotedocumenttype
-description: List of quote document types - assumes ExtraInfo is the name of RecordType enum value
+description: "List of quote document types - assumes ExtraInfo is the name of RecordType enum value"
 generated: true
 content_type: reference
 envir: online
 ---
-
-## "quotedocumenttype" MDO List
 
 List of quote document types - assumes ExtraInfo is the name of RecordType enum value
 
 AdditionalInfo = "email=Email"
 (DocTmplType enum value)
 
-Implemented by the QuoteDocumentTypeProvider class.
+Implemented by the `SuperOffice.CRM.Lists.QuoteDocumentTypeProvider` class.
 The name of the MDO list is 'quotedocumenttype'.
 
 ## Additional Attributes
 
 | Description | Name | Example Value |
 |-----|-----|------|
-|DocTmplType value to filter.| |Email|
+|DocTmplType value to filter.| Email||
+
+
+
 
 ## Sample Request
 
@@ -34,7 +35,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("quotedocumenttype", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -47,16 +47,17 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|2||||
-|3||||
-|5||||
+|2|Template for Quote Document|||
+|3|Template for Quote Details|||
+|5|Template for Order Confirmations|||
+
 
 ## Related MDO Lists
 
-* "quotedocumenttypeheadings"
-* "quotedocumenttypeheadingswithallitem"
-* "quotedocumenttypeheadingswithallitemwithnoselection"
-* "quotedocumenttypeheadingswithnoselection"
-* "quotedocumenttypewithallitem"
-* "quotedocumenttypewithallitemwithnoselection"
-* "quotedocumenttypewithnoselection"
+* `quotedocumenttypeheadings`
+* `quotedocumenttypeheadingswithallitem`
+* `quotedocumenttypeheadingswithallitemwithnoselection`
+* `quotedocumenttypeheadingswithnoselection`
+* `quotedocumenttypewithallitem`
+* `quotedocumenttypewithallitemwithnoselection`
+* `quotedocumenttypewithnoselection`

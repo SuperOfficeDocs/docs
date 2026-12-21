@@ -1,54 +1,88 @@
 ---
-title: MessageTemplatesAndFolders
-description: Combined archive of message templates and their folders, behind the Message templates page.
+title: "MessageTemplatesAndFolders"
+description: "Combined archive of message templates and their folders, behind the Message templates page. Unified row schema: see ItemsAndFoldersProviderBase, with - messageFolderId — the folder the row is in (s_message.folder_id, or the folder's parent_id) - name — the template's description, or the folder's name - messageTemplateThumbnail — preview image, or the folder icon hint - nameOrDescription — search only: the template's name or long_description, or the folder's name"
 keywords: MessageTemplatesAndFolders archive provider
 generated: true
 content_type: reference
 envir: onsite, online
 ---
 
-## "MessageTemplatesAndFolders"
-
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.MessageTemplatesAndFoldersProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class `SuperOffice.CRM.ArchiveLists.MessageTemplatesAndFoldersProvider` inside NetServer's SODatabase assembly.
 
 Combined archive of message templates and their folders, behind the Message templates page.
 
-Unified row schema: see ItemsAndFoldersProviderBase, with
-- messageFolderId          — the folder the row is in (s_message.folder_id, or the folder's parent_id)
-- name                     — the template's description, or the folder's name
-- messageTemplateThumbnail — preview image, or the folder icon hint
+Unified row schema: see `ItemsAndFoldersProviderBase`, with
+
+* messageFolderId          — the folder the row is in (s_message.folder_id, or the folder's parent_id)
+* name                     — the template's description, or the folder's name
+* messageTemplateThumbnail — preview image, or the folder icon hint
+* nameOrDescription        — search only: the template's name or long_description, or the folder's name
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
-|"messagetemplatefolder"||
-|"messagetemplate"||
+|"messagetemplate"|Message templates|
+|"messagetemplatefolder"|messagetemplatefolder|
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
-|getAllRows|bool||  |
-|getNoRows|bool||  |
-|folderId| *None* ||  |
-|messageFolderId|int|| x |
-|name|string|| x |
-|registeredByFullName| *None* || x |
-|updatedDate| *None* || x |
-|messageTemplateThumbnail| *None* ||  |
+|associate/assocName| *None* |User ID : User ID|  |
+|associate/assocTooltip| *None* |Description : Description|  |
+|associate/assocType| *None* |Type: Type of user: associate, external user, system user, anonymous account|  |
+|associate/associateDbId| *None* |ID|  |
+|associate/contactCategory| *None* |Category: Category|  |
+|associate/contactDepartment| *None* |Owning department: Name of the department at the company the user belongs to|  |
+|associate/contactFullName| *None* |Owner: Name and department of the company the user belongs to|  |
+|associate/contactId| *None* |Company ID: Database ID of the company the user belongs to|  |
+|associate/contactName| *None* |Owning company: Name of the company the user belongs to|  |
+|associate/credentialDisplayValue| *None* |Auth. value: Credential value (public, visible part) to be used when this user logs in|  |
+|associate/credentialType| *None* |Auth. type: What type of credentials to use when this user logs in|  |
+|associate/ejDisplayName| *None* |Nickname: User's nickname in Service|  |
+|associate/ejStatus| *None* |Service status: Status for Service user: Normal; Unavailable / holiday; Deleted; Read-only|  |
+|associate/ejUserId| *None* |Service user ID: The database ID of a Service user|  |
+|associate/firstName| *None* |First name: Displays the contact's first name|  |
+|associate/fullName| *None* |Full name: Displays full name of user (first, middle, last - according to settings)|  |
+|associate/isActive| *None* |Active: Is this user active, and should be able to log in?|  |
+|associate/isActiveText| *None* |Active status: Is this user active, and should be able to log in?|  |
+|associate/isLocation| *None* |Is a location: Is a location|  |
+|associate/lastName| *None* |Last name: Displays the contact's last name|  |
+|associate/locationAddress| *None* |Location: Location|  |
+|associate/middleName| *None* |Middle Name : Displays the contact's middle name.|  |
+|associate/mrMrs| *None* |Mr/Ms: Displays whether the contact is addressed as Mr or Ms|  |
+|associate/otherGroups| *None* |Other groups: Other groups|  |
+|associate/personEmail| *None* |E-mail|  |
+|associate/personId| *None* |Contact ID: Database ID of the contact row|  |
+|associate/portraitThumbnail| *None* |Person image: Person image|  |
+|associate/role| *None* |Role : Role|  |
+|associate/simultaneousEjUser| *None* |Simultaneous Service user: If this flag is set, then the user will only have access if the maximum number of simultaneous users is not exceeded|  |
+|associate/title| *None* |Title: Displays whether the contact is addressed as Mr or Ms|  |
+|associate/userName| *None* |User name: User name|  |
+|associate/usergroup| *None* |Primary group: The user's primary user group|  |
+|associate/usergroupId| *None* |Group ID: The user's primary user group|  |
+|folderId| *None* |Hierarchy ID: Foreign key to hierarchy table|  |
+|getAllRows|bool|GetAll: Get all rows of archive - use with care, you may be fetching the whole database|  |
+|getNoRows|bool|GetNone: Do not get any rows from the archive|  |
+|messageFolderId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|messageTemplateThumbnail| *None* |Thumbnail|  |
+|name|string|Hierarchy name: The full name/path from table hierarchy| x |
+|nameOrDescription|string|Hierarchy name: Hierarchy name|  |
+|registeredByFullName| *None* |Registered by - Full name: The user who registered the data| x |
+|registeredDate| *None* |Registered date: The date/time the data was registered in UTC.|  |
 |sortGroup| *None* ||  |
 |sortName| *None* || x |
-|type| *None* ||  |
+|type| *None* |Type: Displays the type of an activity|  |
+|updatedDate| *None* |Updated: The date/time the data was last updated in UTC.| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/MessageTemplatesAndFolders?$select=messageFolderId,registeredByFullName
+GET /api/v1/archive/MessageTemplatesAndFolders?$select=associate/assocName,associate/credentialDisplayValue,associate/isLocation,associate/title,updatedDate
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: `IArchiveAgent`.
+

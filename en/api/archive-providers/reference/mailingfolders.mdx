@@ -1,47 +1,45 @@
 ---
-title: MailingFolders
-description: Archive of mailing folders. Lists all rows of s_picture_folder where
+title: "MailingFolders"
+description: "Archive of mailing folders. Lists all rows of s_picture_folder where folder_type = shipmentFolder. Mirrors EmailFlowFolderProvider."
 keywords: MailingFolders archive provider
 generated: true
 content_type: reference
 envir: onsite, online
 ---
 
-## "MailingFolders"
-
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.MailingFolderProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class `SuperOffice.CRM.ArchiveLists.MailingFolderProvider` inside NetServer's SODatabase assembly.
 
 Archive of mailing folders. Lists all rows of s_picture_folder where
-folder_type = shipmentFolder. Mirrors [EmailFlowFolderProvider](./emailflowfolders).
+folder_type = shipmentFolder. Mirrors [EmailFlowFolderProvider](/en/api/archive-providers/reference/emailflowfolders).
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
-|"mailingfolder"||
+|"mailingfolder"|mailingfolder|
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
-|getAllRows|bool||  |
-|getNoRows|bool||  |
-|folderId|int|| x |
-|parentFolderId|int|| x |
-|folderName|string|| x |
-|thumbnail| *None* ||  |
+|folderId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|folderName|string|Hierarchy name: The full name/path from table hierarchy| x |
+|getAllRows|bool|GetAll: Get all rows of archive - use with care, you may be fetching the whole database|  |
+|getNoRows|bool|GetNone: Do not get any rows from the archive|  |
+|parentFolderId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|sortDefault| *None* || x |
 |sortGroup| *None* || x |
 |sortName| *None* || x |
-|sortDefault| *None* || x |
+|thumbnail| *None* |Thumbnail|  |
+|updatedDate| *None* |Updated: The date/time the data was last updated in UTC.| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailingFolders?$select=parentFolderId,folderName
+GET /api/v1/archive/MailingFolders?$select=folderName,thumbnail,updatedDate
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: `IArchiveAgent`.
+

@@ -1,47 +1,79 @@
 ---
-title: MessageTemplates
-description: Archive of message templates - the s_message rows that no mailing uses. Sub-provider of
+title: "MessageTemplates"
+description: "Archive of message templates: the s_message rows that no mailing uses. Sub-provider of MessageTemplatesAndFoldersProvider."
 keywords: MessageTemplates archive provider
 generated: true
 content_type: reference
 envir: onsite, online
 ---
 
-## "MessageTemplates"
-
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.MessageTemplatesProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class `SuperOffice.CRM.ArchiveLists.MessageTemplatesProvider` inside NetServer's SODatabase assembly.
 
 Archive of message templates: the s_message rows that no mailing uses. Sub-provider of
-[MessageTemplatesAndFoldersProvider](./messagetemplatesandfolders).
+[MessageTemplatesAndFoldersProvider](/en/api/archive-providers/reference/messagetemplatesandfolders).
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
-|"messagetemplate"||
+|"messagetemplate"|Message templates|
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
-|getAllRows|bool||  |
-|getNoRows|bool||  |
-|messageTemplateName|string|| x |
-|messageTemplateThumbnail| *None* ||  |
-|messageFolderId|int|| x |
-|registeredByFullName|associate|| x |
-|updatedDate|date|| x |
-|type| *None* ||  |
+|associate/assocName|associate|User ID : User ID| x |
+|associate/assocTooltip|string|Description : Description|  |
+|associate/assocType|listAny|Type: Type of user: associate, external user, system user, anonymous account| x |
+|associate/associateDbId|associate|ID| x |
+|associate/contactCategory|listAny|Category: Category| x |
+|associate/contactDepartment|string|Owning department: Name of the department at the company the user belongs to| x |
+|associate/contactFullName|string|Owner: Name and department of the company the user belongs to| x |
+|associate/contactId|int|Company ID: Database ID of the company the user belongs to|  |
+|associate/contactName|string|Owning company: Name of the company the user belongs to| x |
+|associate/credentialDisplayValue| *None* |Auth. value: Credential value (public, visible part) to be used when this user logs in| x |
+|associate/credentialType| *None* |Auth. type: What type of credentials to use when this user logs in| x |
+|associate/ejDisplayName|string|Nickname: User's nickname in Service| x |
+|associate/ejStatus|int|Service status: Status for Service user: Normal; Unavailable / holiday; Deleted; Read-only|  |
+|associate/ejUserId|int|Service user ID: The database ID of a Service user|  |
+|associate/firstName|string|First name: Displays the contact's first name| x |
+|associate/fullName|string|Full name: Displays full name of user (first, middle, last - according to settings)| x |
+|associate/isActive|bool|Active: Is this user active, and should be able to log in?| x |
+|associate/isActiveText|bool|Active status: Is this user active, and should be able to log in?| x |
+|associate/isLocation|bool|Is a location: Is a location| x |
+|associate/lastName|string|Last name: Displays the contact's last name| x |
+|associate/locationAddress|string|Location: Location| x |
+|associate/middleName|string|Middle Name : Displays the contact's middle name.| x |
+|associate/mrMrs|string|Mr/Ms: Displays whether the contact is addressed as Mr or Ms| x |
+|associate/otherGroups|userGroup|Other groups: Other groups|  |
+|associate/personEmail|string|E-mail| x |
+|associate/personId|int|Contact ID: Database ID of the contact row|  |
+|associate/portraitThumbnail| *None* |Person image: Person image|  |
+|associate/role|listAny|Role : Role| x |
+|associate/simultaneousEjUser|bool|Simultaneous Service user: If this flag is set, then the user will only have access if the maximum number of simultaneous users is not exceeded|  |
+|associate/title|string|Title: Displays whether the contact is addressed as Mr or Ms| x |
+|associate/userName|string|User name: User name| x |
+|associate/usergroup|userGroup|Primary group: The user's primary user group| x |
+|associate/usergroupId|int|Group ID: The user's primary user group| x |
+|getAllRows|bool|GetAll: Get all rows of archive - use with care, you may be fetching the whole database|  |
+|getNoRows|bool|GetNone: Do not get any rows from the archive|  |
+|messageFolderId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|messageTemplateName|string|Name: Displays the name of the mailing| x |
+|messageTemplateThumbnail| *None* |Thumbnail|  |
+|nameOrDescription|string|Name: Name|  |
+|registeredByFullName|associate|Registered by - Full name: The user who registered the data| x |
+|registeredDate|date|Registered date: The date/time the data was registered in UTC.| x |
 |sortName| *None* || x |
+|type| *None* |Type: Displays the type of an activity|  |
+|updatedDate|date|Updated: The date/time the data was last updated in UTC.| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/MessageTemplates?$select=messageTemplateThumbnail,messageFolderId
+GET /api/v1/archive/MessageTemplates?$select=associate/assocName,associate/credentialDisplayValue,associate/isLocation,associate/title,updatedDate
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: `IArchiveAgent`.
+

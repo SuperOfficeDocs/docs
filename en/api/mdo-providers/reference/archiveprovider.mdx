@@ -1,18 +1,16 @@
 ---
-title: archiveprovider
+title: "archiveprovider"
 keywords: mdoprovider mdo provider archiveprovider
-description: MDO provider for available archive providers for Configurable screens. The items will be added by scanning ArchiveProviderFactory.KnownArchiveProviders for this pattern;
+description: "MDO provider for available archive providers for Configurable screens. The items will be added by scanning ArchiveProviderFactory.KnownArchiveProviders for this pattern;"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "archiveprovider" MDO List
-
 MDO provider for available archive providers for Configurable screens.
 The items will be added by scanning ArchiveProviderFactory.KnownArchiveProviders for this pattern;
 
-Implemented by the ArchiveProviderList class.
+Implemented by the `SuperOffice.CRM.Lists.ArchiveProviderList` class.
 The name of the MDO list is 'archiveprovider'.
 
 ## Sample Request
@@ -26,7 +24,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("archiveprovider", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -39,16 +36,18 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0|||ProviderName=ConfigurableArchiveAppointment|
-|1|||ProviderName=Document|
-|2|||ProviderName=Sale|
+|0|Appointment||ProviderName=ConfigurableArchiveAppointment|
+|1|Document||ProviderName=Document|
+|2|Sale||ProviderName=Sale|
+|3|SaleChange||ProviderName=SaleChange|
+
 
 ## Related MDO Lists
 
-* "archiveproviderheadings"
-* "archiveproviderheadingswithallitem"
-* "archiveproviderheadingswithallitemwithnoselection"
-* "archiveproviderheadingswithnoselection"
-* "archiveproviderwithallitem"
-* "archiveproviderwithallitemwithnoselection"
-* "archiveproviderwithnoselection"
+* `archiveproviderheadings`
+* `archiveproviderheadingswithallitem`
+* `archiveproviderheadingswithallitemwithnoselection`
+* `archiveproviderheadingswithnoselection`
+* `archiveproviderwithallitem`
+* `archiveproviderwithallitemwithnoselection`
+* `archiveproviderwithnoselection`

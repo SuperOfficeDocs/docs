@@ -1,130 +1,128 @@
 ---
-title: FormsAndFolders
-description: Combined archive of forms (the form table) and form folders
+title: "FormsAndFolders"
+description: "Combined archive of forms (the form table) and form folders (s_picture_folder, folder_type = formFolder) — analogous to MailingsAndFoldersProvider. Unified row schema: see ItemsAndFoldersProviderBase, with - formFolderId — row's container folder id (form.folder_id, or the folder's parent_id) - name — form name on forms, folder name on folders - formThumbnail — preview image / folder icon hint (native on both) The forms keep their native formName column for every other archive that uses FormExtenderBase, including the Forms pane's own flat tabs, which query the plain Forms provider."
 keywords: FormsAndFolders archive provider
 generated: true
 content_type: reference
 envir: onsite, online
 ---
 
-## "FormsAndFolders"
-
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class `SuperOffice.CRM.ArchiveLists.FormsAndFoldersProvider` inside NetServer's SODatabase assembly.
 
 Combined archive of forms (the form table) and form folders
 (s_picture_folder, folder_type = formFolder) — analogous to
-[MailingsAndFoldersProvider](./mailingsandfolders).
+[MailingsAndFoldersProvider](/en/api/archive-providers/reference/mailingsandfolders).
 
-Unified row schema: see ItemsAndFoldersProviderBase, with
-- formFolderId  — row's container folder id (form.folder_id, or the folder's parent_id)
-- name          — form name on forms, folder name on folders
-- formThumbnail — preview image / folder icon hint (native on both)
+Unified row schema: see `ItemsAndFoldersProviderBase`, with
+
+* formFolderId  — row's container folder id (form.folder_id, or the folder's parent_id)
+* name          — form name on forms, folder name on folders
+* formThumbnail — preview image / folder icon hint (native on both)
 
 The forms keep their native `formName` column for every other archive that uses
 FormExtenderBase, including the Forms pane's own flat tabs, which query the plain
 Forms provider.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
-|"formfolder"||
-|"form"||
+|"form"|Form|
+|"formfolder"|formfolder|
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
-|getAllRows|bool||  |
-|getNoRows|bool||  |
-|folderId| *None* || x |
-|formFolderId|int|| x |
-|name|string|| x |
-|registeredByFullName| *None* || x |
-|updatedDate| *None* || x |
-|formThumbnail| *None* ||  |
+|associate/assocName| *None* |User ID : User ID| x |
+|associate/assocTooltip| *None* |Description : Description|  |
+|associate/assocType| *None* |Type: Type of user: associate, external user, system user, anonymous account| x |
+|associate/associateDbId| *None* |ID| x |
+|associate/contactCategory| *None* |Category: Category| x |
+|associate/contactDepartment| *None* |Owning department: Name of the department at the company the user belongs to| x |
+|associate/contactFullName| *None* |Owner: Name and department of the company the user belongs to| x |
+|associate/contactId| *None* |Company ID: Database ID of the company the user belongs to|  |
+|associate/contactName| *None* |Owning company: Name of the company the user belongs to| x |
+|associate/credentialDisplayValue| *None* |Auth. value: Credential value (public, visible part) to be used when this user logs in| x |
+|associate/credentialType| *None* |Auth. type: What type of credentials to use when this user logs in| x |
+|associate/ejDisplayName| *None* |Nickname: User's nickname in Service| x |
+|associate/ejStatus| *None* |Service status: Status for Service user: Normal; Unavailable / holiday; Deleted; Read-only|  |
+|associate/ejUserId| *None* |Service user ID: The database ID of a Service user|  |
+|associate/firstName| *None* |First name: Displays the contact's first name| x |
+|associate/fullName| *None* |Full name: Displays full name of user (first, middle, last - according to settings)| x |
+|associate/isActive| *None* |Active: Is this user active, and should be able to log in?| x |
+|associate/isActiveText| *None* |Active status: Is this user active, and should be able to log in?| x |
+|associate/isLocation| *None* |Is a location: Is a location| x |
+|associate/lastName| *None* |Last name: Displays the contact's last name| x |
+|associate/locationAddress| *None* |Location: Location| x |
+|associate/middleName| *None* |Middle Name : Displays the contact's middle name.| x |
+|associate/mrMrs| *None* |Mr/Ms: Displays whether the contact is addressed as Mr or Ms| x |
+|associate/otherGroups| *None* |Other groups: Other groups|  |
+|associate/personEmail| *None* |E-mail| x |
+|associate/personId| *None* |Contact ID: Database ID of the contact row|  |
+|associate/portraitThumbnail| *None* |Person image: Person image|  |
+|associate/role| *None* |Role : Role| x |
+|associate/simultaneousEjUser| *None* |Simultaneous Service user: If this flag is set, then the user will only have access if the maximum number of simultaneous users is not exceeded|  |
+|associate/title| *None* |Title: Displays whether the contact is addressed as Mr or Ms| x |
+|associate/userName| *None* |User name: User name| x |
+|associate/usergroup| *None* |Primary group: The user's primary user group| x |
+|associate/usergroupId| *None* |Group ID: The user's primary user group| x |
+|emailFlow/emailFlowHierarchyId| *None* |Hierarchy ID: Foreign key to hierarchy table| x |
+|emailFlow/emailFlowId| *None* |E-mail flow ID: The database ID of the e-mail flow| x |
+|emailFlow/jumpToFinish| *None* |Jump to finish: Should participant jump to finish when the goals are met?| x |
+|emailFlow/mediumThumbnail| *None* |Thumbnail|  |
+|emailFlow/overrideConsentSubscription| *None* |Override consent: Should consent subscriptions be overridden for this flow?| x |
+|emailFlow/registeredBy| *None* |Registered by: The user who registered the data| x |
+|emailFlow/registeredDate| *None* |Registered date: The date/time the data was registered in UTC.| x |
+|emailFlow/shipmentType| *None* |Mailing type: Mailing type this e-mail flow represents| x |
+|emailFlow/startOnlyOnce| *None* |Start only once: Should the participant enter the flow only once?| x |
+|emailFlow/thumbnail| *None* |Thumbnail|  |
+|emailFlow/updatedBy| *None* |Updated by: The user who last updated the data| x |
+|emailFlow/updatedDate| *None* |Updated: The date/time the data was last updated in UTC.| x |
+|emailFlow/workflowCompletedCount| *None* |Completed: How many participants are completed| x |
+|emailFlow/workflowDefinitionStatus| *None* |Status: Status of the flow definition| x |
+|emailFlow/workflowDefinitionStatusId| *None* |Status: Status of the flow definition| x |
+|emailFlow/workflowDescription| *None* |Description: Description of flow definition| x |
+|emailFlow/workflowEnrolledCount| *None* |Total enrolled: How many times has a participant entered this flow?| x |
+|emailFlow/workflowId| *None* |Flow id: Id of a flow definition| x |
+|emailFlow/workflowInProgressCount| *None* |In progress: How many participants are in progress| x |
+|emailFlow/workflowLastTriggeredDate| *None* |Last triggered: When a participant last entered this flow|  |
+|emailFlow/workflowName| *None* |Name: Name of the flow definition| x |
+|emailFlow/workflowSucceededCount| *None* |Succeeded: How many participants have successfully completed the flow (goal criteria met)?| x |
+|emailFlow/workflowSuccessRate| *None* |Success rate (%): Success rate, based on goals criteria met| x |
+|folderId| *None* |Hierarchy ID: Foreign key to hierarchy table| x |
+|formActive| *None* |Active: Active| x |
+|formDescription| *None* |Description: Form description| x |
+|formFolderId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|formId| *None* |ID: Form ID| x |
+|formLastSubmissionDate| *None* |Last submission: Date of the most recent submission of this form|  |
+|formStatus| *None* |Active: Active|  |
+|formStatusText| *None* |Status: Status| x |
+|formSubmissionCount| *None* |Form submissions: List of form submissions| x |
+|formThumbnail| *None* |Thumbnail: Form thumbnail|  |
+|formTotalSubmissionCount| *None* |Total submissions: Number of submissions received on this form, whatever their status|  |
+|formType| *None* |Form name: Form name| x |
+|getAllRows|bool|GetAll: Get all rows of archive - use with care, you may be fetching the whole database|  |
+|getNoRows|bool|GetNone: Do not get any rows from the archive|  |
+|historyRank| *None* |Rank: Rank of list item, if available| x |
+|name|string|Hierarchy name: The full name/path from table hierarchy| x |
+|nameOrDescription|string|Hierarchy name: Hierarchy name|  |
+|registeredBy| *None* |Registered by: The user who registered the data| x |
+|registeredByFullName| *None* |Registered by - Full name: The user who registered the data| x |
+|registeredDate| *None* |Registered date: The date/time the data was registered in UTC.| x |
 |sortGroup| *None* || x |
 |sortName| *None* || x |
-|type| *None* ||  |
-|nameOrDescription|string||  |
-|formId| *None* || x |
-|formDescription| *None* || x |
-|formActive| *None* || x |
-|formStatus| *None* ||  |
-|formStatusText| *None* || x |
-|formType| *None* || x |
-|formSubmissionCount| *None* || x |
-|formTotalSubmissionCount| *None* ||  |
-|formLastSubmissionDate| *None* ||  |
-|updatedBy| *None* || x |
-|registeredBy| *None* || x |
-|registeredDate| *None* || x |
-|emailFlow/emailFlowId| *None* || x |
-|emailFlow/emailFlowHierarchyId| *None* || x |
-|emailFlow/shipmentType| *None* || x |
-|emailFlow/overrideConsentSubscription| *None* || x |
-|emailFlow/thumbnail| *None* ||  |
-|emailFlow/mediumThumbnail| *None* ||  |
-|emailFlow/workflowId| *None* || x |
-|emailFlow/workflowName| *None* || x |
-|emailFlow/workflowDescription| *None* || x |
-|emailFlow/workflowDefinitionStatus| *None* || x |
-|emailFlow/workflowDefinitionStatusId| *None* || x |
-|emailFlow/jumpToFinish| *None* || x |
-|emailFlow/startOnlyOnce| *None* || x |
-|emailFlow/workflowEnrolledCount| *None* || x |
-|emailFlow/workflowInProgressCount| *None* || x |
-|emailFlow/workflowCompletedCount| *None* || x |
-|emailFlow/workflowSucceededCount| *None* || x |
-|emailFlow/workflowSuccessRate| *None* || x |
-|emailFlow/workflowLastTriggeredDate| *None* ||  |
-|emailFlow/updatedBy| *None* || x |
-|emailFlow/updatedDate| *None* || x |
-|emailFlow/registeredBy| *None* || x |
-|emailFlow/registeredDate| *None* || x |
-|associate/firstName| *None* || x |
-|associate/lastName| *None* || x |
-|associate/middleName| *None* || x |
-|associate/fullName| *None* || x |
-|associate/contactId| *None* ||  |
-|associate/personId| *None* ||  |
-|associate/mrMrs| *None* || x |
-|associate/title| *None* || x |
-|associate/associateDbId| *None* || x |
-|associate/contactName| *None* || x |
-|associate/contactDepartment| *None* || x |
-|associate/usergroup| *None* || x |
-|associate/usergroupId| *None* || x |
-|associate/contactFullName| *None* || x |
-|associate/contactCategory| *None* || x |
-|associate/role| *None* || x |
-|associate/assocName| *None* || x |
-|associate/assocTooltip| *None* ||  |
-|associate/assocType| *None* || x |
-|associate/ejUserId| *None* ||  |
-|associate/simultaneousEjUser| *None* ||  |
-|associate/ejDisplayName| *None* || x |
-|associate/ejStatus| *None* ||  |
-|associate/credentialType| *None* || x |
-|associate/credentialDisplayValue| *None* || x |
-|associate/isActive| *None* || x |
-|associate/isActiveText| *None* || x |
-|associate/portraitThumbnail| *None* ||  |
-|associate/otherGroups| *None* ||  |
-|associate/userName| *None* || x |
-|associate/personEmail| *None* || x |
-|associate/locationAddress| *None* || x |
-|associate/isLocation| *None* || x |
-|historyRank| *None* || x |
+|type| *None* |Type: Displays the type of an activity|  |
+|updatedBy| *None* |Updated by: The user who last updated the data| x |
+|updatedDate| *None* |Updated: The date/time the data was last updated in UTC.| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/FormsAndFolders?$select=getNoRows,associate/assocName,emailFlow/overrideConsentSubscription
+GET /api/v1/archive/FormsAndFolders?$select=associate/assocName,associate/isActiveText,emailFlow/overrideConsentSubscription,emailFlow/workflowSucceededCount,updatedDate
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
 
 ```
 
-See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+See also: `IArchiveAgent`.
+

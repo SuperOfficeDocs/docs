@@ -1,21 +1,19 @@
 ---
-title: salestage
+title: "salestage"
 keywords: mdoprovider mdo provider salestage
-description: Provider for selecting a stage. AdditionalInfo is used as criteria to filter stages based on SaleType.
+description: "Provider for selecting a stage. AdditionalInfo is used as criteria to filter stages based on SaleType."
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "salestage" MDO List
-
 Provider for selecting a stage. AdditionalInfo is used as criteria to filter stages based on SaleType.
 
 Sold(-2) and Lost(-1) items are appended  at the end of the list.
 
-AdditionalInfo "SaleTypeID=123&amp;GetDeletedStages=true&amp;HideOptionalRows=false&amp;GetDeletedStageLinks=true"
+AdditionalInfo "SaleTypeID=123&GetDeletedStages=true&HideOptionalRows=false&GetDeletedStageLinks=true"
 
-Implemented by the SaleStageProvider class.
+Implemented by the `SuperOffice.CRM.Lists.SaleStageProvider` class.
 The name of the MDO list is 'salestage'.
 
 ## Additional Attributes
@@ -30,6 +28,9 @@ The name of the MDO list is 'salestage'.
 
 Separator: &
 
+
+
+
 ## Sample Request
 
 ```http!
@@ -41,7 +42,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("salestage", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -59,15 +59,16 @@ foreach (var item in listProvider.RootItems) {
 |5|Andre møte||IsDeleted=False&Probability=50&SaleTypeStageLinkId=3&|
 |2|Sluttforhandlinger||IsDeleted=False&Probability=80&SaleTypeStageLinkId=4&|
 |3|Muntlig aksept||IsDeleted=False&Probability=90&SaleTypeStageLinkId=5&|
-|-2|||Probability=100|
-|-1|||Probability=0|
+|-2|Sold||Probability=100|
+|-1|Lost||Probability=0|
+
 
 ## Related MDO Lists
 
-* "salestageheadings"
-* "salestageheadingswithallitem"
-* "salestageheadingswithallitemwithnoselection"
-* "salestageheadingswithnoselection"
-* "salestagewithallitem"
-* "salestagewithallitemwithnoselection"
-* "salestagewithnoselection"
+* `salestageheadings`
+* `salestageheadingswithallitem`
+* `salestageheadingswithallitemwithnoselection`
+* `salestageheadingswithnoselection`
+* `salestagewithallitem`
+* `salestagewithallitemwithnoselection`
+* `salestagewithnoselection`

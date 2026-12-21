@@ -1,13 +1,11 @@
 ---
-title: marketing_freetextsearch
+title: "marketing_freetextsearch"
 keywords: mdoprovider mdo provider marketing_freetextsearch
-description: Freetext search across the three real tables backing Marketing entities (mailings, forms, email flows) - the Marketing landing page's entities list spans all three, unlike every other landing page's single-table search. Registered as "marketing_freetextsearch", matching LandingpageProvider's "{page}_freetextsearch" convention (LandingpageProvider.cs), and plugged in the same way as SaleListFreetextSearchProvider/ProjectListFreetextSearchProvider (both FreetextSearchProviderBase). Mailings, forms, flows (their workflows) and selections are found through the freetext index, which has the names and descriptions of all of them (mailing - s_shipment.description, form - name and description, workflow - name and description, selection - name and its text). When freetext is off there is no index to ask, and the names are matched with LIKE instead. Mailings are also matched with LIKE when the index is asked, so that a mailing the index does not have is not hidden. None of the three tables carry a SoundEx field, so fuzzy matching (as Sale/Project implement it) isn't offered here - RunFuzzy is disabled, and mailings is picked as the (otherwise unused) "main" table the base class requires. Browsing history comes from the legacy history table, as on the Sales page (see GetHistoryItemsFromDbAsync).
+description: "Freetext search across the three real tables backing Marketing entities (mailings, forms, email flows) - the Marketing landing page's entities list spans all three, unlike every other landing page's single-table search. Registered as \"marketing_freetextsearch\", matching LandingpageProvider's \"{page}_freetextsearch\" convention (LandingpageProvider.cs), and plugged in the same way as SaleListFreetextSearchProvider/ProjectListFreetextSearchProvider (both FreetextSearchProviderBase). Mailings, forms, flows (their workflows) and selections are found through the freetext index, which has the names and descriptions of all of them (mailing: s_shipment.description, form: name and description, workflow: name and description, selection: name and its text). When freetext is off there is no index to ask, and the names are matched with LIKE instead. Mailings are also matched with LIKE when the index is asked, so that a mailing the index does not have is not hidden. None of the three tables carry a SoundEx field, so fuzzy matching (as Sale/Project implement it) isn't offered here - RunFuzzy is disabled, and mailings is picked as the (otherwise unused) \"main\" table the base class requires. Browsing history comes from the legacy history table, as on the Sales page (see GetHistoryItemsFromDbAsync)."
 generated: true
 content_type: reference
 envir: online
 ---
-
-## "marketing_freetextsearch" MDO List
 
 Freetext search across the three real tables backing Marketing entities (mailings, forms, email
 flows) - the Marketing landing page's entities list spans all three, unlike every other landing
@@ -26,7 +24,7 @@ isn't offered here - RunFuzzy is disabled, and mailings is picked as the (otherw
 
 Browsing history comes from the legacy history table, as on the Sales page (see GetHistoryItemsFromDbAsync).
 
-Implemented by the MarketingListFreetextSearchProvider class.
+Implemented by the `SuperOffice.CRM.Lists.MarketingListFreetextSearchProvider` class.
 The name of the MDO list is 'marketing_freetextsearch'.
 
 ## Sample Request
@@ -40,7 +38,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("marketing_freetextsearch", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -55,12 +52,13 @@ foreach (var item in listProvider.RootItems) {
 | --- | ----- | ------- | -------- |
 | 2 | Example | | |
 
+
 ## Related MDO Lists
 
-* "marketing_freetextsearchheadings"
-* "marketing_freetextsearchheadingswithallitem"
-* "marketing_freetextsearchheadingswithallitemwithnoselection"
-* "marketing_freetextsearchheadingswithnoselection"
-* "marketing_freetextsearchwithallitem"
-* "marketing_freetextsearchwithallitemwithnoselection"
-* "marketing_freetextsearchwithnoselection"
+* `marketing_freetextsearchheadings`
+* `marketing_freetextsearchheadingswithallitem`
+* `marketing_freetextsearchheadingswithallitemwithnoselection`
+* `marketing_freetextsearchheadingswithnoselection`
+* `marketing_freetextsearchwithallitem`
+* `marketing_freetextsearchwithallitemwithnoselection`
+* `marketing_freetextsearchwithnoselection`

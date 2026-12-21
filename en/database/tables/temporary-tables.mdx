@@ -1,6 +1,6 @@
 ---
-title: temporary_tables table
-description: Registry of temp tables created by mass operations; a row exists from before the physical table is created until after it is dropped
+title: "temporary_tables table"
+description: "Registry of temp tables created by mass operations; a row exists from before the physical table is created until after it is dropped"
 generated: true
 content_type: reference
 envir: online
@@ -8,9 +8,9 @@ envir: online
 
 import TemporaryTables from "./includes/temporary-tables.mdx";
 
-## temporary\_tables Table (555)
-
 Registry of temp tables created by mass operations; a row exists from before the physical table is created until after it is dropped
+
+Table number: 555
 
 ## Fields
 
@@ -19,7 +19,8 @@ Registry of temp tables created by mass operations; a row exists from before the
 |temporary\_tables\_id|Primary key|PK|No|
 |base\_table\_name|Name of the table the temp table copies; with the row id it gives the physical name: T, the id as at least 5 digits, _, and this name|String(128)|No|
 |registered|Registered when|UtcDateTime|No|
-|registered\_associate\_id|Registered by whom|FK [associate](./associate.mdx)|No|
+|registered\_associate\_id|Registered by whom|FK [associate](./associate)|No|
+
 
 ![temporary_tables table relationship diagram](/media/loc/en/database/tables/temporary_tables.png)
 
@@ -36,6 +37,7 @@ Registry of temp tables created by mass operations; a row exists from before the
 |------|-------------|
 |[associate](./associate)  |Employees, resources and other users - except for External persons |
 
+
 ## Replication Flags
 
 * None
@@ -43,3 +45,4 @@ Registry of temp tables created by mass operations; a row exists from before the
 ## Security Flags
 
 * No access control via user's Role.
+

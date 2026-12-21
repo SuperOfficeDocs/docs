@@ -1,17 +1,15 @@
 ---
-title: saledone
+title: "saledone"
 keywords: mdoprovider mdo provider saledone
-description: Sale Done status - SaleDone.Done or NotDone.
+description: "Sale Done status: SaleDone.Done or NotDone."
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "saledone" MDO List
-
 Sale Done status: SaleDone.Done or NotDone.
 
-Implemented by the SaleDoneProvider class.
+Implemented by the `SuperOffice.CRM.Lists.SaleDoneProvider` class.
 The name of the MDO list is 'saledone'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("saledone", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,15 +35,16 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|2||||
+|1|Not done|||
+|2|Completed|||
+
 
 ## Related MDO Lists
 
-* "saledoneheadings"
-* "saledoneheadingswithallitem"
-* "saledoneheadingswithallitemwithnoselection"
-* "saledoneheadingswithnoselection"
-* "saledonewithallitem"
-* "saledonewithallitemwithnoselection"
-* "saledonewithnoselection"
+* `saledoneheadings`
+* `saledoneheadingswithallitem`
+* `saledoneheadingswithallitemwithnoselection`
+* `saledoneheadingswithnoselection`
+* `saledonewithallitem`
+* `saledonewithallitemwithnoselection`
+* `saledonewithnoselection`

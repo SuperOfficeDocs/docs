@@ -1,15 +1,13 @@
 ---
-title: formratingsmileys
+title: "formratingsmileys"
 keywords: mdoprovider mdo provider formratingsmileys
-description:
+description: ""
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "formratingsmileys" MDO List
-
-Implemented by the RatingSmileysProvider class.
+Implemented by the `SuperOffice.CRM.Lists.RatingSmileysProvider` class.
 The name of the MDO list is 'formratingsmileys'.
 
 ## Sample Request
@@ -23,7 +21,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("formratingsmileys", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -36,16 +33,17 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
-|1||||
-|2||||
+|0|Sad|||
+|1|Neutral|||
+|2|Happy|||
+
 
 ## Related MDO Lists
 
-* "formratingsmileysheadings"
-* "formratingsmileysheadingswithallitem"
-* "formratingsmileysheadingswithallitemwithnoselection"
-* "formratingsmileysheadingswithnoselection"
-* "formratingsmileyswithallitem"
-* "formratingsmileyswithallitemwithnoselection"
-* "formratingsmileyswithnoselection"
+* `formratingsmileysheadings`
+* `formratingsmileysheadingswithallitem`
+* `formratingsmileysheadingswithallitemwithnoselection`
+* `formratingsmileysheadingswithnoselection`
+* `formratingsmileyswithallitem`
+* `formratingsmileyswithallitemwithnoselection`
+* `formratingsmileyswithnoselection`

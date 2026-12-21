@@ -1,13 +1,11 @@
 ---
-title: activitytype
+title: "activitytype"
 keywords: mdoprovider mdo provider activitytype
-description: Activity types for a list that mixes appointments and documents - the follow-up types (task list) followed by the document templates (doctmpl list), both flattened.
+description: "Activity types for a list that mixes appointments and documents: the follow-up types (task list) followed by the document templates (doctmpl list), both flattened."
 generated: true
 content_type: reference
 envir: online
 ---
-
-## "activitytype" MDO List
 
 Activity types for a list that mixes appointments and documents: the follow-up types (task list) followed by the
 document templates (doctmpl list), both flattened.
@@ -16,7 +14,7 @@ Both kinds store their type in `appointment.task_idx`, and the two id ranges ove
 its own id space here: follow-up type items have the task id, document template items have the negative doctmpl id.
 The `type` restriction of the DiaryActivity archive provider interprets the ids the same way.
 
-Implemented by the ActivityTypeListProvider class.
+Implemented by the `SuperOffice.CRM.Lists.ActivityTypeListProvider` class.
 The name of the MDO list is 'activitytype'.
 
 ## Sample Request
@@ -30,7 +28,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("activitytype", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -65,12 +62,13 @@ foreach (var item in listProvider.RootItems) {
 |-8|E-post VS:|||
 |-3|Faks|||
 
+
 ## Related MDO Lists
 
-* "activitytypeheadings"
-* "activitytypeheadingswithallitem"
-* "activitytypeheadingswithallitemwithnoselection"
-* "activitytypeheadingswithnoselection"
-* "activitytypewithallitem"
-* "activitytypewithallitemwithnoselection"
-* "activitytypewithnoselection"
+* `activitytypeheadings`
+* `activitytypeheadingswithallitem`
+* `activitytypeheadingswithallitemwithnoselection`
+* `activitytypeheadingswithnoselection`
+* `activitytypewithallitem`
+* `activitytypewithallitemwithnoselection`
+* `activitytypewithnoselection`
