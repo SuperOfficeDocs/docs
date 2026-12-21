@@ -3,8 +3,8 @@ uid: help-da-email-inbox-create-task
 title: Opret opgave
 description: Lær, hvordan du opretter en opgave i SuperOffice CRM baseret på en e-mailmeddelelse
 keywords: ['arkiver e-mail', 'indbakke', 'opret opgave', 'opfølgning fra e-mail', 'opgave', 'opfølgning', 'e-mail']
-author: Bergfrid Dias
-date: 05.28.2025
+author: digitaldiina
+date: 12.21.2026
 so_version: 10.5
 content_type: howto
 license: salesessentials, serviceessentials, marketingessentials
@@ -14,7 +14,7 @@ audience_tooltip: SuperOffice CRM
 related:
   - Arkiver e-mails og vedhæftede filer: /da/email/inbox/learn/archive
   - /da/email/inbox/learn/create-request
-  - Om opfølginger: /da/diary/learn/follow-ups
+  - Om opfølgninger: /da/diary/learn/follow-ups
 language: da
 ---
 
