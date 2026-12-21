@@ -120,10 +120,22 @@ related:
 * **Custom label:** use `Label: /path` when the wording should differ from the target's title.
 * **External URL:** always give it a label, since there's no page title to use. It opens in a new tab.
 
+When a link to a concept page needs a label because the bare topic name doesn't say enough, start it with "About" and the topic, so readers can tell an explanation from a task:
+
+```yaml
+related:
+  - About user-defined fields: /en/custom-objects/learn/udef
+  - Add user-defined field: /en/custom-objects/admin/add-udef
+```
+
+A concept page explains what a feature or topic is, rather than walking through a task. Check the page itself, since `content_type` isn't always set or accurate. On translated pages, use the page language's word: *Om* (da, no, sv), *Über* (de), or *Over* (nl).
+
+Don't replace labels that already work. A bare path is fine when the target's title is clear on its own, and so is a label like "Introduction to sales" or "Learn about activities". A specific label, such as "Managing stakeholders in sales", is better than a general "About" label, so keep it. Task and reference pages keep their title as the label, so a bare path is usually enough there too. A link to a section of a concept page (`/path#anchor`) keeps a label that names that section, for example `- Potential customer categories: /en/lead/learn/index#category`.
+
 Never quote the whole entry, as in `- "Label: /path"`. YAML reads it as a plain string, so Mintlify drops the label and shows the URL slug instead, such as `V12` or `12`. Quote only the label, and only when it contains a colon followed by a space or starts with a YAML special character:
 
 ```yaml
-  - "Mobile CRM: Access your CRM on the go": /en/mobile/index
+  - "Mobile CRM: Scan a business card": /en/mobile/contact/scan-business-card
 ```
 
 Don't use nested `title` and `href` keys: they aren't part of Mintlify's format. On translated pages, write custom labels in the page's own language.
