@@ -2,10 +2,10 @@
 uid: help-en-service-mailbox-create
 title: Create mailboxes
 description: Create a mailbox so email to your support address becomes requests in SuperOffice Service.
-keywords: ['email', 'New mailbox', 'Mailbox properties']
-author: eren-donmez
-date: 12.07.2026
-so_version: 12.7
+keywords: ['email', 'New mailbox', 'Mailbox properties', 'forwarding address', 'Mailgun']
+author: digitaldiina, eren-donmez
+date: 12.21.2026
+so_version: 12.8
 content_type: howto
 license: serviceessentials
 tier: core
@@ -20,22 +20,23 @@ related:
 language: en
 ---
 
+import GotoEmail from "./snippets/goto-email.md";
 import StepSetLanguage from "./snippets/step-set-language.md";
 
 Create a mailbox for each email address your customers write to, for example `support@company.com`. SuperOffice Service creates a request from every email that arrives in the mailbox.
 
-You don't connect SuperOffice Service to a mail server. The SuperOffice email service (Mailgun) delivers new email to the mailbox as it arrives, so SuperOffice Service doesn't collect email from your mail server and doesn't import old messages.
+You do not connect SuperOffice Service to a mail server. The SuperOffice email service (Mailgun) delivers new email to the mailbox as it arrives. SuperOffice Service does not collect email from your mail server and does not import old messages.
 
 ## Choose which address to use
 
-* **Your own address**: Enter your own address, for example `support@company.com`. SuperOffice Service gives the mailbox a forwarding address, and you set up forwarding from your own address to it. Most customers use this option.
-* **A SuperOffice address**: Enter a name on your SuperOffice email domain, for example `support@yourcompany.suocrm.eu`. You don't need to set up forwarding.
+* **Your own address**: Enter your own address, for example `support@company.com`. SuperOffice Service gives the mailbox a forwarding address, and you set up forwarding from your own address to it.
+* **A SuperOffice address**: Enter a name on your SuperOffice email domain, for example `support@yourcompany.suocrm.eu`. You do not need to set up forwarding.
 
 For more about the options, see [Mailgun email service][2].
 
 ## Create a mailbox
 
-1. Go to Settings and maintenance, click the **Requests** button in the navigator, and select the **E-mail** tab.
+1. <GotoEmail />
 
 1. Click **New mailbox**. The **Mailbox properties** screen appears.
 
@@ -48,7 +49,7 @@ For more about the options, see [Mailgun email service][2].
     * **Priority**: Select the priority for requests from this mailbox.
 
     <Note>
-    Requests created from incoming email are set to **Open**. If an [email filter][1] has **Close request** checked, they are set to **Closed** instead. The default statuses of the category, the request type, and user preferences aren't used.
+    Requests created from incoming email are set to **Open**. If an [email filter][1] has **Close request** checked, they are set to **Closed** instead. The default statuses of the category, the request type, and user preferences are not used.
     </Note>
 
 1. <StepSetLanguage />
@@ -61,7 +62,7 @@ For more about the options, see [Mailgun email service][2].
     * **Suggest FAQ entries from**: Check this option to let SuperOffice Service suggest FAQ entries based on the text in incoming emails. The suggestions are available as template variables, so you can reuse them in the reply template. To search only part of the FAQ tree, select the folder you want.
 
     <Note>
-    SuperOffice Service also has a system-wide setting, **Do not send email to new contacts**. To find it, go to Preferences, select the **Global Preferences** tab, and look in the section for SuperOffice Service system settings.
+    SuperOffice Service also has a system-wide setting, **Do not send email to new contacts**. For more about it, see [Global preferences for SuperOffice Service system settings][5].
     </Note>
 
 1. **Import auto-replies and system messages**: By default, out-of-office replies and system messages are blocked. Check this option to let them through.
@@ -89,4 +90,5 @@ To keep replies from SuperOffice Service out of spam folders, set up [SPF][3] an
 [2]: /en/online/mail-services/mailgun
 [3]: /en/online/mail-services/mailgun/spf
 [4]: /en/online/mail-services/mailgun/dkim
+[5]: /en/admin/preferences/service-settings
 [ai1]: /en/ai/learn
