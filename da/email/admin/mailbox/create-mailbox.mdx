@@ -17,6 +17,7 @@ userflow_index: true
 related:
   - Sletning af e-mail-konti: /da/email/admin/mailbox/delete-mailbox
   - Mailgun-e-mailtjeneste: /en/online/mail-services/mailgun
+  - Opret e-mailkonto (onsite): https://help.superoffice.com/docs/11/da/email/admin/mailbox/create-mailbox.html
 language: da
 ---
 
@@ -43,11 +44,7 @@ Du kan læse mere om mulighederne i [Mailgun-e-mailtjeneste][2].
 
 1. I feltet **Adresse** angiver du den adresse, som dine kunder skriver til. Hvis du angiver et navn uden @domæne, skal du trykke på **TAB** for at tilføje dit SuperOffice-e-maildomæne. Hvis du vil tilføje et kaldenavn, skal du angive det i feltet **Navn**.
 
-1. Vælg kategori, sagstype og prioritet:
-
-    * **Kategori:** Vælg kategorien for sager fra denne e-mailkonto.
-    * **Sagstype:** Vælg typen for sager fra denne e-mailkonto.
-    * **Prioritet:** Vælg prioriteten for sager fra denne e-mailkonto.
+1. Vælg kategori, sagstype og prioritet for sager fra denne e-mailkonto.
 
     <Note>
     Sager, der oprettes fra indgående e-mail, får statussen **Aktiv**. Hvis et [e-mail-filter][1] har **Afslut sagen** markeret, får de i stedet statussen **Afsluttet**. Standardstatusserne for kategorien, sagstypen og brugerpræferencerne bruges ikke.
@@ -66,12 +63,12 @@ Du kan læse mere om mulighederne i [Mailgun-e-mailtjeneste][2].
     * **Foreslå FAQ-poster fra:** Marker denne valgmulighed for at lade SuperOffice Service foreslå FAQ-poster ud fra teksten i indgående e-mails. Forslagene er tilgængelige som skabelonvariabler, så du kan genbruge dem i svarskabelonen. Hvis du kun vil søge i en del af FAQ-træet, skal du vælge den ønskede mappe.
 
     <Note>
-    SuperOffice Service har også en systemdækkende indstilling, **Send ikke e-mail til nye personer**. Du kan læse mere om den i [Globale præferencer for SuperOffice Service-systemindstillinger][5].
+    SuperOffice Service har også en [systemdækkende indstilling][5], **Send ikke e-mail til nye personer**.
     </Note>
 
 1. **Importér autosvar og systemmeddelelser:** Som standard blokeres fraværsmeddelelser og systemmeddelelser. Marker denne valgmulighed for at lade dem passere.
 
-1. **AI-tjenester:** Vælg indstillingerne for kategorisering og tekstanalyse ved hjælp af [AI][ai1]:
+1. **AI-tjenester:** Vælg indstillingerne for kategorisering og tekstanalyse ved hjælp af [AI][6]:
 
     * **Brug AI til at foreslå kategorier:** Lad AI foreslå en kategori for sager baseret på indholdet af e-mails.
 
@@ -96,4 +93,4 @@ For at holde svar fra SuperOffice Service ude af spammapper skal du opsætte [SP
 [3]: /en/online/mail-services/mailgun/spf
 [4]: /en/online/mail-services/mailgun/dkim
 [5]: /da/admin/preferences/service-settings
-[ai1]: /da/ai/learn
+[6]: /da/ai/learn

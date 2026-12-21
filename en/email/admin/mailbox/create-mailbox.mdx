@@ -17,6 +17,7 @@ userflow_index: true
 related:
   - Delete mailboxes: /en/email/admin/mailbox/delete-mailbox
   - Mailgun email service: /en/online/mail-services/mailgun
+  - Create mailbox (onsite): https://help.superoffice.com/docs/11/en/email/admin/mailbox/create-mailbox.html
 language: en
 ---
 
@@ -43,11 +44,7 @@ For more about the options, see [Mailgun email service][2].
 
 1. In the **E-mail address** field, enter the address your customers write to. If you enter a name without @domain, press Tab to add your SuperOffice email domain. To add a friendly name, enter it in the **Name** field.
 
-1. Select category, request type, and priority:
-
-    * **Category:** Select the category for requests from this mailbox.
-    * **Request type:** Select the type for requests from this mailbox.
-    * **Priority:** Select the priority for requests from this mailbox.
+1. Select category, request type, and priority for requests from this mailbox.
 
     <Note>
     Requests created from incoming email are set to **Open**. If an [email filter][1] has **Close request** checked, they are set to **Closed** instead. The default statuses of the category, the request type, and user preferences are not used.
@@ -66,12 +63,12 @@ For more about the options, see [Mailgun email service][2].
     * **Suggest FAQ entries from:** Check this option to let SuperOffice Service suggest FAQ entries based on the text in incoming emails. The suggestions are available as template variables, so you can reuse them in the reply template. To search only part of the FAQ tree, select the folder you want.
 
     <Note>
-    SuperOffice Service also has a system-wide setting, **Do not send email to new contacts**. For more about it, see [Global preferences for SuperOffice Service system settings][5].
+    SuperOffice Service also has a [system-wide setting][5], **Do not send email to new contacts**.
     </Note>
 
 1. **Import auto-replies and system messages:** By default, out-of-office replies and system messages are blocked. Check this option to let them through.
 
-1. **AI services:** Select the options for categorization and text analysis with [AI][ai1]:
+1. **AI services:** Select the options for categorization and text analysis with [AI][6]:
 
     * **Use AI to suggest categories:** Let the AI suggest a category for requests based on the content of email messages.
 
@@ -96,4 +93,4 @@ To keep replies from SuperOffice Service out of spam folders, set up [SPF][3] an
 [3]: /en/online/mail-services/mailgun/spf
 [4]: /en/online/mail-services/mailgun/dkim
 [5]: /en/admin/preferences/service-settings
-[ai1]: /en/ai/learn
+[6]: /en/ai/learn

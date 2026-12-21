@@ -17,6 +17,7 @@ userflow_index: true
 related:
   - Postbussen verwijderen: /nl/email/admin/mailbox/delete-mailbox
   - Mailgun e-mailservice: /en/online/mail-services/mailgun
+  - Postbus maken (lokaal): https://help.superoffice.com/docs/11/nl/email/admin/mailbox/create-mailbox.html
 language: nl
 ---
 
@@ -43,11 +44,7 @@ Zie [Mailgun e-mailservice][2] voor meer informatie over de opties.
 
 1. Voer in het veld **Adres** het adres in waar uw klanten naartoe schrijven. Als u een naam zonder @domein invoert, drukt u op TAB om uw SuperOffice e-maildomein toe te voegen. Als u een gebruiksvriendelijke naam wilt toevoegen, voert u deze in het veld **Naam** in.
 
-1. Selecteer categorie, verzoektype en prioriteit:
-
-    * **Categorie:** Selecteer de categorie voor verzoeken uit deze postbus.
-    * **Verzoektype:** Selecteer het type voor verzoeken uit deze postbus.
-    * **Prioriteit:** Selecteer de prioriteit voor verzoeken uit deze postbus.
+1. Selecteer categorie, verzoektype en prioriteit voor verzoeken uit deze postbus.
 
     <Note>
     Verzoeken die vanuit inkomende e-mail worden gemaakt, krijgen de status **Openstaand**. Als **Verzoek sluiten** is ingeschakeld in een [e-mailfilter][1], krijgen ze in plaats daarvan de status **Gesloten**. De standaardstatussen van de categorie, het verzoektype en de gebruikersvoorkeuren worden niet gebruikt.
@@ -66,12 +63,12 @@ Zie [Mailgun e-mailservice][2] voor meer informatie over de opties.
     * **Items uit Veelgestelde vragen voorstellen vanuit:** Schakel deze optie in om SuperOffice Service items voor Veelgestelde vragen te laten voorstellen op basis van de tekst in inkomende e-mailberichten. De voorgestelde items zijn beschikbaar als sjabloonvariabelen en kunnen dus worden hergebruikt in de antwoordsjabloon. Als u slechts een deel van de boomstructuur voor Veelgestelde vragen wilt doorzoeken, selecteert u de gewenste map.
 
     <Note>
-    SuperOffice Service heeft ook een systeembrede instelling, **Geen e-mail naar nieuwe personen verzenden**. Zie [Algemene voorkeuren voor SuperOffice Service-systeeminstellingen][5] voor meer informatie hierover.
+    SuperOffice Service heeft ook een [systeembrede instelling][5], **Geen e-mail naar nieuwe personen verzenden**.
     </Note>
 
 1. **Automatische antwoorden en systeemberichten importeren:** Standaard worden niet-aanwezigheidsberichten en systeemberichten geblokkeerd. Schakel deze optie in om ze door te laten.
 
-1. **AI-diensten:** Selecteer de opties voor categorisering en tekstanalyse met behulp van [AI][ai1]:
+1. **AI-diensten:** Selecteer de opties voor categorisering en tekstanalyse met behulp van [AI][6]:
 
     * **AI gebruiken om categorieën voor te stellen:** Laat AI een categorie voorstellen voor verzoeken op basis van de inhoud van e-mailberichten.
 
@@ -96,4 +93,4 @@ Stel [SPF][3] en [DKIM][4] in voor uw domein om te voorkomen dat antwoorden van 
 [3]: /en/online/mail-services/mailgun/spf
 [4]: /en/online/mail-services/mailgun/dkim
 [5]: /nl/admin/preferences/service-settings
-[ai1]: ../../../ai/learn/index
+[6]: ../../../ai/learn/index

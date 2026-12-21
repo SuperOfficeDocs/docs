@@ -17,6 +17,7 @@ userflow_index: true
 related:
   - Ta bort brevlådor: /sv/email/admin/mailbox/delete-mailbox
   - E-posttjänsten Mailgun: /en/online/mail-services/mailgun
+  - Skapa brevlåda (lokalt): https://help.superoffice.com/docs/11/sv/email/admin/mailbox/create-mailbox.html
 language: sv
 ---
 
@@ -43,11 +44,7 @@ Mer information om alternativen finns i [E-posttjänsten Mailgun][2].
 
 1. I fältet **Adress** anger du adressen som dina kunder skriver till. Om du anger ett namn utan @domän trycker du på tabbtangenten för att lägga till din SuperOffice-e-postdomän. Om du vill lägga till ett vänligt namn anger du det i fältet **Namn**.
 
-1. Välj kategori, ärendetyp och prioritet:
-
-    * **Kategori:** Välj kategori för ärenden från den här brevlådan.
-    * **Ärendetyp:** Välj typ för ärenden från den här brevlådan.
-    * **Prioritet:** Välj prioritet för ärenden från den här brevlådan.
+1. Välj kategori, ärendetyp och prioritet för ärenden från den här brevlådan.
 
     <Note>
     Ärenden som skapas från inkommande e-post får statusen **Aktivt**. Om ett [e-postfilter][1] har **Stäng ärende** markerat får de i stället statusen **Avslutat**. Standardstatus från kategorin, ärendetypen och användarinställningarna används inte.
@@ -66,12 +63,12 @@ Mer information om alternativen finns i [E-posttjänsten Mailgun][2].
     * **Föreslå FAQ-poster från:** Markera det här alternativet om du vill att SuperOffice Service ska föreslå FAQ-poster baserat på texten i inkommande e-postmeddelanden. Förslagen blir tillgängliga som mallvariabler, så du kan återanvända dem i svarsmallen. Om du bara vill söka i en del av FAQ-trädet väljer du den mapp du vill ha.
 
     <Note>
-    SuperOffice Service har också en systemövergripande inställning, **Skicka inte e-post till nya kontakter**. Mer information om den finns i [Globala inställningar för Systeminställningar för SuperOffice Service][5].
+    SuperOffice Service har också en [systemövergripande inställning][5], **Skicka inte e-post till nya kontakter**.
     </Note>
 
 1. **Importera automatiska svar och systemmeddelanden:** Som standard blockeras frånvaromeddelanden och systemmeddelanden. Markera det här alternativet om du vill släppa igenom dem.
 
-1. **AI-tjänster:** Välj alternativen för kategorisering och textanalys med [AI][ai1]:
+1. **AI-tjänster:** Välj alternativen för kategorisering och textanalys med [AI][6]:
 
     * **Använd AI för att föreslå kategorier:** Låt AI:n föreslå en kategori för ärenden baserat på innehållet i e-postmeddelanden.
 
@@ -96,4 +93,4 @@ Ställ in [SPF][3] och [DKIM][4] för din domän för att hålla svar från Supe
 [3]: /en/online/mail-services/mailgun/spf
 [4]: /en/online/mail-services/mailgun/dkim
 [5]: /sv/admin/preferences/service-settings
-[ai1]: /sv/ai/learn
+[6]: /sv/ai/learn
