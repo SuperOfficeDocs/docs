@@ -1,7 +1,7 @@
 # <a id="SuperOffice_WebApi_Data_AppointmentParticipant"></a> Class AppointmentParticipant
 
-Namespace: [SuperOffice.WebApi.Data](/en/api/reference/webapi/SuperOffice.WebApi.Data)
-Assembly: SuperOffice.WebApi.dll
+Namespace: [SuperOffice.WebApi.Data](SuperOffice.WebApi.Data.md)  
+Assembly: SuperOffice.WebApi.dll  
 
 Carrier object for AppointmentParticipant.
 A participant of a meeting, with the name to show.
@@ -12,17 +12,17 @@ public class AppointmentParticipant
 
 #### Inheritance
 
-[object](https://learn.microsoft.com/dotnet/api/system.object) ←
-[AppointmentParticipant](/en/api/reference/webapi/SuperOffice.WebApi.Data.AppointmentParticipant)
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[AppointmentParticipant](SuperOffice.WebApi.Data.AppointmentParticipant.md)
 
 #### Inherited Members
 
-[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring),
-[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)),
-[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)),
-[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals),
-[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode),
-[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype),
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
 [object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
 
 ## Constructors
@@ -97,11 +97,11 @@ public InvitationStatus? InvitationStatus { get; set; }
 
 #### Property Value
 
- [InvitationStatus](/en/api/reference/webapi/SuperOffice.WebApi.Data.InvitationStatus)?
+ [InvitationStatus](SuperOffice.WebApi.Data.InvitationStatus.md)?
 
 #### See Also
 
-[AppointmentParticipant](/en/api/reference/webapi/SuperOffice.WebApi.Data.AppointmentParticipant).[InvitationStatus\_String](/en/api/reference/webapi/SuperOffice.WebApi.Data.AppointmentParticipant#SuperOffice_WebApi_Data_AppointmentParticipant_InvitationStatus_String)
+[AppointmentParticipant](SuperOffice.WebApi.Data.AppointmentParticipant.md).[InvitationStatus\_String](SuperOffice.WebApi.Data.AppointmentParticipant.md\#SuperOffice\_WebApi\_Data\_AppointmentParticipant\_InvitationStatus\_String)
 
 ### <a id="SuperOffice_WebApi_Data_AppointmentParticipant_InvitationStatus_String"></a> InvitationStatus\_String
 
@@ -119,7 +119,7 @@ public string InvitationStatus_String { get; set; }
 
 #### See Also
 
-[AppointmentParticipant](/en/api/reference/webapi/SuperOffice.WebApi.Data.AppointmentParticipant).[InvitationStatus](/en/api/reference/webapi/SuperOffice.WebApi.Data.AppointmentParticipant#SuperOffice_WebApi_Data_AppointmentParticipant_InvitationStatus)
+[AppointmentParticipant](SuperOffice.WebApi.Data.AppointmentParticipant.md).[InvitationStatus](SuperOffice.WebApi.Data.AppointmentParticipant.md\#SuperOffice\_WebApi\_Data\_AppointmentParticipant\_InvitationStatus)
 
 ### <a id="SuperOffice_WebApi_Data_AppointmentParticipant_IsOwner"></a> IsOwner
 
@@ -147,4 +147,5 @@ public virtual int PersonId { get; set; }
 
 ## See Also
 
-[AppointmentAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.AppointmentAgent)
+[AppointmentAgent](SuperOffice.WebApi.Agents.AppointmentAgent.md)
+

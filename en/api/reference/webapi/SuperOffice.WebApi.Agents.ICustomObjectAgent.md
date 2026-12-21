@@ -1,7 +1,7 @@
-# Interface ICustomObjectAgent {#SuperOffice_WebApi_Agents_ICustomObjectAgent}
+# <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent"></a> Interface ICustomObjectAgent
 
-Namespace: [SuperOffice.WebApi.Agents](/en/api/reference/webapi/SuperOffice.WebApi.Agents)
-Assembly: SuperOffice.WebApi.dll
+Namespace: [SuperOffice.WebApi.Agents](SuperOffice.WebApi.Agents.md)  
+Assembly: SuperOffice.WebApi.dll  
 
 Agent for working with Custom Objects (extra tables): read schema and full CRUD over rows. Purpose-built replacement for using DatabaseTableAgent against custom objects.
 
@@ -11,12 +11,12 @@ public interface ICustomObjectAgent : IAgentBase, IDisposable
 
 #### Implements
 
-[IAgentBase](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IAgentBase),
+[IAgentBase](SuperOffice.WebApi.Agents.IAgentBase.md), 
 [IDisposable](https://learn.microsoft.com/dotnet/api/system.idisposable)
 
 ## Methods
 
-### CreateCustomFieldDefinitionsAsync\(string, FieldInfoBase\[\], RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateCustomFieldDefinitionsAsync_System_String_SuperOffice_WebApi_Data_FieldInfoBase___SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateCustomFieldDefinitionsAsync_System_String_SuperOffice_WebApi_Data_FieldInfoBase___SuperOffice_WebApi_RequestOptions_"></a> CreateCustomFieldDefinitionsAsync\(string, FieldInfoBase\[\], RequestOptions\)
 
 Adds custom fields to a table. The body is an array of field definitions: one column is added per element, all or nothing. Fails if any FieldName already exists. Not implemented yet.
 
@@ -30,21 +30,21 @@ Task<FieldInfoBase[]> CreateCustomFieldDefinitionsAsync(string tableName, FieldI
 
 Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.
 
-`fields` [FieldInfoBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.FieldInfoBase)\[\]
+`fields` [FieldInfoBase](SuperOffice.WebApi.Data.FieldInfoBase.md)\[\]
 
 The custom field definitions to add. Each element must carry FieldType so the matching FieldInfo* type is used.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FieldInfoBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.FieldInfoBase)\[\]\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FieldInfoBase](SuperOffice.WebApi.Data.FieldInfoBase.md)\[\]\>
 
 The created custom field definitions.
 
-### CreateCustomObjectAsync\(string, CustomObject, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateCustomObjectAsync_System_String_SuperOffice_WebApi_Data_CustomObject_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateCustomObjectAsync_System_String_SuperOffice_WebApi_Data_CustomObject_SuperOffice_WebApi_RequestOptions_"></a> CreateCustomObjectAsync\(string, CustomObject, RequestOptions\)
 
 Inserts a new Custom Object row. Id in the row is ignored. Not implemented yet.
 
@@ -58,21 +58,21 @@ Task<CustomObject> CreateCustomObjectAsync(string objectName, CustomObject row, 
 
 Database table name of the Custom Object, e.g. 'y_equipment'.
 
-`row` [CustomObject](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObject)
+`row` [CustomObject](SuperOffice.WebApi.Data.CustomObject.md)
 
 The Custom Object row to insert.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObject](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObject)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObject](SuperOffice.WebApi.Data.CustomObject.md)\>
 
 The inserted Custom Object row, with server-assigned values (e.g. primary key) filled in.
 
-### CreateCustomObjectDefinitionAsync\(CustomObjectDefinition, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateCustomObjectDefinitionAsync_SuperOffice_WebApi_Data_CustomObjectDefinition_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateCustomObjectDefinitionAsync_SuperOffice_WebApi_Data_CustomObjectDefinition_SuperOffice_WebApi_RequestOptions_"></a> CreateCustomObjectDefinitionAsync\(CustomObjectDefinition, RequestOptions\)
 
 Creates a Custom Object: the table together with the fields in Fields, all or nothing. Fails if a Custom Object with that ObjectName already exists. Not implemented yet.
 
@@ -82,21 +82,21 @@ Task<CustomObjectDefinition> CreateCustomObjectDefinitionAsync(CustomObjectDefin
 
 #### Parameters
 
-`customObjectDefinition` [CustomObjectDefinition](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObjectDefinition)
+`customObjectDefinition` [CustomObjectDefinition](SuperOffice.WebApi.Data.CustomObjectDefinition.md)
 
 The Custom Object Definition to create.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObjectDefinition](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObjectDefinition)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObjectDefinition](SuperOffice.WebApi.Data.CustomObjectDefinition.md)\>
 
 The created Custom Object Definition, with server-assigned values (e.g. Id, IconHint) filled in.
 
-### CreateDefaultCustomObjectAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateDefaultCustomObjectAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateDefaultCustomObjectAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> CreateDefaultCustomObjectAsync\(string, RequestOptions\)
 
 Returns a new Custom Object row pre-populated with the default values declared by the Custom Object Definition. The row is not yet persisted.
 
@@ -110,17 +110,17 @@ Task<CustomObject> CreateDefaultCustomObjectAsync(string objectName, RequestOpti
 
 Database table name of the Custom Object, e.g. 'y_equipment'.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObject](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObject)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObject](SuperOffice.WebApi.Data.CustomObject.md)\>
 
 A new Custom Object row pre-populated with default values. Not yet persisted.
 
-### CreateDefaultCustomObjectDefinitionAsync\(RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateDefaultCustomObjectDefinitionAsync_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_CreateDefaultCustomObjectDefinitionAsync_SuperOffice_WebApi_RequestOptions_"></a> CreateDefaultCustomObjectDefinitionAsync\(RequestOptions\)
 
 Returns an empty Custom Object Definition with default values. Not persisted.
 
@@ -130,17 +130,17 @@ Task<CustomObjectDefinition> CreateDefaultCustomObjectDefinitionAsync(RequestOpt
 
 #### Parameters
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObjectDefinition](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObjectDefinition)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObjectDefinition](SuperOffice.WebApi.Data.CustomObjectDefinition.md)\>
 
 A new Custom Object Definition with default values. Not persisted.
 
-### DeleteCustomFieldDefinitionAsync\(string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_DeleteCustomFieldDefinitionAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_DeleteCustomFieldDefinitionAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> DeleteCustomFieldDefinitionAsync\(string, string, RequestOptions\)
 
 Deletes a custom field: drops the column with its data and index. Not implemented yet.
 
@@ -158,7 +158,7 @@ Database table name: a Custom Object ('y_equipment') or one of the standard tabl
 
 Database column name of the field to delete, e.g. 'x_type'.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
@@ -168,7 +168,7 @@ Override language/culture codes on this request.
 
 This method has no return value
 
-### DeleteCustomObjectAsync\(string, int, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_DeleteCustomObjectAsync_System_String_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_DeleteCustomObjectAsync_System_String_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> DeleteCustomObjectAsync\(string, int, RequestOptions\)
 
 Deletes a single Custom Object row by primary key.
 
@@ -186,7 +186,7 @@ Database table name of the Custom Object, e.g. 'y_equipment'.
 
 Primary key of the row to delete.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
@@ -196,7 +196,7 @@ Override language/culture codes on this request.
 
 This method has no return value
 
-### DeleteCustomObjectDefinitionAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_DeleteCustomObjectDefinitionAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_DeleteCustomObjectDefinitionAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> DeleteCustomObjectDefinitionAsync\(string, RequestOptions\)
 
 Deletes a Custom Object: drops the table with all its fields and rows. Not implemented yet.
 
@@ -210,7 +210,7 @@ Task DeleteCustomObjectDefinitionAsync(string objectName, RequestOptions request
 
 Database table name of the Custom Object to delete, e.g. 'y_equipment'.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
@@ -220,7 +220,7 @@ Override language/culture codes on this request.
 
 This method has no return value
 
-### GetCustomFieldDefinitionAsync\(string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomFieldDefinitionAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomFieldDefinitionAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetCustomFieldDefinitionAsync\(string, string, RequestOptions\)
 
 Returns one custom field definition by table and field name.
 
@@ -238,17 +238,17 @@ Database table name: a Custom Object ('y_equipment') or one of the standard tabl
 
 Database column name of the field, e.g. 'x_type'.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FieldInfoBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.FieldInfoBase)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FieldInfoBase](SuperOffice.WebApi.Data.FieldInfoBase.md)\>
 
 The custom field definition, or null if the table or the field does not exist.
 
-### GetCustomFieldDefinitionsAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomFieldDefinitionsAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomFieldDefinitionsAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetCustomFieldDefinitionsAsync\(string, RequestOptions\)
 
 Returns all custom field definitions of a table, in rank order.
 
@@ -262,17 +262,17 @@ Task<FieldInfoBase[]> GetCustomFieldDefinitionsAsync(string tableName, RequestOp
 
 Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FieldInfoBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.FieldInfoBase)\[\]\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FieldInfoBase](SuperOffice.WebApi.Data.FieldInfoBase.md)\[\]\>
 
 The custom field definitions, or null if the table is neither a Custom Object nor a standard table that can have custom fields.
 
-### GetCustomObjectAsync\(string, int, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomObjectAsync_System_String_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomObjectAsync_System_String_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> GetCustomObjectAsync\(string, int, RequestOptions\)
 
 Returns a single Custom Object row by definition name and primary key.
 
@@ -290,17 +290,17 @@ Database table name of the Custom Object, e.g. 'y_equipment'.
 
 Primary key of the row to fetch.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObject](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObject)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObject](SuperOffice.WebApi.Data.CustomObject.md)\>
 
 The Custom Object row, or null if no row with that id exists.
 
-### GetCustomObjectDefinitionAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomObjectDefinitionAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomObjectDefinitionAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetCustomObjectDefinitionAsync\(string, RequestOptions\)
 
 Returns the schema (table + field definitions) for a Custom Object by its database table name.
 
@@ -314,17 +314,17 @@ Task<CustomObjectDefinition> GetCustomObjectDefinitionAsync(string objectName, R
 
 Database table name of the Custom Object, e.g. 'y_equipment'.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObjectDefinition](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObjectDefinition)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObjectDefinition](SuperOffice.WebApi.Data.CustomObjectDefinition.md)\>
 
 The Custom Object Definition, or null if no Custom Object with that name exists. Standard tables such as 'ticket' are not Custom Objects.
 
-### GetCustomObjectsIconsAsync\(RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomObjectsIconsAsync_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomObjectsIconsAsync_SuperOffice_WebApi_RequestOptions_"></a> GetCustomObjectsIconsAsync\(RequestOptions\)
 
 Returns SVG icon data for all Custom Object tables, keyed by table name.
 
@@ -334,17 +334,17 @@ Task<StringDictionary> GetCustomObjectsIconsAsync(RequestOptions requestOptions 
 
 #### Parameters
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[StringDictionary](/en/api/reference/webapi/SuperOffice.WebApi.Data.StringDictionary)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[StringDictionary](SuperOffice.WebApi.Data.StringDictionary.md)\>
 
 Map of table name to SVG icon data URI.
 
-### GetCustomObjectsMetadataAsync\(RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomObjectsMetadataAsync_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_GetCustomObjectsMetadataAsync_SuperOffice_WebApi_RequestOptions_"></a> GetCustomObjectsMetadataAsync\(RequestOptions\)
 
 Returns bootstrap metadata for all Custom Object tables.
 
@@ -354,17 +354,17 @@ Task<CustomObjectMetadata[]> GetCustomObjectsMetadataAsync(RequestOptions reques
 
 #### Parameters
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObjectMetadata](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObjectMetadata)\[\]\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObjectMetadata](SuperOffice.WebApi.Data.CustomObjectMetadata.md)\[\]\>
 
 Metadata for all custom object tables.
 
-### HasScreenChooserAsync\(string, bool, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_HasScreenChooserAsync_System_String_System_Boolean_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_HasScreenChooserAsync_System_String_System_Boolean_SuperOffice_WebApi_RequestOptions_"></a> HasScreenChooserAsync\(string, bool, RequestOptions\)
 
 Returns true if a screen chooser is configured for the given Custom Object and mode.
 
@@ -382,17 +382,17 @@ Database table name of the Custom Object.
 
 True to check for a custom edit screen; false to check for a custom view screen.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[bool](https://learn.microsoft.com/dotnet/api/system.boolean)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[bool](https://learn.microsoft.com/dotnet/api/system.boolean)\>
 
 True if a screen chooser (view or edit) is configured for this Custom Object.
 
-### SaveCustomFieldDefinitionsAsync\(string, FieldInfoBase\[\], RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_SaveCustomFieldDefinitionsAsync_System_String_SuperOffice_WebApi_Data_FieldInfoBase___SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_SaveCustomFieldDefinitionsAsync_System_String_SuperOffice_WebApi_Data_FieldInfoBase___SuperOffice_WebApi_RequestOptions_"></a> SaveCustomFieldDefinitionsAsync\(string, FieldInfoBase\[\], RequestOptions\)
 
 Creates or updates custom fields on a table in one call: each element is added when its FieldName is new and updated when it exists, all or nothing. Fields of the table that are not in the body are left alone. Not implemented yet.
 
@@ -406,21 +406,21 @@ Task<FieldInfoBase[]> SaveCustomFieldDefinitionsAsync(string tableName, FieldInf
 
 Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.
 
-`fields` [FieldInfoBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.FieldInfoBase)\[\]
+`fields` [FieldInfoBase](SuperOffice.WebApi.Data.FieldInfoBase.md)\[\]
 
 The custom field definitions to create or update. Each element must carry FieldType so the matching FieldInfo* type is used.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FieldInfoBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.FieldInfoBase)\[\]\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FieldInfoBase](SuperOffice.WebApi.Data.FieldInfoBase.md)\[\]\>
 
 The saved custom field definitions.
 
-### UpdateCustomFieldDefinitionAsync\(string, string, FieldInfoBase, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_UpdateCustomFieldDefinitionAsync_System_String_System_String_SuperOffice_WebApi_Data_FieldInfoBase_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_UpdateCustomFieldDefinitionAsync_System_String_System_String_SuperOffice_WebApi_Data_FieldInfoBase_SuperOffice_WebApi_RequestOptions_"></a> UpdateCustomFieldDefinitionAsync\(string, string, FieldInfoBase, RequestOptions\)
 
 Updates one existing custom field. FieldName and FieldType cannot change. Not implemented yet.
 
@@ -438,21 +438,21 @@ Database table name: a Custom Object ('y_equipment') or one of the standard tabl
 
 Database column name of the field to update, e.g. 'x_type'.
 
-`field` [FieldInfoBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.FieldInfoBase)
+`field` [FieldInfoBase](SuperOffice.WebApi.Data.FieldInfoBase.md)
 
 The custom field definition with the new values. Must carry FieldType so the matching FieldInfo* type is used.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FieldInfoBase](/en/api/reference/webapi/SuperOffice.WebApi.Data.FieldInfoBase)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FieldInfoBase](SuperOffice.WebApi.Data.FieldInfoBase.md)\>
 
 The updated custom field definition, or null if the table or the field does not exist.
 
-### UpdateCustomObjectAsync\(string, int, CustomObject, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_UpdateCustomObjectAsync_System_String_System_Int32_SuperOffice_WebApi_Data_CustomObject_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_UpdateCustomObjectAsync_System_String_System_Int32_SuperOffice_WebApi_Data_CustomObject_SuperOffice_WebApi_RequestOptions_"></a> UpdateCustomObjectAsync\(string, int, CustomObject, RequestOptions\)
 
 Updates an existing Custom Object row by primary key. Not implemented yet.
 
@@ -470,21 +470,21 @@ Database table name of the Custom Object, e.g. 'y_equipment'.
 
 Primary key of the row to update.
 
-`row` [CustomObject](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObject)
+`row` [CustomObject](SuperOffice.WebApi.Data.CustomObject.md)
 
 The Custom Object row with the new values.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObject](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObject)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObject](SuperOffice.WebApi.Data.CustomObject.md)\>
 
 The updated Custom Object row, or null if no row with that id exists.
 
-### UpdateCustomObjectDefinitionAsync\(string, CustomObjectDefinition, RequestOptions\) {#SuperOffice_WebApi_Agents_ICustomObjectAgent_UpdateCustomObjectDefinitionAsync_System_String_SuperOffice_WebApi_Data_CustomObjectDefinition_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_ICustomObjectAgent_UpdateCustomObjectDefinitionAsync_System_String_SuperOffice_WebApi_Data_CustomObjectDefinition_SuperOffice_WebApi_RequestOptions_"></a> UpdateCustomObjectDefinitionAsync\(string, CustomObjectDefinition, RequestOptions\)
 
 Updates the table properties of an existing Custom Object. Fields is ignored; use CreateCustomFieldDefinitions, UpdateCustomFieldDefinition and DeleteCustomFieldDefinition to change fields. Not implemented yet.
 
@@ -498,16 +498,17 @@ Task<CustomObjectDefinition> UpdateCustomObjectDefinitionAsync(string objectName
 
 Database table name of the Custom Object to update, e.g. 'y_equipment'.
 
-`customObjectDefinition` [CustomObjectDefinition](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObjectDefinition)
+`customObjectDefinition` [CustomObjectDefinition](SuperOffice.WebApi.Data.CustomObjectDefinition.md)
 
 The Custom Object Definition with the new table properties.
 
-`requestOptions` [RequestOptions](/en/api/reference/webapi/SuperOffice.WebApi.RequestOptions)
+`requestOptions` [RequestOptions](SuperOffice.WebApi.RequestOptions.md)
 
 Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CustomObjectDefinition](/en/api/reference/webapi/SuperOffice.WebApi.Data.CustomObjectDefinition)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CustomObjectDefinition](SuperOffice.WebApi.Data.CustomObjectDefinition.md)\>
 
 The updated Custom Object Definition, or null if no Custom Object with that name exists.
+
