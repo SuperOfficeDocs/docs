@@ -23,7 +23,7 @@
           {
             "name": "tableName",
             "in": "path",
-            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.",
+            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category, sale, project, appointment, document.",
             "required": true,
             "schema": {
               "type": "string"
@@ -69,15 +69,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -151,13 +142,13 @@
           "CustomFieldDefinition"
         ],
         "summary": "Save Custom Field Definitions",
-        "description": "Creates or updates custom fields on a table in one call: each element is added when its FieldName is new and updated when it exists, all or nothing.\n\nFields of the table that are not in the body are left alone. Not implemented yet.",
+        "description": "Creates or updates custom fields on a table in one call: each element is added when its FieldName is new and updated when it exists, all or nothing.\n\nFields of the table that are not in the body are left alone. An existing field is updated as in UpdateCustomFieldDefinition.",
         "operationId": "v1CustomFieldDefinition_SaveCustomFieldDefinitions",
         "parameters": [
           {
             "name": "tableName",
             "in": "path",
-            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.",
+            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category, sale, project, appointment, document.",
             "required": true,
             "schema": {
               "type": "string"
@@ -203,15 +194,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -347,13 +329,13 @@
           "CustomFieldDefinition"
         ],
         "summary": "Create Custom Field Definitions",
-        "description": "Adds custom fields to a table.\n\nThe body is an array of field definitions: one column is added per element, all or nothing. Fails if any FieldName already exists. Not implemented yet.",
+        "description": "Adds custom fields to a table.\n\nThe body is an array of field definitions: one column is added per element, all or nothing. Fails if any FieldName already exists.",
         "operationId": "v1CustomFieldDefinition_CreateCustomFieldDefinitions",
         "parameters": [
           {
             "name": "tableName",
             "in": "path",
-            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.",
+            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category, sale, project, appointment, document.",
             "required": true,
             "schema": {
               "type": "string"
@@ -399,15 +381,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -551,7 +524,7 @@
           {
             "name": "tableName",
             "in": "path",
-            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.",
+            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category, sale, project, appointment, document.",
             "required": true,
             "schema": {
               "type": "string"
@@ -610,15 +583,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -670,13 +634,13 @@
           "CustomFieldDefinition"
         ],
         "summary": "Update Custom Field Definition",
-        "description": "Updates one existing custom field.\n\nFieldName and FieldType cannot change. Not implemented yet.",
+        "description": "Updates one existing custom field.\n\nSend the whole definition, as read: only what differs from the stored field is written, and a text member that is null is left as it is. FieldName, FieldType, TargetTable and the text length cannot change.",
         "operationId": "v1CustomFieldDefinition_UpdateCustomFieldDefinition",
         "parameters": [
           {
             "name": "tableName",
             "in": "path",
-            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.",
+            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category, sale, project, appointment, document.",
             "required": true,
             "schema": {
               "type": "string"
@@ -731,15 +695,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -836,13 +791,13 @@
           "CustomFieldDefinition"
         ],
         "summary": "Delete Custom Field Definition",
-        "description": "Deletes a custom field: drops the column with its data and index.\n\nNot implemented yet.",
+        "description": "Deletes a custom field: removes its definition and drops the column with its data and indexes.\n\nThis cannot be undone. A field that its Custom Object uses as display, parent, full-name or sort field cannot be deleted; change the Custom Object first.",
         "operationId": "v1CustomFieldDefinition_DeleteCustomFieldDefinition",
         "parameters": [
           {
             "name": "tableName",
             "in": "path",
-            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category.",
+            "description": "Database table name: a Custom Object ('y_equipment') or one of the standard tables that can have custom fields: person, contact, ticket, ej_message, ejuser, ej_category, kb_entry, kb_category, sale, project, appointment, document.",
             "required": true,
             "schema": {
               "type": "string"
@@ -861,15 +816,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -897,10 +843,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:57416"
+      "url": "http://localhost:52217"
     },
     {
-      "url": "https://localhost:57416"
+      "url": "https://localhost:52217"
     }
   ],
   "components": {

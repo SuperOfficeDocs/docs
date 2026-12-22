@@ -73,15 +73,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "requestBody": {
@@ -250,15 +241,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "requestBody": {
@@ -353,7 +335,7 @@
           "CustomObject_Agent"
         ],
         "summary": "Create Custom Field Definitions",
-        "description": "Adds custom fields to a table.\n\nThe body is an array of field definitions: one column is added per element, all or nothing. Fails if any FieldName already exists. Not implemented yet.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
+        "description": "Adds custom fields to a table.\n\nThe body is an array of field definitions: one column is added per element, all or nothing. Fails if any FieldName already exists.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
         "operationId": "v1CustomObjectAgent_CreateCustomFieldDefinitions",
         "parameters": [
           {
@@ -405,15 +387,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -530,7 +503,7 @@
           "CustomObject_Agent"
         ],
         "summary": "Save Custom Field Definitions",
-        "description": "Creates or updates custom fields on a table in one call: each element is added when its FieldName is new and updated when it exists, all or nothing.\n\nFields of the table that are not in the body are left alone. Not implemented yet.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
+        "description": "Creates or updates custom fields on a table in one call: each element is added when its FieldName is new and updated when it exists, all or nothing.\n\nFields of the table that are not in the body are left alone. An existing field is updated as in UpdateCustomFieldDefinition.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
         "operationId": "v1CustomObjectAgent_SaveCustomFieldDefinitions",
         "parameters": [
           {
@@ -582,15 +555,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -707,7 +671,7 @@
           "CustomObject_Agent"
         ],
         "summary": "Update Custom Field Definition",
-        "description": "Updates one existing custom field.\n\nFieldName and FieldType cannot change. Not implemented yet.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
+        "description": "Updates one existing custom field.\n\nSend the whole definition, as read: only what differs from the stored field is written, and a text member that is null is left as it is. FieldName, FieldType, TargetTable and the text length cannot change.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
         "operationId": "v1CustomObjectAgent_UpdateCustomFieldDefinition",
         "parameters": [
           {
@@ -759,15 +723,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -866,7 +821,7 @@
           "CustomObject_Agent"
         ],
         "summary": "Delete Custom Field Definition",
-        "description": "Deletes a custom field: drops the column with its data and index.\n\nNot implemented yet.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
+        "description": "Deletes a custom field: removes its definition and drops the column with its data and indexes.\n\nThis cannot be undone. A field that its Custom Object uses as display, parent, full-name or sort field cannot be deleted; change the Custom Object first.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
         "operationId": "v1CustomObjectAgent_DeleteCustomFieldDefinition",
         "parameters": [
           {
@@ -882,15 +837,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -1009,15 +955,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -1172,15 +1109,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "requestBody": {
@@ -1327,15 +1255,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -1490,15 +1409,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "requestBody": {
@@ -1609,15 +1519,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -1740,15 +1641,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -1854,15 +1746,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -2017,15 +1900,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "requestBody": {
@@ -2120,7 +1994,7 @@
           "CustomObject_Agent"
         ],
         "summary": "Update Custom Object Definition",
-        "description": "Updates the table properties of an existing Custom Object.\n\nFields is ignored; use CreateCustomFieldDefinitions, UpdateCustomFieldDefinition and DeleteCustomFieldDefinition to change fields. Not implemented yet.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
+        "description": "Updates the table properties of an existing Custom Object.\n\nSend the whole definition: get it, change it and send it back. A string property that is null is left unchanged; every true/false property and number is saved as sent, so one that is left out is reset. ObjectName must be empty or the name in the route. Fields is ignored; use CreateCustomFieldDefinitions, UpdateCustomFieldDefinition and DeleteCustomFieldDefinition to change fields.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
         "operationId": "v1CustomObjectAgent_UpdateCustomObjectDefinition",
         "parameters": [
           {
@@ -2172,15 +2046,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -2279,7 +2144,7 @@
           "CustomObject_Agent"
         ],
         "summary": "Delete Custom Object Definition",
-        "description": "Deletes a Custom Object: drops the table with all its fields and rows.\n\nNot implemented yet.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
+        "description": "Deletes a Custom Object for good: the table with all its fields and rows, and the selections, favourites, history and data rights of the table.\n\nThis cannot be undone. Refused while a relation field of another table points at the Custom Object, or while another Custom Object uses one of its fields as its display, parent or full-name field. Fails with not found if no Custom Object has that name.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
         "operationId": "v1CustomObjectAgent_DeleteCustomObjectDefinition",
         "parameters": [
           {
@@ -2295,15 +2160,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -2422,15 +2278,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -2585,15 +2432,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -2721,15 +2559,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -2794,6 +2623,306 @@
           }
         ]
       }
+    },
+    "/api/v1/Agents/CustomObject/CreatePackageDefinitions": {
+      "post": {
+        "tags": [
+          "CustomObject_Agent"
+        ],
+        "summary": "Create Package Definitions",
+        "description": "Creates the Custom Objects and custom fields that an uploaded Customer Service package describes, and links them to the package.\n\nIt does not create or install the package itself. The definitions are read from the package as it was uploaded, and are stored as the Customer Service package installer stores them. A table or field that already exists is an error. All or nothing: an error on any item creates nothing. Not implemented yet.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
+        "operationId": "v1CustomObjectAgent_CreatePackageDefinitions",
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Optional comma separated list of properties to include in the result. Other fields are then nulled out to reduce payload size: \"Name,department,category\". Default = show all fields.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code. Overrides Accept-Language value.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Culture",
+            "in": "header",
+            "description": "Number, date formatting in a specified culture (iso2 language) code. Partially overrides SO-Language/Accept-Language value. Ignored if no Language set.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-TimeZone",
+            "in": "header",
+            "description": "Specify the timezone code that you would like date/time responses converted to.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-AppToken",
+            "in": "header",
+            "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreatePackageDefinitionsRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreatePackageDefinitionsRequest"
+              }
+            },
+            "application/xml": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreatePackageDefinitionsRequest"
+              }
+            },
+            "text/xml": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreatePackageDefinitionsRequest"
+              }
+            },
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreatePackageDefinitionsRequest"
+              }
+            },
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreatePackageDefinitionsRequest"
+              }
+            },
+            "application/merge-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreatePackageDefinitionsRequest"
+              }
+            }
+          },
+          "description": "PackageId, ItemIndexes, ValidateOnly",
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "text/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "application/json-patch+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "application/merge-patch+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "SOPassword": [],
+            "SuperId": []
+          }
+        ]
+      }
+    },
+    "/api/v1/Agents/CustomObject/DeletePackageDefinitions": {
+      "post": {
+        "tags": [
+          "CustomObject_Agent"
+        ],
+        "summary": "Delete Package Definitions",
+        "description": "Deletes the Custom Objects and custom fields that an uploaded Customer Service package created: drops the tables and columns with all their data, and removes their links to the package.\n\nA table or field that another package also links to is kept, and nothing is deleted for a package that was built in this database. The checks run first, and nothing is deleted when one fails. A table that is dropped cannot be restored: if a later drop fails, the earlier ones stay, and the call can be repeated. It does not delete the package itself. Not implemented yet.\r\nNsApiSlow threshold: 5000 ms.\r\n<para />## Experimental: ## The CustomObject agent is experimental, subject to change, and not intended for partners.",
+        "operationId": "v1CustomObjectAgent_DeletePackageDefinitions",
+        "parameters": [
+          {
+            "name": "$select",
+            "in": "query",
+            "description": "Optional comma separated list of properties to include in the result. Other fields are then nulled out to reduce payload size: \"Name,department,category\". Default = show all fields.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code. Overrides Accept-Language value.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Culture",
+            "in": "header",
+            "description": "Number, date formatting in a specified culture (iso2 language) code. Partially overrides SO-Language/Accept-Language value. Ignored if no Language set.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-TimeZone",
+            "in": "header",
+            "description": "Specify the timezone code that you would like date/time responses converted to.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-AppToken",
+            "in": "header",
+            "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeletePackageDefinitionsRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeletePackageDefinitionsRequest"
+              }
+            },
+            "application/xml": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeletePackageDefinitionsRequest"
+              }
+            },
+            "text/xml": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeletePackageDefinitionsRequest"
+              }
+            },
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeletePackageDefinitionsRequest"
+              }
+            },
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeletePackageDefinitionsRequest"
+              }
+            },
+            "application/merge-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeletePackageDefinitionsRequest"
+              }
+            }
+          },
+          "description": "PackageId, ValidateOnly",
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "text/xml": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "application/json-patch+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              },
+              "application/merge-patch+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionsResult"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "SOPassword": [],
+            "SuperId": []
+          }
+        ]
+      }
     }
   },
   "tags": [],
@@ -2803,10 +2932,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:57416"
+      "url": "http://localhost:52217"
     },
     {
-      "url": "https://localhost:57416"
+      "url": "https://localhost:52217"
     }
   ],
   "components": {
@@ -2947,7 +3076,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreateCustomFieldDefinitionsRequest": {
-        "description": "CreateCustomFieldDefinitions: Adds custom fields to a table. The body is an array of field definitions: one column is added per element, all or nothing. Fails if any FieldName already exists. Not implemented yet.",
+        "description": "CreateCustomFieldDefinitions: Adds custom fields to a table. The body is an array of field definitions: one column is added per element, all or nothing. Fails if any FieldName already exists.",
         "type": "object",
         "properties": {
           "TableName": {
@@ -2962,7 +3091,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.SaveCustomFieldDefinitionsRequest": {
-        "description": "SaveCustomFieldDefinitions: Creates or updates custom fields on a table in one call: each element is added when its FieldName is new and updated when it exists, all or nothing. Fields of the table that are not in the body are left alone. Not implemented yet.",
+        "description": "SaveCustomFieldDefinitions: Creates or updates custom fields on a table in one call: each element is added when its FieldName is new and updated when it exists, all or nothing. Fields of the table that are not in the body are left alone. An existing field is updated as in UpdateCustomFieldDefinition.",
         "type": "object",
         "properties": {
           "TableName": {
@@ -2977,7 +3106,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.UpdateCustomFieldDefinitionRequest": {
-        "description": "UpdateCustomFieldDefinition: Updates one existing custom field. FieldName and FieldType cannot change. Not implemented yet.",
+        "description": "UpdateCustomFieldDefinition: Updates one existing custom field. Send the whole definition, as read: only what differs from the stored field is written, and a text member that is null is left as it is. FieldName, FieldType, TargetTable and the text length cannot change.",
         "type": "object",
         "properties": {
           "TableName": {
@@ -2992,7 +3121,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeleteCustomFieldDefinitionRequest": {
-        "description": "DeleteCustomFieldDefinition: Deletes a custom field: drops the column with its data and index. Not implemented yet.",
+        "description": "DeleteCustomFieldDefinition: Deletes a custom field: removes its definition and drops the column with its data and indexes. This cannot be undone. A field that its Custom Object uses as display, parent, full-name or sort field cannot be deleted; change the Custom Object first.",
         "type": "object",
         "properties": {
           "TableName": {
@@ -3257,7 +3386,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.UpdateCustomObjectDefinitionRequest": {
-        "description": "UpdateCustomObjectDefinition: Updates the table properties of an existing Custom Object. Fields is ignored; use CreateCustomFieldDefinitions, UpdateCustomFieldDefinition and DeleteCustomFieldDefinition to change fields. Not implemented yet.",
+        "description": "UpdateCustomObjectDefinition: Updates the table properties of an existing Custom Object. Send the whole definition: get it, change it and send it back. A string property that is null is left unchanged; every true/false property and number is saved as sent, so one that is left out is reset. ObjectName must be empty or the name in the route. Fields is ignored; use CreateCustomFieldDefinitions, UpdateCustomFieldDefinition and DeleteCustomFieldDefinition to change fields.",
         "type": "object",
         "properties": {
           "ObjectName": {
@@ -3269,7 +3398,7 @@
         }
       },
       "SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeleteCustomObjectDefinitionRequest": {
-        "description": "DeleteCustomObjectDefinition: Deletes a Custom Object: drops the table with all its fields and rows. Not implemented yet.",
+        "description": "DeleteCustomObjectDefinition: Deletes a Custom Object for good: the table with all its fields and rows, and the selections, favourites, history and data rights of the table. This cannot be undone. Refused while a relation field of another table points at the Custom Object, or while another Custom Object uses one of its fields as its display, parent or full-name field. Fails with not found if no Custom Object has that name.",
         "type": "object",
         "properties": {
           "ObjectName": {
@@ -3364,6 +3493,84 @@
           },
           "HideFunctions": {
             "description": "True if the functions (add/edit/delete) should be hidden for this relation.",
+            "type": "boolean"
+          }
+        }
+      },
+      "SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.CreatePackageDefinitionsRequest": {
+        "description": "CreatePackageDefinitions: Creates the Custom Objects and custom fields that an uploaded Customer Service package describes, and links them to the package. It does not create or install the package itself. The definitions are read from the package as it was uploaded, and are stored as the Customer Service package installer stores them. A table or field that already exists is an error. All or nothing: an error on any item creates nothing. Not implemented yet.",
+        "type": "object",
+        "properties": {
+          "PackageId": {
+            "format": "int32",
+            "type": "integer"
+          },
+          "ItemIndexes": {
+            "type": "array",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            }
+          },
+          "ValidateOnly": {
+            "type": "boolean"
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.PackageDefinitionsResult": {
+        "description": "Result of creating or deleting the Custom Objects and custom fields of a Customer Service package.\r\n<para />\r\nCarrier object for PackageDefinitionsResult.\r\nServices for the PackageDefinitionsResult Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.ICustomObjectAgent\">CustomObject Agent</see>.",
+        "type": "object",
+        "properties": {
+          "Succeeded": {
+            "description": "True when no item has an error. When false, each item with an Error says why.",
+            "type": "boolean"
+          },
+          "Items": {
+            "description": "One entry per table and field item that was handled, in package order.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.PackageDefinitionItemResult"
+            }
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.PackageDefinitionItemResult": {
+        "description": "What happened to one table or field item of a Customer Service package.\r\n<para />\r\nCarrier object for PackageDefinitionItemResult.\r\nServices for the PackageDefinitionItemResult Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.ICustomObjectAgent\">CustomObject Agent</see>.",
+        "type": "object",
+        "properties": {
+          "Index": {
+            "format": "int32",
+            "description": "Index of the item in the package.",
+            "type": "integer"
+          },
+          "TableName": {
+            "description": "Database table name: the Custom Object of a table item, or the table that owns a field item.",
+            "type": "string"
+          },
+          "FieldName": {
+            "description": "Database column name of a field item, e.g. 'x_type'. Empty for a table item.",
+            "type": "string"
+          },
+          "Id": {
+            "format": "int32",
+            "description": "Id of the Custom Object (extra_tables.id) or of the custom field (extra_fields.id) that was created or deleted. 0 when the item has an error, when nothing was done for it, or when a deleted package linked to a table or field that no longer exists.",
+            "type": "integer"
+          },
+          "Error": {
+            "description": "Why the item could not be created or deleted. Empty when the item is done, or when there was nothing to do for it.",
+            "type": "string"
+          }
+        }
+      },
+      "SuperOffice.WebApi.v1.Carriers.CustomObjectCarriers.DeletePackageDefinitionsRequest": {
+        "description": "DeletePackageDefinitions: Deletes the Custom Objects and custom fields that an uploaded Customer Service package created: drops the tables and columns with all their data, and removes their links to the package. A table or field that another package also links to is kept, and nothing is deleted for a package that was built in this database. The checks run first, and nothing is deleted when one fails. A table that is dropped cannot be restored: if a later drop fails, the earlier ones stay, and the call can be repeated. It does not delete the package itself. Not implemented yet.",
+        "type": "object",
+        "properties": {
+          "PackageId": {
+            "format": "int32",
+            "type": "integer"
+          },
+          "ValidateOnly": {
             "type": "boolean"
           }
         }
