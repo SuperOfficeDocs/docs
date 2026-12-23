@@ -74,15 +74,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -187,15 +178,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -397,15 +379,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -507,15 +480,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -640,15 +604,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "requestBody": {
@@ -733,15 +688,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -806,15 +752,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -1038,15 +975,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -1150,15 +1078,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -1294,15 +1213,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -1426,15 +1336,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "requestBody": {
@@ -1512,15 +1413,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -1721,15 +1613,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -1966,15 +1849,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -2203,15 +2077,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -2448,15 +2313,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -2685,15 +2541,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -2930,15 +2777,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -3167,15 +3005,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -3412,15 +3241,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -3461,6 +3281,134 @@
           },
           "404": {
             "description": "Not Found."
+          }
+        },
+        "security": [
+          {
+            "SOPassword": [],
+            "SuperId": []
+          }
+        ]
+      }
+    },
+    "/api/v1/Contact/{contactId}/PersonEntities": {
+      "get": {
+        "tags": [
+          "Contact"
+        ],
+        "summary": "Get Person Entities",
+        "description": "Returns the full PersonEntity for every person on the contact, as GetPersonEntity returns them.\n\nPersons the user is not allowed to read are left out. Returns an empty array if the contact has no persons or does not exist. At most 100 persons can be returned: a contact with more persons is rejected, and its persons can be fetched in groups with GetPersonEntitiesByIds. Intended for clients that update many persons on a contact: change the entities and save them with SavePersonEntities on the Person agent.",
+        "operationId": "v1ContactEntity_GetPersonEntities",
+        "parameters": [
+          {
+            "name": "contactId",
+            "in": "path",
+            "description": "The id of the contact.",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Language",
+            "in": "header",
+            "description": "Convert string references and multi-language values into a specified language (iso2) code. Overrides Accept-Language value.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-Culture",
+            "in": "header",
+            "description": "Number, date formatting in a specified culture (iso2 language) code. Partially overrides SO-Language/Accept-Language value. Ignored if no Language set.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-TimeZone",
+            "in": "header",
+            "description": "Specify the timezone code that you would like date/time responses converted to.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "SO-AppToken",
+            "in": "header",
+            "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SuperOffice.CRM.Services.PersonEntity"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SuperOffice.CRM.Services.PersonEntity"
+                  }
+                }
+              },
+              "application/xml": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SuperOffice.CRM.Services.PersonEntity"
+                  }
+                }
+              },
+              "text/xml": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SuperOffice.CRM.Services.PersonEntity"
+                  }
+                }
+              },
+              "application/json-patch+json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SuperOffice.CRM.Services.PersonEntity"
+                  }
+                }
+              },
+              "application/merge-patch+json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SuperOffice.CRM.Services.PersonEntity"
+                  }
+                }
+              }
+            }
           }
         },
         "security": [
@@ -3520,15 +3468,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -3609,15 +3548,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -3754,15 +3684,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -3845,15 +3766,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -3981,15 +3893,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -4132,15 +4035,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -4237,15 +4131,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -4419,15 +4304,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -4527,15 +4403,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -4667,15 +4534,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -4772,15 +4630,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -4897,15 +4746,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -5106,15 +4946,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -5211,15 +5042,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -5351,15 +5173,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -5430,15 +5243,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -5544,15 +5348,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -5669,15 +5464,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -5790,15 +5576,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -5895,15 +5672,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -6006,15 +5774,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -6081,15 +5840,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -6172,15 +5922,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -6257,10 +5998,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:57416"
+      "url": "http://localhost:54596"
     },
     {
-      "url": "https://localhost:57416"
+      "url": "https://localhost:54596"
     }
   ],
   "components": {
@@ -7850,115 +7591,375 @@
           }
         }
       },
-      "SuperOffice.CRM.Services.DuplicateRule": {
-        "description": "Describes one duplicate rule to be used to find similar entries\r\n<para />\r\nCarrier object for DuplicateRule.",
+      "SuperOffice.CRM.Services.PersonEntity": {
+        "description": "",
         "type": "object",
         "properties": {
-          "Name": {
-            "description": "Identifying name for rule",
-            "type": "string"
-          },
-          "DisplayName": {
-            "description": "Short name of rule to display to user",
-            "type": "string"
-          },
-          "DisplayTooltip": {
-            "description": "Description of the rule",
-            "type": "string"
-          },
-          "IsActive": {
-            "description": "Indicating if a rule is current active, and should included in the duplicate detection",
-            "type": "boolean"
-          },
-          "TableRight": {
-            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
-          },
-          "FieldProperties": {
-            "description": "Field property dictionary mapping field names to field access rights.",
-            "type": "object",
-            "additionalProperties": {
-              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
-            }
-          }
-        }
-      },
-      "SuperOffice.CRM.Services.DuplicateEntry": {
-        "description": "A duplicate entry\r\n<para />\r\nCarrier object for DuplicateEntry.",
-        "type": "object",
-        "properties": {
-          "RuleName": {
-            "description": "Identifying name for rule",
-            "type": "string"
-          },
-          "SoPrimaryKey": {
+          "PersonId": {
             "format": "int32",
-            "description": "Identity of an entry in the SuperOffice database. Should be 0 for matches from external systems.",
+            "description": "Primary key",
             "type": "integer"
           },
-          "EntryName": {
-            "description": "Name of duplicate entry",
+          "Firstname": {
+            "description": "First name",
             "type": "string"
           },
-          "EntryIdentifier": {
-            "description": "String identifier for entry. Typically used to identify an entry in an external system.",
+          "MiddleName": {
+            "description": "Middle name or 'van' etc.",
             "type": "string"
           },
-          "RuleDisplayName": {
-            "description": "Short name of rule to display to user",
+          "Lastname": {
+            "description": "Last name",
             "type": "string"
           },
-          "TableRight": {
-            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
+          "Mrmrs": {
+            "description": "e.g. Mrs   sex_title \r\n<para>Use MDO List name \"mrmrs\" to get list items.</para>",
+            "type": "string"
           },
-          "FieldProperties": {
-            "description": "Field property dictionary mapping field names to field access rights.",
-            "type": "object",
-            "additionalProperties": {
-              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
+          "Title": {
+            "description": "Title",
+            "type": "string"
+          },
+          "UpdatedDate": {
+            "format": "date-time",
+            "description": "Last updated date  in UTC.",
+            "type": "string"
+          },
+          "CreatedDate": {
+            "format": "date-time",
+            "description": "Registered date  in UTC.",
+            "type": "string"
+          },
+          "BirthDate": {
+            "format": "date-time",
+            "description": "The Person birth date as UTC Date. Year 1 = Null. Year 2 = unknown year.",
+            "type": "string"
+          },
+          "CreatedBy": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Associate"
+          },
+          "Emails": {
+            "description": "A collection of the person's emails",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
             }
-          }
-        }
-      },
-      "SuperOffice.CRM.Services.ContactSummary": {
-        "description": "Summary of contact with recent activities, chats, and requests included.\r\n<para />\r\nCarrier object for ContactSummary.\r\nServices for the ContactSummary Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.IContactAgent\">Contact Agent</see>.",
-        "type": "object",
-        "properties": {
+          },
+          "Description": {
+            "description": "The actual text, max 2047 significant characters even though it is stored as a larger data type on some databases",
+            "type": "string"
+          },
+          "Context": {
+            "description": "Description of what the person does, along with a biographical sketch, for later agent/LLM use",
+            "type": "string"
+          },
+          "IsAssociate": {
+            "description": "Checks if the person object is an associate. The property is read-only.",
+            "type": "boolean"
+          },
+          "PrivatePhones": {
+            "description": "Returns a collection of phone numbers that belong to the contact person.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
+            }
+          },
+          "Faxes": {
+            "description": "Returns a collection of fax numbers that belong to the contact person.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
+            }
+          },
+          "MobilePhones": {
+            "description": "Returns a collection of mobile phone numbers that belong to the contact person.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
+            }
+          },
+          "OfficePhones": {
+            "description": "Returns a collection of office phone numbers that belong to the contact person.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
+            }
+          },
+          "OtherPhones": {
+            "description": "Returns a collection of pagers that belong to the contact person.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
+            }
+          },
+          "Position": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Position"
+          },
+          "UpdatedBy": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Associate"
+          },
           "Contact": {
             "$ref": "#/components/schemas/SuperOffice.CRM.Services.Contact"
           },
-          "Tickets": {
-            "description": "Recent tickets on contact",
+          "Country": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Country"
+          },
+          "Interests": {
+            "description": "The person's available and selected interests. \r\n<para>Use MDO List name \"persint\" to get list items.</para>",
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/SuperOffice.CRM.Services.TicketSummaryItem"
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.SelectableMDOListItem"
             }
           },
-          "Followups": {
-            "description": "Recent follow-ups on contact",
+          "PersonNumber": {
+            "description": "Alphanumeric user field",
+            "type": "string"
+          },
+          "FullName": {
+            "description": "The person's full name localized to the current culture/country.  (internal name used in clients for employees)",
+            "type": "string"
+          },
+          "NoMailing": {
+            "description": "Spam filter. Indicates if this person should retrieve advertising.",
+            "type": "boolean"
+          },
+          "UsePersonAddress": {
+            "description": "True if the person's address should be used as mailing address, instead of the contact's address.",
+            "type": "boolean"
+          },
+          "Retired": {
+            "description": "True if the user is retired and should have no rights, not appear in lists, etc.",
+            "type": "boolean"
+          },
+          "Urls": {
+            "description": "The urls related to this person.",
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/SuperOffice.CRM.Services.ActivitySummaryItem"
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
             }
           },
-          "Documents": {
-            "description": "Recent documents on contact",
+          "FormalName": {
+            "description": "Get formal name for a person, as used in labels. (Full name + person title + academic title)",
+            "type": "string"
+          },
+          "Address": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Address"
+          },
+          "Post3": {
+            "description": "Postal address, used in Japanese versions only",
+            "type": "string"
+          },
+          "Post2": {
+            "description": "Postal address, used in Japanese versions only",
+            "type": "string"
+          },
+          "Post1": {
+            "description": "Postal address, used in Japanese versions only",
+            "type": "string"
+          },
+          "Kanalname": {
+            "description": "Kana last name, used in Japanese versions only",
+            "type": "string"
+          },
+          "Kanafname": {
+            "description": "Kana first name, used in Japanese versions only",
+            "type": "string"
+          },
+          "CorrespondingAssociate": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Associate"
+          },
+          "Category": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Category"
+          },
+          "Business": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Business"
+          },
+          "Associate": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Associate"
+          },
+          "Salutation": {
+            "description": "Academic title, populated from Salutation list but can be overwritten with anything at all \r\n<para>Use MDO List name \"salutation\" to get list items.</para>",
+            "type": "string"
+          },
+          "ActiveInterests": {
+            "format": "int32",
+            "description": "The number of active interests.",
+            "type": "integer"
+          },
+          "SupportAssociate": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Associate"
+          },
+          "TicketPriority": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.TicketPriority"
+          },
+          "CustomerLanguage": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.CustomerLanguage"
+          },
+          "DbiAgentId": {
+            "format": "int32",
+            "description": "Integration agent (eJournal)",
+            "type": "integer"
+          },
+          "DbiKey": {
+            "description": "The primary key for the integrated entry in the external datasource.",
+            "type": "string"
+          },
+          "DbiLastModified": {
+            "format": "date-time",
+            "description": "When the entry was last modified.",
+            "type": "string"
+          },
+          "DbiLastSyncronized": {
+            "format": "date-time",
+            "description": "Last external syncronization.",
+            "type": "string"
+          },
+          "SentInfo": {
+            "format": "int32",
+            "description": "Has information on username/password been sent (ejournal)",
+            "type": "integer"
+          },
+          "ShowContactTickets": {
+            "format": "int32",
+            "description": "Should tickets related to the company be shown to this person",
+            "type": "integer"
+          },
+          "UserInfo": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.UserInfo"
+          },
+          "ChatEmails": {
+            "description": "",
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/SuperOffice.CRM.Services.ActivitySummaryItem"
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
             }
           },
-          "Sales": {
-            "description": "Recent sales on contact",
+          "InternetPhones": {
+            "description": "",
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/SuperOffice.CRM.Services.SaleSummaryItem"
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.EntityElement"
             }
           },
-          "Chats": {
-            "description": "Recent chats with contact",
+          "Source": {
+            "format": "int32",
+            "description": "How did we get this person? For future integration needs",
+            "type": "integer"
+          },
+          "ActiveErpLinks": {
+            "format": "int32",
+            "description": "How many active ERP links are there for this person?",
+            "type": "integer"
+          },
+          "SourcedFrom": {
+            "description": "Name of the source of the data, for traceability",
+            "type": "string"
+          },
+          "LinkedInUrl": {
+            "description": "The LinkedIn URL for the person",
+            "type": "string"
+          },
+          "ShipmentTypes": {
+            "description": "The person's available and selected shipment types.",
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/SuperOffice.CRM.Services.ChatSummaryItem"
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.SelectableMDOListItem"
+            }
+          },
+          "Consents": {
+            "description": "The person's available consent information. Missing consents are not deleted. To remove a consent, mark its legalbase as 'WITHDRAWN'",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.ConsentInfo"
+            }
+          },
+          "BounceEmails": {
+            "description": "Email addresses with a positive bounce counter.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ActiveStatusMonitorId": {
+            "format": "int32",
+            "description": "Active status monitor identity with the lowest rank for person",
+            "type": "integer"
+          },
+          "CreatedByFormId": {
+            "format": "int32",
+            "description": "The form id of the form that created the person",
+            "type": "integer"
+          },
+          "UtmParameters": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.SavedUtmParameters"
+          },
+          "LeadstatusId": {
+            "format": "int32",
+            "description": "Refinement of categories of lead type. Empty if the category is not a lead type.",
+            "type": "integer"
+          },
+          "Leadstatus": {
+            "description": "Name of leadstatus",
+            "type": "string"
+          },
+          "UserDefinedFields": {
+            "description": "Deprecated: Use {SuperOffice.CRM.Services.PersonEntity.CustomFields} instead.\r\nDictionary of user defined field data.\r\nThe key string is the ProgId of the UdefField, or if the ProgId is empty it is a string of the format \"SuperOffice:[UdefFieldIdentity]\", e.g. \"SuperOffice:1234\"",
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "ExtraFields": {
+            "description": "Deprecated: Use {SuperOffice.CRM.Services.PersonEntity.CustomFields} instead.\r\nExtra fields added to the carrier. This could be data from Plug-ins, the foreign key system, external applications, etc.",
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "CustomFields": {
+            "description": "Udef + Extra fields added to the carrier. Extra fields as defined by changes to database schema + user-defined fields as defined by admin.\r\nCustom fields combines user defined fields and extra fields into one bucket. \r\nThe individual {SuperOffice.CRM.Services.PersonEntity.ExtraFields} and <see cref=\"P:SuperOffice.CRM.Services.PersonEntity.UserDefinedFields\">UserDefinedFields</see> properties are deprecated in favor of this\r\ncombined collection.",
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "TableRight": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
+          },
+          "FieldProperties": {
+            "description": "Field property dictionary mapping field names to field access rights.",
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
+            }
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.Position": {
+        "description": "Carrier object for Position.\r\nServices for the Position Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.IListAgent\">List Agent</see>.",
+        "type": "object",
+        "properties": {
+          "Id": {
+            "format": "int32",
+            "description": "The List Item Id",
+            "type": "integer"
+          },
+          "Value": {
+            "description": "The List Item Value",
+            "type": "string"
+          },
+          "Tooltip": {
+            "description": "The List Item Tooltip",
+            "type": "string"
+          },
+          "TableRight": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
+          },
+          "FieldProperties": {
+            "description": "Field property dictionary mapping field names to field access rights.",
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
             }
           }
         }
@@ -8074,6 +8075,295 @@
             "type": "object",
             "additionalProperties": {
               "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
+            }
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.UserInfo": {
+        "description": "Carrier object for UserInfo.\r\nServices for the UserInfo Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.IUserAgent\">User Agent</see>.",
+        "type": "object",
+        "properties": {
+          "Deleted": {
+            "description": "If true, the user is retired and should have no rights, not appear in lists, etc.",
+            "type": "boolean"
+          },
+          "UserInfoId": {
+            "format": "int32",
+            "description": "Primary key",
+            "type": "integer"
+          },
+          "UserName": {
+            "description": "Initials, also login name, possibly database user name",
+            "type": "string"
+          },
+          "PersonId": {
+            "format": "int32",
+            "description": "Owning person record",
+            "type": "integer"
+          },
+          "Rank": {
+            "format": "int32",
+            "description": "Rank order",
+            "type": "integer"
+          },
+          "Tooltip": {
+            "description": "Tooltip or other description",
+            "type": "string"
+          },
+          "UserGroupId": {
+            "format": "int32",
+            "description": "Primary group membership, see UserGroupLink for secondary memberships",
+            "type": "integer"
+          },
+          "EjUserId": {
+            "format": "int32",
+            "description": "ID of the ej user record corresponding to this associate; 0 for associates that are not ej users",
+            "type": "integer"
+          },
+          "UserType": {
+            "description": "",
+            "enum": [
+              "Unknown",
+              "InternalAssociate",
+              "ResourceAssociate",
+              "ExternalAssociate",
+              "AnonymousAssociate",
+              "SystemAssociate"
+            ],
+            "type": "string"
+          },
+          "GrantedLicenses": {
+            "description": "",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "CanLogon": {
+            "description": "",
+            "type": "boolean"
+          },
+          "RoleName": {
+            "description": "",
+            "type": "string"
+          },
+          "RoleTooltip": {
+            "description": "",
+            "type": "string"
+          },
+          "UserGroupName": {
+            "description": "",
+            "type": "string"
+          },
+          "UserGroupTooltip": {
+            "description": "",
+            "type": "string"
+          },
+          "TableRight": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
+          },
+          "FieldProperties": {
+            "description": "Field property dictionary mapping field names to field access rights.",
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
+            }
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.ConsentInfo": {
+        "description": "Consent information for a give person. Consents are for a particular Purpose, and may be withdrawn (see LegalBase).\r\n<para />\r\nCarrier object for ConsentInfo.\r\nServices for the ConsentInfo Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.IPersonAgent\">Person Agent</see>.",
+        "type": "object",
+        "properties": {
+          "ConsentPersonId": {
+            "format": "int32",
+            "description": "Primary key",
+            "type": "integer"
+          },
+          "Comment": {
+            "description": "Comment regarding this specific consent",
+            "type": "string"
+          },
+          "Registered": {
+            "format": "date-time",
+            "description": "When this consent record was created  in UTC.",
+            "type": "string"
+          },
+          "RegisteredAssociateId": {
+            "format": "int32",
+            "description": "The ID of the associate who created this record",
+            "type": "integer"
+          },
+          "Updated": {
+            "format": "date-time",
+            "description": "When this consent record was last updated  in UTC.",
+            "type": "string"
+          },
+          "UpdatedAssociateId": {
+            "format": "int32",
+            "description": "The ID of the associate who last updated this record",
+            "type": "integer"
+          },
+          "LegalBaseId": {
+            "format": "int32",
+            "description": "Primary key for the LegalBase associated with this consent",
+            "type": "integer"
+          },
+          "LegalBaseKey": {
+            "description": "Key for the LegalBase associated with this consent",
+            "type": "string"
+          },
+          "LegalBaseName": {
+            "description": "Name of the LegalBase associated with this consent",
+            "type": "string"
+          },
+          "ConsentPurposeId": {
+            "format": "int32",
+            "description": "Primary key for the ConsentPurpose associated with this consent",
+            "type": "integer"
+          },
+          "ConsentPurposeKey": {
+            "description": "Key of the ConsentPurpose associated with this consent",
+            "type": "string"
+          },
+          "ConsentPurposeName": {
+            "description": "Name of the ConsentPurpose associated with this consent",
+            "type": "string"
+          },
+          "ConsentSourceId": {
+            "format": "int32",
+            "description": "Primary key for the ConsentSource associated with this consent",
+            "type": "integer"
+          },
+          "ConsentSourceKey": {
+            "description": "Key of the ConsentSource associated with this consent",
+            "type": "string"
+          },
+          "ConsentSourceName": {
+            "description": "Name of the ConsentSource associated with this consent",
+            "type": "string"
+          },
+          "TableRight": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
+          },
+          "FieldProperties": {
+            "description": "Field property dictionary mapping field names to field access rights.",
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
+            }
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.DuplicateRule": {
+        "description": "Describes one duplicate rule to be used to find similar entries\r\n<para />\r\nCarrier object for DuplicateRule.",
+        "type": "object",
+        "properties": {
+          "Name": {
+            "description": "Identifying name for rule",
+            "type": "string"
+          },
+          "DisplayName": {
+            "description": "Short name of rule to display to user",
+            "type": "string"
+          },
+          "DisplayTooltip": {
+            "description": "Description of the rule",
+            "type": "string"
+          },
+          "IsActive": {
+            "description": "Indicating if a rule is current active, and should included in the duplicate detection",
+            "type": "boolean"
+          },
+          "TableRight": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
+          },
+          "FieldProperties": {
+            "description": "Field property dictionary mapping field names to field access rights.",
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
+            }
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.DuplicateEntry": {
+        "description": "A duplicate entry\r\n<para />\r\nCarrier object for DuplicateEntry.",
+        "type": "object",
+        "properties": {
+          "RuleName": {
+            "description": "Identifying name for rule",
+            "type": "string"
+          },
+          "SoPrimaryKey": {
+            "format": "int32",
+            "description": "Identity of an entry in the SuperOffice database. Should be 0 for matches from external systems.",
+            "type": "integer"
+          },
+          "EntryName": {
+            "description": "Name of duplicate entry",
+            "type": "string"
+          },
+          "EntryIdentifier": {
+            "description": "String identifier for entry. Typically used to identify an entry in an external system.",
+            "type": "string"
+          },
+          "RuleDisplayName": {
+            "description": "Short name of rule to display to user",
+            "type": "string"
+          },
+          "TableRight": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Security.TableRight"
+          },
+          "FieldProperties": {
+            "description": "Field property dictionary mapping field names to field access rights.",
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Security.FieldProperty"
+            }
+          }
+        }
+      },
+      "SuperOffice.CRM.Services.ContactSummary": {
+        "description": "Summary of contact with recent activities, chats, and requests included.\r\n<para />\r\nCarrier object for ContactSummary.\r\nServices for the ContactSummary Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.IContactAgent\">Contact Agent</see>.",
+        "type": "object",
+        "properties": {
+          "Contact": {
+            "$ref": "#/components/schemas/SuperOffice.CRM.Services.Contact"
+          },
+          "Tickets": {
+            "description": "Recent tickets on contact",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.TicketSummaryItem"
+            }
+          },
+          "Followups": {
+            "description": "Recent follow-ups on contact",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.ActivitySummaryItem"
+            }
+          },
+          "Documents": {
+            "description": "Recent documents on contact",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.ActivitySummaryItem"
+            }
+          },
+          "Sales": {
+            "description": "Recent sales on contact",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.SaleSummaryItem"
+            }
+          },
+          "Chats": {
+            "description": "Recent chats with contact",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.ChatSummaryItem"
             }
           }
         }

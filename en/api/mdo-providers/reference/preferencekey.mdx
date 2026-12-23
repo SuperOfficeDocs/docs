@@ -1,13 +1,11 @@
 ---
-title: preferencekey
+title: "preferencekey"
 keywords: mdoprovider mdo provider preferencekey
-description: MDO Provider that retrieves a list of preference keys corresponding to a given section
+description: "MDO Provider that retrieves a list of preference keys corresponding to a given section"
 generated: true
 content_type: reference
 envir: online
 ---
-
-## "preferencekey" MDO List
 
 MDO Provider that retrieves a list of preference keys corresponding to a given section
 
@@ -18,14 +16,17 @@ Use the [UserPreferenceStrings](/en/api/reference/webapi/SuperOffice.WebApi.Data
 
 Each item contains the programmatic key name in the extraInfo field.
 
-Implemented by the PreferenceKeyProvider class.
+Implemented by the `SuperOffice.CRM.Lists.PreferenceKeyProvider` class.
 The name of the MDO list is 'preferencekey'.
 
 ## Additional Attributes
 
 | Description | Name | Example Value |
 |-----|-----|------|
-|Preference section name, optionally followed by ';'-separated options: excludesystemwide to exclude preferences that belong in the System Settings gui; crmgui and/or admingui to restrict to preferences that have any of the named GUI access flags (default: both); includecustom to also accept non-built-in preferences with either GUI flag| |Functions|
+|Preference section name, optionally followed by ';'-separated options: excludesystemwide to exclude preferences that belong in the System Settings gui; crmgui and/or admingui to restrict to preferences that have any of the named GUI access flags (default: both); includecustom to also accept non-built-in preferences with either GUI flag| Functions||
+
+
+
 
 ## Sample Request
 
@@ -38,7 +39,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("preferencekey", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -53,12 +53,13 @@ foreach (var item in listProvider.RootItems) {
 | --- | ----- | ------- | -------- |
 | 2 | Example | | |
 
+
 ## Related MDO Lists
 
-* "preferencekeyheadings"
-* "preferencekeyheadingswithallitem"
-* "preferencekeyheadingswithallitemwithnoselection"
-* "preferencekeyheadingswithnoselection"
-* "preferencekeywithallitem"
-* "preferencekeywithallitemwithnoselection"
-* "preferencekeywithnoselection"
+* `preferencekeyheadings`
+* `preferencekeyheadingswithallitem`
+* `preferencekeyheadingswithallitemwithnoselection`
+* `preferencekeyheadingswithnoselection`
+* `preferencekeywithallitem`
+* `preferencekeywithallitemwithnoselection`
+* `preferencekeywithnoselection`

@@ -1,7 +1,7 @@
-# Interface IAIAgent {#SuperOffice_WebApi_Agents_IAIAgent}
+# <a id="SuperOffice_WebApi_Agents_IAIAgent"></a> Interface IAIAgent
 
-Namespace: [SuperOffice.WebApi.Agents](/en/api/reference/webapi/SuperOffice.WebApi.Agents)
-Assembly: SuperOffice.WebApi.dll
+Namespace: [SuperOffice.WebApi.Agents](/en/api/reference/webapi/SuperOffice.WebApi.Agents)  
+Assembly: SuperOffice.WebApi.dll  
 
 AI services, such as Translation, Statistics, Sentiment analysis, backed by calls to Public Cloud providers
 
@@ -11,12 +11,12 @@ public interface IAIAgent : IAgentBase, IDisposable
 
 #### Implements
 
-[IAgentBase](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IAgentBase),
+[IAgentBase](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IAgentBase), 
 [IDisposable](https://learn.microsoft.com/dotnet/api/system.idisposable)
 
 ## Methods
 
-### AnalyzeBizCardImageAsync\(byte\[\], bool, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_AnalyzeBizCardImageAsync_System_Byte___System_Boolean_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_AnalyzeBizCardImageAsync_System_Byte___System_Boolean_SuperOffice_WebApi_RequestOptions_"></a> AnalyzeBizCardImageAsync\(byte\[\], bool, RequestOptions\)
 
 Returns contact and person information from an image. Merges results with matching database records if merge = true
 
@@ -40,11 +40,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[BizCard](/en/api/reference/webapi/SuperOffice.WebApi.Data.BizCard)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[BizCard](/en/api/reference/webapi/SuperOffice.WebApi.Data.BizCard)\>
 
 Returns a Contact and a Person entity.
 
-### AnalyzeBizCardTextAsync\(string, bool, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_AnalyzeBizCardTextAsync_System_String_System_Boolean_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_AnalyzeBizCardTextAsync_System_String_System_Boolean_SuperOffice_WebApi_RequestOptions_"></a> AnalyzeBizCardTextAsync\(string, bool, RequestOptions\)
 
 Extract contact and person information from text. Merge results with matching database records if merge = true
 
@@ -68,11 +68,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[BizCard](/en/api/reference/webapi/SuperOffice.WebApi.Data.BizCard)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[BizCard](/en/api/reference/webapi/SuperOffice.WebApi.Data.BizCard)\>
 
 Returns a Contact and a Person entity.
 
-### AnswerAcceptedAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_AnswerAcceptedAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_AnswerAcceptedAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> AnswerAcceptedAsync\(string, RequestOptions\)
 
 Signal that answer was inserted into response- feedback is logged and used to improve the answer algorithm.
 
@@ -96,7 +96,7 @@ Override language/culture codes on this request.
 
 This method has no return value
 
-### AnswerAsync\(string, string, RagType, int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_AnswerAsync_System_String_System_String_SuperOffice_WebApi_Data_RagType_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_AnswerAsync_System_String_System_String_SuperOffice_WebApi_Data_RagType_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> AnswerAsync\(string, string, RagType, int, RequestOptions\)
 
 Returns an answer.
 
@@ -128,11 +128,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[RagAnswer](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagAnswer)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[RagAnswer](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagAnswer)\>
 
 Generated answer based on query.
 
-### AnswerFeedbackAsync\(string, bool, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_AnswerFeedbackAsync_System_String_System_Boolean_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_AnswerFeedbackAsync_System_String_System_Boolean_SuperOffice_WebApi_RequestOptions_"></a> AnswerFeedbackAsync\(string, bool, RequestOptions\)
 
 Send feedback on answer - feedback is logged and used to improve the answer algorithm.
 
@@ -160,7 +160,7 @@ Override language/culture codes on this request.
 
 This method has no return value
 
-### AnswerUsingContextAsync\(string, string, RagContextIds, RagType, int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_AnswerUsingContextAsync_System_String_System_String_SuperOffice_WebApi_Data_RagContextIds_SuperOffice_WebApi_Data_RagType_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_AnswerUsingContextAsync_System_String_System_String_SuperOffice_WebApi_Data_RagContextIds_SuperOffice_WebApi_Data_RagType_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> AnswerUsingContextAsync\(string, string, RagContextIds, RagType, int, RequestOptions\)
 
 Returns an answer based on the query, and provided context.
 
@@ -196,11 +196,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[RagAnswer](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagAnswer)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[RagAnswer](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagAnswer)\>
 
 Generated answer based on query.
 
-### CancelEvalAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_CancelEvalAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_CancelEvalAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> CancelEvalAsync\(string, RequestOptions\)
 
 Stop an evaluation
 
@@ -220,11 +220,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 The tag
 
-### CancelIndexingAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_CancelIndexingAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_CancelIndexingAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> CancelIndexingAsync\(string, RequestOptions\)
 
 Cancel the current re-indexing job on a given namespace. Leaves data in inconsistent state, because removal of old data is skipped.
 
@@ -244,11 +244,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[RagStatus](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagStatus)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[RagStatus](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagStatus)\>
 
 Status of the indexing run after cancellation.
 
-### ClearChatbotTurnsAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_ClearChatbotTurnsAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_ClearChatbotTurnsAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> ClearChatbotTurnsAsync\(string, RequestOptions\)
 
 Clears the stored history of chat messages for a given chat_id. Chat_id is usually derived from soproto + current id, but could also be arbitrary name
 
@@ -272,7 +272,7 @@ Override language/culture codes on this request.
 
 This method has no return value
 
-### CreateDefaultCopilotDataSourceEntityAsync\(RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_CreateDefaultCopilotDataSourceEntityAsync_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_CreateDefaultCopilotDataSourceEntityAsync_SuperOffice_WebApi_RequestOptions_"></a> CreateDefaultCopilotDataSourceEntityAsync\(RequestOptions\)
 
 Set default values into a new CopilotDataSourceEntity.
 NetServer calculates default values on the entity, which is required when creating/storing a new instance
@@ -289,11 +289,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CopilotDataSourceEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotDataSourceEntity)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CopilotDataSourceEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotDataSourceEntity)\>
 
 A blank CopilotDataSourceEntity
 
-### CreateDefaultCopilotEntityAsync\(RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_CreateDefaultCopilotEntityAsync_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_CreateDefaultCopilotEntityAsync_SuperOffice_WebApi_RequestOptions_"></a> CreateDefaultCopilotEntityAsync\(RequestOptions\)
 
 Set default values into a new CopilotEntity.
 NetServer calculates default values on the entity, which is required when creating/storing a new instance
@@ -310,11 +310,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CopilotEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotEntity)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CopilotEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotEntity)\>
 
 A blank CopilotEntity
 
-### CreateTextForAppointmentAsync\(AppointmentEntity, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_CreateTextForAppointmentAsync_SuperOffice_WebApi_Data_AppointmentEntity_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_CreateTextForAppointmentAsync_SuperOffice_WebApi_Data_AppointmentEntity_System_String_SuperOffice_WebApi_RequestOptions_"></a> CreateTextForAppointmentAsync\(AppointmentEntity, string, RequestOptions\)
 
 Generate agenda text for an appointment based on appointment's company category, title, person, etc.
 
@@ -338,11 +338,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Agenda text in markdown format
 
-### DeleteCopilotDataSourceEntityAsync\(int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_DeleteCopilotDataSourceEntityAsync_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_DeleteCopilotDataSourceEntityAsync_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> DeleteCopilotDataSourceEntityAsync\(int, RequestOptions\)
 
 Deletes the CopilotDataSourceEntity
 
@@ -364,7 +364,7 @@ Override language/culture codes on this request.
 
  [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task)
 
-### DeleteCopilotEntityAsync\(int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_DeleteCopilotEntityAsync_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_DeleteCopilotEntityAsync_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> DeleteCopilotEntityAsync\(int, RequestOptions\)
 
 Deletes the CopilotEntity
 
@@ -386,7 +386,7 @@ Override language/culture codes on this request.
 
  [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task)
 
-### DetectLanguageAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_DetectLanguageAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_DetectLanguageAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> DetectLanguageAsync\(string, RequestOptions\)
 
 Given a (reasonably short) text, detect the language it is written in
 
@@ -406,11 +406,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 ISO Language code, such as NO, US, ES, FR
 
-### DetectSentimentAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_DetectSentimentAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_DetectSentimentAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> DetectSentimentAsync\(string, RequestOptions\)
 
 Detect the sentiment of a (reasonably short) text. Sentiment analysis may cause a translation to be made, since sentiment analysis only supports a limited set of languages
 
@@ -430,11 +430,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[Sentiment](/en/api/reference/webapi/SuperOffice.WebApi.Data.Sentiment)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[Sentiment](/en/api/reference/webapi/SuperOffice.WebApi.Data.Sentiment)\>
 
 The sentiment information: score (-100 to +100) and confidence
 
-### ExpandTextAsync\(string, int, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_ExpandTextAsync_System_String_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_ExpandTextAsync_System_String_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_"></a> ExpandTextAsync\(string, int, string, RequestOptions\)
 
 Generate a longer version of a text
 
@@ -462,11 +462,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Expanded version of the text
 
-### GetChatbotPromptSuggestionsAsync\(string, string, int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetChatbotPromptSuggestionsAsync_System_String_System_String_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetChatbotPromptSuggestionsAsync_System_String_System_String_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> GetChatbotPromptSuggestionsAsync\(string, string, int, RequestOptions\)
 
 Return one or more suggested prompts as actions to display in an empty chat window
 
@@ -494,11 +494,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\>
 
 Contains zero or more BotActions, and welcome message in Bot response
 
-### GetChatbotResponseAsync\(string, string, string, string, ChatbotTurn\[\], string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetChatbotResponseAsync_System_String_System_String_System_String_System_String_SuperOffice_WebApi_Data_ChatbotTurn___System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetChatbotResponseAsync_System_String_System_String_System_String_System_String_SuperOffice_WebApi_Data_ChatbotTurn___System_String_SuperOffice_WebApi_RequestOptions_"></a> GetChatbotResponseAsync\(string, string, string, string, ChatbotTurn\[\], string, RequestOptions\)
 
 Return a chatbot response given prompt and previous turns. Stores the new turn in the history for the chatId
 
@@ -538,11 +538,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\>
 
 Returns new turn that client can append to its local history.
 
-### GetChatbotTurnsAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetChatbotTurnsAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetChatbotTurnsAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetChatbotTurnsAsync\(string, RequestOptions\)
 
 Returns stored history of chat messages for a given chat_id. Chat_id is usually derived from soproto + current id, but could also be arbitrary name.
 
@@ -562,11 +562,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\[\]\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\[\]\>
 
 Array containing zero or more turns. If you got zero turns, call GetChatbotPromptSuggestions to get an initial turn from the bot.
 
-### GetCopilotDataSourceEntityAsync\(int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetCopilotDataSourceEntityAsync_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetCopilotDataSourceEntityAsync_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> GetCopilotDataSourceEntityAsync\(int, RequestOptions\)
 
 Gets a specific CopilotDataSourceEntity object.
 
@@ -586,11 +586,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CopilotDataSourceEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotDataSourceEntity)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CopilotDataSourceEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotDataSourceEntity)\>
 
 CopilotDataSourceEntity
 
-### GetCopilotEntityAsync\(int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetCopilotEntityAsync_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetCopilotEntityAsync_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> GetCopilotEntityAsync\(int, RequestOptions\)
 
 Gets a specific CopilotEntity object.
 
@@ -610,11 +610,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CopilotEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotEntity)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CopilotEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotEntity)\>
 
 CopilotEntity
 
-### GetFirstFormDesignCssFromImageAsync\(byte\[\], string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetFirstFormDesignCssFromImageAsync_System_Byte___System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetFirstFormDesignCssFromImageAsync_System_Byte___System_String_SuperOffice_WebApi_RequestOptions_"></a> GetFirstFormDesignCssFromImageAsync\(byte\[\], string, RequestOptions\)
 
 Starts a form design analysis from an image, returning the properties for a single CSS class.
 
@@ -638,11 +638,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FormDesignCss](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCss)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FormDesignCss](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCss)\>
 
 Returns CSS properties for a single CSS class, and the internal state for the analyzer.
 
-### GetFirstFormDesignCssFromUrlAsync\(string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetFirstFormDesignCssFromUrlAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetFirstFormDesignCssFromUrlAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetFirstFormDesignCssFromUrlAsync\(string, string, RequestOptions\)
 
 Starts a form design analysis from a URL, returning the properties for a single CSS class.
 
@@ -666,11 +666,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FormDesignCss](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCss)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FormDesignCss](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCss)\>
 
 Returns CSS properties for a single CSS class, and the internal state for the analyzer.
 
-### GetFormDesignCssFromImageAsync\(byte\[\], string\[\], RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetFormDesignCssFromImageAsync_System_Byte___System_String___SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetFormDesignCssFromImageAsync_System_Byte___System_String___SuperOffice_WebApi_RequestOptions_"></a> GetFormDesignCssFromImageAsync\(byte\[\], string\[\], RequestOptions\)
 
 Returns Form Designer CSS based on the look of a picture
 
@@ -694,11 +694,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FormDesignCarrier](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCarrier)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FormDesignCarrier](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCarrier)\>
 
 Returns CSS rules. Confidence and Notes are not populated.
 
-### GetFormDesignCssFromUrlAsync\(string, string\[\], RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetFormDesignCssFromUrlAsync_System_String_System_String___SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetFormDesignCssFromUrlAsync_System_String_System_String___SuperOffice_WebApi_RequestOptions_"></a> GetFormDesignCssFromUrlAsync\(string, string\[\], RequestOptions\)
 
 Returns Form Designer properties based on the look of a web page
 
@@ -722,11 +722,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FormDesignCarrier](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCarrier)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FormDesignCarrier](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCarrier)\>
 
 Returns CSS rules. Confidence and Notes are not populated.
 
-### GetFormDesignFromImageAsync\(byte\[\], RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetFormDesignFromImageAsync_System_Byte___SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetFormDesignFromImageAsync_System_Byte___SuperOffice_WebApi_RequestOptions_"></a> GetFormDesignFromImageAsync\(byte\[\], RequestOptions\)
 
 Returns Form Designer properties based on the look of a picture
 
@@ -746,11 +746,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[StringDictionary](/en/api/reference/webapi/SuperOffice.WebApi.Data.StringDictionary)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[StringDictionary](/en/api/reference/webapi/SuperOffice.WebApi.Data.StringDictionary)\>
 
 Returns a Form Designer properties.
 
-### GetFormDesignFromUrlAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetFormDesignFromUrlAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetFormDesignFromUrlAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetFormDesignFromUrlAsync\(string, RequestOptions\)
 
 Returns Form Designer properties based on the look of a web page
 
@@ -770,11 +770,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[StringDictionary](/en/api/reference/webapi/SuperOffice.WebApi.Data.StringDictionary)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[StringDictionary](/en/api/reference/webapi/SuperOffice.WebApi.Data.StringDictionary)\>
 
 Returns a Form Designer properties.
 
-### GetIndexingStatusAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetIndexingStatusAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetIndexingStatusAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetIndexingStatusAsync\(string, RequestOptions\)
 
 Get the current status.
 
@@ -794,11 +794,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[RagStatus](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagStatus)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[RagStatus](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagStatus)\>
 
 Status of the indexing run - may be cancelled if another run is in progress.
 
-### GetNextFormDesignCssAsync\(string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetNextFormDesignCssAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetNextFormDesignCssAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetNextFormDesignCssAsync\(string, string, RequestOptions\)
 
 Returns another CSS class, continuing the CSS generation, one class at a time.
 
@@ -822,11 +822,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[FormDesignCss](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCss)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[FormDesignCss](/en/api/reference/webapi/SuperOffice.WebApi.Data.FormDesignCss)\>
 
 Returns CSS properties for a single CSS class, and the updated internal state for the analyzer.
 
-### GetSummarizeContactPromptAsync\(int, int, string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetSummarizeContactPromptAsync_System_Int32_System_Int32_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetSummarizeContactPromptAsync_System_Int32_System_Int32_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetSummarizeContactPromptAsync\(int, int, string, string, RequestOptions\)
 
 Return the prompt used to get a short summary of the activities on a contact. Does not call the chatbot for a response. Used for transfering a summary to a chat session.
 
@@ -858,11 +858,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\>
 
 Display text and Prompt used to generate a short summary of the activities on a contact.
 
-### GetSummarizeSalePromptAsync\(int, int, string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetSummarizeSalePromptAsync_System_Int32_System_Int32_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetSummarizeSalePromptAsync_System_Int32_System_Int32_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetSummarizeSalePromptAsync\(int, int, string, string, RequestOptions\)
 
 Return the prompt used to get a short summary of the activities on a sale. Does not call the chatbot for a response. Used for transfering a summary to a chat session.
 
@@ -894,11 +894,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\>
 
 Display text and Prompt used to generate a short summary of the activities on a sale.
 
-### GetSummarizeTicketPromptAsync\(int, int, string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetSummarizeTicketPromptAsync_System_Int32_System_Int32_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetSummarizeTicketPromptAsync_System_Int32_System_Int32_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> GetSummarizeTicketPromptAsync\(int, int, string, string, RequestOptions\)
 
 Return the prompt used to get a short summary of the messages on a ticket. Does not call the chatbot for a response. Used for transfering a summary to a chat session.
 
@@ -930,11 +930,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[ChatbotTurn](/en/api/reference/webapi/SuperOffice.WebApi.Data.ChatbotTurn)\>
 
 Display text and Prompt used to generate a short summary of the messages on a ticket.
 
-### GetTrainingStatusAsync\(RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GetTrainingStatusAsync_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GetTrainingStatusAsync_SuperOffice_WebApi_RequestOptions_"></a> GetTrainingStatusAsync\(RequestOptions\)
 
 Calling the HugoAI endpoint to fetch the current training status.
 
@@ -950,11 +950,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CategorizationStatusResponse](/en/api/reference/webapi/SuperOffice.WebApi.Data.CategorizationStatusResponse)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CategorizationStatusResponse](/en/api/reference/webapi/SuperOffice.WebApi.Data.CategorizationStatusResponse)\>
 
 Carrier to describe the current status of HugoAI categorization
 
-### GuessCategoryAsync\(int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_GuessCategoryAsync_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_GuessCategoryAsync_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> GuessCategoryAsync\(int, RequestOptions\)
 
 Given a ticket's id, guess the ticket category it should be placed in. Currently this is based on the first message in the ticket
 
@@ -974,11 +974,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[int](https://learn.microsoft.com/dotnet/api/system.int32)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[int](https://learn.microsoft.com/dotnet/api/system.int32)\>
 
 Suggested ticket category ID
 
-### ParseQueryIntoRestrictionsAsync\(string, string, NaturalLanguageSearch, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_ParseQueryIntoRestrictionsAsync_System_String_System_String_SuperOffice_WebApi_Data_NaturalLanguageSearch_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_ParseQueryIntoRestrictionsAsync_System_String_System_String_SuperOffice_WebApi_Data_NaturalLanguageSearch_SuperOffice_WebApi_RequestOptions_"></a> ParseQueryIntoRestrictionsAsync\(string, string, NaturalLanguageSearch, RequestOptions\)
 
 Return archive restrictions based on a natural language query.
 
@@ -1006,11 +1006,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[NaturalLanguageSearch](/en/api/reference/webapi/SuperOffice.WebApi.Data.NaturalLanguageSearch)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[NaturalLanguageSearch](/en/api/reference/webapi/SuperOffice.WebApi.Data.NaturalLanguageSearch)\>
 
 Returns archive restrictions and columns for the query. Pass this result in as the previous query on the next call to continue the conversation.
 
-### RemovePhotoBackgroundAsync\(byte\[\], string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_RemovePhotoBackgroundAsync_System_Byte___System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_RemovePhotoBackgroundAsync_System_Byte___System_String_SuperOffice_WebApi_RequestOptions_"></a> RemovePhotoBackgroundAsync\(byte\[\], string, RequestOptions\)
 
 Returns an image with the background removed, leaving only the main subject
 
@@ -1034,11 +1034,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]\>
 
 Image with background removed
 
-### RephraseTextAsync\(string, AiTextStyle, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_RephraseTextAsync_System_String_SuperOffice_WebApi_Data_AiTextStyle_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_RephraseTextAsync_System_String_SuperOffice_WebApi_Data_AiTextStyle_System_String_SuperOffice_WebApi_RequestOptions_"></a> RephraseTextAsync\(string, AiTextStyle, string, RequestOptions\)
 
 Generate a new version of a text
 
@@ -1066,11 +1066,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 New version of the text
 
-### SaveCopilotDataSourceEntityAsync\(CopilotDataSourceEntity, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_SaveCopilotDataSourceEntityAsync_SuperOffice_WebApi_Data_CopilotDataSourceEntity_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_SaveCopilotDataSourceEntityAsync_SuperOffice_WebApi_Data_CopilotDataSourceEntity_SuperOffice_WebApi_RequestOptions_"></a> SaveCopilotDataSourceEntityAsync\(CopilotDataSourceEntity, RequestOptions\)
 
 Updates the existing CopilotDataSourceEntity or creates a new CopilotDataSourceEntity if the id parameter is 0.
 
@@ -1090,11 +1090,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CopilotDataSourceEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotDataSourceEntity)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CopilotDataSourceEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotDataSourceEntity)\>
 
 New or updated CopilotDataSourceEntity
 
-### SaveCopilotEntityAsync\(CopilotEntity, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_SaveCopilotEntityAsync_SuperOffice_WebApi_Data_CopilotEntity_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_SaveCopilotEntityAsync_SuperOffice_WebApi_Data_CopilotEntity_SuperOffice_WebApi_RequestOptions_"></a> SaveCopilotEntityAsync\(CopilotEntity, RequestOptions\)
 
 Updates the existing CopilotEntity or creates a new CopilotEntity if the id parameter is 0.
 
@@ -1114,11 +1114,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[CopilotEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotEntity)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[CopilotEntity](/en/api/reference/webapi/SuperOffice.WebApi.Data.CopilotEntity)\>
 
 New or updated CopilotEntity
 
-### SearchAsync\(string, string, RagType, int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_SearchAsync_System_String_System_String_SuperOffice_WebApi_Data_RagType_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_SearchAsync_System_String_System_String_SuperOffice_WebApi_Data_RagType_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> SearchAsync\(string, string, RagType, int, RequestOptions\)
 
 Returns semantic search results from vector database.
 
@@ -1150,11 +1150,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[RagResult](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagResult)\[\]\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[RagResult](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagResult)\[\]\>
 
 Array containing vector search results
 
-### StartEvalAsync\(string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_StartEvalAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_StartEvalAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> StartEvalAsync\(string, string, RequestOptions\)
 
 Returns nothing.
 
@@ -1178,11 +1178,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Tag
 
-### StartRagIndexingAsync\(string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_StartRagIndexingAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_StartRagIndexingAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> StartRagIndexingAsync\(string, string, RequestOptions\)
 
 Kicks off a batch task to update the RAG index
 
@@ -1206,11 +1206,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[int](https://learn.microsoft.com/dotnet/api/system.int32)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[int](https://learn.microsoft.com/dotnet/api/system.int32)\>
 
 The batch task id
 
-### StatusEvalAsync\(string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_StatusEvalAsync_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_StatusEvalAsync_System_String_SuperOffice_WebApi_RequestOptions_"></a> StatusEvalAsync\(string, RequestOptions\)
 
 Get the status of an evaluation
 
@@ -1230,11 +1230,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[RagEval](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagEval)\[\]\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[RagEval](/en/api/reference/webapi/SuperOffice.WebApi.Data.RagEval)\[\]\>
 
 Array of evaluation results for the current tag - will be empty if results not available yet
 
-### SummarizeContactAsync\(int, int, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_SummarizeContactAsync_System_Int32_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_SummarizeContactAsync_System_Int32_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_"></a> SummarizeContactAsync\(int, int, string, RequestOptions\)
 
 Generate a short summary of the activities on a contact
 
@@ -1262,11 +1262,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Short summary of the activities on a contact - in HTML.
 
-### SummarizeSaleAsync\(int, int, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_SummarizeSaleAsync_System_Int32_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_SummarizeSaleAsync_System_Int32_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_"></a> SummarizeSaleAsync\(int, int, string, RequestOptions\)
 
 Generate a short summary of the activities on a sale
 
@@ -1294,11 +1294,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Short summary of the activities on a sale - in HTML.
 
-### SummarizeTextAsync\(string, int, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_SummarizeTextAsync_System_String_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_SummarizeTextAsync_System_String_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_"></a> SummarizeTextAsync\(string, int, string, RequestOptions\)
 
 Generate a short summary of a text
 
@@ -1326,11 +1326,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Short summary of the text
 
-### SummarizeTicketAsync\(int, int, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_SummarizeTicketAsync_System_Int32_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_SummarizeTicketAsync_System_Int32_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_"></a> SummarizeTicketAsync\(int, int, string, RequestOptions\)
 
 Generate a short summary of the messages on a ticket
 
@@ -1358,11 +1358,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Short summary of the messages on a ticket - in HTML.
 
-### TrainCategoryGuesserAsync\(int, int, int, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_TrainCategoryGuesserAsync_System_Int32_System_Int32_System_Int32_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_TrainCategoryGuesserAsync_System_Int32_System_Int32_System_Int32_SuperOffice_WebApi_RequestOptions_"></a> TrainCategoryGuesserAsync\(int, int, int, RequestOptions\)
 
 The category guesser training API will be called with an array of CategorizationTrainingItem during the (background, Batch) execution of this call
 
@@ -1390,11 +1390,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Placeholder for result...  should this be a BatchTaskId?  maybe not useful?
 
-### TranslateAsync\(string, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_TranslateAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_TranslateAsync_System_String_System_String_SuperOffice_WebApi_RequestOptions_"></a> TranslateAsync\(string, string, RequestOptions\)
 
 Translate a text from one language to another. Language of the text is automatically detected.
 
@@ -1418,11 +1418,11 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Translated text
 
-### TranslateEntityAsync\(string, int, string, RequestOptions\) {#SuperOffice_WebApi_Agents_IAIAgent_TranslateEntityAsync_System_String_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_}
+### <a id="SuperOffice_WebApi_Agents_IAIAgent_TranslateEntityAsync_System_String_System_Int32_System_String_SuperOffice_WebApi_RequestOptions_"></a> TranslateEntityAsync\(string, int, string, RequestOptions\)
 
 Retrieve, format and translate text for an entity to a specified language
 
@@ -1450,6 +1450,7 @@ Override language/culture codes on this request.
 
 #### Returns
 
- [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)&lt;[string](https://learn.microsoft.com/dotnet/api/system.string)\&gt;
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
 
 Translated text
+

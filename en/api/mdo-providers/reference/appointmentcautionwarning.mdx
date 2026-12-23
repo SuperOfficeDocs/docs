@@ -1,17 +1,15 @@
 ---
-title: appointmentcautionwarning
+title: "appointmentcautionwarning"
 keywords: mdoprovider mdo provider appointmentcautionwarning
-description: Appointment.CautionWarning. Appointment and invitation synchronization info
+description: "Appointment.CautionWarning. Appointment and invitation synchronization info"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "appointmentcautionwarning" MDO List
-
 Appointment.CautionWarning. Appointment and invitation synchronization info
 
-Implemented by the AppointmentCautionWarningProvider class.
+Implemented by the `SuperOffice.CRM.Lists.AppointmentCautionWarningProvider` class.
 The name of the MDO list is 'appointmentcautionwarning'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("appointmentcautionwarning", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,19 +35,20 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
-|1||||
-|2||||
-|3||||
-|4||||
-|5||||
+|0|OK|||
+|1|Not in sync|||
+|2|Not notified by e-mail|||
+|3|Repeating pattern not supported|||
+|4|This change of the repeating pattern is not supported|||
+|5|Date/time mismatch|||
+
 
 ## Related MDO Lists
 
-* "appointmentcautionwarningheadings"
-* "appointmentcautionwarningheadingswithallitem"
-* "appointmentcautionwarningheadingswithallitemwithnoselection"
-* "appointmentcautionwarningheadingswithnoselection"
-* "appointmentcautionwarningwithallitem"
-* "appointmentcautionwarningwithallitemwithnoselection"
-* "appointmentcautionwarningwithnoselection"
+* `appointmentcautionwarningheadings`
+* `appointmentcautionwarningheadingswithallitem`
+* `appointmentcautionwarningheadingswithallitemwithnoselection`
+* `appointmentcautionwarningheadingswithnoselection`
+* `appointmentcautionwarningwithallitem`
+* `appointmentcautionwarningwithallitemwithnoselection`
+* `appointmentcautionwarningwithnoselection`

@@ -83,15 +83,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -163,15 +154,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -363,15 +345,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -507,15 +480,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "requestBody": {
@@ -631,15 +595,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -714,15 +669,6 @@
             "name": "SO-AppToken",
             "in": "header",
             "description": "The application token that identifies the partner app. Used when calling Online WebAPI from a server.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
             "required": false,
             "schema": {
               "type": "string"
@@ -837,15 +783,6 @@
             "schema": {
               "type": "string"
             }
-          },
-          {
-            "name": "SO-Impersonate",
-            "in": "header",
-            "description": "The user name or user id to impersonate for this request. Must be authenticated as a System user, otherwise request will fail. If set, the request will be executed as the impersonated user on behalf of the System user.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
           }
         ],
         "responses": {
@@ -901,10 +838,10 @@
   },
   "servers": [
     {
-      "url": "http://localhost:57416"
+      "url": "http://localhost:54596"
     },
     {
-      "url": "https://localhost:57416"
+      "url": "https://localhost:54596"
     }
   ],
   "components": {
@@ -1068,6 +1005,13 @@
             "description": "Associate id of the user who owns the agent instance that published this item. Optional. 0 if not set, e.g. for items posted before this field existed.",
             "type": "integer"
           },
+          "Parameters": {
+            "description": "Values that the CTAs can ask the user for before they are executed, e.g. the date of a follow-up meeting. Each CTA lists the names of the parameters it uses in its ParameterNames. Empty if the item has no parameters.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.NewsFeedItemParameter"
+            }
+          },
           "_Links": {
             "type": "object",
             "additionalProperties": {
@@ -1109,6 +1053,21 @@
               "Reject"
             ],
             "type": "string"
+          },
+          "Heading": {
+            "description": "Heading shown above the CTA's inputs, e.g. 'Book a follow-up meeting'. Plain text. Multi-language string supported: 'US:\"english\";NO:\"norsk\"'.",
+            "type": "string"
+          },
+          "Description": {
+            "description": "Description of what the CTA does. Plain text. Multi-language string supported: 'US:\"english\";NO:\"norsk\"'.",
+            "type": "string"
+          },
+          "ParameterNames": {
+            "description": "Names of the news feed item's Parameters that this CTA uses. The client asks the user for these values before it executes the CTA. Empty if the CTA uses none.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1848,6 +1807,24 @@
           }
         }
       },
+      "SuperOffice.CRM.Services.NewsFeedItemParameter": {
+        "description": "A value that a news feed item's CTAs can ask the user for before the CTA is executed, e.g. the date of a follow-up meeting. CTAs refer to it by name in their ParameterNames.\r\n<para />\r\nCarrier object for NewsFeedItemParameter.\r\nServices for the NewsFeedItemParameter Carrier is available from the <see cref=\"T:SuperOffice.CRM.Services.INewsFeedAgent\">NewsFeed Agent</see>.",
+        "type": "object",
+        "properties": {
+          "Name": {
+            "description": "Name of the parameter, unique within the news feed item. Letters, digits and underscore, starting with a letter, at most 40 characters. e.g. 'followUpDate'",
+            "type": "string"
+          },
+          "Type": {
+            "description": "Type of the value, which determines the input the client renders: 'text', 'number', 'bool', 'date' or 'datetime'.",
+            "type": "string"
+          },
+          "DefaultValue": {
+            "description": "Initial value, as a string in invariant format. text: as is; number: '12.5'; bool: 'true' or 'false'; date: ISO 8601 date '2026-12-20'; datetime: ISO 8601 date and time with UTC offset '2026-12-20T10:00:00+01:00'. Empty for no default.",
+            "type": "string"
+          }
+        }
+      },
       "SuperOffice.Services.WebApi.OData.ODataSlimResponse": {
         "description": "Easy to use archive results - just a flat list of values.",
         "type": "object",
@@ -2010,6 +1987,13 @@
             "format": "int32",
             "description": "Associate id of the user who owns the agent instance that published this item. Optional. 0 if not set, e.g. for items posted before this field existed.",
             "type": "integer"
+          },
+          "Parameters": {
+            "description": "Values that the CTAs can ask the user for before they are executed, e.g. the date of a follow-up meeting. Each CTA lists the names of the parameters it uses in its ParameterNames. Empty if the item has no parameters.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SuperOffice.CRM.Services.NewsFeedItemParameter"
+            }
           }
         }
       }

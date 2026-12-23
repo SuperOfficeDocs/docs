@@ -1,17 +1,15 @@
 ---
-title: weeknumber
+title: "weeknumber"
 keywords: mdoprovider mdo provider weeknumber
-description: MDO provider for the hard-coded list of numbered weeks in the recurrence dialog.
+description: "MDO provider for the hard-coded list of numbered weeks in the recurrence dialog."
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "weeknumber" MDO List
-
 MDO provider for the hard-coded list of numbered weeks in the recurrence dialog.
 
-Implemented by the WeekNumberProvider class.
+Implemented by the `SuperOffice.CRM.Lists.WeekNumberProvider` class.
 The name of the MDO list is 'weeknumber'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("weeknumber", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,18 +35,19 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1|||First|
-|2|||Second|
-|3|||Third|
-|4|||Fourth|
-|5|||Last|
+|1|The First||First|
+|2|The Second||Second|
+|3|The Third||Third|
+|4|The Fourth||Fourth|
+|5|The Last||Last|
+
 
 ## Related MDO Lists
 
-* "weeknumberheadings"
-* "weeknumberheadingswithallitem"
-* "weeknumberheadingswithallitemwithnoselection"
-* "weeknumberheadingswithnoselection"
-* "weeknumberwithallitem"
-* "weeknumberwithallitemwithnoselection"
-* "weeknumberwithnoselection"
+* `weeknumberheadings`
+* `weeknumberheadingswithallitem`
+* `weeknumberheadingswithallitemwithnoselection`
+* `weeknumberheadingswithnoselection`
+* `weeknumberwithallitem`
+* `weeknumberwithallitemwithnoselection`
+* `weeknumberwithnoselection`

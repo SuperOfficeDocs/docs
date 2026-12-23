@@ -1,17 +1,15 @@
 ---
-title: mailingsubscriptiontype
+title: "mailingsubscriptiontype"
 keywords: mdoprovider mdo provider mailingsubscriptiontype
-description: Mailing subscription types; Invitations, news, etc
+description: "Mailing subscription types; Invitations, news, etc"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "mailingsubscriptiontype" MDO List
-
 Mailing subscription types; Invitations, news, etc
 
-Implemented by the MailingSubscriptionTypeProvider class.
+Implemented by the `SuperOffice.CRM.Lists.MailingSubscriptionTypeProvider` class.
 The name of the MDO list is 'mailingsubscriptiontype'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("mailingsubscriptiontype", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,18 +35,19 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
+|0|(Unspecified)|||
 |1|Invitations|||
 |2|News|||
 |3|Promotions|||
 |4|Urgent messages|||
 
+
 ## Related MDO Lists
 
-* "mailingsubscriptiontypeheadings"
-* "mailingsubscriptiontypeheadingswithallitem"
-* "mailingsubscriptiontypeheadingswithallitemwithnoselection"
-* "mailingsubscriptiontypeheadingswithnoselection"
-* "mailingsubscriptiontypewithallitem"
-* "mailingsubscriptiontypewithallitemwithnoselection"
-* "mailingsubscriptiontypewithnoselection"
+* `mailingsubscriptiontypeheadings`
+* `mailingsubscriptiontypeheadingswithallitem`
+* `mailingsubscriptiontypeheadingswithallitemwithnoselection`
+* `mailingsubscriptiontypeheadingswithnoselection`
+* `mailingsubscriptiontypewithallitem`
+* `mailingsubscriptiontypewithallitemwithnoselection`
+* `mailingsubscriptiontypewithnoselection`

@@ -1,17 +1,15 @@
 ---
-title: workflowtimewaitalgorithm
+title: "workflowtimewaitalgorithm"
 keywords: mdoprovider mdo provider workflowtimewaitalgorithm
-description: MDO provider for the WorkflowTimeWaitAlgorithm enum
+description: "MDO provider for the WorkflowTimeWaitAlgorithm enum"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "workflowtimewaitalgorithm" MDO List
-
 MDO provider for the WorkflowTimeWaitAlgorithm enum
 
-Implemented by the WorkflowTimeWaitAlgorithmProvider class.
+Implemented by the `SuperOffice.CRM.Lists.WorkflowTimeWaitAlgorithmProvider` class.
 The name of the MDO list is 'workflowtimewaitalgorithm'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("workflowtimewaitalgorithm", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,15 +35,16 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|2||||
+|1|Number of days/hours after previous step|||
+|2|Until specific date/time|||
+
 
 ## Related MDO Lists
 
-* "workflowtimewaitalgorithmheadings"
-* "workflowtimewaitalgorithmheadingswithallitem"
-* "workflowtimewaitalgorithmheadingswithallitemwithnoselection"
-* "workflowtimewaitalgorithmheadingswithnoselection"
-* "workflowtimewaitalgorithmwithallitem"
-* "workflowtimewaitalgorithmwithallitemwithnoselection"
-* "workflowtimewaitalgorithmwithnoselection"
+* `workflowtimewaitalgorithmheadings`
+* `workflowtimewaitalgorithmheadingswithallitem`
+* `workflowtimewaitalgorithmheadingswithallitemwithnoselection`
+* `workflowtimewaitalgorithmheadingswithnoselection`
+* `workflowtimewaitalgorithmwithallitem`
+* `workflowtimewaitalgorithmwithallitemwithnoselection`
+* `workflowtimewaitalgorithmwithnoselection`

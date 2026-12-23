@@ -135,7 +135,7 @@ public virtual string County { get; set; }
 
 ### <a id="SuperOffice_WebApi_Data_StructuredAddress_Formatted"></a> Formatted
 
-Read-only formatted address multi-line string. e.g.: `"Brugata 123,\n1234 OSLO\n"` or `"Bridgelane 123,\nWest Tooting,\nThe Shire ES2 W31\n"`.
+Read-only formatted address multi-line string. e.g.: &lt;c&gt;"Brugata 123,\n1234 OSLO\n"&lt;/c&gt; or &lt;c&gt;"Bridgelane 123,\nWest Tooting,\nThe Shire ES2 W31\n"&lt;/c&gt;.
 
 ```csharp
 public virtual string Formatted { get; set; }

@@ -1,23 +1,21 @@
 ---
-title: quotedocuments
+title: "quotedocuments"
 keywords: mdoprovider mdo provider quotedocuments
-description: MDO provider for the list of current / candidate "main document" for a given quote
+description: "MDO provider for the list of current / candidate \"main document\" for a given quote"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "quotedocuments" MDO List
 MDO provider for the list of current / candidate "main document" for a given quote
 
 We need those document rows that point to documents connected to
-the same sale as the quote record, with document template of type MainDocument,
-and we'd like the id, header &amp; long text please.
+the same sale as the quote record, with document template of type `MainDocument`,
+and we'd like the id, header & long text please.
 
+Pass in **QuoteId=&lt;id>** to identify the quote you want documents for, in AdditionalInfo.
 
-Pass in <b>QuoteId=&lt;id&gt;</b> to identify the quote you want documents for, in AdditionalInfo.
-
-Implemented by the QuoteDocuments class.
+Implemented by the `SuperOffice.CRM.Lists.QuoteDocuments` class.
 The name of the MDO list is 'quotedocuments'.
 
 ## Additional Attributes
@@ -25,7 +23,6 @@ The name of the MDO list is 'quotedocuments'.
 | Description | Name | Example Value |
 |-----|-----|------|
 |Quote to get documents for.| QuoteId|123|
-
 
 
 
@@ -58,10 +55,10 @@ foreach (var item in listProvider.RootItems) {
 
 ## Related MDO Lists
 
-* "quotedocumentsheadings"
-* "quotedocumentsheadingswithallitem"
-* "quotedocumentsheadingswithallitemwithnoselection"
-* "quotedocumentsheadingswithnoselection"
-* "quotedocumentswithallitem"
-* "quotedocumentswithallitemwithnoselection"
-* "quotedocumentswithnoselection"
+* `quotedocumentsheadings`
+* `quotedocumentsheadingswithallitem`
+* `quotedocumentsheadingswithallitemwithnoselection`
+* `quotedocumentsheadingswithnoselection`
+* `quotedocumentswithallitem`
+* `quotedocumentswithallitemwithnoselection`
+* `quotedocumentswithnoselection`

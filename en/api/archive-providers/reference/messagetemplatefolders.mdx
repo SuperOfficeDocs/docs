@@ -1,45 +1,42 @@
 ---
-title: MessageTemplateFolders
-description: Archive of message template folders - s_picture_folder rows where folder_type = messageFolder. Sub-provider of
+title: "MessageTemplateFolders"
+description: "Archive of message template folders: s_picture_folder rows where folder_type = messageFolder. Sub-provider of MessageTemplatesAndFoldersProvider."
 keywords: MessageTemplateFolders archive provider
 generated: true
 content_type: reference
 envir: onsite, online
 ---
 
-## "MessageTemplateFolders"
-
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.MessageTemplateFoldersProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class `SuperOffice.CRM.ArchiveLists.MessageTemplateFoldersProvider` inside NetServer's SODatabase assembly.
 
 Archive of message template folders: s_picture_folder rows where folder_type = messageFolder. Sub-provider of
-[MessageTemplatesAndFoldersProvider](./messagetemplatesandfolders).
+[MessageTemplatesAndFoldersProvider](/en/api/archive-providers/reference/messagetemplatesandfolders).
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
-|"messagetemplatefolder"||
+|"messagetemplatefolder"|messagetemplatefolder|
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
-|getAllRows|bool||  |
-|getNoRows|bool||  |
-|folderId|int|| x |
-|parentFolderId|int|| x |
-|folderName|string|| x |
-|registeredByFullName| *None* || x |
-|updatedDate| *None* || x |
-|messageTemplateThumbnail| *None* ||  |
+|folderId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|folderName|string|Hierarchy name: The full name/path from table hierarchy| x |
+|getAllRows|bool|GetAll: Get all rows of archive - use with care, you may be fetching the whole database|  |
+|getNoRows|bool|GetNone: Do not get any rows from the archive|  |
+|messageTemplateThumbnail| *None* |Thumbnail|  |
+|nameOrDescription|string|Hierarchy name: Hierarchy name|  |
+|parentFolderId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|registeredByFullName| *None* |Registered by - Full name: The user who registered the data| x |
 |sortGroup| *None* || x |
 |sortName| *None* || x |
-|type| *None* ||  |
+|type| *None* |Type: Displays the type of an activity|  |
+|updatedDate| *None* |Updated: The date/time the data was last updated in UTC.| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/MessageTemplateFolders?$select=parentFolderId,registeredByFullName
+GET /api/v1/archive/MessageTemplateFolders?$select=folderName,messageTemplateThumbnail,registeredByFullName,type,updatedDate
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
@@ -47,3 +44,4 @@ Accept-Language: sv
 ```
 
 See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+

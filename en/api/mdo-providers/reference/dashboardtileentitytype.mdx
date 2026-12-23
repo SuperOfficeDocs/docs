@@ -1,17 +1,15 @@
 ---
-title: dashboardtileentitytype
+title: "dashboardtileentitytype"
 keywords: mdoprovider mdo provider dashboardtileentitytype
-description: List of dashboard tile types - Company, Project, Sale, Product, Activity, Web Panel
+description: "List of dashboard tile types: Company, Project, Sale, Product, Activity, Web Panel"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "dashboardtileentitytype" MDO List
-
 List of dashboard tile types: Company, Project, Sale, Product, Activity, Web Panel
 
-Implemented by the DashboardTileEntityTypeProvider class.
+Implemented by the `SuperOffice.CRM.Lists.DashboardTileEntityTypeProvider` class.
 The name of the MDO list is 'dashboardtileentitytype'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("dashboardtileentitytype", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,19 +35,20 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|2||||
-|3||||
-|4||||
-|5||||
-|7||||
+|1|Company|||
+|2|Project|||
+|3|Sale|||
+|4|Product|||
+|5|Activity|||
+|7|Web panel|||
+
 
 ## Related MDO Lists
 
-* "dashboardtileentitytypeheadings"
-* "dashboardtileentitytypeheadingswithallitem"
-* "dashboardtileentitytypeheadingswithallitemwithnoselection"
-* "dashboardtileentitytypeheadingswithnoselection"
-* "dashboardtileentitytypewithallitem"
-* "dashboardtileentitytypewithallitemwithnoselection"
-* "dashboardtileentitytypewithnoselection"
+* `dashboardtileentitytypeheadings`
+* `dashboardtileentitytypeheadingswithallitem`
+* `dashboardtileentitytypeheadingswithallitemwithnoselection`
+* `dashboardtileentitytypeheadingswithnoselection`
+* `dashboardtileentitytypewithallitem`
+* `dashboardtileentitytypewithallitemwithnoselection`
+* `dashboardtileentitytypewithnoselection`

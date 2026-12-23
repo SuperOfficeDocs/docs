@@ -42,7 +42,7 @@ public Address()
 
 ### <a id="SuperOffice_WebApi_Data_Address_Formatted"></a> Formatted
 
-Read-only formatted address multi-line string. Combines street and postal into one string. e.g.: `"Postboks 123,\nBrugata 123,\n1234 OSLO\n"` or `"Postbox 123,\nBridgelane 123,\nWest Tooting,\nEast Shire ES2 W31\n"`.
+Read-only formatted address multi-line string. Combines street and postal into one string. e.g.: &lt;c&gt;"Postboks 123,\nBrugata 123,\n1234 OSLO\n"&lt;/c&gt; or &lt;c&gt;"Postbox 123,\nBridgelane 123,\nWest Tooting,\nEast Shire ES2 W31\n"&lt;/c&gt;.
 
 ```csharp
 public virtual string Formatted { get; set; }

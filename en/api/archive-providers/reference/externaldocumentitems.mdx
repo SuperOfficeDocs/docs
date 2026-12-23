@@ -1,51 +1,47 @@
 ---
-title: externaldocumentitems
-description: <b>External Documents</b> is the same as the Image Library in service - images (and maybe other things?) that
+title: "externaldocumentitems"
+description: "External Documents is the same as the Image Library in service - images (and maybe other things?) that can be added to messages. They are a special kind of attachment, and conencted to a folder hierarchy."
 keywords: externaldocumentitems archive provider
 generated: true
 content_type: reference
 envir: onsite, online
 ---
 
-## "externaldocumentitems"
+This provider name is implemented by the class `SuperOffice.CRM.ArchiveLists.ExternalDocumentItemsProvider` inside NetServer's SODatabase assembly.
 
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.ExternalDocumentItemsProvider inside NetServer's SODatabase assembly.
-
-<b>External Documents</b> is the same as the Image Library in service - images (and maybe other things?) that
+**External Documents** is the same as the Image Library in service - images (and maybe other things?) that
 can be added to messages. They are a special kind of attachment, and conencted to a folder hierarchy.
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
-|"item"||
+|"item"|Items|
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
-|getAllRows|bool||  |
-|getNoRows|bool||  |
-|title|string|| x |
-|description|string|| x |
-|createdBy|listAny|| x |
-|created|date|| x |
-|createdFullName| *None* || x |
-|ownerHierarchyId|int|| x |
-|isInHistory|bool||  |
-|contentType|string|| x |
-|name|string|| x |
-|size|int|| x |
-|hierarchyId|int|| x |
-|hierarchyFullname|string|| x |
-|hierarchyName|string|| x |
-|hierarchyParentId|int|| x |
-|hierarchyFullpathIds| *None* ||  |
+|contentType|string|Content type: SR\_ARCHIVE\_ATTACHMENT\_CONTENTTYPE\_TOOLTIP| x |
+|created|date|Created: Displays when the request was created| x |
+|createdBy|listAny|Created by| x |
+|createdFullName| *None* |Full name: Displays full name of user (first, middle, last - according to settings)| x |
+|description|string|Description: Description of an External Document| x |
+|getAllRows|bool|GetAll: Get all rows of archive - use with care, you may be fetching the whole database|  |
+|getNoRows|bool|GetNone: Do not get any rows from the archive|  |
+|hierarchyFullname|string|Hierarchy name: The full name/path from table hierarchy| x |
+|hierarchyFullpathIds| *None* |Folder path IDs: An integer array of nodes leading to a hierarchy/folder item, in root => leaf order|  |
+|hierarchyId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|hierarchyName|string|Hierarchy name: The full name/path from table hierarchy| x |
+|hierarchyParentId|int|Hierarchy ID: Foreign key to hierarchy table| x |
+|isInHistory|bool|IsInHistory: Restriction only: in order to retrieve items that have relation in history table|  |
+|name|string|Name: SR\_ARCHIVE\_ATTACHMENT\_NAME\_TOOLTIP| x |
+|ownerHierarchyId|int|HierarchyId| x |
+|size|int|Size: SR\_ARCHIVE\_ATTACHMENT\_SIZE\_TOOLTIP| x |
+|title|string|Title: Title of an External Document| x |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/externaldocumentitems?$select=created,isInHistory
+GET /api/v1/archive/externaldocumentitems?$select=contentType,createdBy,description,hierarchyName,title
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
@@ -53,3 +49,4 @@ Accept-Language: sv
 ```
 
 See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+

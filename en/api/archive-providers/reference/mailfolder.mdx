@@ -1,36 +1,32 @@
 ---
-title: MailFolder
-description: Provides list of subscribed and unsubscribed mail folders available for an account
+title: "MailFolder"
+description: "Provides list of subscribed and unsubscribed mail folders available for an account"
 keywords: MailFolder archive provider
 generated: true
 content_type: reference
 envir: onsite, online
 ---
 
-## "MailFolder"
-
-This provider name is implemented by the class SuperOffice.CRM.ArchiveLists.MailFolderProvider inside NetServer's SODatabase assembly.
+This provider name is implemented by the class `SuperOffice.CRM.ArchiveLists.MailFolderProvider` inside NetServer's SODatabase assembly.
 
 Provides list of subscribed and unsubscribed mail folders available for an account
 
 ## Supported Entities
-
 | Name | Description |
 | ---- | ----- |
-|"mailfolder"||
+|"mailfolder"|(mailfolder)|
 
 ## Supported Columns
-
 | Name | Restriction | Description | OrderBy |
 | ---- | ----- | ------- | ------ |
-|id| *None* ||  |
-|subscribed| *None* ||  |
+|id| *None* |id|  |
 |name| *None* ||  |
+|subscribed| *None* ||  |
 
 ## Sample
 
 ```http!
-GET /api/v1/archive/MailFolder?$select=
+GET /api/v1/archive/MailFolder?$select=name,subscribed
 Authorization: Basic dGplMDpUamUw
 Accept: application/json; charset=utf-8
 Accept-Language: sv
@@ -38,3 +34,4 @@ Accept-Language: sv
 ```
 
 See also: [IArchiveAgent](/en/api/reference/webapi/SuperOffice.WebApi.Agents.IArchiveAgent).
+

@@ -1,13 +1,11 @@
 ---
-title: allpreferencekeys
+title: "allpreferencekeys"
 keywords: mdoprovider mdo provider allpreferencekeys
-description: MDO Provider that retrieves all preference keys
+description: "MDO Provider that retrieves all preference keys"
 generated: true
 content_type: reference
 envir: online
 ---
-
-## "allpreferencekeys" MDO List
 
 MDO Provider that retrieves all preference keys
 
@@ -18,14 +16,17 @@ flags are returned (default, when neither is given: crmgui OR admingui).
 With includecustom, non-built-in preferences are also returned when they have either GUI flag.
 Preferences that have list of values are bolded.
 
-Implemented by the AllPreferenceKeysProvider class.
+Implemented by the `SuperOffice.CRM.Lists.AllPreferenceKeysProvider` class.
 The name of the MDO list is 'allpreferencekeys'.
 
 ## Additional Attributes
 
 | Description | Name | Example Value |
 |-----|-----|------|
-|Optional ';'-separated tokens: OrderBySection to group alphabetically by section; crmgui and/or admingui to restrict to preferences that have any of the named GUI access flags (default: both); includecustom to also accept non-built-in preferences with either GUI flag| |OrderBySection|
+|Optional ';'-separated tokens: OrderBySection to group alphabetically by section; crmgui and/or admingui to restrict to preferences that have any of the named GUI access flags (default: both); includecustom to also accept non-built-in preferences with either GUI flag| OrderBySection||
+
+
+
 
 ## Sample Request
 
@@ -38,7 +39,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("allpreferencekeys", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -51,34 +51,35 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1000098|||[SR_PD_Functions_NAME]|
-|1000520||bold|[SR_PD_Visual_NAME]|
-|1000158||bold|[SR_PD_Mail_NAME]|
-|1000061|||[SR_PD_DiaryView_NAME]|
-|1000064||bold|[SR_PD_DiaryView_NAME]|
-|1000063||bold|[SR_PD_DiaryView_NAME]|
-|1000547||bold|[SR_PD_AI_NAME]|
-|1000548||bold|[SR_PD_AI_NAME]|
-|1000563||bold|[SR_PD_Copilot_NAME]|
-|1000443|||[SR_PD_serviceSettings_NAME]|
-|1000159|||[SR_PD_Mail_NAME]|
-|1000160|||[SR_PD_Mail_NAME]|
-|1000161|||[SR_PD_Mail_NAME]|
-|1000099|||[SR_PD_Functions_NAME]|
-|1000162|||[SR_PD_Mail_NAME]|
-|1000163||bold|[SR_PD_Mail_NAME]|
-|1000164|||[SR_PD_Mail_NAME]|
-|1000165|||[SR_PD_Mail_NAME]|
-|1000100|||[SR_PD_Functions_NAME]|
-|1000166|||[SR_PD_Mail_NAME]|
-|1000383||bold|[SR_PD_request_NAME]|
+|1000094|Use academic title||[SR_PD_Functions_NAME]|
+|1000516|Enable sounds|bold|[SR_PD_Visual_NAME]|
+|1000154|Address separator|bold|[SR_PD_Mail_NAME]|
+|1000061|Alarm on follow-up||[SR_PD_DiaryView_NAME]|
+|1000064|All-day end time|bold|[SR_PD_DiaryView_NAME]|
+|1000063|All-day start time|bold|[SR_PD_DiaryView_NAME]|
+|1000543|Allow LeadFeeder usage|bold|[SR_PD_AI_NAME]|
+|1000544|Allow contact enrichment|bold|[SR_PD_AI_NAME]|
+|1000559|Allow Workspace Assistant access to the web.|bold|[SR_PD_Copilot_NAME]|
+|1000439|Anonymise users on reply||[SR_PD_serviceSettings_NAME]|
+|1000155|Archive sent follow-ups||[SR_PD_Mail_NAME]|
+|1000156|Archive sent documents||[SR_PD_Mail_NAME]|
+|1000157|Archive forwarded e-mail||[SR_PD_Mail_NAME]|
+|1000095|Archive page size||[SR_PD_Functions_NAME]|
+|1000158|Archive replies||[SR_PD_Mail_NAME]|
+|1000159|Archive all e-mail|bold|[SR_PD_Mail_NAME]|
+|1000160|Auto-archive e-mails sent from e-mail client.||[SR_PD_Mail_NAME]|
+|1000161|Archive e-mail to associates||[SR_PD_Mail_NAME]|
+|1000096|Ask to edit or read||[SR_PD_Functions_NAME]|
+|1000162|Use iCalendar attachment||[SR_PD_Mail_NAME]|
+|1000379|Automatically close tab when adding a message to request|bold|[SR_PD_request_NAME]|
+
 
 ## Related MDO Lists
 
-* "allpreferencekeysheadings"
-* "allpreferencekeysheadingswithallitem"
-* "allpreferencekeysheadingswithallitemwithnoselection"
-* "allpreferencekeysheadingswithnoselection"
-* "allpreferencekeyswithallitem"
-* "allpreferencekeyswithallitemwithnoselection"
-* "allpreferencekeyswithnoselection"
+* `allpreferencekeysheadings`
+* `allpreferencekeysheadingswithallitem`
+* `allpreferencekeysheadingswithallitemwithnoselection`
+* `allpreferencekeysheadingswithnoselection`
+* `allpreferencekeyswithallitem`
+* `allpreferencekeyswithallitemwithnoselection`
+* `allpreferencekeyswithnoselection`

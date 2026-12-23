@@ -1,18 +1,16 @@
 ---
-title: appointmentexternalowner
+title: "appointmentexternalowner"
 keywords: mdoprovider mdo provider appointmentexternalowner
-description: Appointment.OwnedExternally. The calendar a follow-up was created in - SuperOffice itself, or an external calendar (kept in sync by the Synchronizer) that owns it.
+description: "Appointment.OwnedExternally. The calendar a follow-up was created in: SuperOffice itself, or an external calendar (kept in sync by the Synchronizer) that owns it."
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "appointmentexternalowner" MDO List
-
 Appointment.OwnedExternally. The calendar a follow-up was created in: SuperOffice itself, or an external calendar
 (kept in sync by the Synchronizer) that owns it.
 
-Implemented by the AppointmentExternalOwnerProvider class.
+Implemented by the `SuperOffice.CRM.Lists.AppointmentExternalOwnerProvider` class.
 The name of the MDO list is 'appointmentexternalowner'.
 
 ## Sample Request
@@ -26,7 +24,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("appointmentexternalowner", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -39,17 +36,18 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
-|2||||
-|3||||
-|1||||
+|0|SuperOffice (not external)|||
+|2|Outlook|||
+|3|Google|||
+|1|Other external system|||
+
 
 ## Related MDO Lists
 
-* "appointmentexternalownerheadings"
-* "appointmentexternalownerheadingswithallitem"
-* "appointmentexternalownerheadingswithallitemwithnoselection"
-* "appointmentexternalownerheadingswithnoselection"
-* "appointmentexternalownerwithallitem"
-* "appointmentexternalownerwithallitemwithnoselection"
-* "appointmentexternalownerwithnoselection"
+* `appointmentexternalownerheadings`
+* `appointmentexternalownerheadingswithallitem`
+* `appointmentexternalownerheadingswithallitemwithnoselection`
+* `appointmentexternalownerheadingswithnoselection`
+* `appointmentexternalownerwithallitem`
+* `appointmentexternalownerwithallitemwithnoselection`
+* `appointmentexternalownerwithnoselection`
