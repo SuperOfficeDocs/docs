@@ -1,0 +1,54 @@
+---
+uid: slack-notify-settings
+title: Configure Slack Notify
+sidebarTitle: "Settings"
+description: Connect to Slack and choose which channels receive which SuperOffice events.
+keywords: ['settings', 'channels', 'events', 'Add to Slack', 'permissions']
+author: remcosuperoffice
+date: 12.23.2026
+content_type: howto
+category: integration
+topic: Slack Notify
+audience: person
+audience_tooltip: SuperOffice CRM
+related:
+  - Authorize Slack Notify: /integrations/slack-notify/authorize
+  - Supported events: /integrations/slack-notify/supported-events
+language: en
+---
+
+In the Slack Notify portal, connect to Slack and choose which SuperOffice events are posted to which Slack channels.
+
+## Connect to Slack and select channels
+
+1. Sign in to the Slack Notify portal at [slack.superofficeapps.com][2].
+2. Go to **Settings**.
+3. Click **Add to Slack**.
+4. Sign in with your Slack account.
+5. Slack Notify requests permission to access the Slack workspace. Allow the permissions to continue.
+
+    ![Slack permissions requested for Slack Notify -screenshot][img1]
+
+6. Under the events, select the Slack channel that receives each event.
+
+    ![Channels and events with a Slack channel selected for each event -screenshot][img2]
+
+7. Click **Save**.
+
+<Tip>
+You can choose different Slack channels for different events.
+</Tip>
+
+<Note>
+Private channels are not supported.
+</Note>
+
+Leave the channel empty if you do not want notifications for an event.
+
+See [Supported events][1] for the events you can configure.
+
+[1]: ./supported-events
+[2]: https://slack.superofficeapps.com/
+
+[img1]: /media/loc/en/integrations/slack-notify/slack-notify-permissions.png
+[img2]: /media/loc/en/integrations/slack-notify/slack-notify-channels-events.png
