@@ -1,17 +1,15 @@
 ---
-title: quoteversionstate
+title: "quoteversionstate"
 keywords: mdoprovider mdo provider quoteversionstate
-description: List provider for the QuoteVersionState enum
+description: "List provider for the QuoteVersionState enum"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "quoteversionstate" MDO List
-
 List provider for the [QuoteVersionState](/en/api/reference/webapi/SuperOffice.WebApi.Data.QuoteVersionState) enum
 
-Implemented by the QuoteVersionStateListProvider class.
+Implemented by the `SuperOffice.CRM.Lists.QuoteVersionStateListProvider` class.
 The name of the MDO list is 'quoteversionstate'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("quoteversionstate", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,22 +35,23 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|2||||
-|3||||
-|4||||
-|5||||
-|6||||
-|7||||
-|8||||
-|9||||
+|1|Draft|||
+|2|Draft - not calculated|||
+|3|Needs Approval|||
+|4|Approved|||
+|5|Not Approved|||
+|6|Sent|||
+|7|Archived|||
+|8|Lost|||
+|9|Sold|||
+
 
 ## Related MDO Lists
 
-* "quoteversionstateheadings"
-* "quoteversionstateheadingswithallitem"
-* "quoteversionstateheadingswithallitemwithnoselection"
-* "quoteversionstateheadingswithnoselection"
-* "quoteversionstatewithallitem"
-* "quoteversionstatewithallitemwithnoselection"
-* "quoteversionstatewithnoselection"
+* `quoteversionstateheadings`
+* `quoteversionstateheadingswithallitem`
+* `quoteversionstateheadingswithallitemwithnoselection`
+* `quoteversionstateheadingswithnoselection`
+* `quoteversionstatewithallitem`
+* `quoteversionstatewithallitemwithnoselection`
+* `quoteversionstatewithnoselection`

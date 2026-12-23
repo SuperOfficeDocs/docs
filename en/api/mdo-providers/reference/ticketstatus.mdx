@@ -1,17 +1,15 @@
 ---
-title: ticketstatus
+title: "ticketstatus"
 keywords: mdoprovider mdo provider ticketstatus
-description: Ticket status values - Open, Closed, Inactive, Deleted, Connected and Spam.
+description: "Ticket status values: Open, Closed, Inactive, Deleted, Connected and Spam."
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "ticketstatus" MDO List
-
 Ticket status values: Open, Closed, Inactive, Deleted, Connected and Spam.
 
-Implemented by the TicketStatusProvider class.
+Implemented by the `SuperOffice.CRM.Lists.TicketStatusProvider` class.
 The name of the MDO list is 'ticketstatus'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("ticketstatus", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,19 +35,20 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1|||Active|
-|2|||Closed|
-|3|||Postponed|
-|4|||Deleted|
-|5|||Merged|
-|6|||Spam|
+|1|Open||Active|
+|2|Closed||Closed|
+|3|Postponed||Postponed|
+|4|Deleted||Deleted|
+|5|Merged||Merged|
+|6|Spam||Spam|
+
 
 ## Related MDO Lists
 
-* "ticketstatusheadings"
-* "ticketstatusheadingswithallitem"
-* "ticketstatusheadingswithallitemwithnoselection"
-* "ticketstatusheadingswithnoselection"
-* "ticketstatuswithallitem"
-* "ticketstatuswithallitemwithnoselection"
-* "ticketstatuswithnoselection"
+* `ticketstatusheadings`
+* `ticketstatusheadingswithallitem`
+* `ticketstatusheadingswithallitemwithnoselection`
+* `ticketstatusheadingswithnoselection`
+* `ticketstatuswithallitem`
+* `ticketstatuswithallitemwithnoselection`
+* `ticketstatuswithnoselection`

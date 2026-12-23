@@ -1,6 +1,6 @@
 ---
-title: QuoteApprReasonHeadingLink table
-description: Heading link table for QuoteApprReason, for MDO headers
+title: "QuoteApprReasonHeadingLink table"
+description: "Heading link table for QuoteApprReason, for MDO headers"
 generated: true
 content_type: reference
 envir: online
@@ -8,22 +8,23 @@ envir: online
 
 import Quoteapprreasonheadinglink from "./includes/quoteapprreasonheadinglink.mdx";
 
-## QuoteApprReasonHeadingLink Table (545)
-
 Heading link table for QuoteApprReason, for MDO headers
+
+Table number: 545
 
 ## Fields
 
 | Name | Description | Type | Nullable |
 |------|-------------|------|:----:|
 |quoteapprreasonheadinglink\_id|Primary key|PK|No|
-|quoteapprreason\_id|Link to QuoteApprReason list table|FK [QuoteApprReason](./quoteapprreason.mdx)|No|
-|heading\_id|Link to Heading table|FK [Heading](./heading.mdx)|No|
+|quoteapprreason\_id|Link to QuoteApprReason list table|FK [QuoteApprReason](./quoteapprreason)|No|
+|heading\_id|Link to Heading table|FK [Heading](./heading)|No|
 |registered|Registered when|UtcDateTime|No|
-|registered\_associate\_id|Registered by whom|FK [associate](./associate.mdx)|No|
+|registered\_associate\_id|Registered by whom|FK [associate](./associate)|No|
 |updated|Last updated when|UtcDateTime|No|
-|updated\_associate\_id|Last updated by whom|FK [associate](./associate.mdx)|No|
+|updated\_associate\_id|Last updated by whom|FK [associate](./associate)|No|
 |updatedCount|Number of updates made to this record|UShort|No|
+
 
 ![QuoteApprReasonHeadingLink table relationship diagram](/media/loc/en/database/tables/QuoteApprReasonHeadingLink.png)
 
@@ -44,6 +45,7 @@ Heading link table for QuoteApprReason, for MDO headers
 |[Heading](./heading)  |Heading items for all MDO lists, lists that are grouped and filtered. |
 |[QuoteApprReason](./quoteapprreason)  |Predefined reasons for quote approval |
 
+
 ## Replication Flags
 
 * Replicate changes DOWN from central to satellites and travellers.
@@ -53,3 +55,4 @@ Heading link table for QuoteApprReason, for MDO headers
 ## Security Flags
 
 * No access control via user's Role.
+

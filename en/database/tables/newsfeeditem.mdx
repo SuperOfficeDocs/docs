@@ -1,6 +1,6 @@
 ---
-title: NewsFeedItem table
-description: Contains news feed items - published to one or more users, with one or more language descriptions
+title: "NewsFeedItem table"
+description: "Contains news feed items - published to one or more users, with one or more language descriptions"
 generated: true
 content_type: reference
 envir: online
@@ -8,9 +8,9 @@ envir: online
 
 import Newsfeeditem from "./includes/newsfeeditem.mdx";
 
-## NewsFeedItem Table (507)
-
 Contains news feed items - published to one or more users, with one or more language descriptions
+
+Table number: 507
 
 ## Fields
 
@@ -24,18 +24,18 @@ Contains news feed items - published to one or more users, with one or more lang
 |PreviewHint|Preview hint for the news item. e.g. `{contact_id=123}`|String(100)|No|
 |FromName|Display Name of the instance that published this item. e.g. `Pete the prospector`|String(200)|No|
 |FromCategoryName|Display Type name of the instance that published this item. e.g. `Prospector Agent`. Multi-language string supported: &apos;US:&quot;Duplicate Agent&quot;;NO:&quot;Duplikatagent&quot;&apos;.|String(200)|No|
-|Priority|Importance of the news item. Low to High. Higher priority items may be shown more prominently in the feed.|Enum [EMailPriority](./enums/emailpriority.mdx)|No|
+|Priority|Importance of the news item. Low to High. Higher priority items may be shown more prominently in the feed.|Enum [EMailPriority](./enums/emailpriority)|No|
 |ExpiresAt|When the news item expires and should no longer be shown in feeds (UTC)|UtcDateTime|Yes|
-|Status|Indicates if the item is being handled by a CTA. (normal, processing, processed)|Enum [NewsFeedItemStatus](./enums/newsfeeditemstatus.mdx)|No|
-|contact\_id|Related contact id - 0 if not related to a contact|FK [contact](./contact.mdx)|No|
-|person\_id|Related person id - 0 if not related to a person|FK [person](./person.mdx)|No|
-|project\_id|Related project id - 0 if not related to a project|FK [project](./project.mdx)|No|
-|sale\_id|Related sale id - 0 if not related to a sale|FK [sale](./sale.mdx)|No|
+|Status|Indicates if the item is being handled by a CTA. (normal, processing, processed)|Enum [NewsFeedItemStatus](./enums/newsfeeditemstatus)|No|
+|contact\_id|Related contact id - 0 if not related to a contact|FK [contact](./contact)|No|
+|person\_id|Related person id - 0 if not related to a person|FK [person](./person)|No|
+|project\_id|Related project id - 0 if not related to a project|FK [project](./project)|No|
+|sale\_id|Related sale id - 0 if not related to a sale|FK [sale](./sale)|No|
 |ApplicationId|The id of the application that registered this news item. Used to resolve where any CTA should be posted when clicked.|String(100)|No|
 |registered|Registered when|UtcDateTime|No|
-|registered\_associate\_id|Registered by whom|FK [associate](./associate.mdx)|No|
+|registered\_associate\_id|Registered by whom|FK [associate](./associate)|No|
 |updated|Last updated when|UtcDateTime|No|
-|updated\_associate\_id|Last updated by whom|FK [associate](./associate.mdx)|No|
+|updated\_associate\_id|Last updated by whom|FK [associate](./associate)|No|
 |updatedCount|Number of updates made to this record|UShort|No|
 |Location|Place related to news item (city or city + country) (optional)|String(200)|No|
 |RatingPercent|Rating as percentage (0-100). 0 = undefined. 1-9 = No stars, 10-30 = One star, Two stars = 31-50, 90-100 = Five stars. Client can render rating as stars, pie chart, thumbs up or down, however they want. Default 0 indicates no rating.|Int|No|
@@ -43,7 +43,9 @@ Contains news feed items - published to one or more users, with one or more lang
 |Type|Type identifier for the message type. Optional. To allow clients to filter for specific message types without analyzing the CTAs or message content. e.g. &apos;mergeContact&apos; or &apos;mergeOrphan&apos; |String(40)|No|
 |FromCategoryIdentifier|Language-independent identifier for the agent type. To allow clients to filter for specific agents without worrying about translations. e.g. &apos;lead&apos; or &apos;dataQuality&apos;. Defaults to value based on the FromCategoryName if not set.|String(40)|No|
 |FromIdentifier|Language-independent identifier for the agent. To allow clients to filter for specific agents without worrying about translations. e.g. &apos;xyz123&apos; or &apos;543qew&apos;. Defaults to value based on the FromName if not set.|String(40)|No|
-|AgentOwnerId|Associate id of the user who owns the agent instance that published this item. Optional. 0 if not set, e.g. for items posted before this field existed.|FK [associate](./associate.mdx)|No|
+|AgentOwnerId|Associate id of the user who owns the agent instance that published this item. Optional. 0 if not set, e.g. for items posted before this field existed.|FK [associate](./associate)|No|
+|Parameters|Parameters that the item&apos;s CTAs can ask the user for, as a JSON object keyed by parameter name: `{&quot;followUpDate&quot;:{&quot;type&quot;:&quot;date&quot;,&quot;defaultValue&quot;:&quot;2026-12-20&quot;}}`. NULL or empty if the item has no parameters.|Clob|Yes|
+
 
 ![NewsFeedItem table relationship diagram](/media/loc/en/database/tables/NewsFeedItem.png)
 
@@ -74,6 +76,7 @@ Contains news feed items - published to one or more users, with one or more lang
 |[project](./project)  |Projects |
 |[sale](./sale)  |Sales  For every Sale record edited through the SuperOffice GUI, a copy of the current version of the record will be saved in the SaleHist table. This also applies to editing done through the SaleModel COM interface, but not to editing done through the OLE DB Provider or other channels.   |
 
+
 ## Replication Flags
 
 * None
@@ -81,3 +84,4 @@ Contains news feed items - published to one or more users, with one or more lang
 ## Security Flags
 
 * No access control via user's Role.
+

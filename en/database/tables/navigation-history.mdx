@@ -1,6 +1,6 @@
 ---
-title: navigation_history table
-description: Per-associate navigation state; Current (persisted soprotocol) and Recent navigation entries, keyed by client and key
+title: "navigation_history table"
+description: "Per-associate navigation state; Current (persisted soprotocol) and Recent navigation entries, keyed by client and key"
 generated: true
 content_type: reference
 envir: online
@@ -8,26 +8,27 @@ envir: online
 
 import NavigationHistory from "./includes/navigation-history.mdx";
 
-## navigation\_history Table (503)
-
 Per-associate navigation state; Current (persisted soprotocol) and Recent navigation entries, keyed by client and key
+
+Table number: 503
 
 ## Fields
 
 | Name | Description | Type | Nullable |
 |------|-------------|------|:----:|
 |navigation\_history\_id|Primary key|PK|No|
-|associate\_id|The associate that owns this navigation entry|FK [associate](./associate.mdx)|No|
+|associate\_id|The associate that owns this navigation entry|FK [associate](./associate)|No|
 |client|The client the entry belongs to, e.g. Crm or Admin|String(50)|No|
-|kind|Current (persisted navigation state) or Recent (recent-navigation entry)|Enum [NavigationKind](./enums/navigationkind.mdx)|No|
+|kind|Current (persisted navigation state) or Recent (recent-navigation entry)|Enum [NavigationKind](./enums/navigationkind)|No|
 |rank|Ordering for Recent entries (highest = most recent); 0 for Current|Int|No|
 |key|Navigation key; identifies the screen/panel for Current, or the entry for Recent|String(199)|No|
 |navigation\_value|The navigation value (soprotocol string)|String(4000)|Yes|
 |registered|Registered when|UtcDateTime|No|
-|registered\_associate\_id|Registered by whom|FK [associate](./associate.mdx)|No|
+|registered\_associate\_id|Registered by whom|FK [associate](./associate)|No|
 |updated|Last updated when|UtcDateTime|No|
-|updated\_associate\_id|Last updated by whom|FK [associate](./associate.mdx)|No|
+|updated\_associate\_id|Last updated by whom|FK [associate](./associate)|No|
 |updatedCount|Number of updates made to this record|UShort|No|
+
 
 ![navigation_history table relationship diagram](/media/loc/en/database/tables/navigation_history.png)
 
@@ -45,6 +46,7 @@ Per-associate navigation state; Current (persisted soprotocol) and Recent naviga
 |------|-------------|
 |[associate](./associate)  |Employees, resources and other users - except for External persons |
 
+
 ## Replication Flags
 
 * None
@@ -52,3 +54,4 @@ Per-associate navigation state; Current (persisted soprotocol) and Recent naviga
 ## Security Flags
 
 * No access control via user's Role.
+

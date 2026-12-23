@@ -1,18 +1,16 @@
 ---
-title: selectiontype
+title: "selectiontype"
 keywords: mdoprovider mdo provider selectiontype
-description: MDO provider for the hard-coded list of selection kinds - Static, Dynamic, Combined. Combined requires the Combined Selection CAL license.
+description: "MDO provider for the hard-coded list of selection kinds: Static, Dynamic, Combined. Combined requires the Combined Selection CAL license."
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "selectiontype" MDO List
-
 MDO provider for the hard-coded list of selection kinds: Static, Dynamic, Combined.
 Combined requires the Combined Selection CAL license.
 
-Implemented by the SelectionTypeList class.
+Implemented by the `SuperOffice.CRM.Lists.SelectionTypeList` class.
 The name of the MDO list is 'selectiontype'.
 
 ## Sample Request
@@ -26,7 +24,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("selectiontype", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -39,16 +36,17 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0||||
-|1||||
-|2||||
+|0|Static|||
+|1|Dynamic|||
+|2|Combined|||
+
 
 ## Related MDO Lists
 
-* "selectiontypeheadings"
-* "selectiontypeheadingswithallitem"
-* "selectiontypeheadingswithallitemwithnoselection"
-* "selectiontypeheadingswithnoselection"
-* "selectiontypewithallitem"
-* "selectiontypewithallitemwithnoselection"
-* "selectiontypewithnoselection"
+* `selectiontypeheadings`
+* `selectiontypeheadingswithallitem`
+* `selectiontypeheadingswithallitemwithnoselection`
+* `selectiontypeheadingswithnoselection`
+* `selectiontypewithallitem`
+* `selectiontypewithallitemwithnoselection`
+* `selectiontypewithnoselection`

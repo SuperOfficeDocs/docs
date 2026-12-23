@@ -1,6 +1,6 @@
 ---
-title: ticket_status_postpone table
-description: Postpone options agents can choose when setting a ticket to this Postponed status. A status without rows offers the standard options
+title: "ticket_status_postpone table"
+description: "Postpone options agents can choose when setting a ticket to this Postponed status. A status without rows offers the standard options"
 generated: true
 content_type: reference
 envir: online
@@ -8,31 +8,32 @@ envir: online
 
 import TicketStatusPostpone from "./includes/ticket-status-postpone.mdx";
 
-## ticket\_status\_postpone Table (562)
-
 Postpone options agents can choose when setting a ticket to this Postponed status. A status without rows offers the standard options
+
+Table number: 562
 
 ## Fields
 
 | Name | Description | Type | Nullable |
 |------|-------------|------|:----:|
 |ticket\_status\_postpone\_id|Primary key|PK|No|
-|ticket\_status\_id|The Postponed ticket status the option belongs to|FK [ticket_status](./ticket-status.mdx)|No|
+|ticket\_status\_id|The Postponed ticket status the option belongs to|FK [ticket_status](./ticket-status)|No|
 |rank|Rank order of the option in the postpone menu|UShort|Yes|
-|standard\_kind|Built-in option this row represents, or Custom for options added by an administrator|Enum [TicketPostponeStandard](./enums/ticketpostponestandard.mdx)|No|
+|standard\_kind|Built-in option this row represents, or Custom for options added by an administrator|Enum [TicketPostponeStandard](./enums/ticketpostponestandard)|No|
 |name|Name of a custom option, shown in the postpone menu. Empty for standard options|String(255)|Yes|
-|rule|How the activation time is calculated|Enum [TicketPostponeRule](./enums/ticketpostponerule.mdx)|No|
+|rule|How the activation time is calculated|Enum [TicketPostponeRule](./enums/ticketpostponerule)|No|
 |amount|Number of units for the Interval rule|Int|Yes|
-|unit|Unit of amount for the Interval rule: hours, days, weeks or months|Enum [DurationUnit](./enums/durationunit.mdx)|Yes|
+|unit|Unit of amount for the Interval rule: hours, days, weeks or months|Enum [DurationUnit](./enums/durationunit)|Yes|
 |weekday|ISO weekday (1 = Monday, 7 = Sunday) for the WeekdayNextWeek rule|Int|Yes|
 |time\_of\_day|Minutes after midnight for the NextWorkingDay and WeekdayNextWeek rules|Int|Yes|
 |working\_time|Skip days and hours outside the opening hours of the ticket priority|Bool|Yes|
 |active|Option is shown in the postpone menu|Bool|Yes|
 |registered|Registered when|UtcDateTime|No|
-|registered\_associate\_id|Registered by whom|FK [associate](./associate.mdx)|No|
+|registered\_associate\_id|Registered by whom|FK [associate](./associate)|No|
 |updated|Last updated when|UtcDateTime|No|
-|updated\_associate\_id|Last updated by whom|FK [associate](./associate.mdx)|No|
+|updated\_associate\_id|Last updated by whom|FK [associate](./associate)|No|
 |updatedCount|Number of updates made to this record|UShort|No|
+
 
 ![ticket_status_postpone table relationship diagram](/media/loc/en/database/tables/ticket_status_postpone.png)
 
@@ -53,6 +54,7 @@ Postpone options agents can choose when setting a ticket to this Postponed statu
 |[ticket\_status](./ticket-status)  |This table user defined ticket status values. |
 |[ticket\_type](./ticket-type)  |A ticket (request) type |
 
+
 ## Replication Flags
 
 * None
@@ -60,3 +62,4 @@ Postpone options agents can choose when setting a ticket to this Postponed statu
 ## Security Flags
 
 * No access control via user's Role.
+

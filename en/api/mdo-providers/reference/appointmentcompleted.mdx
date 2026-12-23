@@ -1,17 +1,15 @@
 ---
-title: appointmentcompleted
+title: "appointmentcompleted"
 keywords: mdoprovider mdo provider appointmentcompleted
-description: Appointment completed statuses - AppointmentStatus.NotStarted, AppointmentStatus.Completed
+description: "Appointment completed statuses: AppointmentStatus.NotStarted, AppointmentStatus.Completed"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "appointmentcompleted" MDO List
-
 Appointment completed statuses: AppointmentStatus.NotStarted, AppointmentStatus.Completed
 
-Implemented by the AppointmentCompleted class.
+Implemented by the `SuperOffice.CRM.Lists.AppointmentCompleted` class.
 The name of the MDO list is 'appointmentcompleted'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("appointmentcompleted", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,15 +35,16 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|3||||
+|1|No|||
+|3|Yes|||
+
 
 ## Related MDO Lists
 
-* "appointmentcompletedheadings"
-* "appointmentcompletedheadingswithallitem"
-* "appointmentcompletedheadingswithallitemwithnoselection"
-* "appointmentcompletedheadingswithnoselection"
-* "appointmentcompletedwithallitem"
-* "appointmentcompletedwithallitemwithnoselection"
-* "appointmentcompletedwithnoselection"
+* `appointmentcompletedheadings`
+* `appointmentcompletedheadingswithallitem`
+* `appointmentcompletedheadingswithallitemwithnoselection`
+* `appointmentcompletedheadingswithnoselection`
+* `appointmentcompletedwithallitem`
+* `appointmentcompletedwithallitemwithnoselection`
+* `appointmentcompletedwithnoselection`

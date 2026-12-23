@@ -1,0 +1,27 @@
+---
+title: "Enum values for ShipmentLinkBotReason"
+sidebarTitle: "ShipmentLinkBotReason"
+description: "Lists the enum values for ShipmentLinkBotReason."
+generated: true
+keywords: database enum
+content_type: reference
+envir: online
+---
+
+Why the replaced click or open was a suspected bot. None (0) when nothing was replaced
+
+| Name | Value | Description |
+|------|-------|-------------|
+|None|0|Not a suspected bot: a person, or stored before bot detection was turned on|
+|LinkCheck|1|HTTP HEAD request on a tracked link or the tracking image|
+|NoUserAgent|2|The request had no user agent|
+|AppleMpp|3|The user agent matches Apple Mail Privacy Protection (opens only)|
+|BotUserAgent|4|The user agent is on the bot user agent list|
+|TimeWindow|5|Arrived within the bot time window after the sending time|
+
+## Usage
+
+* [s_link_customer](../s-link-customer).suspected_bot_reason - A connection between a customer and a link. Registered customers are identified when clicking on a link
+* [s_link_customer](../s-link-customer).replaced_bot_reason - A connection between a customer and a link. Registered customers are identified when clicking on a link
+* [s_link_customer_statical](../s-link-customer-statical).suspected_bot_reason - A connection between a customer and a link. Registered customers are identified when clicking on a link
+* [s_link_customer_statical](../s-link-customer-statical).replaced_bot_reason - A connection between a customer and a link. Registered customers are identified when clicking on a link

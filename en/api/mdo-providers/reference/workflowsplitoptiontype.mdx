@@ -1,17 +1,15 @@
 ---
-title: workflowsplitoptiontype
+title: "workflowsplitoptiontype"
 keywords: mdoprovider mdo provider workflowsplitoptiontype
-description: MDO provider for the WorkflowTriggerType enum
+description: "MDO provider for the WorkflowTriggerType enum"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "workflowsplitoptiontype" MDO List
-
 MDO provider for the WorkflowTriggerType enum
 
-Implemented by the WorkflowSplitOptionTypeProvider class.
+Implemented by the `SuperOffice.CRM.Lists.WorkflowSplitOptionTypeProvider` class.
 The name of the MDO list is 'workflowsplitoptiontype'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("workflowsplitoptiontype", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,19 +35,20 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|1||||
-|2||||
-|6||||
-|3||||
-|4||||
-|5||||
+|1|Contact data|||
+|2|Form submission yes/no|||
+|6|Form data|||
+|3|Link clicked|||
+|4|Project membership|||
+|5|Selection membership|||
+
 
 ## Related MDO Lists
 
-* "workflowsplitoptiontypeheadings"
-* "workflowsplitoptiontypeheadingswithallitem"
-* "workflowsplitoptiontypeheadingswithallitemwithnoselection"
-* "workflowsplitoptiontypeheadingswithnoselection"
-* "workflowsplitoptiontypewithallitem"
-* "workflowsplitoptiontypewithallitemwithnoselection"
-* "workflowsplitoptiontypewithnoselection"
+* `workflowsplitoptiontypeheadings`
+* `workflowsplitoptiontypeheadingswithallitem`
+* `workflowsplitoptiontypeheadingswithallitemwithnoselection`
+* `workflowsplitoptiontypeheadingswithnoselection`
+* `workflowsplitoptiontypewithallitem`
+* `workflowsplitoptiontypewithallitemwithnoselection`
+* `workflowsplitoptiontypewithnoselection`

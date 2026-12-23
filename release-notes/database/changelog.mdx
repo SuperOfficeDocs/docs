@@ -1,60 +1,71 @@
 ---
-title: Database changelog
-sidebarTitle: "12.3 and newer - database changelog"
-description: Database changes in SuperOffice 12.3 and newer, one entry per version with the steps added in that version.
+title: "Database changelog"
+description: "Database schema changes per SuperOffice version."
+sidebarTitle: "Database changelog"
 generated: true
-keywords: ['database']
+keywords: database
 content_type: release-note
 envir: online
 ---
 
-<Update label="12.8" description="15.12.2026">
+Database schema changes per version, newest first.
+
+<Update label="12.9">
+
+### Mailings
+
+**Step 17**
+
+Add the suspected bot reason, and the time and reason of a replaced bot click or open, to s_link_customer and s_link_customer_statical; add the bot click row count to s_shipment.
+
+* [Modify table s\_link\_customer](/en/database/tables/s-link-customer): suspected\_bot\_reason, replaced\_bot\_pressed, replaced\_bot\_reason
+* [Modify table s\_link\_customer\_statical](/en/database/tables/s-link-customer-statical): suspected\_bot\_reason, replaced\_bot\_pressed, replaced\_bot\_reason
+* [Modify table s\_shipment](/en/database/tables/s-shipment): bot\_click\_row\_num
+
+### NewsFeed
+
+**Step 8**
+
+Add Parameters to `NewsFeedItem`, and Heading, Description and ParameterNames to `NewsFeedItemCta`, so that an action can ask the user for input (e.g. a date) before it is accepted.
+
+* [Modify table NewsFeedItem](/en/database/tables/newsfeeditem): Parameters
+* [Modify table NewsFeedItemCta](/en/database/tables/newsfeeditemcta): Heading, Description, ParameterNames
 
 ### SuperOffice
 
-**Step 169**
+**Step 173**
 
-Mark associate.name (initials), userName, tooltip and locationAddress as freetext index sources; the associate owns their words in the index (FreetextAssociatePlugin), and a search for associates searches the person and the associate together. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+Re-import the translated name and description of functional right 'delete-external-follow-ups' in all languages
 
-* Modify table associate
-name, userName, tooltip, locationAddress
+Replaces the role admin name and tooltip (LocaleText typeId 11 and 12) of the 'delete-external-follow-ups' functional right.
+Databases that ran step 159 before its IMP got translations (12.5 and 12.6) hold the English text in every language.
+The rows are deleted and re-imported, since IMP files only insert.
 
-**Step 170**
+### ai
 
-Mark s_shipment.description (the mailing name) as a freetext index source for marketing search. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+**Step 6**
 
-* Modify table s\_shipment
-description
+Turn off the system-wide default of AI auto-reply (autoGenerateReply), unless an admin has saved it.
 
-**Step 171**
+Switch the system-wide default for automatic AI replies off.
 
-Create the **temporary_tables** table, the registry of the physical temp tables that mass operations create (rows are only inserted and deleted). It lets a cleanup find the tables a crash left behind, so they are no longer saved in the database model. Drops the temp tables that are still in the saved model, and removes them from it. Also drops the temp tables that exist in the database without a model entry (named T, a number of at least 5 digits, _ and the base table, with the columns FK_ and ST_ of the base table). Deletes the **foreigndevice** row MassOperations of the foreign app SuperOffice and its **foreignkey** rows, the counter that used to number the temp tables
+</Update>
 
-* Add table temporary\_tables
+<Update label="12.8" description="12.10.2026">
 
 ### CS
-
-**Step 79**
-
-Add ticket_priority.deadline_warning, the minutes before the deadline at which requests are shown as approaching (default 15)
-
-* Modify table ticket\_priority
-deadline\_warning
 
 **Step 80**
 
 Create ticket_user_activity, recording when each user last had each kind of activity on a ticket; currently only reading (opening) it
 
-* Add table ticket\_user\_activity
+* [Add table ticket\_user\_activity](/en/database/tables/ticket-user-activity)
 
-### forms
+**Step 81**
 
-**Step 12**
+Add ticket.last_message_at, last_incoming_message_at and last_outgoing_message_at, the creation times of the request's latest messages
 
-Mark form.name and form.description as freetext index sources for marketing search. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
-
-* Modify table form
-name, description
+* [Modify table ticket](/en/database/tables/ticket): last\_message\_at, last\_incoming\_message\_at, last\_outgoing\_message\_at
 
 ### NewSelection
 
@@ -62,8 +73,7 @@ name, description
 
 Add gui_name to board_view_settings (and replace its selection/associate index with one that includes it), so each place a board is shown can keep its own settings for the same selection.
 
-* Modify table board\_view\_settings
-gui\_name
+* [Modify table board\_view\_settings](/en/database/tables/board-view-settings): gui\_name
 
 ### NewsFeed
 
@@ -71,8 +81,36 @@ gui\_name
 
 Add AgentOwnerId to `NewsFeedItem` so that clients can group, sort and filter items by the user who owns the agent instance that published them.
 
-* Modify table NewsFeedItem
-AgentOwnerId
+* [Modify table NewsFeedItem](/en/database/tables/newsfeeditem): AgentOwnerId
+
+### SuperOffice
+
+**Step 169**
+
+Mark associate.name (initials), userName, tooltip and locationAddress as freetext index sources; the associate owns their words in the index (FreetextAssociatePlugin), and a search for associates searches the person and the associate together. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+
+* [Modify table associate](/en/database/tables/associate): name, userName, tooltip, locationAddress
+
+**Step 170**
+
+Mark s_shipment.description (the mailing name) as a freetext index source for marketing search. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+
+* [Modify table s\_shipment](/en/database/tables/s-shipment): description
+
+**Step 171**
+
+Create the **temporary_tables** table, the registry of the physical temp tables that mass operations create (rows are only inserted and deleted). It lets a cleanup find the tables a crash left behind, so they are no longer saved in the database model. Drops the temp tables that are still in the saved model, and removes them from it. Also drops the temp tables that exist in the database without a model entry (named T, a number of at least 5 digits, _ and the base table, with the columns FK_ and ST_ of the base table). Deletes the **foreigndevice** row MassOperations of the foreign app SuperOffice and its **foreignkey** rows, the counter that used to number the temp tables
+
+* [Add table temporary\_tables](/en/database/tables/temporary-tables)
+
+**Step 172**
+
+Mark the **sale**, **project**, **appointment** and **document** tables as tables that can have Customer Service extra fields (x_ columns), so that NetServer row classes load and save them. No changes to the physical database schema.
+
+* [Modify table sale](/en/database/tables/sale)
+* [Modify table project](/en/database/tables/project)
+* [Modify table appointment](/en/database/tables/appointment)
+* [Modify table document](/en/database/tables/document)
 
 ### Workflows
 
@@ -80,51 +118,38 @@ AgentOwnerId
 
 Mark workflow.name and workflow.description as freetext index sources for marketing search of flows. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
 
-* Modify table workflow
-name, description
+* [Modify table workflow](/en/database/tables/workflow): name, description
+
+### forms
+
+**Step 12**
+
+Mark form.name and form.description as freetext index sources for marketing search. Existing rows are indexed by the upgrade task IndexNewFreetextTables (only the tables new to freetext, once)
+
+* [Modify table form](/en/database/tables/form): name, description
 
 </Update>
 
-<Update label="12.7" description="24.11.2026">
+<Update label="12.7" description="11.18.2026">
 
-### SuperOffice
+### CS
 
-**Step 164 (updated)**
+**Step 77**
 
-Add functional right 'Can override approval text in forms'
+Insert the standard postpone options for every Postponed ticket status that has no ticket_status_postpone rows
 
-Adds the 'forms-override-approval-text' functional right; its name and tooltip, which the role admin needs to list it,
-come from SuperOffice_166. It is deliberately not linked to any role, not even admin-all: it must be granted
-explicitly per role in the role admin.
+**Step 78**
 
-**Step 166**
+Add the postpone option used with a Postponed default status: ej_category.postpone_option_id, ej_category.msg_postpone_option_id and ticket_type.postpone_option_id
 
-Re-import the translated name and description of functional right 'forms-override-approval-text' in all languages
+* [Modify table ej\_category](/en/database/tables/ej-category): postpone\_option\_id, msg\_postpone\_option\_id
+* [Modify table ticket\_type](/en/database/tables/ticket-type): postpone\_option\_id
 
-Replaces the role admin name and tooltip (LocaleText typeId 11 and 12) of the 'forms-override-approval-text' functional right
-that step 164 imported, which was English in every language but Norwegian. The rows are deleted and re-imported, since IMP files only insert.
+**Step 79**
 
-**Step 167**
+Add ticket_priority.deadline_warning, the minutes before the deadline at which requests are shown as approaching (default 15)
 
-Replace all freetextindex indexes with one layout: clustered (table_id, record_id, ownerrecord_id, contact_id, freetextindex_id), nonclustered primary key on freetextindex_id, (freetextwords_id, ownertable_id, ownerrecord_id), (contact_id) and (ownerrecord_id, ownertable_id, freetextwords_id). Deferred: applied right after a legacy freetext wipe, or at the start of a full merge on a nearly empty index
-
-Tenants have drifted into many different freetextindex layouts (no primary key, duplicate primary key indexes, legacy index names,
-other clustered indexes). This step declares one layout for all of them. Rebuilding the indexes of a large freetextindex would hold
-up an upgrade, so the replacement is deferred: each tenant switches right after its next legacy freetext wipe, or at the start of a
-full merge on a nearly empty index. It supersedes the deferred changes of step 165.
-
-* Modify table freetextindex
-
-**Step 168**
-
-Cluster countervalue on its natural key (contact_id, person_id, project_id, record_type, direction, intent_id, sale_status, amountClassId), making the primary key nonclustered, and drop its six nonclustered indexes. Deferred: applied by the SAINT counter regeneration while the table is empty
-
-The SAINT counter regeneration merges its results into COUNTERVALUE owner range by owner range, and SAINT criteria join it on the
-owner: clustering on the natural key (owner, then classification) makes both range seeks without key lookups, and replaces the six
-nonclustered indexes. Rebuilding a large COUNTERVALUE would hold up an upgrade, so every change is deferred: applied by the
-regeneration while the table is empty, after its wipe or before its first import.
-
-* Modify table CounterValue
+* [Modify table ticket\_priority](/en/database/tables/ticket-priority): deadline\_warning
 
 ### ConsentManagement
 
@@ -140,29 +165,37 @@ Step 27 filled the E-marketing purpose's default approval text before it was tra
 This step replaces each language segment that still holds one of those earlier default texts with the translation from
 step 27's resource, so a language the customer has reworded keeps its text.
 
-### CS
-
-**Step 77**
-
-Insert the standard postpone options for every Postponed ticket status that has no ticket_status_postpone rows
-
-**Step 78**
-
-Add the postpone option used with a Postponed default status: ej_category.postpone_option_id, ej_category.msg_postpone_option_id and ticket_type.postpone_option_id
-
-* Modify table ej\_category
-postpone\_option\_id, msg\_postpone\_option\_id
-* Modify table ticket\_type
-postpone\_option\_id
-
 ### NightlyJob
 
 **Step 2**
 
 Add State fields to **nightly_job** table so jobs don't have to use a preference to store their state.
 
-* Modify table nightly\_job
-state
+* [Modify table nightly\_job](/en/database/tables/nightly-job): state
+
+### SuperOffice
+
+**Step 167**
+
+Replace all freetextindex indexes with one layout: clustered (table_id, record_id, ownerrecord_id, contact_id, freetextindex_id), nonclustered primary key on freetextindex_id, (freetextwords_id, ownertable_id, ownerrecord_id), (contact_id) and (ownerrecord_id, ownertable_id, freetextwords_id). Deferred: applied right after a legacy freetext wipe, or at the start of a full merge on a nearly empty index
+
+Tenants have drifted into many different freetextindex layouts (no primary key, duplicate primary key indexes, legacy index names,
+other clustered indexes). This step declares one layout for all of them. Rebuilding the indexes of a large freetextindex would hold
+up an upgrade, so the replacement is deferred: each tenant switches right after its next legacy freetext wipe, or at the start of a
+full merge on a nearly empty index. It supersedes the deferred changes of step 165.
+
+* [Modify table freetextindex](/en/database/tables/freetextindex)
+
+**Step 168**
+
+Cluster countervalue on its natural key (contact_id, person_id, project_id, record_type, direction, intent_id, sale_status, amountClassId), making the primary key nonclustered, and drop its six nonclustered indexes. Deferred: applied by the SAINT counter regeneration while the table is empty
+
+The SAINT counter regeneration merges its results into COUNTERVALUE owner range by owner range, and SAINT criteria join it on the
+owner: clustering on the natural key (owner, then classification) makes both range seeks without key lookups, and replaces the six
+nonclustered indexes. Rebuilding a large COUNTERVALUE would hold up an upgrade, so every change is deferred: applied by the
+regeneration while the table is empty, after its wipe or before its first import.
+
+* [Modify table CounterValue](/en/database/tables/countervalue)
 
 ### Webhooks
 
@@ -172,12 +205,55 @@ Add **developer_portal_id** column to **Webhook** to store the owning partner ap
 
 Store the owning partner application's permanent Developer Portal ID on webhooks so ownership survives secret rotation.
 
-* Modify table Webhook
-developer\_portal\_id
+* [Modify table Webhook](/en/database/tables/webhook): developer\_portal\_id
 
 </Update>
 
-<Update label="12.6" description="04.11.2026">
+<Update label="12.6" description="10.28.2026">
+
+### CS
+
+**Step 74**
+
+Create table ticket_status_postpone for the postpone options offered on a Postponed ticket status
+
+* [Add table ticket\_status\_postpone](/en/database/tables/ticket-status-postpone)
+
+**Step 75**
+
+Add ticket.num_appointments, the number of appointments linked to the request
+
+* [Modify table ticket](/en/database/tables/ticket): num\_appointments
+
+**Step 76**
+
+Add index on ticket.contact_id, used when listing the requests of a company
+
+* [Modify table ticket](/en/database/tables/ticket)
+
+### ConsentManagement
+
+**Step 26**
+
+Adds a new field, consentTextImplicit, to the database. Used for forms where consent is implicit (no checkbox).
+
+* [Modify table ConsentPurpose](/en/database/tables/consentpurpose): consentTextImplicit
+
+### LandingPage
+
+**Step 5**
+
+Add overview_settings to landing_page, holding the associate's overview layout for that landing page as JSON.
+
+* [Modify table landing\_page](/en/database/tables/landing-page): overview\_settings
+
+### NightlyJob
+
+**Step 1**
+
+Create the **nightly_job** table, holding the cross-server lock and the scheduling status of each NetServer nightly job, and move that state out of the **userpreference** table (section DataCollection). Remove obsolete usage statistics preferences and registry entries.
+
+* [Add table nightly\_job](/en/database/tables/nightly-job)
 
 ### SuperOffice
 
@@ -196,8 +272,7 @@ Increase length of login.ns_secret from 2000 to 4000 characters, to fit bearer-t
 
 A bs1: bearer-token secret is the token plus a third for base64, so 2000 leaves too little headroom for access tokens.
 
-* Modify table login
-ns\_secret
+* [Modify table login](/en/database/tables/login): ns\_secret
 
 **Step 162**
 
@@ -207,15 +282,14 @@ No longer used; appointment.ticket_id is added by step 163
 
 Add appointment.ticket_id, linking an appointment to a request (one request, many appointments); nullable like sale_id and project_id. Drops the NOT NULL version from step 162 first, if present
 
-* Modify table appointment
-ticket\_id, ticket\_id
+* [Modify table appointment](/en/database/tables/appointment): ticket\_id, ticket\_id
 
 **Step 164**
 
 Add functional right 'Can override approval text in forms'
 
-Adds the 'forms-override-approval-text' functional right with its name and tooltip; the role admin only lists
-rights that have both. It is deliberately not linked to any role, not even admin-all: it must be granted
+Adds the 'forms-override-approval-text' functional right; its name and tooltip, which the role admin needs to list it,
+come from SuperOffice_166. It is deliberately not linked to any role, not even admin-all: it must be granted
 explicitly per role in the role admin.
 
 **Step 165**
@@ -227,71 +301,7 @@ read, so those reads need no key lookups. Building it on a large freetextindex w
 deferred: applied right after a legacy freetext wipe, or at the start of a full merge on a nearly empty index. Otherwise they stay
 pending until a later plain AddIndex/DeleteIndex step.
 
-* Modify table freetextindex
-
-### ai
-
-**Step 4**
-
-Set even more default values for AI preferences.
-
-**Step 5**
-
-Set maxint default values for AI credit limit preferences.
-
-initialize system-wide AI preference defaults and set AI credit limits to `Int32.MaxValue`.
-
-### ConsentManagement
-
-**Step 26**
-
-Adds a new field, consentTextImplicit, to the database. Used for forms where consent is implicit (no checkbox).
-
-* Modify table ConsentPurpose
-consentTextImplicit
-
-### CS
-
-**Step 73**
-
-Add icon_name to extra_tables for storing the Phosphor icon chosen for a custom object; takes precedence over the uploaded SVG in icon_id
-
-* Modify table extra\_tables
-icon\_name
-
-**Step 74**
-
-Create table ticket_status_postpone for the postpone options offered on a Postponed ticket status
-
-* Add table ticket\_status\_postpone
-
-**Step 75**
-
-Add ticket.num_appointments, the number of appointments linked to the request
-
-* Modify table ticket
-num\_appointments
-
-**Step 76**
-
-Add index on ticket.contact_id, used when listing the requests of a company
-
-* Modify table ticket
-
-### LandingPage
-
-**Step 5**
-
-Add overview_settings to landing_page, holding the associate's overview layout for that landing page as JSON.
-
-* Modify table landing\_page
-overview\_settings
-
-### NightlyJob
-
-Create the **nightly_job** table, holding the cross-server lock and the scheduling status of each NetServer nightly job, and move that state out of the **userpreference** table (section DataCollection). Remove obsolete usage statistics preferences and registry entries.
-
-* Add table nightly\_job
+* [Modify table freetextindex](/en/database/tables/freetextindex)
 
 ### UserPreference
 
@@ -305,9 +315,51 @@ Add default TRUE value for Startpage preference
 
 Add default TRUE value for Startpage preference
 
+### ai
+
+**Step 5**
+
+Set maxint default values for AI credit limit preferences.
+
+initialize system-wide AI preference defaults and set AI credit limits to `MaxValue`.
+
 </Update>
 
-<Update label="12.5" description="13.10.2026">
+<Update label="12.5" description="10.07.2026">
+
+### CS
+
+**Step 73**
+
+Add icon_name to extra_tables for storing the Phosphor icon chosen for a custom object; takes precedence over the uploaded SVG in icon_id
+
+* [Modify table extra\_tables](/en/database/tables/extra-tables): icon\_name
+
+### ConsentManagement
+
+**Step 25**
+
+Add 'Agent' as a GDPR consent source (key AGENT), for data created or enriched by agents
+
+### Copilot
+
+**Step 3**
+
+Add Copilot preference defaults: allow web search
+
+### NewsFeed
+
+**Step 5**
+
+Add FromCategoryIdentifier to `NewsFeedItem` so that start page can open filter/count by type without worrying about translation/languages.
+
+* [Modify table NewsFeedItem](/en/database/tables/newsfeeditem): FromCategoryIdentifier
+
+**Step 6**
+
+Add FromIdentifier to `NewsFeedItem` so that start page can open filter/count by agent id without worrying about translation/languages.
+
+* [Modify table NewsFeedItem](/en/database/tables/newsfeeditem): FromIdentifier
 
 ### SuperOffice
 
@@ -315,9 +367,8 @@ Add default TRUE value for Startpage preference
 
 Create table authentication_session (per-user authenticated session with encrypted OIDC tokens, last seen and ns_secret expiry) and add a foreign key from login to it
 
-* Add table authentication\_session
-* Modify table login
-authentication\_session\_id
+* [Add table authentication\_session](/en/database/tables/authentication-session)
+* [Modify table login](/en/database/tables/login): authentication\_session\_id
 
 **Step 156**
 
@@ -327,20 +378,16 @@ Bug 118450 (merging moved the interest link rows at row level without recounting
 interest list item left the counters of everyone linked to it untouched) are fixed in code; this repairs the
 rows that have already drifted.
 
-* Modify table person
-activeInterests
-* Modify table contact
-activeInterests
-* Modify table personinterest
+* [Modify table person](/en/database/tables/person): activeInterests
+* [Modify table contact](/en/database/tables/contact): activeInterests
+* [Modify table personinterest](/en/database/tables/personinterest)
 
 **Step 157**
 
 Adding prospecting/enrichment fields to contact and person
 
-* Modify table contact
-numEmployees, yearFounded, revenueYear, revenueBasecurrency, sharecapitalBasecurrency, sourcedFrom, linkedinUrl, contextText\_id
-* Modify table person
-sourcedFrom, linkedinUrl, contextText\_id
+* [Modify table contact](/en/database/tables/contact): numEmployees, yearFounded, revenueYear, revenueBasecurrency, sharecapitalBasecurrency, sourcedFrom, linkedinUrl, contextText\_id
+* [Modify table person](/en/database/tables/person): sourcedFrom, linkedinUrl, contextText\_id
 
 **Step 158**
 
@@ -360,54 +407,35 @@ roles get it by assignment in the role admin.
 
 Set more default values for AI preferences.
 
-### ConsentManagement
+**Step 4**
 
-**Step 11 (updated)**
-
-Make the person_id + consentPurpose_id index unique, this is an important constraint
-
-* Modify table ConsentPerson
-* Modify table ShipmentTypeReservation
-* Modify table ConsentPurpose
-* Modify table ConsentSource
-* Modify table LegalBase
-* Modify table ShipmentType
-
-**Step 25**
-
-Add 'Agent' as a GDPR consent source (key AGENT), for data created or enriched by agents
-
-### Copilot
-
-**Step 3**
-
-Add Copilot preference defaults: allow web search
-
-### Mention
-
-Add table for @-mentions: one row per colleague tagged with @ in a request comment, tracking read state and a text snippet for display.
-
-* Add table mention
-
-### NewsFeed
-
-**Step 5**
-
-Add FromCategoryIdentifier to `NewsFeedItem` so that start page can open filter/count by type without worrying about translation/languages.
-
-* Modify table NewsFeedItem
-FromCategoryIdentifier
-
-**Step 6**
-
-Add FromIdentifier to `NewsFeedItem` so that start page can open filter/count by agent id without worrying about translation/languages.
-
-* Modify table NewsFeedItem
-FromIdentifier
+Set even more default values for AI preferences.
 
 </Update>
 
-<Update label="12.4" description="17.09.2026">
+<Update label="12.4" description="09.11.2026">
+
+### Mention
+
+**Step 1**
+
+Add table for @-mentions: one row per colleague tagged with @ in a request comment, tracking read state and a text snippet for display.
+
+* [Add table mention](/en/database/tables/mention)
+
+### NewsFeed
+
+**Step 3**
+
+Add SourceSoProtocol to `NewsFeedItem` so that start page can open the agent topic directly.
+
+* [Modify table NewsFeedItem](/en/database/tables/newsfeeditem): SourceSoProtocol
+
+**Step 4**
+
+Add Type to `NewsFeedItem` so that start page can open filter/count by message type without analyzing the CTAs or message content.
+
+* [Modify table NewsFeedItem](/en/database/tables/newsfeeditem): Type
 
 ### SuperOffice
 
@@ -419,40 +447,9 @@ Improve the Dutch translations of the built-in Lead status list items 'Contactin
 
 Ensure SaintConfiguration has exactly one row per owner table: remove duplicates (highest id wins) and insert missing rows for contact, person and project
 
-**Step 154**
-
-Add a unique index on SaintConfiguration.ownerTable, so that an owner table can never get more than one configuration row
-
-* Modify table SaintConfiguration
-
-### NewsFeed
-
-**Step 3**
-
-Add SourceSoProtocol to `NewsFeedItem` so that start page can open the agent topic directly.
-
-* Modify table NewsFeedItem
-SourceSoProtocol
-
-**Step 4**
-
-Add Type to `NewsFeedItem` so that start page can open filter/count by message type without analyzing the CTAs or message content.
-
-* Modify table NewsFeedItem
-Type
-
 </Update>
 
-<Update label="12.3" description="27.08.2026">
-
-### inbox
-
-**Step 14**
-
-Delete obsolete field simple_mode on email_account (superseded by the user preference), and remove the obsolete Mail preferences (EnableMailSync, FirstMailSync, MailSyncTimer, CheckForDuplicates, RemoveAfterArchive, IsEmailInstalled, IsFaxInstalled) from prefdesc and userpreference.
-
-* Modify table email\_account
-simple\_mode
+<Update label="12.3" description="08.21.2026">
 
 ### LandingPage
 
@@ -461,28 +458,27 @@ simple\_mode
 Rename table landing_page_pin to landing_page_tab and its primary key landing_page_pin_id to landing_page_tab_id.
 
 * Rename table landing\_page\_pin to landing\_page\_tab
-* Modify table landing\_page\_tab
-landing\_page\_pin\_id
+* [Modify table landing\_page\_tab](/en/database/tables/landing-page-tab): landing\_page\_pin\_id
 
 **Step 3**
 
 Add columns pinned, rank and tab_type to landing_page_tab, now that it stores all tabs (not only pinned ones).
 
-* Modify table landing\_page\_tab
-pinned, rank, tab\_type
+* [Modify table landing\_page\_tab](/en/database/tables/landing-page-tab): pinned, rank, tab\_type
 
 **Step 4**
 
 Add provider_name to landing_page_tab (and widen its unique index to include it) so hardcoded provider tabs (e.g. LastTickets, FavouriteTickets) can be stored alongside selection and entity tabs.
 
-* Modify table landing\_page\_tab
-provider\_name
+* [Modify table landing\_page\_tab](/en/database/tables/landing-page-tab): provider\_name
 
 ### NavigationHistory
 
+**Step 1**
+
 Create the navigation_history table, holding per-associate Current (persisted soprotocol) and Recent navigation entries, and migrate individual-level SuperMode navigation values out of the userpreference table.
 
-* Add table navigation\_history
+* [Add table navigation\_history](/en/database/tables/navigation-history)
 
 ### NewsFeed
 
@@ -490,9 +486,8 @@ Create the navigation_history table, holding per-associate Current (persisted so
 
 Add Location and RatingPercent to `NewsFeedItem`. Bump CTA Identifier length to 1000.
 
-* Modify table NewsFeedItem
-Location, RatingPercent
-* Modify table NewsFeedItemCta
-Identifier
+* [Modify table NewsFeedItem](/en/database/tables/newsfeeditem): Location, RatingPercent
+* [Modify table NewsFeedItemCta](/en/database/tables/newsfeeditemcta): Identifier
 
 </Update>
+

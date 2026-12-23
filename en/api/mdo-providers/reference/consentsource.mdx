@@ -1,17 +1,15 @@
 ---
-title: consentsource
+title: "consentsource"
 keywords: mdoprovider mdo provider consentsource
-description: MDO list provider for Consent source
+description: "MDO list provider for Consent source"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "consentsource" MDO List
-
 MDO list provider for Consent source
 
-Implemented by the ConsentSourceListProvider class.
+Implemented by the `SuperOffice.CRM.Lists.ConsentSourceListProvider` class.
 The name of the MDO list is 'consentsource'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("consentsource", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -49,12 +46,13 @@ foreach (var item in listProvider.RootItems) {
 |9|Unknown||0|
 |10|Agent||0|
 
+
 ## Related MDO Lists
 
-* "consentsourceheadings"
-* "consentsourceheadingswithallitem"
-* "consentsourceheadingswithallitemwithnoselection"
-* "consentsourceheadingswithnoselection"
-* "consentsourcewithallitem"
-* "consentsourcewithallitemwithnoselection"
-* "consentsourcewithnoselection"
+* `consentsourceheadings`
+* `consentsourceheadingswithallitem`
+* `consentsourceheadingswithallitemwithnoselection`
+* `consentsourceheadingswithnoselection`
+* `consentsourcewithallitem`
+* `consentsourcewithallitemwithnoselection`
+* `consentsourcewithnoselection`

@@ -1,17 +1,15 @@
 ---
-title: ticketslevel
+title: "ticketslevel"
 keywords: mdoprovider mdo provider ticketslevel
-description: Ticket Security Level
+description: "Ticket Security Level"
 generated: true
 content_type: reference
 envir: online
 ---
 
-## "ticketslevel" MDO List
-
 Ticket Security Level
 
-Implemented by the TicketSLevelProvider class.
+Implemented by the `SuperOffice.CRM.Lists.TicketSLevelProvider` class.
 The name of the MDO list is 'ticketslevel'.
 
 ## Sample Request
@@ -25,7 +23,6 @@ Accept-Language: *
 ```
 
 ## Sample Code
-
 ```cs
 var listProvider = ClassFactory.CreateRequired<SuperOffice.CRM.Lists.ISoListProviderFactory>().Create("ticketslevel", forceFlatList: true);
 foreach (var item in listProvider.RootItems) {
@@ -38,16 +35,17 @@ foreach (var item in listProvider.RootItems) {
 
 |Id   | Name  |StyleHint|ExtraInfo |
 | --- | ----- | ------- | -------- |
-|0|||Unknown|
-|1|||Internal|
-|2|||External|
+|0|Unknown||Unknown|
+|1|Internal||Internal|
+|2|External||External|
+
 
 ## Related MDO Lists
 
-* "ticketslevelheadings"
-* "ticketslevelheadingswithallitem"
-* "ticketslevelheadingswithallitemwithnoselection"
-* "ticketslevelheadingswithnoselection"
-* "ticketslevelwithallitem"
-* "ticketslevelwithallitemwithnoselection"
-* "ticketslevelwithnoselection"
+* `ticketslevelheadings`
+* `ticketslevelheadingswithallitem`
+* `ticketslevelheadingswithallitemwithnoselection`
+* `ticketslevelheadingswithnoselection`
+* `ticketslevelwithallitem`
+* `ticketslevelwithallitemwithnoselection`
+* `ticketslevelwithnoselection`
