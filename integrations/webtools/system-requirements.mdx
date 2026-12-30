@@ -3,8 +3,8 @@ uid: webtools-system-requirements
 title: System requirements for WebTools
 description: System requirements for WebTools
 keywords: ['requirements for WebTools', 'compatibility', 'system requirements']
-author: digitaldiina
-date: 03.24.2026
+author: digitaldiina, eren-donmez
+date: 01.05.2027
 content_type: reference
 category: integration
 topic: WebTools
@@ -17,7 +17,7 @@ redirect_from: /en/document/webtools/system-requirements
 
 ## Requisites
 
-* [Microsoft .Net Framework 4.7.2][3] for WebTools 12.0 and newer.
+* [Microsoft .Net Framework 4.7.2][3] or newer for WebTools 12.0 and newer. From WebTools for Windows 14, the installer doesn't include .NET Framework, so it must be on the computer before you install WebTools.
 * [Microsoft .Net Framework 4.5.1][1] for WebTools 11.7 and older.
 * VSTO 2010 runtime (32bit or 64bit) for Ribbons
 * Visual C++ 2017 runtime for x86 (version 14.14.26429.4)
@@ -39,6 +39,10 @@ The installation of the WebTools does not require administrative privileges, but
 MailLink stores its configuration in the *%appdata%* folder under *SuperOffice\MailLink*. This folder is part of a roaming profile so the MailLink configuration is not forgotten when the user signs out and back in again.
 
 ## Version compatibility
+
+### WebTools for Windows 14 and newer
+
+WebTools for Windows 14 and newer works with SuperOffice CRM Online only. For SuperOffice CRM Onsite, use WebTools 13.
 
 ### SuperOffice 11.11 and newer
 
