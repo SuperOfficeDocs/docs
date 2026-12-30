@@ -5,7 +5,7 @@ sidebarTitle: "Release overview"
 description: Release notes. What's new in SuperOffice Integrations
 keywords: ['integration', 'app', 'App Store', 'product release']
 author: kirstiaa, schildea
-date: 12.15.2026
+date: 01.05.2027
 content_type: release-note
 audience: person
 audience_tooltip: SuperOffice CRM
@@ -15,6 +15,10 @@ language: en
 
 ## Product integrations updates
 
+* [WebTools for Windows][21] - 14.0.2 (05.01.2027)
+  * Automatic upgrades - From version 14, WebTools downloads and installs new versions by itself.
+  * Installation without administrator rights.
+  * For SuperOffice CRM Online only. Onsite customers stay on WebTools 13.
 * [SuperOffice for Outlook][3] - 6.4.16 (10.12.2026)
   * Comment and AI summary - Add context when you save an email, or generate an AI summary of it. Included in CRM Suite Core and higher.
   * AI-suggested details when adding a contact - SuperOffice AI suggests details from the email signature, for the sender and for people in To and Cc.
@@ -77,7 +81,7 @@ Current version: For the latest version numbers and release details for all prod
 | Video Meetings | 2.14 | 20.10.2026 |
 | Webex Notify | 14.0 | 01.10.2026 |
 | WebTools for Mac | 13.4 | 25.09.2026 |
-| WebTools for Windows | 13.2.3 | 24.03.2026 |
+| WebTools for Windows | 14.0.2 | 05.01.2027 |
 | Zapier | 3.5.11 | 21.09.2026 |
 
 ## SuperOffice App Store

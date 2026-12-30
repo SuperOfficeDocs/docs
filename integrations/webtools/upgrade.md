@@ -3,8 +3,8 @@ uid: webtools-upgrade
 title: Upgrade WebTools
 description: Upgrade WebTools, Hide download dialog
 keywords: ['upgrade WebTools']
-author: digitaldiina
-date: 03.24.2026
+author: digitaldiina, eren-donmez
+date: 01.05.2027
 content_type: howto
 category: integration
 topic: WebTools
@@ -15,6 +15,8 @@ language: en
 userflow_index: true
 redirect_from: /en/document/webtools/upgrade
 ---
+
+This page is for administrators of SuperOffice CRM Onsite, which uses WebTools for Windows 13 and older. WebTools for Windows 14 and newer works with SuperOffice CRM Online only and upgrades automatically. See [Install WebTools][2].
 
 When the user logs in to an updated Web installation, WebTools will detect there is an updated version available and prompt the user for an upgrade. Versioning in SuperOffice is defined as "MAJOR.MINOR.BUILD.REVISION". The user will be "forced" to upgrade if the MAJOR component is higher than the current major version of WebTools. Other changes are optional upgrades.
 
@@ -70,6 +72,7 @@ Since SuperOffice 9 it is possible to suppress the WebTools installation and upg
 ![Install and upgrade dialog -screenshot][img5]
 
 [1]: /en/onsite/web-config/downloads
+[2]: ./install#upgrade
 
 [img4]: /media/loc/en/integrations/webtools/11035-21656.jpg
 [img5]: /media/loc/en/integrations/webtools/upgrade-preferences.jpg

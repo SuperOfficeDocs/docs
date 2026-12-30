@@ -3,8 +3,8 @@ uid: webtools-deploy
 title: WebTools deployment in a restricted environment
 description: WebTools deployment in a restricted environment
 keywords: ['deploy WebTools', 'SoConfig']
-author: digitaldiina
-date: 03.24.2026
+author: digitaldiina, eren-donmez
+date: 01.05.2027
 content_type: howto
 category: integration
 topic: WebTools
@@ -27,6 +27,13 @@ When deploying through GPO or other alternatives, executing the *SoConfig* file 
 <Note>
 If you are not the administrator, you get WebTools installed in *c:\users\\\<yourname>\appdata\local\SuperOffice*. To install on *C:\Program files*, you need to be the local administrator.
 </Note>
+
+## WebTools for Windows 14 and newer
+
+* WebTools 14 works with SuperOffice CRM Online only. For SuperOffice CRM Onsite, deploy WebTools 13.
+* WebTools that an administrator installs for all users doesn't upgrade automatically. Deploy each new version yourself.
+* Microsoft .NET Framework 4.7.2 or newer must be on the computer before you deploy WebTools. See the [system requirements][5].
+* The website address in the *SoConfig* file must include your customer ID, for example `https://online.superoffice.com/Cust12345`.
 
 ## Overview
 
@@ -266,7 +273,7 @@ exit
     ```
 
     <Tip>
-    For SuperOffice Online, set `SuperOfficeWebUrl` to your CRM Online URL (for example, `https://online.superoffice.com/Cust12345` or `https://online.superoffice.com/login`).
+    For SuperOffice Online, set `SuperOfficeWebUrl` to your CRM Online URL with your customer ID (for example, `https://online.superoffice.com/Cust12345`). WebTools 14 rejects addresses without a customer ID, such as `https://online.superoffice.com/login`.
     </Tip>
 
 1. Restart the target computer.
