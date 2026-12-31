@@ -39,6 +39,24 @@
           "integrations/connect-erp/business-nxt/troubleshooting",
           "integrations/connect-erp/business-nxt/supported-fields"
         ]
+      },
+      {
+        "group": "Tripletex",
+        "root": "integrations/connect-erp/tripletex/index",
+        "pages": [
+          "integrations/connect-erp/tripletex/requirements",
+          "integrations/connect-erp/tripletex/plan-the-integration",
+          "integrations/connect-erp/tripletex/set-up-tripletex",
+          "integrations/connect-erp/tripletex/set-up-company-sync",
+          "integrations/connect-erp/tripletex/set-up-contact-sync",
+          "integrations/connect-erp/tripletex/set-up-product-sync",
+          "integrations/connect-erp/tripletex/set-up-order-sync",
+          "integrations/connect-erp/tripletex/add-panels",
+          "integrations/connect-erp/tripletex/initial-match",
+          "integrations/connect-erp/tripletex/verify-finalize",
+          "integrations/connect-erp/tripletex/troubleshooting",
+          "integrations/connect-erp/tripletex/supported-fields"
+        ]
       }
     ]
   },

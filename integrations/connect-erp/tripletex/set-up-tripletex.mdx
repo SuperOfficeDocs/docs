@@ -1,0 +1,49 @@
+---
+title: Set up Tripletex for ConnectERP
+sidebarTitle: Set up Tripletex
+description: Tripletex preparations required before setting up the ConnectERP integration, including the API employee tokens and the Panels trial account.
+keywords: ['ConnectERP', 'Tripletex', 'API token', 'employee token', 'API Access', 'Panels', 'prerequisite']
+author: marcelspapens
+date: 12.30.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+Complete these steps in Tripletex and in Panels before you configure SuperOffice. They're one-time preparations that apply to all CRM Suites.
+
+## Step 1: Create the API employee tokens
+
+You need two tokens: one for DataBridge and one for Panels. Create both on the employee's **API Access** tab. Copy each token when it's created, because it isn't shown again.
+
+1. In Tripletex, go to **Company > Employees**, and open the employee. If the employee isn't listed, create the employee first.
+1. Open the **API Access** tab.
+1. Click **New Token**. In the **New Employee Token** dialog, enable **Adapted Setup** and select **All Entitlements**.
+1. Set the application name to `Databridge_SuperOffice`, and enter a descriptive name, such as *ConnectERP DataBridge*.
+1. Click **Create Token**, and copy the token.
+1. Click **New Token** again. Enable **Adapted Setup**, select **All Entitlements**, and set the application name to `Panels_SuperOffice`. Enter a name such as *ConnectERP Panels*.
+1. Click **Create Token**, and copy the token.
+
+<Note>
+You need both tokens for a full ConnectERP setup.
+</Note>
+
+## Step 2: Create a Panels account
+
+The Orders and Invoices panels are hosted by Panels for SuperOffice. Create a trial account before you set up the integration.
+
+1. Go to [Panels sign-up][1].
+1. Set the time zone.
+1. Accept the Terms & Conditions and the Privacy Policy.
+1. Click **Continue**.
+
+## Next step
+
+Continue with [Set up company sync][2].
+
+[1]: https://my-panels.infobridgeuniverse.com/Account/SignUp
+[2]: /integrations/connect-erp/tripletex/set-up-company-sync

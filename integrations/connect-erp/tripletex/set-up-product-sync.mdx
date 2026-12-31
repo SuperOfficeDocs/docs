@@ -1,0 +1,49 @@
+---
+title: Set up product sync for Tripletex
+sidebarTitle: Set up product sync
+description: How to configure the daily product import from Tripletex into the SuperOffice price list.
+keywords: ['ConnectERP', 'Tripletex', 'product sync', 'inventory', 'price list', 'VAT', 'DataBridge']
+author: marcelspapens
+date: 12.30.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+This page covers the daily product import. Tripletex is the leading system for products. The products are imported into the SuperOffice price list, so that quote lines can match a Tripletex product when a quote is sent.
+
+## Import the product sync integration
+
+### Integration: Tripletex Product Sync (Daily)
+
+1. In DataBridge, import *Tripletex Product Sync (Daily).ndb*, and paste the Tripletex token.
+1. On the **Source** page, check that Tripletex data appears in the preview.
+1. On the **Data** page, check the fields, and fix any error messages. Then update these transformations to match your values:
+   * **VAT Percentage**: the VAT percentages for your country.
+   * **SuperOffice Price List**: an existing price list in SuperOffice. See [Plan the integration][1].
+   * **Price Unit**: the existing values in SuperOffice.
+   * **Product Type** and **Product Family**: the existing values in SuperOffice.
+1. Click **Next** to the **Destination** page. On the **Price list** and **Product** tabs, select a value for each default value.
+1. On the **Process** page, check the schedule, and set **Start on** to a future date.
+1. On the **Summary** page, click **Save**.
+1. Immediately disable the integration from its name in the upper-left corner.
+
+<Tip>
+Incorrect value mappings are the most common cause of products that are imported with the wrong VAT rate or into the wrong price list. Prepare them before the configuration session.
+</Tip>
+
+Tripletex products with a price of zero are skipped.
+
+You enable this integration in [Verify and finalize][2].
+
+## Next step
+
+Continue with [Set up order sync][3].
+
+[1]: /integrations/connect-erp/tripletex/plan-the-integration
+[2]: /integrations/connect-erp/tripletex/verify-finalize
+[3]: /integrations/connect-erp/tripletex/set-up-order-sync

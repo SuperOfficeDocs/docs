@@ -1,0 +1,68 @@
+---
+title: Requirements for ConnectERP with Tripletex
+sidebarTitle: Requirements
+description: Subscriptions, Tripletex user and API tokens, SuperOffice user rights, and files required for the ConnectERP integration with Tripletex.
+keywords: ['ConnectERP', 'subscription', 'user right', 'download', 'Tripletex', 'API token', 'prerequisite']
+author: marcelspapens
+date: 12.30.2026
+content_type: concept
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related:
+  - /integrations/connect-erp/tripletex/plan-the-integration
+  - /integrations/connect-erp/tripletex/set-up-tripletex
+language: en
+userflow_index: true
+---
+
+Check that these requirements are met before you start the setup. Missing requirements and skipped preparations are the most common cause of a failed or incomplete integration.
+
+## Subscriptions
+
+* **Tripletex:** an active subscription, and a Tripletex employee who can create API tokens
+* **SuperOffice CRM:** CRM Suite Core or higher
+* **ConnectERP:** ConnectERP Standard or ConnectERP Professional. The panels require an active ConnectERP subscription on the SuperOffice tenant.
+* **SuperOffice Sales Premium:** at least one Sales Premium user subscription, to use the quote features (for [order sync][1])
+
+## Tripletex employee and API tokens
+
+Use a dedicated Tripletex employee for the integration, and don't use a personal account. If that employee leaves, the integration breaks.
+
+The integration uses two API employee tokens, created on the employee's **API Access** tab:
+
+* One token for DataBridge, with the application name `Databridge_SuperOffice`
+* One token for Panels, with the application name `Panels_SuperOffice`
+
+One DataBridge token is shared by all DataBridge integrations. See [Set up Tripletex][2] for the steps.
+
+## SuperOffice user rights
+
+Users who need to push data to Tripletex manually must have **edit rights** on the relevant card:
+
+| Action | Required right |
+|---|---|
+| Create company in Tripletex | Edit right on Company card |
+| Create or update person in Tripletex | Edit right on Contact card |
+| Create order in Tripletex | Edit right on Sale card |
+
+Users without edit rights don't see the action buttons. The setup assumes a user group called **Administration** for users who may push data to Tripletex. Normal users get read-only access to the Tripletex key figures and archives.
+
+## Downloads {#downloads}
+
+<Note>
+Files are updated periodically. Always download the latest version before starting a new installation.
+</Note>
+
+### DataBridge integrations
+
+| File | Description | Last updated |
+|---|---|---|
+| <a href="/downloads/connect-erp/databridge-integrations-tripletex.zip" download>databridge-integrations-tripletex.zip</a> | The seven DataBridge integrations for the standard Tripletex integration | 31.12.2026 |
+| <a href="/downloads/connect-erp/databridge-integrations-initial-import-tripletex.zip" download>databridge-integrations-initial-import-tripletex.zip</a> | Three DataBridge integrations for the initial company match | 16.09.2025 |
+
+### CRMScripts
+
+| File | Description | Last updated |
+|---|---|---|
+| <a href="/downloads/connect-erp/crmscripts-tripletex.zip" download>crmscripts-tripletex.zip</a> | Three CRMScripts for manually pushing companies, contacts, and orders to Tripletex | 16.09.2025 |

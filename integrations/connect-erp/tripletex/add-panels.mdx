@@ -1,0 +1,50 @@
+---
+title: Add panels for Tripletex
+sidebarTitle: Add panels
+description: How to connect the Orders and Invoices panels from Tripletex to SuperOffice company cards.
+keywords: ['ConnectERP', 'Tripletex', 'panels', 'orders', 'invoices', 'archive', 'Panels for SuperOffice']
+author: marcelspapens
+date: 12.30.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+The Orders and Invoices archives on the Company card are hosted by Panels for SuperOffice. They read live data directly from Tripletex, filtered by the customer number on the SuperOffice company. The data isn't copied into SuperOffice.
+
+<Note>
+An active ConnectERP subscription on your SuperOffice tenant is required for the Tripletex Order and Invoice panels to display.
+</Note>
+
+<Tip>
+Connect the panels before you start the integration. You need the Panels token from [Set up Tripletex][1].
+</Tip>
+
+## Step 1: Add the Orders panel
+
+1. Sign in to Panels for SuperOffice.
+1. Click **Create a new panel**, and enter **Orders (Tripletex)** as the name.
+1. Select **Tripletex Order panel** as the panel type, and click **Next**.
+1. Select **Company user-defined: ERP Customer Number** as the SuperOffice Customer ID field.
+1. Paste the Panels token, and click **Next**.
+1. Review the details, and click **Save and Publish**.
+
+## Step 2: Add the Invoices panel
+
+1. Click **Create a new panel**, and enter **Invoices (Tripletex)** as the name.
+1. Select **Tripletex Invoice panel** as the panel type, and click **Next**.
+1. Select **Company user-defined: ERP Customer Number** as the SuperOffice Customer ID field.
+1. Paste the Panels token, and click **Next**.
+1. Review the details, and click **Save and Publish**.
+
+## Next step
+
+Continue with [Initial match of companies][2], or go straight to [Verify and finalize][3].
+
+[1]: /integrations/connect-erp/tripletex/set-up-tripletex
+[2]: /integrations/connect-erp/tripletex/initial-match
+[3]: /integrations/connect-erp/tripletex/verify-finalize

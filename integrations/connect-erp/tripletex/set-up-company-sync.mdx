@@ -1,0 +1,130 @@
+---
+title: Set up company sync for Tripletex
+sidebarTitle: Set up company sync
+description: How to configure the customer synchronization between SuperOffice CRM and Tripletex.
+keywords: ['ConnectERP', 'Tripletex', 'company sync', 'customer', 'user-defined fields', 'selection', 'DataBridge', 'CRMScript']
+author: marcelspapens
+date: 12.30.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+This page covers the steps to sync customers between SuperOffice and Tripletex. A customer is created in Tripletex from a SuperOffice company on demand. After that, Tripletex is the leading system, and the hourly integration keeps the SuperOffice company up to date.
+
+## Step 1: Create the user-defined fields on the Company card
+
+Go to **SuperOffice Admin > Fields > Company > Add**. Create each field below, set it to **Read-Only**, and click **Publish**.
+
+| # | Field name | Type | Prog ID |
+|---|---|---|---|
+| 1 | Linked to ERP | Checkbox | `COMPANYLINKEDTOERP` |
+| 2 | ERP Cust. Number | Number | `COMPANYERPCUSTOMERNUMBER` |
+| 3 | Payment Terms | Short text | `COMPANYPAYMENTTERMS` |
+| 4 | Last Sync Date | Date | `COMPANYLASTSYNCDATE` |
+| 5 | Currency | Short text | `COMPANYCURRENCY` |
+| 6 | Balance | Decimal | `COMPANYBALANCE` |
+| 7 | Total disc. % | Decimal | `COMPANYSUGGESTEDDISCOUNT` |
+| 8 | Sales this year | Decimal | `COMPANYSALESYEAR` |
+| 9 | ERP Cust. ID | Number | `COMPANYERPCUSTOMERID` |
+
+<Warning>
+Use the Prog IDs exactly as listed. Write down the SuperOffice template variable for **ERP Cust. ID**, because you need it later.
+</Warning>
+
+## Step 2: Create the company selection
+
+DataBridge uses this selection as its data template.
+
+1. Click **New > Selection**, and select **Find Company**.
+1. Add a criterion: **Company name**, **Is not**, and a single space as the value. If your company list is very large, use a different criterion that still returns at least one result.
+1. Run the search, and confirm that at least one result appears.
+1. Click **Save as a selection**, select **Dynamic selection**, and name it **DB – Template: Companies**.
+
+<Note>
+Make sure at least one result appears before you save. An empty selection can make DataBridge fail when the integration runs.
+</Note>
+
+## Step 3: Add the company screen layouts
+
+### Default layout for all users
+
+1. Go to **SuperOffice Admin > Screen Designer > Company > Main cards > Default layout**.
+1. Click the orange pencil button, then **Add**.
+1. Enter **ERP (Tripletex)** as the tab title, and select one column.
+1. Add a **Label** named **Tripletex Key Figures**. Set it to bold, large, and left-aligned.
+1. Drag the company user-defined fields from step 1 onto the canvas.
+1. Click **Save + publish**.
+
+### Administration layout for users with Tripletex rights
+
+1. Go to **Screen Designer > Company > Main cards**, and click **Add**.
+1. Select **Create new based on Default Layout**, and name it **Administration**.
+1. Under **Assign to**, select the user roles that should see the Tripletex actions.
+1. Open the layout, go to the **ERP (Tripletex)** tab, and select **2 columns**.
+1. In the second column, add a **Label** named **Tripletex Actions**. Set it to bold, large, and left-aligned.
+1. Add a **Button** in the second column:
+   * Name: **Create Company in Tripletex**
+   * Action: **Execute CRMScript**
+   * CRMScript: **Company to Tripletex**
+   * Mode: **Always**
+   * Tooltip: **Create Company in Tripletex**
+1. Click **Save + publish**.
+
+<Tip>
+The user-defined fields also appear on the **More** tab. Remove them from the More tab to avoid confusion.
+</Tip>
+
+## Step 4: Add the Company to Tripletex CRMScript
+
+Download the CRMScripts from [Requirements][1] and extract the zip file. It contains three `.txt` files.
+
+1. Go to **SuperOffice Admin > CRMScript > New Script**.
+1. Enter **Company to Tripletex** as the name. On the **Script** tab, paste the content of the *Company to Tripletex* file.
+1. In the configuration section at the top of the script:
+   * Set `erpPlatform` to the name you want users to see in dialogs, such as `"Tripletex"`.
+   * Leave `instantJobUrl` empty for now. You add it in [Verify and finalize][2].
+1. Click **OK**.
+
+## Step 5: Import the customer sync integrations
+
+Have your Tripletex employee token ready. You paste it into each integration.
+
+### Integration: Tripletex Customer Sync (Button)
+
+This integration is triggered manually when a user clicks **Create Company in Tripletex**.
+
+1. In DataBridge, open the **Integrations** page, and click **import** in the **Start new integration** tile.
+1. Select the file *Tripletex Customer Sync (Button).ndb*, and paste the Tripletex token.
+1. On the **Source** page, select **DB – Template: Companies**.
+1. On the **Data** page, check the fields, and fix any error messages. Check the values in the Map List transformations against the Tripletex lists.
+1. Click **Next** through the **Destination** page to the **Process** page.
+1. Click the copy icon to copy the **Instant Job URL**. Save it as the *Company URL*.
+1. On the **Summary** page, click **Save**.
+
+### Integration: Tripletex Customer Sync (Hourly)
+
+This integration keeps linked companies up to date with changes from Tripletex.
+
+1. Import *Tripletex Customer Sync (Hourly).ndb*, and paste the Tripletex token.
+1. On the **Source** page, check that Tripletex data appears in the preview.
+1. On the **Data** page, check the fields, and make sure the mapped lists and static fields match the SuperOffice lists.
+1. On the **Destination** page, go to the **Company** tab, and select a value for each default value.
+1. On the **Process** page, check the schedule, and set **Start on** to a future date so the job doesn't start right after you save.
+1. On the **Summary** page, click **Save**.
+1. Immediately disable the integration: click its name in the upper-left corner, and switch the toggle to **Disabled**.
+
+You enable this integration in [Verify and finalize][3].
+
+## Next step
+
+Continue with [Set up contact sync][4].
+
+[1]: /integrations/connect-erp/tripletex/requirements#downloads
+[2]: /integrations/connect-erp/tripletex/verify-finalize
+[3]: /integrations/connect-erp/tripletex/verify-finalize
+[4]: /integrations/connect-erp/tripletex/set-up-contact-sync

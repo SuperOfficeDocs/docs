@@ -1,0 +1,75 @@
+---
+title: ConnectERP for Tripletex
+sidebarTitle: Tripletex
+description: ConnectERP integration with Tripletex for SuperOffice CRM.
+keywords: ['ConnectERP', 'ERP', 'integration', 'synchronization', 'DataBridge', 'Tripletex', 'Panels']
+author: marcelspapens
+date: 12.30.2026
+content_type: concept
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+ConnectERP synchronizes companies, contact persons, products, and sales orders between SuperOffice CRM and Tripletex. Panels in SuperOffice show orders and invoices directly from Tripletex.
+
+## Leading system per entity
+
+The [leading system][1] is the source of truth for an entity when the data in the two systems conflicts.
+
+| Entity | Leading system |
+|---|---|
+| Companies (customers) | Tripletex, after the initial creation. SuperOffice can create a new Tripletex customer from a company. |
+| Contact persons | SuperOffice |
+| Products | Tripletex |
+| Sales orders | Tripletex, after they're pushed. Orders are created in SuperOffice as quotes, and orders created in Tripletex are brought into SuperOffice. |
+| Invoices and order status | Tripletex (shown live in SuperOffice) |
+
+The leading system doesn't set the direction of the data flow. For example, orders created in SuperOffice are still sent to Tripletex.
+
+## What's included
+
+The standard integration consists of seven DataBridge integration profiles and two DataBridge Panels:
+
+* **Company sync:** a button that creates a customer in Tripletex from a SuperOffice company, and an hourly update from Tripletex.
+* **Contact sync:** a button that creates or updates a contact in Tripletex, and an hourly update.
+* **Product sync:** a daily import of Tripletex products into the SuperOffice price list.
+* **Order sync:** a button that sends a SuperOffice quote to Tripletex as a sales order, including all quote lines, and an hourly import of orders from Tripletex into SuperOffice.
+* **Panels:** an Orders panel and an Invoices panel on the Company card, read live from Tripletex.
+
+The integration also adds user-defined fields, CRMScripts, and screen layouts to SuperOffice.
+
+## Set up the integration
+
+Before you start, check the [Requirements][2]: subscriptions, the Tripletex user and API tokens, and SuperOffice user rights.
+
+Follow these steps in order:
+
+1. [Plan the integration][3]: prepare the value mappings.
+1. [Set up Tripletex][4]: create the API tokens.
+1. [Set up company sync][5]
+1. [Set up contact sync][6]
+1. [Set up product sync][7]
+1. [Set up order sync][8]
+1. [Add panels][9]: show orders and invoices from Tripletex on the Company card.
+1. [Initial match of companies][10]: only if companies already exist in both SuperOffice and Tripletex.
+1. [Verify and finalize][11]: test each sync, then enable the automated synchronizations.
+
+If something doesn't work as expected, see [Troubleshoot ConnectERP for Tripletex][12]. For the customer fields that you can export from and import into Tripletex, see [Supported fields for Tripletex][13].
+
+[1]: /integrations/connect-erp/index#terminology
+[2]: /integrations/connect-erp/tripletex/requirements
+[3]: /integrations/connect-erp/tripletex/plan-the-integration
+[4]: /integrations/connect-erp/tripletex/set-up-tripletex
+[5]: /integrations/connect-erp/tripletex/set-up-company-sync
+[6]: /integrations/connect-erp/tripletex/set-up-contact-sync
+[7]: /integrations/connect-erp/tripletex/set-up-product-sync
+[8]: /integrations/connect-erp/tripletex/set-up-order-sync
+[9]: /integrations/connect-erp/tripletex/add-panels
+[10]: /integrations/connect-erp/tripletex/initial-match
+[11]: /integrations/connect-erp/tripletex/verify-finalize
+[12]: /integrations/connect-erp/tripletex/troubleshooting
+[13]: /integrations/connect-erp/tripletex/supported-fields
