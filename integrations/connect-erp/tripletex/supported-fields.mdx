@@ -14,14 +14,15 @@ language: en
 userflow_index: true
 ---
 
-This page lists the Tripletex fields for customers (companies) that ConnectERP can export or import, and which SuperOffice field each one maps to.
+This page lists the Tripletex fields that ConnectERP can export from or import into Tripletex, per object. The lists are taken from the DataBridge field lists for each object.
 
 * **Export:** the field can be read from Tripletex by a DataBridge integration.
 * **Import:** the field can be written to Tripletex by a DataBridge integration.
+* **DataBridge import name:** the field name to select in the DataBridge Destination or Data step when you import into Tripletex.
 * **Standard:** the field is part of the ConnectERP Standard solution.
 * **Sync direction:** the direction of the mapping. *Tripletex → CRM* means the value flows into SuperOffice. *Bidirectional* means the value flows in both directions.
 
-Fields without a mapped SuperOffice field are available for custom mapping in ConnectERP Professional. The contact person, product, and order sections list the Tripletex fields that DataBridge can read or write, as listed in the workbook. They don't show SuperOffice mappings yet.
+Fields without a mapped SuperOffice field are available for custom mapping in ConnectERP Professional. Only the customer (company) table has SuperOffice mappings so far. The other objects list the fields without a mapping.
 
 <Note>
 The initial creation of a customer goes from SuperOffice to Tripletex. After that, Tripletex is the leading system, and the hourly integration updates SuperOffice.
@@ -29,417 +30,771 @@ The initial creation of a customer goes from SuperOffice to Tripletex. After tha
 
 ## Customer (company)
 
-| Tripletex field | Export | Import | Standard | Mapped SuperOffice field | Sync direction | Remark |
-|---|---|---|---|---|---|---|
-| Category 1 Description | Yes | No | No | | | |
-| Category 1 Display Name | Yes | No | No | | | |
-| Category 1 Id | Yes | No | No | | | |
-| Category 1 Name | Yes | Yes | No | | | |
-| Category 1 Number | Yes | No | No | | | |
-| Category 1 Type | Yes | No | No | | | |
-| Category 1 Url | Yes | No | No | | | |
-| Category 2 Description | Yes | No | No | | | |
-| Category 2 Display Name | Yes | No | No | | | |
-| Category 2 Id | Yes | No | No | | | |
-| Category 2 Name | Yes | Yes | No | | | |
-| Category 2 Number | Yes | No | No | | | |
-| Category 2 Type | Yes | No | No | | | |
-| Category 2 Url | Yes | No | No | | | |
-| Category 3 Description | Yes | No | No | | | |
-| Category 3 Display Name | Yes | No | No | | | |
-| Category 3 Id | Yes | No | No | | | |
-| Category 3 Name | Yes | Yes | No | | | |
-| Category 3 Number | Yes | No | No | | | |
-| Category 3 Type | Yes | No | No | | | |
-| Category 3 Url | Yes | No | No | | | |
-| Currency Code | Yes | Yes | Yes | Currency | Tripletex → CRM | The set currency |
-| Currency Description | Yes | No | No | | | |
-| Currency Display Name | Yes | No | No | | | |
-| Currency Factor | Yes | No | No | | | |
-| Currency Id | Yes | No | No | | | |
-| Currency Is Disabled | Yes | No | No | | | |
-| Currency Url | Yes | No | No | | | |
-| Customer Number | Yes | Yes | Yes | Number / ERP Cust. Number | Bidirectional | Initial: SuperOffice number → Tripletex customer number. Hourly: Tripletex → SuperOffice. |
-| Delivery Address Address as String | Yes | No | No | | | |
-| Delivery Address Address Line 1 | Yes | Yes | No | | | |
-| Delivery Address Address Line 2 | Yes | Yes | No | | | |
-| Delivery Address Bnr | Yes | No | No | | | |
-| Delivery Address City | Yes | Yes | No | | | |
-| Delivery Address Country Display Name | Yes | No | No | | | |
-| Delivery Address Country Id | Yes | No | No | | | |
-| Delivery Address Country Iso Alpha 2 Code | Yes | No | No | | | |
-| Delivery Address Country Iso Alpha 3 Code | Yes | No | No | | | |
-| Delivery Address Country Iso Numeric Code | Yes | No | No | | | |
-| Delivery Address Country Name | Yes | Yes | No | | | |
-| Delivery Address Country Url | Yes | No | No | | | |
-| Delivery Address Display Name | Yes | No | No | | | |
-| Delivery Address Display Name Inkl Matrikkel | Yes | No | No | | | |
-| Delivery Address Fnr | Yes | No | No | | | |
-| Delivery Address Gnr | Yes | No | No | | | |
-| Delivery Address Id | Yes | No | No | | | |
-| Delivery Address Knr | Yes | No | No | | | |
-| Delivery Address Name | Yes | No | No | | | |
-| Delivery Address Postal Code | Yes | Yes | No | | | |
-| Delivery Address Snr | Yes | No | No | | | |
-| Delivery Address Unit Number | Yes | No | No | | | |
-| Delivery Address Url | Yes | No | No | | | |
-| Description | Yes | Yes | No | | | |
-| Discount Percentage | Yes | Yes | No | | | |
-| Display Name | Yes | No | No | | | |
-| Email | Yes | Yes | Yes | E-mail | Tripletex → CRM | Email address |
-| Email Attachment Type | Yes | Yes | No | | | Send invoice by email as |
-| Global Location Number | Yes | Yes | No | | | |
-| Id | Yes | Yes | Yes | ERP Cust. Number | Tripletex → CRM | The unique ERP customer number |
-| Invoice Email | Yes | Yes | No | | | |
-| Invoices Due in | Yes | Yes | Yes | Payment Terms | Tripletex → CRM | ERP fields combined (with Invoices Due in Type) |
-| Invoices Due in Type | Yes | Yes | Yes | Payment Terms | Tripletex → CRM | ERP fields combined (with Invoices Due in) |
-| Invoice Send Method | Yes | Yes | No | | | |
-| Invoice Send SMS Notification | Yes | No | No | | | |
-| Invoice SMS Notification Number | Yes | No | No | | | |
-| Is Automatic Notice of Debt Collection Enabled | Yes | Yes | No | | | |
-| Is Automatic Reminder Enabled | Yes | Yes | No | | | |
-| Is Automatic Soft Reminder Enabled | Yes | Yes | No | | | |
-| Is Customer | Yes | No | No | | | |
-| Is Factoring | Yes | Yes | No | | | |
-| Is Inactive | Yes | No | Yes | Stop | Tripletex → CRM | The stop sign |
-| Is Private Individual | Yes | Yes | No | | | |
-| Is Supplier | Yes | Yes | No | | | |
-| Language | Yes | Yes | No | | | |
-| Ledger Account Balance Group | Yes | No | No | | | |
-| Ledger Account Bank Account IBAN | Yes | No | No | | | |
-| Ledger Account Bank Account Number | Yes | No | No | | | |
-| Ledger Account Bank Account SWIFT | Yes | No | No | | | |
-| Ledger Account Bank Name | Yes | No | No | | | |
-| Ledger Account Description | Yes | No | No | | | |
-| Ledger Account Display Name | Yes | No | No | | | |
-| Ledger Account Grouping Code | Yes | No | No | | | |
-| Ledger Account Id | Yes | Yes | No | | | |
-| Ledger Account Is Applicable for Supplier Invoice | Yes | No | No | | | |
-| Ledger Account Is Bank Account | Yes | No | No | | | |
-| Ledger Account Is Closeable | Yes | No | No | | | |
-| Ledger Account Is Inactive | Yes | No | No | | | |
-| Ledger Account Is Invoice Account | Yes | No | No | | | |
-| Ledger Account Is Postings Exist | Yes | No | No | | | |
-| Ledger Account Ledger Type | Yes | No | No | | | |
-| Ledger Account Name | Yes | No | No | | | |
-| Ledger Account Number | Yes | No | No | | | |
-| Ledger Account Number Pretty | Yes | No | No | | | |
-| Ledger Account Require Reconciliation | Yes | No | No | | | |
-| Ledger Account Requires Department | Yes | No | No | | | |
-| Ledger Account Requires Project | Yes | No | No | | | |
-| Ledger Account Saft Code | Yes | No | No | | | |
-| Ledger Account Type | Yes | No | No | | | |
-| Ledger Account Url | Yes | No | No | | | |
-| Ledger Account Vat Locked | Yes | No | No | | | |
-| Ledger Account Vat Type Deduction Percentage | Yes | No | No | | | |
-| Ledger Account Vat Type Display Name | Yes | No | No | | | |
-| Ledger Account Vat Type Id | Yes | No | No | | | |
-| Ledger Account Vat Type Name | Yes | No | No | | | |
-| Ledger Account Vat Type Number | Yes | No | No | | | |
-| Ledger Account Vat Type Percentage | Yes | No | No | | | |
-| Ledger Account Vat Type Url | Yes | No | No | | | |
-| Name | Yes | Yes | Yes | Name | Tripletex → CRM | Customer name |
-| Organization Number | Yes | Yes | Yes | VAT No. | Tripletex → CRM | |
-| Overdue Notice Email | Yes | Yes | No | | | |
-| Phone Number | Yes | Yes | Yes | Telephone – phone | Tripletex → CRM | |
-| Phone Number Mobile | Yes | Yes | No | | | |
-| Physical Address Address as String | Yes | No | No | | | |
-| Physical Address Address Line 1 | Yes | Yes | Yes | Street Address 1 | Tripletex → CRM | Main address 1 / street address line 1 |
-| Physical Address Address Line 2 | Yes | Yes | Yes | Street Address 2 | Tripletex → CRM | Main address 2 / street address line 2 |
-| Physical Address Bnr | Yes | No | No | | | |
-| Physical Address City | Yes | Yes | Yes | Street Address City | Tripletex → CRM | Main address city |
-| Physical Address Country Display Name | Yes | No | No | | | |
-| Physical Address Country Id | Yes | No | No | | | |
-| Physical Address Country Iso Alpha 2 Code | Yes | No | No | | | |
-| Physical Address Country Iso Alpha 3 Code | Yes | No | No | | | |
-| Physical Address Country Iso Numeric Code | Yes | No | No | | | |
-| Physical Address Country Name | Yes | Yes | Yes | Country | Tripletex → CRM | Main address country |
-| Physical Address Country Url | Yes | No | No | | | |
-| Physical Address Display Name | Yes | No | No | | | |
-| Physical Address Display Name Inkl Matrikkel | Yes | No | No | | | |
-| Physical Address Fnr | Yes | No | No | | | |
-| Physical Address Gnr | Yes | No | No | | | |
-| Physical Address Id | Yes | No | No | | | |
-| Physical Address Knr | Yes | No | No | | | |
-| Physical Address Postal Code | Yes | Yes | Yes | Street Address Zipcode | Tripletex → CRM | Main address postal code |
-| Physical Address Snr | Yes | No | No | | | |
-| Physical Address Unit Number | Yes | No | No | | | |
-| Physical Address Url | Yes | No | No | | | |
-| Postal Address Address as String | Yes | No | No | | | |
-| Postal Address Address Line 1 | Yes | Yes | Yes | Postal Address 1 | Tripletex → CRM | Business address 1 |
-| Postal Address Address Line 2 | Yes | Yes | Yes | Postal Address 2 | Tripletex → CRM | Business address 2 |
-| Postal Address Bnr | Yes | No | No | | | |
-| Postal Address City | Yes | Yes | Yes | Postal Address City | Tripletex → CRM | Business city |
-| Postal Address Country Display Name | Yes | No | No | | | |
-| Postal Address Country Id | Yes | No | No | | | |
-| Postal Address Country Iso Alpha 2 Code | Yes | No | No | | | |
-| Postal Address Country Iso Alpha 3 Code | Yes | No | No | | | |
-| Postal Address Country Iso Numeric Code | Yes | No | No | | | |
-| Postal Address Country Name | Yes | Yes | Yes | Country | Tripletex → CRM | Business address country |
-| Postal Address Country Url | Yes | No | No | | | |
-| Postal Address Display Name | Yes | No | No | | | |
-| Postal Address Display Name Inkl Matrikkel | Yes | No | No | | | |
-| Postal Address Fnr | Yes | No | No | | | |
-| Postal Address Gnr | Yes | No | No | | | |
-| Postal Address Id | Yes | No | No | | | |
-| Postal Address Knr | Yes | No | No | | | |
-| Postal Address Postal Code | Yes | Yes | Yes | Postal Address Zipcode | Tripletex → CRM | Business postal code |
-| Postal Address Snr | Yes | No | No | | | |
-| Postal Address Unit Number | Yes | No | No | | | |
-| Postal Address Url | Yes | No | No | | | |
-| Single Customer Invoice | Yes | Yes | No | | | |
-| Supplier Number | Yes | Yes | No | | | |
-| Url | Yes | No | No | | | |
-| Website | Yes | Yes | Yes | Website | Tripletex → CRM | |
-| Balance | Yes | No | Yes | Balance | Tripletex → CRM | Calculated: total amount of open invoices |
-| Sales This Year | Yes | No | Yes | Sales this year | Tripletex → CRM | Calculated: total sales this year registered in the ERP |
-| Account Manager ID | No | Yes | No | | | |
-| Department | No | Yes | No | | | |
+
+| Tripletex field | Export | Import | DataBridge import name | Standard | Mapped SuperOffice field | Sync direction | Remark |
+|---|---|---|---|---|---|---|---|
+| Id | Yes | Yes | ID | Yes | ERP Cust. Number | Tripletex → CRM | The unique ERP customer number |
+| Name | Yes | Yes | Name | Yes | Name | Tripletex → CRM | Customer name |
+| Display Name | Yes | No |  | | | |  |
+| Customer Number | Yes | Yes | Customer Number | Yes | Number / ERP Cust. Number | Bidirectional | Initial: SuperOffice number → Tripletex customer number. Hourly: Tripletex → SuperOffice. |
+| Supplier Number | Yes | Yes | Supplier Number | | | | Only set on new records |
+| Organization Number | Yes | Yes | Organization Number | Yes | VAT No. | Tripletex → CRM |  |
+| Global Location Number | Yes | Yes | Global Location Number | | | |  |
+| Description | Yes | Yes | Description | | | |  |
+| Language | Yes | Yes | Language | | | |  |
+| Website | Yes | Yes | Website | Yes | Website | Tripletex → CRM |  |
+| Url | Yes | No |  | | | |  |
+| Email | Yes | Yes | Email Address | Yes | E-mail | Tripletex → CRM | Email address |
+| Invoice Email | Yes | Yes | Invoice Email Address | | | |  |
+| Overdue Notice Email | Yes | Yes | Overdue Notice Email Address | | | |  |
+| Phone Number | Yes | Yes | Phone Number | Yes | Telephone – phone | Tripletex → CRM |  |
+| Phone Number Mobile | Yes | Yes | Phone Number Mobile | | | |  |
+| Is Customer | Yes | No |  | | | |  |
+| Is Supplier | Yes | Yes | Is Supplier | | | |  |
+| Is Inactive | Yes | No |  | Yes | Stop | Tripletex → CRM | The stop sign |
+| Is Private Individual | Yes | Yes | Is Private Individual | | | |  |
+| Is Factoring | Yes | Yes | Is Factoring | | | |  |
+| Single Customer Invoice | Yes | Yes | Single Customer Invoice | | | |  |
+| Invoice Send Method | Yes | Yes | Send Invoice Via | | | |  |
+| Email Attachment Type | Yes | Yes | Send Invoice By Email As | | | |  |
+| Invoice Send SMSNotification | Yes | No |  | | | |  |
+| Invoice SMSNotification Number | Yes | No |  | | | |  |
+| Invoices Due In | Yes | Yes | Invoices Due In | Yes | Payment Terms | Tripletex → CRM | ERP fields combined (with Invoices Due in Type) |
+| Invoices Due In Type | Yes | Yes | Invoices Due In Type | Yes | Payment Terms | Tripletex → CRM | ERP fields combined (with Invoices Due in) |
+| Is Automatic Soft Reminder Enabled | Yes | Yes | Is Automatic Soft Reminder Enabled | | | |  |
+| Is Automatic Reminder Enabled | Yes | Yes | Is Automatic Reminder Enabled | | | |  |
+| Is Automatic Notice Of Debt Collection Enabled | Yes | Yes | Is Automatic Notice Of Debt Collection Enabled | | | |  |
+| Discount Percentage | Yes | Yes | Discount Percentage | | | |  |
+| Balance | Yes | No |  | Yes | Balance | Tripletex → CRM | Calculated: total amount of open invoices |
+| Sales This Year | Yes | No |  | Yes | Sales this year | Tripletex → CRM | Calculated: total sales this year registered in the ERP |
+| Account Manager Id | No | Yes | Account Manager ID | | | |  |
+| Department Id | No | Yes | Department | | | |  |
+| Currency Id | Yes | Yes | Currency | | | |  |
+| Currency Code | Yes | No |  | Yes | Currency | Tripletex → CRM | The set currency |
+| Currency Description | Yes | No |  | | | |  |
+| Currency Display Name | Yes | No |  | | | |  |
+| Currency Factor | Yes | No |  | | | |  |
+| Currency Is Disabled | Yes | No |  | | | |  |
+| Currency Url | Yes | No |  | | | |  |
+| Category 1 Id | Yes | Yes | Category 1 | | | |  |
+| Category 1 Name | Yes | No |  | | | |  |
+| Category 1 Display Name | Yes | No |  | | | |  |
+| Category 1 Number | Yes | No |  | | | |  |
+| Category 1 Description | Yes | No |  | | | |  |
+| Category 1 Type | Yes | No |  | | | |  |
+| Category 1 Url | Yes | No |  | | | |  |
+| Category 2 Id | Yes | Yes | Category 2 | | | |  |
+| Category 2 Name | Yes | No |  | | | |  |
+| Category 2 Display Name | Yes | No |  | | | |  |
+| Category 2 Number | Yes | No |  | | | |  |
+| Category 2 Description | Yes | No |  | | | |  |
+| Category 2 Type | Yes | No |  | | | |  |
+| Category 2 Url | Yes | No |  | | | |  |
+| Category 3 Id | Yes | Yes | Category 3 | | | |  |
+| Category 3 Name | Yes | No |  | | | |  |
+| Category 3 Display Name | Yes | No |  | | | |  |
+| Category 3 Number | Yes | No |  | | | |  |
+| Category 3 Description | Yes | No |  | | | |  |
+| Category 3 Type | Yes | No |  | | | |  |
+| Category 3 Url | Yes | No |  | | | |  |
+| Postal Address Id | Yes | No |  | | | |  |
+| Postal Address Address Line 1 | Yes | Yes | Postal Address Line 1 | Yes | Postal Address 1 | Tripletex → CRM | Business address 1 |
+| Postal Address Address Line 2 | Yes | Yes | Postal Address Line 2 | Yes | Postal Address 2 | Tripletex → CRM | Business address 2 |
+| Postal Address Postal Code | Yes | Yes | Postal Address Postcode | Yes | Postal Address Zipcode | Tripletex → CRM | Business postal code |
+| Postal Address City | Yes | Yes | Postal Address City | Yes | Postal Address City | Tripletex → CRM | Business city |
+| Postal Address Address As String | Yes | No |  | | | |  |
+| Postal Address Display Name | Yes | No |  | | | |  |
+| Postal Address Display Name Inkl Matrikkel | Yes | No |  | | | |  |
+| Postal Address Knr | Yes | No |  | | | |  |
+| Postal Address Gnr | Yes | No |  | | | |  |
+| Postal Address Bnr | Yes | No |  | | | |  |
+| Postal Address Fnr | Yes | No |  | | | |  |
+| Postal Address Snr | Yes | No |  | | | |  |
+| Postal Address Unit Number | Yes | No |  | | | |  |
+| Postal Address Url | Yes | No |  | | | |  |
+| Postal Address Country Id | Yes | Yes | Postal Address Country | | | |  |
+| Postal Address Country Name | Yes | No |  | Yes | Country | Tripletex → CRM | Business address country |
+| Postal Address Country Display Name | Yes | No |  | | | |  |
+| Postal Address Country Iso Alpha 2 Code | Yes | No |  | | | |  |
+| Postal Address Country Iso Alpha 3 Code | Yes | No |  | | | |  |
+| Postal Address Country Iso Numeric Code | Yes | No |  | | | |  |
+| Postal Address Country Url | Yes | No |  | | | |  |
+| Physical Address Id | Yes | No |  | | | |  |
+| Physical Address Address Line 1 | Yes | Yes | Business Address Line 1 | Yes | Street Address 1 | Tripletex → CRM | Main address 1 / street address line 1 |
+| Physical Address Address Line 2 | Yes | Yes | Business Address Line 2 | Yes | Street Address 2 | Tripletex → CRM | Main address 2 / street address line 2 |
+| Physical Address Postal Code | Yes | Yes | Business Address Postcode | Yes | Street Address Zipcode | Tripletex → CRM | Main address postal code |
+| Physical Address City | Yes | Yes | Business Address City | Yes | Street Address City | Tripletex → CRM | Main address city |
+| Physical Address Address As String | Yes | No |  | | | |  |
+| Physical Address Display Name | Yes | No |  | | | |  |
+| Physical Address Display Name Inkl Matrikkel | Yes | No |  | | | |  |
+| Physical Address Knr | Yes | No |  | | | |  |
+| Physical Address Gnr | Yes | No |  | | | |  |
+| Physical Address Bnr | Yes | No |  | | | |  |
+| Physical Address Fnr | Yes | No |  | | | |  |
+| Physical Address Snr | Yes | No |  | | | |  |
+| Physical Address Unit Number | Yes | No |  | | | |  |
+| Physical Address Url | Yes | No |  | | | |  |
+| Physical Address Country Id | Yes | Yes | Business Address Country | | | |  |
+| Physical Address Country Name | Yes | No |  | Yes | Country | Tripletex → CRM | Main address country |
+| Physical Address Country Display Name | Yes | No |  | | | |  |
+| Physical Address Country Iso Alpha 2 Code | Yes | No |  | | | |  |
+| Physical Address Country Iso Alpha 3 Code | Yes | No |  | | | |  |
+| Physical Address Country Iso Numeric Code | Yes | No |  | | | |  |
+| Physical Address Country Url | Yes | No |  | | | |  |
+| Delivery Address Id | Yes | No |  | | | |  |
+| Delivery Address Name | Yes | No |  | | | |  |
+| Delivery Address Address Line 1 | Yes | Yes | Delivery Address Line 1 | | | |  |
+| Delivery Address Address Line 2 | Yes | Yes | Delivery Address Line 2 | | | |  |
+| Delivery Address Postal Code | Yes | Yes | Delivery Address Postcode | | | |  |
+| Delivery Address City | Yes | Yes | Delivery Address City | | | |  |
+| Delivery Address Address As String | Yes | No |  | | | |  |
+| Delivery Address Display Name | Yes | No |  | | | |  |
+| Delivery Address Display Name Inkl Matrikkel | Yes | No |  | | | |  |
+| Delivery Address Knr | Yes | No |  | | | |  |
+| Delivery Address Gnr | Yes | No |  | | | |  |
+| Delivery Address Bnr | Yes | No |  | | | |  |
+| Delivery Address Fnr | Yes | No |  | | | |  |
+| Delivery Address Snr | Yes | No |  | | | |  |
+| Delivery Address Unit Number | Yes | No |  | | | |  |
+| Delivery Address Url | Yes | No |  | | | |  |
+| Delivery Address Country Id | Yes | Yes | Delivery Address Country | | | |  |
+| Delivery Address Country Name | Yes | No |  | | | |  |
+| Delivery Address Country Display Name | Yes | No |  | | | |  |
+| Delivery Address Country Iso Alpha 2 Code | Yes | No |  | | | |  |
+| Delivery Address Country Iso Alpha 3 Code | Yes | No |  | | | |  |
+| Delivery Address Country Iso Numeric Code | Yes | No |  | | | |  |
+| Delivery Address Country Url | Yes | No |  | | | |  |
+| Ledger Account Id | Yes | Yes | Ledger Account ID | | | |  |
+| Ledger Account Name | Yes | No |  | | | |  |
+| Ledger Account Display Name | Yes | No |  | | | |  |
+| Ledger Account Number | Yes | No |  | | | |  |
+| Ledger Account Number Pretty | Yes | No |  | | | |  |
+| Ledger Account Description | Yes | No |  | | | |  |
+| Ledger Account Type | Yes | No |  | | | |  |
+| Ledger Account Ledger Type | Yes | No |  | | | |  |
+| Ledger Account Balance Group | Yes | No |  | | | |  |
+| Ledger Account Grouping Code | Yes | No |  | | | |  |
+| Ledger Account Saft Code | Yes | No |  | | | |  |
+| Ledger Account Bank Name | Yes | No |  | | | |  |
+| Ledger Account Bank Account Number | Yes | No |  | | | |  |
+| Ledger Account Bank Account IBAN | Yes | No |  | | | |  |
+| Ledger Account Bank Account SWIFT | Yes | No |  | | | |  |
+| Ledger Account Is Applicable For Supplier Invoice | Yes | No |  | | | |  |
+| Ledger Account Is Bank Account | Yes | No |  | | | |  |
+| Ledger Account Is Closeable | Yes | No |  | | | |  |
+| Ledger Account Is Inactive | Yes | No |  | | | |  |
+| Ledger Account Is Invoice Account | Yes | No |  | | | |  |
+| Ledger Account Is Postings Exist | Yes | No |  | | | |  |
+| Ledger Account Require Reconciliation | Yes | No |  | | | |  |
+| Ledger Account Requires Department | Yes | No |  | | | |  |
+| Ledger Account Requires Project | Yes | No |  | | | |  |
+| Ledger Account Requires Free Dimension 1 | Yes | No |  | | | |  |
+| Ledger Account Requires Free Dimension 2 | Yes | No |  | | | |  |
+| Ledger Account Requires Free Dimension 3 | Yes | No |  | | | |  |
+| Ledger Account Vat Locked | Yes | No |  | | | |  |
+| Ledger Account Url | Yes | No |  | | | |  |
+| Ledger Account Vat Type Id | Yes | No |  | | | |  |
+| Ledger Account Vat Type Name | Yes | No |  | | | |  |
+| Ledger Account Vat Type Display Name | Yes | No |  | | | |  |
+| Ledger Account Vat Type Number | Yes | No |  | | | |  |
+| Ledger Account Vat Type Percentage | Yes | No |  | | | |  |
+| Ledger Account Vat Type Deduction Percentage | Yes | No |  | | | |  |
+| Ledger Account Vat Type Url | Yes | No |  | | | |  |
+
+## Supplier
+
+| Tripletex field | Export | Import | DataBridge import name | Remark |
+|---|---|---|---|---|
+| Id | Yes | Yes | ID | Used for matching only, never written |
+| Name | Yes | Yes | Name | Required |
+| Display Name | Yes | No |  |  |
+| Supplier Number | Yes | Yes | Supplier Number | Only set on new records |
+| Customer Number | Yes | Yes | Customer Number | Only set on new records |
+| Organization Number | Yes | Yes | Organization Number |  |
+| Description | Yes | Yes | Description |  |
+| Language | Yes | Yes | Language |  |
+| Locale | Yes | No |  |  |
+| Website | Yes | Yes | Website |  |
+| Url | Yes | No |  |  |
+| Email | Yes | Yes | Email Address |  |
+| Invoice Email | Yes | Yes | Invoice Email Address |  |
+| Overdue Notice Email | Yes | Yes | Overdue Notice Email Address |  |
+| Phone Number | Yes | Yes | Phone Number |  |
+| Phone Number Mobile | Yes | Yes | Phone Number Mobile |  |
+| Is Customer | Yes | Yes | Is Customer |  |
+| Is Supplier | Yes | No |  |  |
+| Is Wholesaler | Yes | No |  |  |
+| Is Inactive | Yes | No |  |  |
+| Is Private Individual | Yes | Yes | Is Private Individual |  |
+| Show Products | Yes | Yes | Show Prices In Product List |  |
+| Account Manager Id | No | Yes | Account Manager ID |  |
+| Currency Id | Yes | Yes | Currency |  |
+| Currency Code | Yes | No |  |  |
+| Currency Description | Yes | No |  |  |
+| Currency Display Name | Yes | No |  |  |
+| Currency Factor | Yes | No |  |  |
+| Currency Is Disabled | Yes | No |  |  |
+| Currency Url | Yes | No |  |  |
+| Category 1 Id | Yes | Yes | Category 1 |  |
+| Category 1 Name | Yes | No |  |  |
+| Category 1 Display Name | Yes | No |  |  |
+| Category 1 Number | Yes | No |  |  |
+| Category 1 Description | Yes | No |  |  |
+| Category 1 Type | Yes | No |  |  |
+| Category 1 Url | Yes | No |  |  |
+| Category 2 Id | Yes | Yes | Category 2 |  |
+| Category 2 Name | Yes | No |  |  |
+| Category 2 Display Name | Yes | No |  |  |
+| Category 2 Number | Yes | No |  |  |
+| Category 2 Description | Yes | No |  |  |
+| Category 2 Type | Yes | No |  |  |
+| Category 2 Url | Yes | No |  |  |
+| Category 3 Id | Yes | Yes | Category 3 |  |
+| Category 3 Name | Yes | No |  |  |
+| Category 3 Display Name | Yes | No |  |  |
+| Category 3 Number | Yes | No |  |  |
+| Category 3 Description | Yes | No |  |  |
+| Category 3 Type | Yes | No |  |  |
+| Category 3 Url | Yes | No |  |  |
+| Postal Address Id | Yes | No |  |  |
+| Postal Address Address Line 1 | Yes | Yes | Postal Address Line 1 |  |
+| Postal Address Address Line 2 | Yes | Yes | Postal Address Line 2 |  |
+| Postal Address Postal Code | Yes | Yes | Postal Address Postcode |  |
+| Postal Address City | Yes | Yes | Postal Address City |  |
+| Postal Address Address As String | Yes | No |  |  |
+| Postal Address Display Name | Yes | No |  |  |
+| Postal Address Display Name Inkl Matrikkel | Yes | No |  |  |
+| Postal Address Knr | Yes | No |  |  |
+| Postal Address Gnr | Yes | No |  |  |
+| Postal Address Bnr | Yes | No |  |  |
+| Postal Address Fnr | Yes | No |  |  |
+| Postal Address Snr | Yes | No |  |  |
+| Postal Address Unit Number | Yes | No |  |  |
+| Postal Address Url | Yes | No |  |  |
+| Postal Address Country Id | Yes | Yes | Postal Address Country |  |
+| Postal Address Country Name | Yes | No |  |  |
+| Postal Address Country Display Name | Yes | No |  |  |
+| Postal Address Country Iso Alpha 2 Code | Yes | No |  |  |
+| Postal Address Country Iso Alpha 3 Code | Yes | No |  |  |
+| Postal Address Country Iso Numeric Code | Yes | No |  |  |
+| Postal Address Country Url | Yes | No |  |  |
+| Physical Address Id | Yes | No |  |  |
+| Physical Address Address Line 1 | Yes | Yes | Business Address Line 1 |  |
+| Physical Address Address Line 2 | Yes | Yes | Business Address Line 2 |  |
+| Physical Address Postal Code | Yes | Yes | Business Address Postcode |  |
+| Physical Address City | Yes | Yes | Business Address City |  |
+| Physical Address Address As String | Yes | No |  |  |
+| Physical Address Display Name | Yes | No |  |  |
+| Physical Address Display Name Inkl Matrikkel | Yes | No |  |  |
+| Physical Address Knr | Yes | No |  |  |
+| Physical Address Gnr | Yes | No |  |  |
+| Physical Address Bnr | Yes | No |  |  |
+| Physical Address Fnr | Yes | No |  |  |
+| Physical Address Snr | Yes | No |  |  |
+| Physical Address Unit Number | Yes | No |  |  |
+| Physical Address Url | Yes | No |  |  |
+| Physical Address Country Id | Yes | Yes | Business Address Country |  |
+| Physical Address Country Name | Yes | No |  |  |
+| Physical Address Country Display Name | Yes | No |  |  |
+| Physical Address Country Iso Alpha 2 Code | Yes | No |  |  |
+| Physical Address Country Iso Alpha 3 Code | Yes | No |  |  |
+| Physical Address Country Iso Numeric Code | Yes | No |  |  |
+| Physical Address Country Url | Yes | No |  |  |
+| Delivery Address Id | Yes | No |  |  |
+| Delivery Address Name | Yes | No |  |  |
+| Delivery Address Address Line 1 | Yes | Yes | Delivery Address Line 1 |  |
+| Delivery Address Address Line 2 | Yes | Yes | Delivery Address Line 2 |  |
+| Delivery Address Postal Code | Yes | Yes | Delivery Address Postcode |  |
+| Delivery Address City | Yes | Yes | Delivery Address City |  |
+| Delivery Address Address As String | Yes | No |  |  |
+| Delivery Address Display Name | Yes | No |  |  |
+| Delivery Address Display Name Inkl Matrikkel | Yes | No |  |  |
+| Delivery Address Knr | Yes | No |  |  |
+| Delivery Address Gnr | Yes | No |  |  |
+| Delivery Address Bnr | Yes | No |  |  |
+| Delivery Address Fnr | Yes | No |  |  |
+| Delivery Address Snr | Yes | No |  |  |
+| Delivery Address Unit Number | Yes | No |  |  |
+| Delivery Address Url | Yes | No |  |  |
+| Delivery Address Country Id | Yes | Yes | Delivery Address Country |  |
+| Delivery Address Country Name | Yes | No |  |  |
+| Delivery Address Country Display Name | Yes | No |  |  |
+| Delivery Address Country Iso Alpha 2 Code | Yes | No |  |  |
+| Delivery Address Country Iso Alpha 3 Code | Yes | No |  |  |
+| Delivery Address Country Iso Numeric Code | Yes | No |  |  |
+| Delivery Address Country Url | Yes | No |  |  |
+| Ledger Account Id | Yes | Yes | Ledger Account ID |  |
+| Ledger Account Name | Yes | No |  |  |
+| Ledger Account Display Name | Yes | No |  |  |
+| Ledger Account Number | Yes | No |  |  |
+| Ledger Account Number Pretty | Yes | No |  |  |
+| Ledger Account Description | Yes | No |  |  |
+| Ledger Account Type | Yes | No |  |  |
+| Ledger Account Ledger Type | Yes | No |  |  |
+| Ledger Account Balance Group | Yes | No |  |  |
+| Ledger Account Grouping Code | Yes | No |  |  |
+| Ledger Account Saft Code | Yes | No |  |  |
+| Ledger Account Bank Name | Yes | No |  |  |
+| Ledger Account Bank Account Number | Yes | No |  |  |
+| Ledger Account Bank Account IBAN | Yes | No |  |  |
+| Ledger Account Bank Account SWIFT | Yes | No |  |  |
+| Ledger Account Is Applicable For Supplier Invoice | Yes | No |  |  |
+| Ledger Account Is Bank Account | Yes | No |  |  |
+| Ledger Account Is Closeable | Yes | No |  |  |
+| Ledger Account Is Inactive | Yes | No |  |  |
+| Ledger Account Is Invoice Account | Yes | No |  |  |
+| Ledger Account Is Postings Exist | Yes | No |  |  |
+| Ledger Account Require Reconciliation | Yes | No |  |  |
+| Ledger Account Requires Department | Yes | No |  |  |
+| Ledger Account Requires Project | Yes | No |  |  |
+| Ledger Account Requires Free Dimension 1 | Yes | No |  |  |
+| Ledger Account Requires Free Dimension 2 | Yes | No |  |  |
+| Ledger Account Requires Free Dimension 3 | Yes | No |  |  |
+| Ledger Account Vat Locked | Yes | No |  |  |
+| Ledger Account Url | Yes | No |  |  |
+| Ledger Account Vat Type Id | Yes | No |  |  |
+| Ledger Account Vat Type Name | Yes | No |  |  |
+| Ledger Account Vat Type Display Name | Yes | No |  |  |
+| Ledger Account Vat Type Number | Yes | No |  |  |
+| Ledger Account Vat Type Percentage | Yes | No |  |  |
+| Ledger Account Vat Type Deduction Percentage | Yes | No |  |  |
+| Ledger Account Vat Type Url | Yes | No |  |  |
 
 ## Contact person
 
-The fields below are listed in the workbook as available for export from or import into Tripletex. The workbook doesn't show the SuperOffice mapping for contacts yet.
-
-| Tripletex field | Export | Import |
-|---|---|---|
-| Customer Customer Number | Yes | No |
-| Customer Description | Yes | No |
-| Customer Discount Percentage | Yes | No |
-| Customer Display Name | Yes | No |
-| Customer Email | Yes | No |
-| Customer Email Attachment Type | Yes | No |
-| Customer Global Location Number | Yes | No |
-| Customer Id | Yes | Yes |
-| Customer Invoice Email | Yes | No |
-| Customer Invoices Due in | Yes | No |
-| Customer Invoices Due in Type | Yes | No |
-| Customer Invoice Send Method | Yes | No |
-| Customer Invoice Send SMS Notification | Yes | No |
-| Customer Invoice SMS Notification Number | Yes | No |
-| Customer Is Automatic Notice of Debt Collection Enabled | Yes | No |
-| Customer Is Automatic Reminder Enabled | Yes | No |
-| Customer Is Automatic Soft Reminder Enabled | Yes | No |
-| Customer Is Customer | Yes | No |
-| Customer Is Factoring | Yes | No |
-| Customer Is Inactive | Yes | No |
-| Customer Is Private Individual | Yes | No |
-| Customer Is Supplier | Yes | No |
-| Customer Language | Yes | No |
-| Customer Name | Yes | No |
-| Customer Organization Number | Yes | No |
-| Customer Overdue Notice Email | Yes | No |
-| Customer Phone Number | Yes | No |
-| Customer Phone Number Mobile | Yes | No |
-| Customer Single Customer Invoice | Yes | No |
-| Customer Supplier Number | Yes | No |
-| Customer Url | Yes | No |
-| Customer Website | Yes | No |
-| Department Business Activity Type Id | Yes | No |
-| Department Department Number | Yes | No |
-| Department Display Name | Yes | No |
-| Department Id | Yes | Yes |
-| Department Is Inactive | Yes | No |
-| Department Name | Yes | Yes |
-| Department Url | Yes | No |
-| Display Name | Yes | No |
-| Email | Yes | Yes |
-| First Name | Yes | Yes |
-| Id | Yes | Yes |
-| Is Inactive | Yes | No |
-| Last Name | Yes | Yes |
-| Phone Number Mobile | Yes | Yes |
-| Phone Number Mobile Country Display Name | Yes | No |
-| Phone Number Mobile Country Id | Yes | No |
-| Phone Number Mobile Country Iso Alpha 2 Code | Yes | No |
-| Phone Number Mobile Country Iso Alpha 3 Code | Yes | No |
-| Phone Number Mobile Country Iso Numeric Code | Yes | No |
-| Phone Number Mobile Country Name | Yes | Yes |
-| Phone Number Mobile Country Url | Yes | No |
-| Phone Number Work | Yes | Yes |
-| Url | Yes | No |
+| Tripletex field | Export | Import | DataBridge import name | Remark |
+|---|---|---|---|---|
+| Id | Yes | Yes | ID | Used for matching only, never written |
+| First Name | Yes | Yes | First Name |  |
+| Last Name | Yes | Yes | Last Name |  |
+| Display Name | Yes | No |  |  |
+| Email | Yes | Yes | Email |  |
+| Phone Number Mobile | Yes | Yes | Phone Number Mobile |  |
+| Phone Number Work | Yes | Yes | Phone Number Work |  |
+| Is Inactive | Yes | No |  |  |
+| Url | Yes | No |  |  |
+| Phone Number Mobile Country Id | Yes | Yes | Phone Number Mobile Country |  |
+| Phone Number Mobile Country Name | Yes | No |  |  |
+| Phone Number Mobile Country Display Name | Yes | No |  |  |
+| Phone Number Mobile Country Iso Alpha 2 Code | Yes | No |  |  |
+| Phone Number Mobile Country Iso Alpha 3 Code | Yes | No |  |  |
+| Phone Number Mobile Country Iso Numeric Code | Yes | No |  |  |
+| Phone Number Mobile Country Url | Yes | No |  |  |
+| Department Id | Yes | Yes | Department |  |
+| Department Name | Yes | No |  |  |
+| Department Display Name | Yes | No |  |  |
+| Department Department Number | Yes | No |  |  |
+| Department Business Activity Type Id | Yes | No |  |  |
+| Department Is Inactive | Yes | No |  |  |
+| Department Url | Yes | No |  |  |
+| Customer Id | Yes | Yes | Customer ID |  |
+| Customer Name | Yes | No |  |  |
+| Customer Display Name | Yes | No |  |  |
+| Customer Customer Number | Yes | No |  |  |
+| Customer Supplier Number | Yes | No |  |  |
+| Customer Organization Number | Yes | No |  |  |
+| Customer Global Location Number | Yes | No |  |  |
+| Customer Description | Yes | No |  |  |
+| Customer Language | Yes | No |  |  |
+| Customer Website | Yes | No |  |  |
+| Customer Url | Yes | No |  |  |
+| Customer Email | Yes | No |  |  |
+| Customer Invoice Email | Yes | No |  |  |
+| Customer Overdue Notice Email | Yes | No |  |  |
+| Customer Phone Number | Yes | No |  |  |
+| Customer Phone Number Mobile | Yes | No |  |  |
+| Customer Is Customer | Yes | No |  |  |
+| Customer Is Supplier | Yes | No |  |  |
+| Customer Is Inactive | Yes | No |  |  |
+| Customer Is Private Individual | Yes | No |  |  |
+| Customer Is Factoring | Yes | No |  |  |
+| Customer Single Customer Invoice | Yes | No |  |  |
+| Customer Invoice Send Method | Yes | No |  |  |
+| Customer Email Attachment Type | Yes | No |  |  |
+| Customer Invoice Send SMSNotification | Yes | No |  |  |
+| Customer Invoice SMSNotification Number | Yes | No |  |  |
+| Customer Invoices Due In | Yes | No |  |  |
+| Customer Invoices Due In Type | Yes | No |  |  |
+| Customer Is Automatic Soft Reminder Enabled | Yes | No |  |  |
+| Customer Is Automatic Reminder Enabled | Yes | No |  |  |
+| Customer Is Automatic Notice Of Debt Collection Enabled | Yes | No |  |  |
+| Customer Discount Percentage | Yes | No |  |  |
 
 ## Products
 
-The fields below are listed in the workbook as available for export from or import into Tripletex. The workbook doesn't show the SuperOffice mapping for products yet.
+| Tripletex field | Export | Import | DataBridge import name | Remark |
+|---|---|---|---|---|
+| Id | Yes | No |  |  |
+| Number | Yes | No |  |  |
+| Name | Yes | No |  |  |
+| Display Name | Yes | No |  |  |
+| Display Number | Yes | No |  |  |
+| Description | Yes | No |  |  |
+| Order Line Description | Yes | No |  |  |
+| Ean | Yes | No |  |  |
+| El Number | Yes | No |  |  |
+| Nrf Number | Yes | No |  |  |
+| Hsn Code | Yes | No |  |  |
+| Cost Price | Yes | No |  |  |
+| Cost Excluding Vat Currency | Yes | No |  |  |
+| Purchase Price Currency | Yes | No |  |  |
+| Price Excluding Vat Currency | Yes | No |  |  |
+| Price Including Vat Currency | Yes | No |  |  |
+| Price In Target Currency | Yes | No |  |  |
+| Is Round Price Inc Vat | Yes | No |  |  |
+| Discount Price | Yes | No |  |  |
+| Disable Discount | Yes | No |  |  |
+| Expenses | Yes | No |  |  |
+| Expenses In Percent | Yes | No |  |  |
+| Profit | Yes | No |  |  |
+| Profit In Percent | Yes | No |  |  |
+| Markup List Percentage | Yes | No |  |  |
+| Markup Net Percentage | Yes | No |  |  |
+| Is Stock Item | Yes | No |  |  |
+| Stock Of Goods | Yes | No |  |  |
+| Available Stock | Yes | No |  |  |
+| Incoming Stock | Yes | No |  |  |
+| Outgoing Stock | Yes | No |  |  |
+| Min Stock Level | Yes | No |  |  |
+| Is Inactive | Yes | No |  |  |
+| Is Deletable | Yes | No |  |  |
+| Has Supplier Product Connected | Yes | No |  |  |
+| Volume | Yes | No |  |  |
+| Volume Unit | Yes | No |  |  |
+| Weight | Yes | No |  |  |
+| Weight Unit | Yes | No |  |  |
+| Url | Yes | No |  |  |
+| Discount Group Id | Yes | No |  |  |
+| Discount Group Name | Yes | No |  |  |
+| Discount Group Number | Yes | No |  |  |
+| Discount Group Name And Number | Yes | No |  |  |
+| Discount Group Url | Yes | No |  |  |
+| Product Unit Id | Yes | No |  |  |
+| Product Unit Name | Yes | No |  |  |
+| Product Unit Name EN | Yes | No |  |  |
+| Product Unit Name Short | Yes | No |  |  |
+| Product Unit Name Short EN | Yes | No |  |  |
+| Product Unit Display Name | Yes | No |  |  |
+| Product Unit Display Name Short | Yes | No |  |  |
+| Product Unit Common Code | Yes | No |  |  |
+| Product Unit Is Deletable | Yes | No |  |  |
+| Product Unit Url | Yes | No |  |  |
+| Vat Type Id | Yes | No |  |  |
+| Vat Type Name | Yes | No |  |  |
+| Vat Type Display Name | Yes | No |  |  |
+| Vat Type Number | Yes | No |  |  |
+| Vat Type Percentage | Yes | No |  |  |
+| Vat Type Deduction Percentage | Yes | No |  |  |
+| Vat Type Url | Yes | No |  |  |
+| Department Id | Yes | No |  |  |
+| Department Name | Yes | No |  |  |
+| Department Display Name | Yes | No |  |  |
+| Department Department Number | Yes | No |  |  |
+| Department Business Activity Type Id | Yes | No |  |  |
+| Department Is Inactive | Yes | No |  |  |
+| Department Url | Yes | No |  |  |
+| Currency Id | Yes | No |  |  |
+| Currency Code | Yes | No |  |  |
+| Currency Description | Yes | No |  |  |
+| Currency Display Name | Yes | No |  |  |
+| Currency Factor | Yes | No |  |  |
+| Currency Is Disabled | Yes | No |  |  |
+| Currency Url | Yes | No |  |  |
+| Account Id | Yes | No |  |  |
+| Account Name | Yes | No |  |  |
+| Account Display Name | Yes | No |  |  |
+| Account Number | Yes | No |  |  |
+| Account Number Pretty | Yes | No |  |  |
+| Account Description | Yes | No |  |  |
+| Account Type | Yes | No |  |  |
+| Account Ledger Type | Yes | No |  |  |
+| Account Balance Group | Yes | No |  |  |
+| Account Grouping Code | Yes | No |  |  |
+| Account Saft Code | Yes | No |  |  |
+| Account Bank Name | Yes | No |  |  |
+| Account Bank Account Number | Yes | No |  |  |
+| Account Bank Account IBAN | Yes | No |  |  |
+| Account Bank Account SWIFT | Yes | No |  |  |
+| Account Is Applicable For Supplier Invoice | Yes | No |  |  |
+| Account Is Bank Account | Yes | No |  |  |
+| Account Is Closeable | Yes | No |  |  |
+| Account Is Inactive | Yes | No |  |  |
+| Account Is Invoice Account | Yes | No |  |  |
+| Account Is Postings Exist | Yes | No |  |  |
+| Account Require Reconciliation | Yes | No |  |  |
+| Account Requires Department | Yes | No |  |  |
+| Account Requires Project | Yes | No |  |  |
+| Account Requires Free Dimension 1 | Yes | No |  |  |
+| Account Requires Free Dimension 2 | Yes | No |  |  |
+| Account Requires Free Dimension 3 | Yes | No |  |  |
+| Account Vat Locked | Yes | No |  |  |
+| Account Url | Yes | No |  |  |
+| Main Supplier Product Id | Yes | No |  |  |
+| Main Supplier Product Name | Yes | No |  |  |
+| Main Supplier Product Display Name | Yes | No |  |  |
+| Main Supplier Product Number | Yes | No |  |  |
+| Main Supplier Product Description | Yes | No |  |  |
+| Main Supplier Product Ean | Yes | No |  |  |
+| Main Supplier Product Vendor Name | Yes | No |  |  |
+| Main Supplier Product Wholesaler Id | Yes | No |  |  |
+| Main Supplier Product Cost | Yes | No |  |  |
+| Main Supplier Product Cost Excluding Vat Currency | Yes | No |  |  |
+| Main Supplier Product Price Excluding Vat Currency | Yes | No |  |  |
+| Main Supplier Product Price Including Vat Currency | Yes | No |  |  |
+| Main Supplier Product Price In Target Currency | Yes | No |  |  |
+| Main Supplier Product Discount Price | Yes | No |  |  |
+| Main Supplier Product Stock Of Goods | Yes | No |  |  |
+| Main Supplier Product Is Stock Item | Yes | No |  |  |
+| Main Supplier Product Is Main Supplier Product | Yes | No |  |  |
+| Main Supplier Product Is Efo Nelfo Product | Yes | No |  |  |
+| Main Supplier Product Is Inactive | Yes | No |  |  |
+| Main Supplier Product Is Deletable | Yes | No |  |  |
+| Main Supplier Product Url | Yes | No |  |  |
 
-| Tripletex field | Export | Import |
-|---|---|---|
-| Account Balance Group | Yes | No |
-| Account Bank Account IBAN | Yes | No |
-| Account Bank Account Number | Yes | No |
-| Account Bank Account SWIFT | Yes | No |
-| Account Bank Name | Yes | No |
-| Account Description | Yes | No |
-| Account Display Name | Yes | No |
-| Account Grouping Code | Yes | No |
-| Account Id | Yes | No |
-| Account Is Applicable for Supplier Invoice | Yes | No |
-| Account Is Bank Account | Yes | No |
-| Account Is Closeable | Yes | No |
-| Account Is Inactive | Yes | No |
-| Account Is Invoice Account | Yes | No |
-| Account Is Postings Exist | Yes | No |
-| Account Ledger Type | Yes | No |
-| Account Name | Yes | No |
-| Account Number | Yes | No |
-| Account Number Pretty | Yes | No |
-| Account Require Reconciliation | Yes | No |
-| Account Requires Department | Yes | No |
-| Account Requires Project | Yes | No |
-| Account Saft Code | Yes | No |
-| Account Type | Yes | No |
-| Account Url | Yes | No |
-| Account Vat Locked | Yes | No |
-| Available Stock | Yes | No |
-| Cost Excluding Vat Currency | Yes | No |
-| Cost Price | Yes | No |
-| Currency Code | Yes | No |
-| Currency Description | Yes | No |
-| Currency Display Name | Yes | No |
-| Currency Factor | Yes | No |
-| Currency Id | Yes | No |
-| Currency Is Disabled | Yes | No |
-| Currency Url | Yes | No |
-| Department Business Activity Type Id | Yes | No |
-| Department Department Number | Yes | No |
-| Department Display Name | Yes | No |
-| Department Id | Yes | No |
-| Department Is Inactive | Yes | No |
-| Department Name | Yes | No |
-| Department Url | Yes | No |
-| Description | Yes | No |
-| Discount Group Id | Yes | No |
-| Discount Group Name | Yes | No |
-| Discount Group Name and Number | Yes | No |
-| Discount Group Number | Yes | No |
-| Discount Group Url | Yes | No |
-| Discount Price | Yes | No |
-| Display Name | Yes | No |
-| Display Number | Yes | No |
-| Ean | Yes | No |
-| El Number | Yes | No |
-| Expenses | Yes | No |
-| Expenses in Percent | Yes | No |
-| Has Supplier Product Connected | Yes | No |
-| Hsn Code | Yes | No |
-| Id | Yes | No |
-| Incoming Stock | Yes | No |
-| Is Deletable | Yes | No |
-| Is Inactive | Yes | No |
-| Is Round Price Inc Vat | Yes | No |
-| Is Stock Item | Yes | No |
-| Main Supplier Product Cost | Yes | No |
-| Main Supplier Product Cost Excluding Vat Currency | Yes | No |
-| Main Supplier Product Description | Yes | No |
-| Main Supplier Product Discount Price | Yes | No |
-| Main Supplier Product Display Name | Yes | No |
-| Main Supplier Product Ean | Yes | No |
-| Main Supplier Product Id | Yes | No |
-| Main Supplier Product Is Deletable | Yes | No |
-| Main Supplier Product Is Efo Nelfo Product | Yes | No |
-| Main Supplier Product Is Inactive | Yes | No |
-| Main Supplier Product Is Main Supplier Product | Yes | No |
-| Main Supplier Product Is Stock Item | Yes | No |
-| Main Supplier Product Name | Yes | No |
-| Main Supplier Product Number | Yes | No |
-| Main Supplier Product Price Excluding Vat Currency | Yes | No |
-| Main Supplier Product Price Including Vat Currency | Yes | No |
-| Main Supplier Product Price in Target Currency | Yes | No |
-| Main Supplier Product Stock of Goods | Yes | No |
-| Main Supplier Product Url | Yes | No |
-| Main Supplier Product Vendor Name | Yes | No |
-| Main Supplier Product Wholesaler Id | Yes | No |
-| Markup List Percentage | Yes | No |
-| Markup Net Percentage | Yes | No |
-| Name | Yes | No |
-| Nrf Number | Yes | No |
-| Number | Yes | No |
-| Order Line Description | Yes | No |
-| Outgoing Stock | Yes | No |
-| Price Excluding Vat Currency | Yes | No |
-| Price Including Vat Currency | Yes | No |
-| Price in Target Currency | Yes | No |
-| Product Unit Common Code | Yes | No |
-| Product Unit Display Name | Yes | No |
-| Product Unit Display Name Short | Yes | No |
-| Product Unit Id | Yes | No |
-| Product Unit Is Deletable | Yes | No |
-| Product Unit Name | Yes | No |
-| Product Unit Name EN | Yes | No |
-| Product Unit Name Short | Yes | No |
-| Product Unit Name Short EN | Yes | No |
-| Product Unit Url | Yes | No |
-| Profit | Yes | No |
-| Profit in Percent | Yes | No |
-| Purchase Price Currency | Yes | No |
-| Stock of Goods | Yes | No |
-| Url | Yes | No |
-| Vat Type Deduction Percentage | Yes | No |
-| Vat Type Display Name | Yes | No |
-| Vat Type Id | Yes | No |
-| Vat Type Name | Yes | No |
-| Vat Type Number | Yes | No |
-| Vat Type Percentage | Yes | No |
-| Vat Type Url | Yes | No |
-| Volume | Yes | No |
-| Volume Unit | Yes | No |
-| Weight | Yes | No |
-| Weight Unit | Yes | No |
+## Orders
 
-## Order and order line
+### Order
 
-The fields below are available for export from and import into Tripletex. The workbook doesn't show the SuperOffice mapping for orders yet.
+| Tripletex field | Export | Import | DataBridge import name | Remark |
+|---|---|---|---|---|
+| Id | Yes | Yes | ID | Used for matching only, never written |
+| Number | Yes | Yes | Number |  |
+| Display Name | Yes | No |  |  |
+| Order Date | Yes | Yes | Order Date | Required |
+| Delivery Date | Yes | Yes | Delivery Date | Required |
+| Delivery Comment | Yes | Yes | Delivery Comment |  |
+| Status | Yes | No |  |  |
+| Is Closed | Yes | Yes | Is Closed |  |
+| Reference | Yes | Yes | Reference |  |
+| Contract Reference | Yes | No |  |  |
+| Customer Name | Yes | No |  |  |
+| Receiver Email | Yes | Yes | Receiver Email Address |  |
+| Overdue Notice Email | Yes | Yes | Overdue Notice Email Address |  |
+| Internal Comment | Yes | No |  |  |
+| Invoice Comment | Yes | Yes | Invoice Comment |  |
+| Invoices Due In | Yes | Yes | Invoices Due In |  |
+| Invoices Due In Type | Yes | Yes | Invoices Due In Type |  |
+| Invoice On Account Vat High | Yes | Yes | Invoice On Account VAT High |  |
+| Invoice Send SMSNotification | Yes | No |  |  |
+| Invoice SMSNotification Number | Yes | Yes | Invoice SMS Notification Number |  |
+| Send Method Description | Yes | Yes | Send Method Description |  |
+| Is Show Open Posts On Invoices | Yes | Yes | Show Account Statement - Overdue Open Posts |  |
+| Is Prioritize Amounts Including Vat | Yes | Yes | Prioritize Showing Amounts Including VAT |  |
+| Include Common Attachments | Yes | No |  |  |
+| Mark Up Order Lines | Yes | Yes | Standard Mark-up (%) |  |
+| Discount Percentage | Yes | Yes | Standard Discount (%) |  |
+| Order Line Sorting | Yes | No |  |  |
+| Total Invoiced On Account Amount Absolute Currency | Yes | No |  |  |
+| Project Manager Name And Number | Yes | No |  |  |
+| Backorder Parent Id | Yes | No |  |  |
+| Can Create Backorder | Yes | No |  |  |
+| Is Subscription | Yes | Yes | Is Subscription |  |
+| Subscription Duration | Yes | Yes | Subscription Duration |  |
+| Subscription Duration Type | Yes | Yes | Subscription Duration Type |  |
+| Subscription Periods On Invoice | Yes | Yes | Subscription Periods On Invoice |  |
+| Subscription Periods On Invoice Type | Yes | No |  |  |
+| Subscription Invoicing Time In Advance Or Arrears | Yes | Yes | Subscription Invoicing Time In Advance Or Arrears |  |
+| Subscription Invoicing Time | Yes | Yes | Subscription Invoicing Time |  |
+| Subscription Invoicing Time Type | Yes | Yes | Subscription Invoicing Time Type |  |
+| Is Subscription Auto Invoicing | Yes | Yes | Is Subscription Auto Invoicing |  |
+| Url | Yes | No |  |  |
+| Our Contact Id | No | Yes | Our Contact ID |  |
+| Contact Id | Yes | Yes | Contact ID |  |
+| Contact First Name | Yes | No |  |  |
+| Contact Last Name | Yes | No |  |  |
+| Contact Display Name | Yes | No |  |  |
+| Contact Email | Yes | No |  |  |
+| Contact Phone Number Mobile | Yes | No |  |  |
+| Contact Phone Number Work | Yes | No |  |  |
+| Contact Is Inactive | Yes | No |  |  |
+| Contact Url | Yes | No |  |  |
+| Currency Id | Yes | Yes | Currency |  |
+| Currency Code | Yes | No |  |  |
+| Currency Description | Yes | No |  |  |
+| Currency Display Name | Yes | No |  |  |
+| Currency Factor | Yes | No |  |  |
+| Currency Is Disabled | Yes | No |  |  |
+| Currency Url | Yes | No |  |  |
+| Department Id | Yes | Yes | Department |  |
+| Department Name | Yes | No |  |  |
+| Department Display Name | Yes | No |  |  |
+| Department Department Number | Yes | No |  |  |
+| Department Business Activity Type Id | Yes | No |  |  |
+| Department Is Inactive | Yes | No |  |  |
+| Department Url | Yes | No |  |  |
+| Delivery Address Id | Yes | No |  |  |
+| Delivery Address Name | Yes | No |  |  |
+| Delivery Address Address Line 1 | Yes | Yes | Delivery Address Line 1 |  |
+| Delivery Address Address Line 2 | Yes | Yes | Delivery Address Line 2 |  |
+| Delivery Address Postal Code | Yes | Yes | Delivery Address Postcode |  |
+| Delivery Address City | Yes | Yes | Delivery Address City |  |
+| Delivery Address Address As String | Yes | No |  |  |
+| Delivery Address Display Name | Yes | No |  |  |
+| Delivery Address Display Name Inkl Matrikkel | Yes | No |  |  |
+| Delivery Address Knr | Yes | No |  |  |
+| Delivery Address Gnr | Yes | No |  |  |
+| Delivery Address Bnr | Yes | No |  |  |
+| Delivery Address Fnr | Yes | No |  |  |
+| Delivery Address Snr | Yes | No |  |  |
+| Delivery Address Unit Number | Yes | No |  |  |
+| Delivery Address Url | Yes | No |  |  |
+| Delivery Address Country Id | Yes | Yes | Delivery Address Country |  |
+| Delivery Address Country Name | Yes | No |  |  |
+| Delivery Address Country Display Name | Yes | No |  |  |
+| Delivery Address Country Iso Alpha 2 Code | Yes | No |  |  |
+| Delivery Address Country Iso Alpha 3 Code | Yes | No |  |  |
+| Delivery Address Country Iso Numeric Code | Yes | No |  |  |
+| Delivery Address Country Url | Yes | No |  |  |
+| Customer Id | Yes | Yes | Customer ID | Required - Customer fields must also be mapped |
+| Customer Name | Yes | No |  |  |
+| Customer Display Name | Yes | No |  |  |
+| Customer Customer Number | Yes | No |  |  |
+| Customer Supplier Number | Yes | No |  |  |
+| Customer Organization Number | Yes | No |  |  |
+| Customer Global Location Number | Yes | No |  |  |
+| Customer Description | Yes | No |  |  |
+| Customer Language | Yes | No |  |  |
+| Customer Website | Yes | No |  |  |
+| Customer Url | Yes | No |  |  |
+| Customer Email | Yes | No |  |  |
+| Customer Invoice Email | Yes | No |  |  |
+| Customer Overdue Notice Email | Yes | No |  |  |
+| Customer Phone Number | Yes | No |  |  |
+| Customer Phone Number Mobile | Yes | No |  |  |
+| Customer Is Customer | Yes | No |  |  |
+| Customer Is Supplier | Yes | No |  |  |
+| Customer Is Inactive | Yes | No |  |  |
+| Customer Is Private Individual | Yes | No |  |  |
+| Customer Is Factoring | Yes | No |  |  |
+| Customer Single Customer Invoice | Yes | No |  |  |
+| Customer Invoice Send Method | Yes | No |  |  |
+| Customer Email Attachment Type | Yes | No |  |  |
+| Customer Invoice Send SMSNotification | Yes | No |  |  |
+| Customer Invoice SMSNotification Number | Yes | No |  |  |
+| Customer Invoices Due In | Yes | No |  |  |
+| Customer Invoices Due In Type | Yes | No |  |  |
+| Customer Is Automatic Soft Reminder Enabled | Yes | No |  |  |
+| Customer Is Automatic Reminder Enabled | Yes | No |  |  |
+| Customer Is Automatic Notice Of Debt Collection Enabled | Yes | No |  |  |
+| Customer Discount Percentage | Yes | No |  |  |
+| Project Id | Yes | Yes | Project ID |  |
+| Project Name | Yes | No |  |  |
+| Project Number | Yes | No |  |  |
+| Project Display Name | Yes | No |  |  |
+| Project Display Name Format | Yes | No |  |  |
+| Project Description | Yes | No |  |  |
+| Project Start Date | Yes | No |  |  |
+| Project End Date | Yes | No |  |  |
+| Project Reference | Yes | No |  |  |
+| Project Contract Reference | Yes | No |  |  |
+| Project External Accounts Number | Yes | No |  |  |
+| Project Customer Name | Yes | No |  |  |
+| Project Project Manager Name And Number | Yes | No |  |  |
+| Project Hierarchy Level | Yes | No |  |  |
+| Project Hierarchy Name And Number | Yes | No |  |  |
+| Project Number Of Sub Projects | Yes | No |  |  |
+| Project Number Of Project Participants | Yes | No |  |  |
+| Project Access Type | Yes | No |  |  |
+| Project For Participants Only | Yes | No |  |  |
+| Project General Project Activities Per Project Only | Yes | No |  |  |
+| Project Is Closed | Yes | No |  |  |
+| Project Is Internal | Yes | No |  |  |
+| Project Is Offer | Yes | No |  |  |
+| Project Is Ready For Invoicing | Yes | No |  |  |
+| Project Is Fixed Price | Yes | No |  |  |
+| Project Fixedprice | Yes | No |  |  |
+| Project Is Price Ceiling | Yes | No |  |  |
+| Project Price Ceiling Amount | Yes | No |  |  |
+| Project Contribution Margin Percent | Yes | No |  |  |
+| Project Discount Percentage | Yes | No |  |  |
+| Project Mark Up Fees Earned | Yes | No |  |  |
+| Project Mark Up Order Lines | Yes | No |  |  |
+| Project Use Product Net Price | Yes | No |  |  |
+| Project Ignore Company Product Discount Agreement | Yes | No |  |  |
+| Project Invoice Comment | Yes | No |  |  |
+| Project Invoice Due Date | Yes | No |  |  |
+| Project Invoice Due Date Type | Yes | No |  |  |
+| Project Invoice On Account Vat High | Yes | No |  |  |
+| Project Invoice Receiver Email | Yes | No |  |  |
+| Project Invoice Reserve Total Amount Currency | Yes | No |  |  |
+| Project Total Invoiced On Account Amount Absolute Currency | Yes | No |  |  |
+| Project Overdue Notice Email | Yes | No |  |  |
+| Project Url | Yes | No |  |  |
 
-| Tripletex field | Export | Import |
-|---|---|---|
-| ID | Yes | Yes |
-| Customer ID | Yes | Yes |
-| Contact ID | Yes | Yes |
-| Receiver Email Address | Yes | Yes |
-| Overdue Notice Email Address | Yes | Yes |
-| Number | Yes | Yes |
-| Reference | Yes | Yes |
-| Our Contact ID | Yes | Yes |
-| Department | Yes | Yes |
-| Order Date | Yes | Yes |
-| Project ID | Yes | Yes |
-| Invoice Comment | Yes | Yes |
-| Currency | Yes | Yes |
-| Invoices Due In | Yes | Yes |
-| Invoices Due In Type | Yes | Yes |
-| Show Account Statement - Overdue Open Posts | Yes | Yes |
-| Is Closed | Yes | Yes |
-| Delivery Date | Yes | Yes |
-| Delivery Address Line 1 | Yes | Yes |
-| Delivery Address Line 2 | Yes | Yes |
-| Delivery Address City | Yes | Yes |
-| Delivery Address Postcode | Yes | Yes |
-| Delivery Address Country | Yes | Yes |
-| Delivery Comment | Yes | Yes |
-| Prioritize Showing Amounts Including VAT | Yes | Yes |
-| Is Subscription | Yes | Yes |
-| Subscription Duration | Yes | Yes |
-| Subscription Duration Type | Yes | Yes |
-| Subscription Periods On Invoice | Yes | Yes |
-| Subscription Invoicing Time In Advance Or Arrears | Yes | Yes |
-| Subscription Invoicing Time | Yes | Yes |
-| Subscription Invoicing Time Type | Yes | Yes |
-| Is Subscription Auto Invoicing | Yes | Yes |
-| Send Method Description | Yes | Yes |
-| Invoice On Account VAT High | Yes | Yes |
-| Invoice SMS Notification Number | Yes | Yes |
-| Standard Mark-up (%) | Yes | Yes |
-| Standard Discount (%) | Yes | Yes |
-| Order Line | Yes | Yes |
-| Product ID | Yes | Yes |
-| Description | Yes | Yes |
-| Count | Yes | Yes |
-| Unit Cost Currency | Yes | Yes |
-| Unit Price Excluding VAT Currency | Yes | Yes |
-| Currency | Yes | Yes |
-| Mark-up (%) | Yes | Yes |
-| Discount (%) | Yes | Yes |
-| Unit Price Including VAT Currency | Yes | Yes |
+### Order line
+
+| Tripletex field | Export | Import | DataBridge import name | Remark |
+|---|---|---|---|---|
+| Order Lines Id | Yes | No |  |  |
+| Order Lines Display Name | Yes | No |  |  |
+| Order Lines Description | Yes | Yes | Description |  |
+| Order Lines Count | Yes | Yes | Count |  |
+| Order Lines Ordered Quantity | Yes | No |  |  |
+| Order Lines Original Ordered Quantity | Yes | No |  |  |
+| Order Lines Delivered Quantity | Yes | No |  |  |
+| Order Lines Unit Cost Currency | Yes | Yes | Unit Cost Currency |  |
+| Order Lines Unit Price Excluding Vat Currency | Yes | Yes | Unit Price Excluding VAT Currency |  |
+| Order Lines Unit Price Including Vat Currency | Yes | Yes | Unit Price Including VAT Currency |  |
+| Order Lines Amount Excluding Vat Currency | Yes | No |  |  |
+| Order Lines Amount Including Vat Currency | Yes | No |  |  |
+| Order Lines Markup | Yes | Yes | Mark-up (%) |  |
+| Order Lines Discount | Yes | Yes | Discount (%) |  |
+| Order Lines Is Charged | Yes | No |  |  |
+| Order Lines Is Picked | Yes | No |  |  |
+| Order Lines Picked Date | Yes | No |  |  |
+| Order Lines Is Subscription | Yes | No |  |  |
+| Order Lines Subscription Period Start | Yes | No |  |  |
+| Order Lines Subscription Period End | Yes | No |  |  |
+| Order Lines Sort Index | Yes | No |  |  |
+| Order Lines Source Order Line Id | Yes | No |  |  |
+| Order Lines Url | Yes | No |  |  |
+| Order Lines Currency Id | Yes | Yes | Currency |  |
+| Order Lines Currency Code | Yes | No |  |  |
+| Order Lines Currency Description | Yes | No |  |  |
+| Order Lines Currency Display Name | Yes | No |  |  |
+| Order Lines Currency Factor | Yes | No |  |  |
+| Order Lines Currency Is Disabled | Yes | No |  |  |
+| Order Lines Currency Url | Yes | No |  |  |
+| Order Lines Product Id | Yes | Yes | Product ID |  |
+| Order Lines Product Number | Yes | No |  |  |
+| Order Lines Product Name | Yes | No |  |  |
+| Order Lines Product Display Name | Yes | No |  |  |
+| Order Lines Product Display Number | Yes | No |  |  |
+| Order Lines Product Description | Yes | No |  |  |
+| Order Lines Product Order Line Description | Yes | No |  |  |
+| Order Lines Product Ean | Yes | No |  |  |
+| Order Lines Product El Number | Yes | No |  |  |
+| Order Lines Product Nrf Number | Yes | No |  |  |
+| Order Lines Product Hsn Code | Yes | No |  |  |
+| Order Lines Product Cost Price | Yes | No |  |  |
+| Order Lines Product Cost Excluding Vat Currency | Yes | No |  |  |
+| Order Lines Product Purchase Price Currency | Yes | No |  |  |
+| Order Lines Product Price Excluding Vat Currency | Yes | No |  |  |
+| Order Lines Product Price Including Vat Currency | Yes | No |  |  |
+| Order Lines Product Price In Target Currency | Yes | No |  |  |
+| Order Lines Product Is Round Price Inc Vat | Yes | No |  |  |
+| Order Lines Product Discount Price | Yes | No |  |  |
+| Order Lines Product Disable Discount | Yes | No |  |  |
+| Order Lines Product Expenses | Yes | No |  |  |
+| Order Lines Product Expenses In Percent | Yes | No |  |  |
+| Order Lines Product Profit | Yes | No |  |  |
+| Order Lines Product Profit In Percent | Yes | No |  |  |
+| Order Lines Product Markup List Percentage | Yes | No |  |  |
+| Order Lines Product Markup Net Percentage | Yes | No |  |  |
+| Order Lines Product Is Stock Item | Yes | No |  |  |
+| Order Lines Product Stock Of Goods | Yes | No |  |  |
+| Order Lines Product Available Stock | Yes | No |  |  |
+| Order Lines Product Incoming Stock | Yes | No |  |  |
+| Order Lines Product Outgoing Stock | Yes | No |  |  |
+| Order Lines Product Min Stock Level | Yes | No |  |  |
+| Order Lines Product Is Inactive | Yes | No |  |  |
+| Order Lines Product Is Deletable | Yes | No |  |  |
+| Order Lines Product Has Supplier Product Connected | Yes | No |  |  |
+| Order Lines Product Volume | Yes | No |  |  |
+| Order Lines Product Volume Unit | Yes | No |  |  |
+| Order Lines Product Weight | Yes | No |  |  |
+| Order Lines Product Weight Unit | Yes | No |  |  |
+| Order Lines Product Url | Yes | No |  |  |
 
 ## Related content
 
