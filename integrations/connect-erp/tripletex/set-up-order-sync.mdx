@@ -1,0 +1,122 @@
+---
+title: Set up order sync for Tripletex
+sidebarTitle: Set up order sync
+description: How to configure the sales order synchronization from SuperOffice CRM to Tripletex.
+keywords: ['ConnectERP', 'Tripletex', 'order sync', 'sale', 'quote', 'user-defined fields', 'DataBridge', 'CRMScript']
+author: marcelspapens
+date: 12.30.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+This page covers the steps to send a SuperOffice quote to Tripletex as a sales order. The order is created on demand when a user clicks **Create order in Tripletex** on the Sale card.
+
+## Step 1: Create the user-defined fields on the Sale card
+
+Go to **SuperOffice Admin > Fields > Sale > Add**. Create each field below, set it to **Read-Only**, and click **Publish**.
+
+| # | Field name | Type | Prog ID |
+|---|---|---|---|
+| 1 | ERP Order Number | Short text | `SALEERPORDERNUMBER` |
+| 2 | ERP Order ID | Number | `SALEERPORDERID` |
+
+<Warning>
+Write down the SuperOffice template variable for **ERP Order ID**, because you need it later.
+</Warning>
+
+## Step 2: Create the product selection
+
+DataBridge uses this selection as its data template for the order integration.
+
+1. Click **New > Selection**, and select **Find Product**.
+1. Add a criterion: **Code**, **Is not**, and a single space as the value. If your product list is very large, use a different criterion that still returns at least one result.
+1. Run the search, and confirm that at least one result appears.
+1. Click **Save as a selection**, select **Dynamic selection**, and name it **DB – Template: Quote**.
+
+![Find Product with criteria Code Is not (space) -screenshot][img1]
+
+## Step 3: Add the sale screen layouts
+
+### Default layout for all users
+
+1. Go to **SuperOffice Admin > Screen Designer > Sale > Main cards > Default layout**.
+1. Click the orange pencil button, then **Add**.
+1. Enter **ERP (Tripletex)** as the tab title, and select one column.
+1. Add a **Label** named **Tripletex Information**. Set it to bold, large, and left-aligned.
+1. Drag the **ERP Order Number** field onto the canvas.
+1. Click **Save + publish**.
+
+### Administration layout for users with Tripletex rights
+
+1. Go to **Screen Designer > Sale > Main cards**, and click **Add**.
+1. Select **Create new based on Default Layout**, and name it **Administration**.
+1. Under **Assign to**, select the user roles that should see the Tripletex actions.
+1. Open the layout, go to the **ERP (Tripletex)** tab, and select **2 columns**.
+1. In the second column, add a **Label** named **Tripletex Actions**. Set it to bold, large, and left-aligned.
+1. Add a **Button** in the second column:
+   * Name: **Create order in Tripletex**
+   * Action: **Execute CRMScript**
+   * CRMScript: **Order to Tripletex**
+   * Mode: **Always**
+   * Tooltip: **Create the order in Tripletex**
+1. Click **Save + publish**.
+
+## Step 4: Add the Order to Tripletex CRMScript
+
+1. Go to **SuperOffice Admin > CRMScript > New Script**.
+1. Enter **Order to Tripletex** as the name. On the **Script** tab, paste the content of the *Order to Tripletex* file from the CRMScripts zip.
+1. Set `erpPlatform` to the same platform name you used in [Set up company sync][1].
+1. Set `allowOnlySaleWithStatusSold`:
+   * `true` allows only sales with the status **Sold** to be sent to Tripletex.
+   * `false` allows all statuses.
+1. Leave `instantJobUrl` empty for now. You add it in [Verify and finalize][2].
+1. Click **OK**.
+
+<Tip>
+Keep `allowOnlySaleWithStatusSold` set to `true`. This prevents orders in Tripletex from quotes that aren't finalized yet.
+</Tip>
+
+## Step 5: Import the order sync integration
+
+### Integration: Tripletex Sales Orders (Button)
+
+This integration is triggered manually when a user clicks **Create order in Tripletex**.
+
+1. In DataBridge, import *Tripletex Sales Orders (Button).ndb*, and paste the Tripletex token.
+1. On the **Source** page, select **DB – Template: Quote**.
+1. On the **Data** page, check the fields, and fix any error messages.
+1. On the **Destination** page, go to the **Sales Order** and **Sales Order Line** tabs, and select a value for each default value.
+1. On the **Process** page, copy the **Instant Job URL**, and save it as the *Order URL*.
+1. On the **Summary** page, click **Save**.
+
+The full quote is sent, including all quote lines. After the order is created, Tripletex manages it. Later changes in Tripletex aren't written back to SuperOffice.
+
+### Integration: Tripletex Sales Orders (hourly)
+
+This integration brings orders from Tripletex into SuperOffice. It runs hourly, Monday to Friday, from 07:00 to 18:00, and it only processes orders that changed since the previous run.
+
+1. In DataBridge, import *Tripletex Sales Orders (hourly).ndb*, and paste the Tripletex token.
+1. On the **Source** page, check that Tripletex order data appears in the preview.
+1. On the **Data** page, check the fields, and fix any error messages. Check the Map List transformations against the SuperOffice lists.
+1. On the **Destination** page, select a value for each default value.
+1. On the **Process** page, check the schedule, and set **Start on** to a future date so the job doesn't start right after you save.
+1. On the **Summary** page, click **Save**.
+1. Immediately disable the integration from its name in the upper-left corner.
+
+You enable this integration in [Verify and finalize][4].
+
+## Next step
+
+Continue with [Add panels][3].
+
+[1]: /integrations/connect-erp/tripletex/set-up-company-sync
+[2]: /integrations/connect-erp/tripletex/verify-finalize
+[3]: /integrations/connect-erp/tripletex/add-panels
+[4]: /integrations/connect-erp/tripletex/verify-finalize
+
+[img1]: /media/loc/en/integrations/connect-erp/selection-products.png

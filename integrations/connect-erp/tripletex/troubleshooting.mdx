@@ -1,0 +1,47 @@
+---
+title: Troubleshoot ConnectERP for Tripletex
+sidebarTitle: Troubleshooting
+description: Answers to common questions and problems with the ConnectERP integration with Tripletex.
+keywords: ['ConnectERP', 'Tripletex', 'troubleshooting', 'API token', 'employee token', 'FAQ']
+author: marcelspapens
+date: 12.30.2026
+content_type: reference
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+## Why do I need two tokens?
+
+The DataBridge integrations and Panels for SuperOffice use different application names in Tripletex: `Databridge_SuperOffice` and `Panels_SuperOffice`. A full ConnectERP setup needs both. See [Set up Tripletex][1].
+
+## I lost my token. What do I do?
+
+A token isn't shown again after you create it. Create a new token on the employee's **API Access** tab, and update it in every DataBridge integration and panel that uses it.
+
+## A DataBridge integration shows red errors on import
+
+Red errors usually mean that a SuperOffice user-defined field doesn't match the Prog ID in this documentation, or that the Tripletex fields aren't set up as described. DataBridge might also not know the new fields yet, because they were created only a few minutes ago. Check the Prog IDs, wait a few minutes, and then delete the integration and import it again.
+
+## A DataBridge integration shows yellow warnings
+
+Read the warning message and follow its instructions. Some warnings are expected: the person integrations warn that not all fields needed to create a company are mapped, which is normal.
+
+## The Orders or Invoices panel is empty or doesn't show
+
+Check that:
+
+* An active ConnectERP subscription is on your SuperOffice tenant.
+* The **ERP Cust. Number** field on the company holds the Tripletex customer number.
+* The panel uses the Panels token.
+
+## Related content
+
+* [Set up Tripletex][1]
+* [Verify and finalize][2]
+
+[1]: /integrations/connect-erp/tripletex/set-up-tripletex
+[2]: /integrations/connect-erp/tripletex/verify-finalize

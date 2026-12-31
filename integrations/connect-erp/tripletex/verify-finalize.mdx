@@ -1,0 +1,72 @@
+---
+title: Verify and finalize Tripletex integration
+sidebarTitle: Verify and finalize
+description: How to add the Instant Job URLs to the CRMScripts, enable the DataBridge integrations, and test the Tripletex integration.
+keywords: ['ConnectERP', 'Tripletex', 'verify', 'finalize', 'instant job URL', 'CRMScript', 'DataBridge']
+author: marcelspapens
+date: 12.30.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+Finish the setup by adding the Instant Job URLs to the CRMScripts, enabling the integrations, and testing the full flow.
+
+## Step 1: Add the Instant Job URLs to the CRMScripts
+
+Add the URL you copied for each button integration.
+
+| Script | Variable | Value |
+|---|---|---|
+| Company to Tripletex | `instantJobUrl` | The *Company URL* from [Set up company sync][1] |
+| Contact to Tripletex | `instantJobUrl` | The *Person URL* from [Set up contact sync][2] |
+| Order to Tripletex | `instantJobUrl` | The *Order URL* from [Set up order sync][3] |
+
+For each script:
+
+1. Go to **SuperOffice Admin > CRMScript**, and click the script name.
+1. Click **Edit Script**, and then the **Script** tab.
+1. Set `instantJobUrl` to the URL, and click **OK**.
+
+## Step 2: Enable the product sync
+
+1. In DataBridge, open **Tripletex Product Sync (Daily)**, and go to the **Process** page.
+1. Set **Start on** to today's date, and click **Save**.
+1. Enable the integration from the mega menu.
+1. Open the **Jobs** tab, and check that a job is scheduled or running.
+
+## Step 3: Test the flow
+
+1. **Products.** Check that the products appear in the SuperOffice price list.
+1. **Company.** Sign in to SuperOffice as a user with Tripletex rights. Create a company with all details on the **Company** tab, and click **Create Company in Tripletex** on the **ERP (Tripletex)** tab.
+   * Check that the company exists in Tripletex.
+   * Check that **ERP Cust. Number** holds the Tripletex customer number, and that **Linked to ERP** is checked.
+1. **Contact.** Create a contact linked to the company, with all details on the **Contact** tab. Click **Create/update person in Tripletex**.
+   * Check that the contact exists in Tripletex, linked to the customer.
+   * Check that **ERP Pers. Number** holds the Tripletex contact ID, and that **Linked to ERP** is checked.
+1. **Sale.** Create a sale linked to the company and contact. Add a quote with at least two products from the imported Tripletex products. Mark the sale as **Sold**, and click **Create order in Tripletex**.
+   * Check that the sales order exists in Tripletex, linked to the customer and contact.
+   * Check that **ERP Order Number** on the sale holds the Tripletex order number.
+
+## Step 4: Enable the hourly integrations
+
+After the tests pass, enable these integrations on their **Process** pages:
+
+* **Tripletex Customer Sync (Hourly)**: runs Monday to Friday, 08:00 to 17:00.
+* **Tripletex Person Sync (Hourly)**: runs Monday to Friday, 08:00 to 17:00.
+* **Tripletex Sales Orders (hourly)**: runs Monday to Friday, 07:00 to 18:00.
+
+Set **Start on** on each integration's **Process** page before you enable it.
+
+<Tip>
+If a step fails, check the job log in DataBridge, and the warnings and errors on the **Data** page. Common causes are a wrong Prog ID, or a Map List value that doesn't match Tripletex. See [Troubleshoot ConnectERP for Tripletex][4].
+</Tip>
+
+[1]: /integrations/connect-erp/tripletex/set-up-company-sync
+[2]: /integrations/connect-erp/tripletex/set-up-contact-sync
+[3]: /integrations/connect-erp/tripletex/set-up-order-sync
+[4]: /integrations/connect-erp/tripletex/troubleshooting

@@ -1,0 +1,38 @@
+---
+title: Plan the Tripletex integration
+sidebarTitle: Plan the integration
+description: Plan the value mappings and the static values before you set up ConnectERP with Tripletex.
+keywords: ['ConnectERP', 'Tripletex', 'planning', 'mapping', 'static value', 'price list', 'customer category']
+author: marcelspapens
+date: 12.30.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+Before you set up the integration, plan a meeting with your customer to discuss the details you'll need during the configuration.
+
+## Mapping values and static values
+
+Values in SuperOffice must match a corresponding value in Tripletex. Where only one value is needed, use a static value instead. Verify that each value matches an item in Tripletex.
+
+| Object | Value | Type |
+|---|---|---|
+| Customer | SuperOffice customer category | Static value |
+| Product (inventory) | SuperOffice price list name | Static value |
+
+Tripletex inventory with a price of zero isn't imported. The integration skips these lines with the Skip Line transformation.
+
+<Tip>
+Incomplete or incorrect value mappings are the most common cause of failed imports. Check the Map List transformations in each integration before you save it.
+</Tip>
+
+## Next step
+
+Continue with [Set up Tripletex][1].
+
+[1]: /integrations/connect-erp/tripletex/set-up-tripletex

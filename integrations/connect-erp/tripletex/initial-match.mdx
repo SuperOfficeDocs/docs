@@ -1,0 +1,68 @@
+---
+title: Initial match of companies for Tripletex
+sidebarTitle: Initial match
+description: How to link existing Tripletex customers to existing SuperOffice companies before you start the integration.
+keywords: ['ConnectERP', 'Tripletex', 'initial match', 'link', 'companies', 'customer number', 'DataBridge']
+author: marcelspapens
+date: 12.30.2026
+content_type: howto
+category: integration
+topic: ConnectERP
+platform: Tripletex
+related: false
+language: en
+userflow_index: true
+---
+
+When you set up the integration for the first time, existing companies in SuperOffice and Tripletex must be linked. This step isn't automated. You match the companies manually, with help from three DataBridge integrations that export both lists for comparison.
+
+The end goal is an import file with at least two columns:
+
+* `SuperOffice_Company_Number`
+* `Tripletex_Company_Number`
+
+You then process that file with the integration **Tripletex Initial 3/3 (Link)**.
+
+## Step 1: Import the initial match integrations
+
+Import the three integrations from the *DataBridge Integrations – Initial Import – Tripletex* download. See [Requirements][1].
+
+| Integration | Purpose |
+|---|---|
+| Tripletex Initial 1/3 (Tripletex) | Creates a complete overview of Tripletex customers. |
+| Tripletex Initial 2/3 (SuperOffice) | Creates a complete overview of SuperOffice companies. |
+| Tripletex Initial 3/3 (Link) | Links existing Tripletex customers to SuperOffice companies. |
+
+## Step 2: Export the two lists
+
+1. In DataBridge, run **Tripletex Initial 1/3 (Tripletex)**.
+1. Run **Tripletex Initial 2/3 (SuperOffice)**.
+1. Download both Excel files that DataBridge generates.
+
+## Step 3: Create the match file (optional, with AI)
+
+You can use a free AI assistant to draft the matches. Always review the results.
+
+1. Open a chat with an AI assistant, and upload both Excel files.
+1. Use this prompt:
+
+   > Act as a data analyst. I'll be uploading two files: 'SuperOffice Customers' and 'Tripletex Customers.' Compare the 'SuperOffice Customers' list against the 'Tripletex Customers' list. Create a new Excel file with the following columns: The unique Tripletex Number, the Unique SuperOffice Number, a percentage column where you specify the percentage of the match between the two records, and then list all the Tripletex columns and then the SuperOffice columns so a human can still check the match you have created.
+
+1. Download the comparison file, and filter the percentage column.
+1. Complete the file. Make sure the first two columns are named `SuperOffice_Company_Number` and `Tripletex_Company_Number`.
+
+## Step 4: Link the companies
+
+1. In DataBridge, import the match file with **Tripletex Initial 3/3 (Link)**.
+1. Check the preview and the results, and then run the integration.
+
+<Note>
+AI is only an aid. Check every match before you import the file.
+</Note>
+
+## Next step
+
+Once the companies are linked, continue with [Verify and finalize][2].
+
+[1]: /integrations/connect-erp/tripletex/requirements#downloads
+[2]: /integrations/connect-erp/tripletex/verify-finalize
